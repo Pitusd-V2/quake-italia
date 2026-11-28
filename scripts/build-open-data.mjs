@@ -14,6 +14,7 @@
  * CSV: UTF-8 senza BOM, separati da virgole, punto per i decimali, prima riga con i nomi delle colonne, campo vuoto =
  * dato assente. Il test src/data/openData.test.ts fa fallire la build se public/dati non è aggiornato.
  */
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -294,6 +295,29 @@ export function buildOpenData() {
   return { files, manifest: `${JSON.stringify(manifest, null, 2)}\n` };
 }
 
+/* ---------- Cosa c'è su Zenodo ---------- */
+
+/** I codici di controllo dei file pubblicati su Zenodo: li scrive `npm run dati:pubblicato` dopo ogni caricamento. */
+export const PUBLISHED = path.join(ROOT, 'src', 'data', 'zenodoPublished.json');
+
+/** I file del pacchetto Zenodo (tutto tranne copie/) con il loro md5, lo stesso codice che mostra Zenodo. */
+export function zenodoChecksums(files) {
+  return Object.fromEntries(
+    [...files.entries()]
+      .filter(([name]) => !name.startsWith('copie/'))
+      .sort(([a], [b]) => a.localeCompare(b))
+      .map(([name, text]) => [name, crypto.createHash('md5').update(text, 'utf8').digest('hex')]),
+  );
+}
+
+/** Le differenze tra i file di oggi e quelli pubblicati: cambiati, nuovi, tolti. */
+export function zenodoDiff(published, now) {
+  const names = [...new Set([...Object.keys(published), ...Object.keys(now)])].sort();
+  return names
+    .filter((n) => published[n] !== now[n])
+    .map((n) => (!(n in published) ? `${n} (nuovo)` : !(n in now) ? `${n} (tolto)` : `${n} (cambiato)`));
+}
+
 /** I file che ci sono già in public/dati (percorsi relativi, con «/»). */
 export function existingFiles(dir = OUT_DIR) {
   if (!fs.existsSync(dir)) return [];
@@ -323,4 +347,19 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     changed++;
   }
   console.log(changed ? `Dati aperti aggiornati: ${changed} file cambiati in public/dati e src/data.` : 'Dati aperti già aggiornati.');
+
+  // npm run dati:pubblicato — da lanciare DOPO aver pubblicato la versione su Zenodo: registra quali file ci sono lassù.
+  if (process.argv.includes('--pubblicato')) {
+    const record = { versione: OPEN_DATA.versione, file: zenodoChecksums(files) };
+    fs.writeFileSync(PUBLISHED, `${JSON.stringify(record, null, 2)}\n`);
+    console.log(`Registrata la versione ${OPEN_DATA.versione} pubblicata su Zenodo (${Object.keys(record.file).length} file) in src/data/zenodoPublished.json.`);
+  } else if (fs.existsSync(PUBLISHED)) {
+    const published = JSON.parse(fs.readFileSync(PUBLISHED, 'utf8'));
+    const diff = zenodoDiff(published.file, zenodoChecksums(files));
+    if (diff.length && published.versione === OPEN_DATA.versione) {
+      console.log(`\nAttenzione: ${diff.length} file sono diversi dalla versione ${published.versione} su Zenodo. Vedi docs/zenodo.md, «Quando i dati cambiano».`);
+    } else if (published.versione !== OPEN_DATA.versione) {
+      console.log(`\nVersione ${OPEN_DATA.versione} da caricare su Zenodo (l'ultima pubblicata è la ${published.versione}). Dopo la pubblicazione: npm run dati:pubblicato`);
+    }
+  }
 }

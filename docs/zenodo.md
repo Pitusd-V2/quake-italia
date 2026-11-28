@@ -103,6 +103,10 @@ trascinali nella sezione «Files». Zenodo non tiene le cartelle: i nomi sono gi
 
 ## Quando i dati cambiano
 
-Se uno script `build-*-data.mjs` riscarica i dati o cambia un calcolo: `npm run dati`, alza `OPEN_DATA.versione`
-(1.0 → 1.1), poi su Zenodo «New version» dallo stesso record, sostituisci i file e pubblica. Il DOI «di tutte le
+Te lo dice la build: un test confronta i file di `public/dati` con quelli pubblicati su Zenodo (i codici md5 sono in
+`src/data/zenodoPublished.json`) e si ferma se sono diversi ma la versione è ancora la stessa. Allora:
+
+1. alza `OPEN_DATA.versione` in `src/data/openData.ts` (1.0 → 1.1) ed esegui `npm run dati`;
+2. su Zenodo «New version» dallo stesso record, sostituisci i file (senza `copie/`) e pubblica;
+3. esegui `npm run dati:pubblicato`: registra i file appena pubblicati, così il controllo riparte da lì. Il DOI «di tutte le
 versioni» (concept DOI) resta lo stesso; ogni versione ne ha anche uno suo.

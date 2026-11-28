@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
-import { buildOpenData, existingFiles, MANIFEST, OUT_DIR, toCsv } from '../../scripts/build-open-data.mjs';
+import { buildOpenData, existingFiles, MANIFEST, OUT_DIR, PUBLISHED, toCsv, zenodoChecksums, zenodoDiff } from '../../scripts/build-open-data.mjs';
 import { isAllowedLink } from '../lib/sanitize';
 import { ANALYSES, EXTRACTS, OPEN_DATA } from './openData';
 
@@ -9,6 +9,33 @@ const ROOT = path.resolve(import.meta.dirname, '..', '..');
 const read = (file: string) => readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
 
 describe('Dati aperti (public/dati)', () => {
+  it('i dati sono quelli pubblicati su Zenodo, oppure la versione è stata alzata per caricarli', () => {
+    const published = JSON.parse(read(PUBLISHED)) as { versione: string; file: Record<string, string> };
+    if (published.versione !== OPEN_DATA.versione) return; // versione nuova in preparazione: va caricata su Zenodo
+    const diff = zenodoDiff(published.file, zenodoChecksums(buildOpenData().files));
+    if (diff.length) {
+      const [maj, min] = published.versione.split('.').map(Number);
+      throw new Error(
+        [
+          `I dati aperti sono cambiati rispetto alla versione ${published.versione} pubblicata su Zenodo:`,
+          ...diff.map((d) => `  - ${d}`),
+          '',
+          'Zenodo non si aggiorna da solo. Per allinearlo (docs/zenodo.md, «Quando i dati cambiano»):',
+          `  1. in src/data/openData.ts alza OPEN_DATA.versione (per esempio ${maj}.${(min ?? 0) + 1}) ed esegui npm run dati;`,
+          '  2. su Zenodo: «New version» dal record, sostituisci i file di public/dati (senza copie/) e pubblica;',
+          '  3. esegui npm run dati:pubblicato.',
+        ].join('\n'),
+      );
+    }
+  });
+
+  it('il controllo di Zenodo riconosce file cambiati, nuovi e tolti', () => {
+    expect(zenodoDiff({ a: '1', b: '2' }, { a: '1', b: '3', c: '4' })).toEqual(['b (cambiato)', 'c (nuovo)']);
+    expect(zenodoDiff({ a: '1' }, {})).toEqual(['a (tolto)']);
+    const sums = zenodoChecksums(new Map([['x.csv', 'a\n'], ['copie/y.json', '{}']]));
+    expect(Object.keys(sums)).toEqual(['x.csv']);
+  });
+
   it('i file pubblicati sono aggiornati rispetto a src/data/learn e al catalogo', () => {
     const { files, manifest } = buildOpenData();
     const have = existingFiles();

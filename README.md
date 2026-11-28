@@ -4,6 +4,7 @@
 
 [![CI](https://github.com/Pitusd-V2/quake-italia/actions/workflows/ci.yml/badge.svg)](https://github.com/Pitusd-V2/quake-italia/actions/workflows/ci.yml)
 [![Fonti degli articoli](https://github.com/Pitusd-V2/quake-italia/actions/workflows/fonti.yml/badge.svg)](https://github.com/Pitusd-V2/quake-italia/actions/workflows/fonti.yml)
+[![Dati su Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.24632929.svg)](https://doi.org/10.5281/zenodo.24632929)
 
 Quake Italia è un sito gratuito e a codice aperto che mostra i terremoti in Italia e aiuta a capirli. Usa gli stessi
 dati ufficiali dell'[INGV](https://terremoti.ingv.it/) e li spiega in parole che chiunque può capire, con le fonti
