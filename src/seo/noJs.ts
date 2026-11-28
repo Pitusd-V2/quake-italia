@@ -18,7 +18,7 @@ const SITE_NAME = 'Quake Italia';
 const short = (title: string) => title.replace(/ — Quake Italia$/, '');
 
 /** Le pagine principali da elencare (non gli articoli, che hanno un elenco a parte). */
-const MAIN = ['/terremoti', '/ho-sentito', '/il-mio-comune', '/cosa-fare', '/prepara-la-casa', '/danni-casa', '/e-vero', '/capire', '/come-scriviamo', '/informazioni'];
+const MAIN = ['/terremoti', '/ho-sentito', '/il-mio-comune', '/cosa-fare', '/prepara-la-casa', '/danni-casa', '/e-vero', '/capire', '/come-scriviamo', '/dati', '/informazioni'];
 const mainPages = () => MAIN.map((p) => PAGES.find((x) => x.path === p)).filter((p) => p !== undefined);
 
 /** Gli articoli divisi per percorso, nell'ordine del percorso. */

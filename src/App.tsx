@@ -19,6 +19,7 @@ import { TermsPage } from './legal/TermsPage';
 import { ArticlePage, LearnIndexPage } from './learn/LearnPages';
 import { GlossaryPage } from './learn/GlossaryPage';
 import { EditorialPage } from './pages/EditorialPage';
+import { DataPage } from './pages/DataPage';
 
 // La sezione esperti (grafici, tabelle) si scarica solo se serve.
 const ExpertPage = lazy(() => import('./pages/expert/ExpertPage'));
@@ -38,6 +39,7 @@ export function App() {
         <Route path="capire/glossario" element={<GlossaryPage />} />
         <Route path="capire/:slug" element={<ArticlePage />} />
         <Route path="come-scriviamo" element={<EditorialPage />} />
+        <Route path="dati" element={<DataPage />} />
         <Route path="il-mio-comune" element={<MyTownPage />} />
         <Route path="prepara-la-casa" element={<PreparePage />} />
         <Route path="sequenza/:id" element={<SequencePage />} />

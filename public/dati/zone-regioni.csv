@@ -1,0 +1,22 @@
+regione,attoTipo,attoNumero,attoData,comuni,comuniZona1,comuniZona2,comuniZona3,comuniZona4,abitantiZona1,abitantiZona2,abitantiZona3,abitantiZona4,abitantiComuniDivisi,trovati2003,uguali2003,nonTrovati2003
+Abruzzo,Delibera della Giunta regionale,425,2024-07-15,305,153,125,27,0,357761,760762,150595,0,0,304,214,1
+Basilicata,Legge regionale,9,2011-06-07,131,40,76,15,0,114895,326806,88303,0,0,131,0,0
+Calabria,Delibera della Giunta regionale,47,2004-02-10,404,257,147,0,0,1132874,701772,0,0,0,398,398,6
+Campania,Delibera della Giunta regionale,5447,2002-11-07,550,129,359,62,0,372266,4714192,495879,0,0,547,538,3
+Emilia-Romagna,Delibera della Giunta regionale,1164,2018-07-23,330,0,109,221,0,0,1339934,3122064,0,0,307,288,23
+Friuli-Venezia Giulia,Delibera della Giunta regionale,845,2010-05-06,215,32,108,75,0,75408,554208,563668,0,0,200,126,15
+Lazio,Delibera della Giunta regionale,387,2009-05-22,378,43,259,76,0,103506,1782788,1071632,0,2751252,377,31,1
+Liguria,Delibera della Giunta regionale,216,2017-03-17,234,0,41,171,22,0,197492,1224027,88624,0,228,138,6
+Lombardia,Delibera della Giunta regionale,X/2129,2014-07-11,1502,0,57,1014,431,0,564947,6626703,2842268,0,1465,634,37
+Marche,Delibera della Giunta regionale,1142,2022-09-19,225,7,218,0,0,5187,1475358,0,0,0,218,205,7
+Molise,Delibera della Giunta regionale,194,2006-09-20,136,43,84,9,0,70579,166942,50293,0,0,136,103,0
+Piemonte,Delibera della Giunta regionale,17-8404,2019-02-15,1180,0,0,596,584,0,0,2898280,1353588,0,1158,641,22
+Provincia autonoma di Bolzano,Delibera della Giunta provinciale,4047,2006-11-06,116,0,0,0,116,0,0,0,539679,0,94,94,22
+Provincia autonoma di Trento,Delibera della Giunta provinciale,1937,2023-10-20,166,0,4,147,15,0,14552,509754,22267,0,134,83,32
+Puglia,Delibera della Giunta regionale,153,2004-03-02,257,10,58,47,142,22845,739554,1599662,1515334,0,256,256,1
+Sardegna,Delibera della Giunta regionale,15/31,2004-03-30,377,0,0,0,377,0,0,0,1562381,0,375,375,2
+Sicilia,Delibera della Giunta regionale,64,2022-03-11,391,53,304,32,2,798406,3648500,326793,13691,0,388,327,3
+Toscana,Delibera della Giunta regionale,421,2014-05-26,273,0,89,161,23,0,582197,2834846,240673,0,260,155,13
+Umbria,Delibera della Giunta regionale,1111,2012-09-18,92,18,56,18,0,119147,679732,52594,0,0,91,82,1
+Valle d'Aosta,Delibera della Giunta regionale,1603,2013-10-04,74,0,0,74,0,0,0,122532,0,0,74,3,0
+Veneto,Delibera del Consiglio regionale,244,2021-03-09,560,11,245,304,0,107898,2216759,2528815,0,0,542,205,18

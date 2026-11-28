@@ -1,7 +1,9 @@
 /**
  * Dati strutturati (schema.org, in JSON-LD) per Google e Bing: righe invisibili a chi legge che dicono cosa è la pagina.
  *  - home: il sito e chi lo cura (Quake Italia);
- *  - articoli di «Capire»: titolo, descrizione, date, percorso (Capire › percorso).
+ *  - articoli di «Capire»: titolo, descrizione, date, percorso (Capire › percorso);
+ *  - «Dati aperti»: una scheda Dataset per ogni raccolta con un'elaborazione nostra (per Google Dataset Search), con le
+ *    fonti originali in isBasedOn.
  * Le date sono solo quelle vere: `scritto` (il primo salvataggio dell'articolo nel codice aperto del progetto) e
  * `verificato` (l'ultimo controllo delle fonti). Nessuna data inventata.
  * Il blocco `<script type="application/ld+json">` contiene dati, non codice: il browser non lo esegue e la CSP non lo blocca.
@@ -9,6 +11,7 @@
 import { CATALOG } from '../learn/catalog';
 import { PERCORSI } from '../learn/percorsi';
 import { HOME_DESCRIPTION } from './pages';
+import { ANALYSES, OPEN_DATA } from '../data/openData';
 
 const NAME = 'Quake Italia';
 
@@ -36,9 +39,33 @@ function website(site: string): Json {
   };
 }
 
+/** Le raccolte della pagina «Dati aperti», ognuna con i suoi file da scaricare. */
+function datasets(site: string): Json[] {
+  return ANALYSES.map((a) => ({
+    '@type': 'Dataset',
+    '@id': `${site}/dati#${a.id}`,
+    name: a.titolo,
+    description: [a.contenuto, ...a.elaborazione].join(' '),
+    url: `${site}/dati#${a.id}`,
+    inLanguage: 'it-IT',
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+    isAccessibleForFree: true,
+    creator: { '@id': `${site}/#organizzazione` },
+    publisher: { '@id': `${site}/#organizzazione` },
+    isBasedOn: a.fonti.map((f) => f.url),
+    spatialCoverage: { '@type': 'Place', name: 'Italia' },
+    ...(OPEN_DATA.doi ? { identifier: OPEN_DATA.doi } : {}),
+    distribution: [
+      ...a.tabelle.map((t) => ({ '@type': 'DataDownload', name: t.titolo, encodingFormat: 'text/csv', contentUrl: `${site}/dati/${t.file}` })),
+      { '@type': 'DataDownload', name: 'Tutto in un file', encodingFormat: 'application/json', contentUrl: `${site}/dati/${a.id}.json` },
+    ],
+  }));
+}
+
 /** I blocchi JSON-LD per una pagina (vuoto se la pagina non ne ha). */
 export function structuredData(path: string, site: string): Json[] {
   if (path === '/') return [{ '@context': 'https://schema.org', '@graph': [website(site), organization(site)] }];
+  if (path === '/dati') return [{ '@context': 'https://schema.org', '@graph': [...datasets(site), organization(site)] }];
 
   const m = path.match(/^\/capire\/([a-z0-9-]+)$/);
   const card = m ? CATALOG.find((c) => c.slug === m[1]) : undefined;

@@ -45,6 +45,7 @@ export const PAGES: PageMeta[] = [
   page('/capire/glossario', 'Le parole della scienza', 'Il glossario dei terremoti: ipocentro, magnitudo, faglia, replica… tutte le parole spiegate negli articoli, dalla A alla Z, ognuna con l’articolo da cui viene.', 'full'),
   ...CATALOG.map((a) => page(`/capire/${a.slug}`, a.titolo, a.sottotitolo, 'full')),
   page('/come-scriviamo', 'Come scriviamo gli articoli', 'Le fonti che usiamo, come le controlliamo, chi scrive gli articoli e come correggiamo gli errori.', 'full'),
+  page('/dati', 'Dati aperti', 'I numeri dei grafici degli articoli in CSV e JSON: le nostre elaborazioni dei dati di INGV, Protezione Civile e ISTAT, con le fonti originali, i limiti e gli script per rifare i conti.', 'full'),
   page('/informazioni', 'Informazioni', `${TAGLINE} Perché esiste Quake Italia, da dove arrivano i dati e come li usiamo.`, 'full'),
   page('/privacy', 'Privacy Policy', 'Come Quake Italia tratta i tuoi dati, in parole semplici: niente account, niente cookie, niente statistiche né pubblicità.', 'full'),
   page('/termini', 'Termini d’uso', 'Le regole per usare Quake Italia e, soprattutto, i suoi limiti: non prevede i terremoti e non è un sistema di allerta.', 'full'),

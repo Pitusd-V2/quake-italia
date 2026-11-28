@@ -580,7 +580,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 29 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 45 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -626,6 +626,25 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Allen, T. I., Wald, D. J. & Worden, C. B. (2012). Intensity attenuation for active crustal regions. Journal of Seismology, 16 — [link](https://doi.org/10.1007/s10950-012-9278-7)
 - USGS — The Modified Mercalli Intensity Scale — [link](https://www.usgs.gov/programs/earthquake-hazards/modified-mercalli-intensity-scale)
 - British Geological Survey — EMS-98, sintesi della scala (da Grünthal 1998) — [link](https://quakes.bgs.ac.uk/education/faqs/ems_synopsis.html)
+
+#### Dati aperti
+
+- ISIDe Working Group (2007). Italian Seismological Instrumental and Parametric Database (ISIDe). INGV — servizio web FDSN degli eventi — [link](https://doi.org/10.13127/ISIDE)
+- Lolli, B., Randazzo, D., Vannucci, G. & Gasperini, P. (2020). The Homogenized instRUmental Seismic catalog (HORUS) of Italy. INGV — [link](https://doi.org/10.13127/HORUS)
+- Zippenfenig, P. (2024). Open-Meteo.com Weather API, archivio storico (rianalisi ERA5 del Copernicus Climate Change Service). Zenodo — [link](https://doi.org/10.5281/zenodo.7970649)
+- Lanzano, G., Luzi, L., Russo, E., Felicetta, C., D’Amico, M. C., Sgobba, S. & Pacor, F. (2018). Engineering Strong Motion Database (ESM) flatfile. INGV (scaricato dal servizio web di ESM) — [link](https://doi.org/10.13127/esm/flatfile.1.0)
+- Luzi, L., Lanzano, G., Felicetta, C., D’Amico, M. C., Russo, E., Sgobba, S., Pacor, F. & ORFEUS Working Group 5 (2020). Engineering Strong Motion Database (ESM), version 2.0. INGV — [link](https://doi.org/10.13127/esm.2)
+- Tosi, P., De Rubeis, V., Sbarra, P. & Sorrentino, D. (2026). Hai Sentito Il Terremoto (HSIT) – Macroseismic intensity database 2007-2024, version 4. INGV — [link](https://doi.org/10.13127/HSIT/I.4)
+- Allen, T. I., Wald, D. J. & Worden, C. B. (2012). Intensity attenuation for active crustal regions. Journal of Seismology, 16(3) (la formula) — [link](https://doi.org/10.1007/s10950-012-9278-7)
+- BSI Working Group (2015). Bollettino Sismico Italiano (BSI). INGV — [link](https://doi.org/10.13127/bsi)
+- Dipartimento della Protezione Civile — Classificazione sismica: elenco dei comuni aggiornato a maggio 2025 e tabella degli atti regionali — [link](https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/)
+- ISTAT — Popolazione residente per comune al 1° gennaio 2025 (POSAS) — [link](https://demo.istat.it/app/?i=POS&l=it)
+- OPCM 3274 del 20 marzo 2003, Allegato A, «Classificazione sismica dei comuni italiani» (GU n. 105 dell’8 maggio 2003), copia in formato .xls pubblicata dall’INGV — [link](https://zonesismiche.mi.ingv.it/pcm3274.html)
+- Gruppo di Lavoro MPS (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 \[dati\]. INGV — [link](https://doi.org/10.13127/sh/mps04/ag)
+- ISTAT — 15° Censimento generale della popolazione e delle abitazioni 2011, Edifici residenziali per epoca di costruzione e materiale (DICA\_EDIFICIRES) — [link](https://esploradati.istat.it/databrowser/DWL/censtatv5db/Popolazione/DICA_EDIFICIRES-data.zip)
+- DM 17 gennaio 2018, Norme Tecniche per le Costruzioni (NTC 2018), GU n. 42 del 20 febbraio 2018, S.O. n. 8 (formula \[3.2.0\] e tabelle 2.4.I, 2.4.II e 3.2.I) — [link](https://www.gazzettaufficiale.it/eli/gu/2018/02/20/42/so/8/sg/pdf)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 
 </details>
 

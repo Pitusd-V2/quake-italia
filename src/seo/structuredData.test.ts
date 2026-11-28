@@ -14,6 +14,19 @@ describe('Dati strutturati', () => {
     expect(ofType('/', 'Organization')?.url).toBe(`${SITE}/`);
   });
 
+  it('i dati aperti hanno una scheda Dataset per raccolta, con licenza, fonti e file', () => {
+    const ds = graph('/dati').filter((n) => n['@type'] === 'Dataset');
+    expect(ds.length).toBeGreaterThan(0);
+    for (const d of ds) {
+      expect(String(d.description).length).toBeGreaterThanOrEqual(50);
+      expect(d.license).toBe('https://creativecommons.org/licenses/by/4.0/');
+      expect((d.isBasedOn as string[]).length).toBeGreaterThan(0);
+      const files = d.distribution as Node[];
+      expect(files.some((f) => f.encodingFormat === 'text/csv')).toBe(true);
+      for (const f of files) expect(String(f.contentUrl)).toMatch(/^https:\/\/quakeitalia\.it\/dati\/[a-z0-9-]+\.(csv|json)$/);
+    }
+  });
+
   it('ogni articolo ha titolo, date vere (scritto, ultimo aggiornamento) e percorso', () => {
     for (const card of CATALOG) {
       const path = `/capire/${card.slug}`;

@@ -60,6 +60,8 @@ export default defineConfig({
         // Lo stesso per la storia sismica dei comuni (22 file, 1,4 MB): si salva solo quello del proprio comune.
         globIgnores: ['**/QuakeMap-*', '**/maplibre-gl-worker-*', '**/dbmi-*'],
         navigateFallback: '/index.html',
+        // I file di «Dati aperti» (CSV, JSON, LEGGIMI.md) si aprono così come sono, non dentro l'app.
+        navigateFallbackDenylist: [/^\/dati\//],
         importScripts: ['sw-notifications.js'],
         runtimeCaching: [
           {

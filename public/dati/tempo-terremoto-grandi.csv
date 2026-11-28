@@ -1,0 +1,7 @@
+data,ora,luogo,mag,tipoMag,tmax24h,ventoMedio24h,pioggia24h,caldo,vento
+1997-09-26,11:40,6 km SW Serravalle di Chienti (MC),5.8,ML,17.5,7.3,0,0.1,0.73
+2009-04-06,03:32,2 km SW L'Aquila (AQ),6.1,Mw,14.5,2.3,0.7,0.65,0.03
+2012-05-20,04:03,7 km NW Finale Emilia (MO),5.8,Mw,22.8,5.4,0.7,0.37,0.2
+2016-08-24,03:36,1 km W Accumoli (RI),6,Mw,18.5,10.7,4.1,0.13,1
+2016-10-26,21:18,3 km S Visso (MC),5.9,Mw,17.6,3.5,3.8,0.83,0.23
+2016-10-30,07:40,4 km NE Norcia (PG),6.5,Mw,16.3,7.9,0,0.7,0.77

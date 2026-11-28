@@ -26,6 +26,7 @@ import { NotFoundPage } from '../pages/NotFoundPage';
 import { LEGAL } from '../legal/config';
 import { norm } from '../lib/seismicZones';
 import { CATALOG, findCard, loadArticle, type ArticleModule } from './catalog';
+import { dataForArticle } from '../data/openData';
 import type { ArticleCard } from './articleTypes';
 import { PERCORSI } from './percorsi';
 import { Part } from './LearnPart';
@@ -455,6 +456,17 @@ function withCode(s: string): ReactNode[] {
 const STANDARD_NOTE =
   'I grafici usano dati del catalogo INGV (licenza CC BY 4.0), scaricati e riassunti con lo script `scripts/build-learn-data.mjs`: il link “richiesta” permette di rifare la stessa interrogazione.';
 
+/** Il link ai file dei grafici nella pagina «Dati aperti», per gli articoli che ne hanno. */
+function DataLink({ slug }: { slug: string }) {
+  const data = dataForArticle(slug);
+  if (!data) return null;
+  return (
+    <p className="small">
+      <Link to={`/dati#${data.id}`}>Scarica i dati dei grafici</Link>, con le fonti e gli script per rifare i conti.
+    </p>
+  );
+}
+
 function reportUrl(a: ArticleCard) {
   const title = `Errore nell’articolo «${a.titolo}»`;
   return `https://github.com/Pitusd-V2/quake-italia/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(
@@ -540,6 +552,7 @@ function ArticleBody({ card }: { card: ArticleCard }) {
           ))}
         </ol>
         <p className="small muted">{withCode(fm.notaDati ?? STANDARD_NOTE)}</p>
+        <DataLink slug={card.slug} />
       </section>
 
       <section className="learn-check" aria-labelledby="check-title">

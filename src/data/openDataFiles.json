@@ -1,0 +1,226 @@
+{
+  "analisi": {
+    "aumentati": {
+      "scaricato": {
+        "fdsn": "2026-11-25",
+        "horus": "2026-11-25"
+      },
+      "file": [
+        {
+          "nome": "aumentati.json",
+          "byte": 20262
+        },
+        {
+          "nome": "aumentati-ingv-per-anno.csv",
+          "byte": 3727,
+          "righe": 41
+        },
+        {
+          "nome": "aumentati-horus-per-anno.csv",
+          "byte": 3362,
+          "righe": 66
+        }
+      ]
+    },
+    "tempo-terremoto": {
+      "scaricato": "2026-10-31",
+      "file": [
+        {
+          "nome": "tempo-terremoto.json",
+          "byte": 34537
+        },
+        {
+          "nome": "tempo-terremoto-mesi.csv",
+          "byte": 166,
+          "righe": 12
+        },
+        {
+          "nome": "tempo-terremoto-ore.csv",
+          "byte": 637,
+          "righe": 24
+        },
+        {
+          "nome": "tempo-terremoto-meteo.csv",
+          "byte": 153,
+          "righe": 2
+        },
+        {
+          "nome": "tempo-terremoto-grandi.csv",
+          "byte": 486,
+          "righe": 6
+        }
+      ]
+    },
+    "sito": {
+      "scaricato": "2026-11-07",
+      "file": [
+        {
+          "nome": "sito.json",
+          "byte": 6066
+        },
+        {
+          "nome": "sito-fattori.csv",
+          "byte": 351,
+          "righe": 10
+        },
+        {
+          "nome": "sito-dispersione.csv",
+          "byte": 126,
+          "righe": 5
+        },
+        {
+          "nome": "sito-robustezza.csv",
+          "byte": 639,
+          "righe": 5
+        },
+        {
+          "nome": "sito-24-agosto-2016.csv",
+          "byte": 1416,
+          "righe": 118
+        }
+      ]
+    },
+    "intensita": {
+      "scaricato": "2026-11-07",
+      "file": [
+        {
+          "nome": "intensita.json",
+          "byte": 35774
+        },
+        {
+          "nome": "intensita-confronto.csv",
+          "byte": 901,
+          "righe": 15
+        },
+        {
+          "nome": "intensita-quattro-scosse.csv",
+          "byte": 36105,
+          "righe": 2229
+        },
+        {
+          "nome": "intensita-mediane.csv",
+          "byte": 864,
+          "righe": 32
+        }
+      ]
+    },
+    "localizzazione": {
+      "scaricato": "2026-11-04",
+      "file": [
+        {
+          "nome": "localizzazione.json",
+          "byte": 58329
+        },
+        {
+          "nome": "localizzazione-confronti.csv",
+          "byte": 11895,
+          "righe": 254
+        },
+        {
+          "nome": "localizzazione-pietrapaola.csv",
+          "byte": 398,
+          "righe": 7
+        },
+        {
+          "nome": "localizzazione-pietrapaola-arrivi.csv",
+          "byte": 4529,
+          "righe": 218
+        }
+      ]
+    },
+    "zone": {
+      "scaricato": "2026-11-08",
+      "file": [
+        {
+          "nome": "zone.json",
+          "byte": 12767
+        },
+        {
+          "nome": "zone-regioni.csv",
+          "byte": 2470,
+          "righe": 21
+        },
+        {
+          "nome": "zone-storia.csv",
+          "byte": 166,
+          "righe": 4
+        }
+      ]
+    },
+    "antisismica": {
+      "scaricato": "2026-11-21",
+      "file": [
+        {
+          "nome": "antisismica.json",
+          "byte": 8884
+        },
+        {
+          "nome": "antisismica-epoche.csv",
+          "byte": 403,
+          "righe": 9
+        },
+        {
+          "nome": "antisismica-gruppi.csv",
+          "byte": 1144,
+          "righe": 12
+        },
+        {
+          "nome": "antisismica-periodi-ritorno.csv",
+          "byte": 135,
+          "righe": 3
+        }
+      ]
+    }
+  },
+  "estratti": {
+    "magnitudo": {
+      "scaricato": "2026-11-04",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?eventid=8863681&includeallmagnitudes=true",
+      "byte": 7002
+    },
+    "seq-centro-italia": {
+      "scaricato": "2026-10-30",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2016-08-20&endtime=2017-03-01&minmag=2.5&lat=42.8&lon=13.2&maxradiuskm=40",
+      "byte": 97252
+    },
+    "norcia2016": {
+      "scaricato": "2026-10-21",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2016-08-20&endtime=2017-03-01&minmag=2.5&lat=42.8&lon=13.2&maxradiuskm=40",
+      "byte": 1791
+    },
+    "seq-campi-flegrei": {
+      "scaricato": "2026-10-30",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2023-01-01&endtime=2024-01-01&lat=40.827&lon=14.139&maxradiuskm=8",
+      "byte": 66212
+    },
+    "campi-flegrei": {
+      "scaricato": "2026-10-21",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2026-01-01&endtime=2027-01-01&lat=40.827&lon=14.139&maxradiuskm=8",
+      "byte": 5918
+    },
+    "slab": {
+      "scaricato": "2026-10-21",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2005-01-01&endtime=2026-01-01&minmag=2.5&minlat=37&maxlat=41.5&minlon=13&maxlon=18",
+      "byte": 18928
+    },
+    "gr-italia": {
+      "scaricato": "2026-10-21",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2025-01-01&endtime=2026-01-01&minlat=35&maxlat=48&minlon=6&maxlon=19",
+      "byte": 1488
+    },
+    "faglie": {
+      "scaricato": "2026-11-05",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2006-01-01&endtime=2007-01-01&minmag=3.5&minlat=35.5&maxlat=47.2&minlon=6.5&maxlon=19",
+      "byte": 36937
+    },
+    "cpti15": {
+      "scaricato": null,
+      "richiesta": "https://emidius.mi.ingv.it/CPTI15-DBMI15/",
+      "byte": 8288
+    },
+    "crolli": {
+      "scaricato": "2026-11-21",
+      "richiesta": null
+    }
+  }
+}

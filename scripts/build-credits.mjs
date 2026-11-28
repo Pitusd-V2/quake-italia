@@ -18,6 +18,13 @@ import { fileURLToPath } from 'node:url';
 import { readArticles } from '../plugins/articoli.ts';
 import { PERCORSI } from '../src/learn/percorsi.ts';
 import { CAA_SOURCE, DAMAGE_SOURCES, RUMOR_SOURCES, SAFETY_SOURCES, SITE_SOURCES } from '../src/data/pageSources.ts';
+import { ANALYSES, EXTRACTS } from '../src/data/openData.ts';
+
+/** Le fonti della pagina «Dati aperti», una volta sola anche se più raccolte usano la stessa. */
+function openDataSources() {
+  const all = [...ANALYSES.flatMap((a) => a.fonti), ...EXTRACTS.map((e) => e.fonte)];
+  return [...new Map(all.map((f) => [f.nome, { label: f.nome, url: f.url }])).values()];
+}
 
 export const README = path.resolve(import.meta.dirname, '..', 'README.md');
 export const START = '<!-- CREDITI_INIZIO: questa parte la scrive «npm run crediti», non modificarla a mano -->';
@@ -61,6 +68,7 @@ export function creditsSection() {
     { title: 'La casa ha dei danni', sources: DAMAGE_SOURCES },
     { title: 'È vero? Le voci sui terremoti', sources: RUMOR_SOURCES },
     ...SITE_SOURCES,
+    { title: 'Dati aperti', sources: openDataSources() },
   ];
   const nArticles = unique(articleGroups.map((g) => g.sources));
   const nPages = unique(pageGroups.map((g) => g.sources));

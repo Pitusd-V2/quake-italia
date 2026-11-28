@@ -1,0 +1,6 @@
+prova,descrizione,registrazioni,terremoti,stazioniA,pgaB,pgaC,pgaD,pgaE,sa1B,sa1C,sa1D,sa1E
+vsMisurato,solo stazioni con la velocità delle onde S misurata,1281,39,52,1.888,3.27,2.74,2.595,1.627,3.81,4.835,1.403
+centroItalia,solo la sequenza dell’Italia centrale 2016–2017,1038,9,44,1.335,2.465,1.71,2.263,1.517,2.832,3.316,1.067
+senzaEmilia,senza la sequenza dell’Emilia 2012,2242,30,189,1.534,2.835,2.04,2.256,1.522,2.955,3.451,1.268
+forti,"solo terremoti di magnitudo 5,5 o più",1263,14,62,1.287,2.152,1.603,1.816,1.439,2.629,2.791,1.251
+vicine,solo stazioni entro 30 km,1399,39,173,1.659,3.21,3.278,2.411,1.504,2.87,4.552,1.573

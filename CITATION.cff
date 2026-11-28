@@ -1,0 +1,31 @@
+# Come citare il codice di Quake Italia (GitHub lo mostra come «Cite this repository»).
+# Per i dati dei grafici c'è una citazione a parte, nella pagina «Dati aperti» (https://quakeitalia.it/dati)
+# e in public/dati/LEGGIMI.md: il pacchetto su Zenodo è in «references» qui sotto, con il DOI di tutte le versioni
+# (lo stesso di OPEN_DATA.doi in src/data/openData.ts).
+cff-version: 1.2.0
+message: "Se usi questo codice, citalo così. Per i dati, cita le fonti originali (INGV, Protezione Civile, ISTAT…) e la pagina Dati aperti."
+type: software
+title: "Quake Italia"
+abstract: "Capire i terremoti in Italia, con i dati ufficiali INGV: un sito gratuito e aperto, con articoli scientifici spiegati in parole semplici e gli script che rifanno i conti dei grafici."
+authors:
+  - name: "Quake Italia"
+    website: "https://quakeitalia.it"
+repository-code: "https://github.com/Pitusd-V2/quake-italia"
+url: "https://quakeitalia.it"
+license: AGPL-3.0-only
+keywords:
+  - terremoti
+  - sismologia
+  - Italia
+  - INGV
+  - divulgazione scientifica
+  - dati aperti
+references:
+  - type: data
+    title: "Quake Italia — Analisi di dati sismici italiani"
+    authors:
+      - name: "Quake Italia"
+    doi: "10.5281/zenodo.24632929"
+    url: "https://doi.org/10.5281/zenodo.24632929"
+    license: CC-BY-4.0
+    repository: "https://zenodo.org"

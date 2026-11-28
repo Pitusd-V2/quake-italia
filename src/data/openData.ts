@@ -1,0 +1,759 @@
+/**
+ * I dati della pagina «Dati aperti» (/dati) e del pacchetto per Zenodo, in un file di soli dati.
+ *
+ *  - ANALYSES: le raccolte con un'elaborazione nostra vera (conteggi, repliche tolte, incroci, regressioni). Sono quelle
+ *    che pubblichiamo con licenza CC BY 4.0 e, dopo il caricamento su Zenodo, con un DOI. Per ognuna: le fonti dei dati
+ *    grezzi (da citare per prime), cosa abbiamo fatto noi, lo script che rifà i conti e le tabelle CSV con le colonne.
+ *  - EXTRACTS: i dati che sono soprattutto un estratto delle fonti (o un calcolo da manuale). Li elenchiamo con la fonte
+ *    originale in primo piano: non sono «nostri» e non hanno un DOI nostro.
+ *
+ * `npm run dati` (scripts/build-open-data.mjs) legge questo file e src/data/learn/*.json e scrive public/dati/:
+ * CSV, copie JSON e LEGGIMI.md. Un test controlla che public/dati sia aggiornato e che le colonne qui descritte siano
+ * proprio quelle dei CSV. Niente import: questo file lo legge anche Node, senza passare dal build.
+ */
+
+export interface DataSource {
+  /** Come citarla: autori, anno, titolo, editore. */
+  nome: string;
+  /** Il DOI o la pagina ufficiale. */
+  url: string;
+  licenza: string;
+}
+
+export interface Column {
+  nome: string;
+  descrizione: string;
+}
+
+export interface Table {
+  /** Nome del file in public/dati/. */
+  file: string;
+  titolo: string;
+  /** Avvertenze per chi usa la tabella (facoltative). */
+  nota?: string;
+  colonne: Column[];
+}
+
+export interface Analysis {
+  /** Uguale al nome del file src/data/learn/<id>.json. */
+  id: string;
+  titolo: string;
+  /** L'articolo di «Capire» che usa questi dati. */
+  articolo: string;
+  /** Cosa contiene, in una o due frasi. */
+  contenuto: string;
+  /** Le fonti dei dati grezzi: vanno citate anche loro. */
+  fonti: DataSource[];
+  /** Cosa abbiamo fatto noi: non è scritto nelle fonti. */
+  elaborazione: string[];
+  /** I limiti da conoscere prima di usare i numeri. */
+  limiti: string[];
+  script: string;
+  tabelle: Table[];
+}
+
+export interface Extract {
+  id: string;
+  titolo: string;
+  articolo: string;
+  fonte: DataSource;
+  /** Il calcolo semplice fatto da noi, se c'è. */
+  calcolo?: string;
+  script: string;
+  /** false: niente copia da scaricare (i numeri sono trascritti da studi: si va alle fonti dell'articolo). */
+  copia: boolean;
+}
+
+/** Il pacchetto nel suo insieme: è la scheda che si compila su Zenodo (vedi docs/zenodo.md). */
+export const OPEN_DATA = {
+  titolo: 'Quake Italia — Analisi di dati sismici italiani',
+  autore: 'Quake Italia',
+  versione: '1.0',
+  licenza: { nome: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/deed.it' },
+  /**
+   * Il DOI di Zenodo «di tutte le versioni» (concept DOI): porta sempre all'ultima versione, quindi non cambia quando ne
+   * pubblichiamo una nuova. Con null la citazione usa l'indirizzo della pagina.
+   */
+  doi: 'https://doi.org/10.5281/zenodo.24632929' as string | null,
+  repo: 'https://github.com/Pitusd-V2/quake-italia',
+};
+
+/* ---------- Fonti usate da più raccolte ---------- */
+
+const INGV_FDSN: DataSource = {
+  nome: 'ISIDe Working Group (2007). Italian Seismological Instrumental and Parametric Database (ISIDe). INGV — servizio web FDSN degli eventi',
+  url: 'https://doi.org/10.13127/ISIDE',
+  licenza: 'CC BY 4.0',
+};
+const OPCM_3274: DataSource = {
+  nome: 'OPCM 3274 del 20 marzo 2003, Allegato A, «Classificazione sismica dei comuni italiani» (GU n. 105 dell’8 maggio 2003), copia in formato .xls pubblicata dall’INGV',
+  url: 'https://zonesismiche.mi.ingv.it/pcm3274.html',
+  licenza: 'atto normativo pubblico',
+};
+const GARDNER_KNOPOFF =
+  'Repliche tolte con il metodo di Gardner e Knopoff (1974), con le finestre di spazio e tempo nella forma di van Stiphout e altri (2012).';
+
+/* ---------- Le raccolte con un'elaborazione nostra ---------- */
+
+export const ANALYSES: Analysis[] = [
+  {
+    id: 'aumentati',
+    titolo: 'Terremoti per anno in Italia, 1960–2025',
+    articolo: 'i-terremoti-sono-aumentati',
+    contenuto:
+      'Quanti terremoti ci sono stati ogni anno nel catalogo dell’INGV (1985–2025) e nel catalogo omogeneo HORUS (1960–2025), sopra varie soglie di magnitudo, con e senza repliche, separando i Campi Flegrei e le quattro grandi sequenze recenti.',
+    fonti: [
+      INGV_FDSN,
+      {
+        nome: 'Lolli, B., Randazzo, D., Vannucci, G. & Gasperini, P. (2020). The Homogenized instRUmental Seismic catalog (HORUS) of Italy. INGV',
+        url: 'https://doi.org/10.13127/HORUS',
+        licenza: 'CC BY 4.0',
+      },
+    ],
+    elaborazione: [
+      'Conteggi per anno e per soglia di magnitudo; esplosioni, cave e altri eventi non sismici esclusi.',
+      'Scosse dei Campi Flegrei (entro 8 km dal centro della caldera) e delle grandi sequenze di Umbria-Marche 1997, L’Aquila 2009, Emilia 2012 e Italia centrale 2016–2017 (entro 30 km e 365 giorni dalle scosse principali) contate a parte.',
+      `${GARDNER_KNOPOFF} Per il catalogo INGV solo dal 16 aprile 2005, quando cambiano la rete e la magnitudo.`,
+      'Per HORUS, solo la terraferma italiana: conteggi in magnitudo momento (Mw), con e senza repliche.',
+    ],
+    limiti: [
+      'Non tutti gli anni sono completi a ogni soglia: la rete di oggi registra scosse molto più piccole di quella degli anni Ottanta. Le soglie di completezza di HORUS sono nella tabella 10 di Lolli e altri (2020); l’articolo le applica, i CSV no.',
+      'Nel catalogo INGV la magnitudo preferita cambia tipo nel tempo (Md, poi ML e Mw): i conteggi prima e dopo il 2005 non sono direttamente confrontabili.',
+    ],
+    script: 'scripts/build-aumentati-data.mjs',
+    tabelle: [
+      {
+        file: 'aumentati-ingv-per-anno.csv',
+        titolo: 'Catalogo INGV, terremoti per anno (1985–2025), riquadro 35–48° N, 6–19° E',
+        nota: 'Le colonne ind25, ind3 e ind4 sono vuote prima del 2005; nel 2005 contano solo dal 16 aprile.',
+        colonne: [
+          { nome: 'anno', descrizione: 'anno (UTC) dell’ora origine' },
+          { nome: 'totale', descrizione: 'terremoti dell’anno, di qualunque magnitudo' },
+          { nome: 'm15', descrizione: 'terremoti di magnitudo 1,5 o più (magnitudo preferita del catalogo, di qualunque tipo)' },
+          { nome: 'm2', descrizione: 'magnitudo 2 o più' },
+          { nome: 'm25', descrizione: 'magnitudo 2,5 o più' },
+          { nome: 'm3', descrizione: 'magnitudo 3 o più' },
+          { nome: 'm4', descrizione: 'magnitudo 4 o più' },
+          { nome: 'm5', descrizione: 'magnitudo 5 o più' },
+          { nome: 'md', descrizione: 'terremoti con magnitudo preferita di durata (Md)' },
+          { nome: 'ml', descrizione: 'terremoti con magnitudo preferita locale (ML)' },
+          { nome: 'mw', descrizione: 'terremoti con magnitudo preferita momento (Mw e varianti)' },
+          { nome: 'altre', descrizione: 'terremoti con altri tipi di magnitudo o senza tipo' },
+          { nome: 'senzaMag', descrizione: 'terremoti senza magnitudo' },
+          { nome: 'nonTerremoti', descrizione: 'eventi esclusi perché il catalogo li segna come non terremoti (esplosioni, cave…)' },
+          { nome: 'cf', descrizione: 'terremoti entro 8 km dal centro della caldera dei Campi Flegrei (40,827° N, 14,139° E)' },
+          { nome: 'cf25', descrizione: 'gli stessi, di magnitudo 2,5 o più' },
+          { nome: 'seq', descrizione: 'terremoti delle quattro grandi sequenze (Campi Flegrei esclusi)' },
+          { nome: 'seq25', descrizione: 'gli stessi, di magnitudo 2,5 o più' },
+          { nome: 'seq4', descrizione: 'gli stessi, di magnitudo 4 o più' },
+          { nome: 'resto', descrizione: 'tutti gli altri terremoti (né Campi Flegrei né grandi sequenze)' },
+          { nome: 'resto25', descrizione: 'gli stessi, di magnitudo 2,5 o più' },
+          { nome: 'resto4', descrizione: 'gli stessi, di magnitudo 4 o più' },
+          { nome: 'ind25', descrizione: 'terremoti «indipendenti» (repliche tolte) di magnitudo 2,5 o più' },
+          { nome: 'ind3', descrizione: 'indipendenti di magnitudo 3 o più' },
+          { nome: 'ind4', descrizione: 'indipendenti di magnitudo 4 o più' },
+          { nome: 'magMax', descrizione: 'la magnitudo più alta dell’anno' },
+        ],
+      },
+      {
+        file: 'aumentati-horus-per-anno.csv',
+        titolo: 'Catalogo omogeneo HORUS (Mw), terraferma italiana, terremoti per anno (1960–2025)',
+        nota: 'Le repliche sono state cercate tra tutti gli eventi di Mw 2,5 o più, anche in mare, perché anche lì cadono repliche; poi si contano solo quelli in terraferma.',
+        colonne: [
+          { nome: 'anno', descrizione: 'anno (UTC) dell’ora origine' },
+          { nome: 'w25', descrizione: 'terremoti in terraferma di Mw 2,5 o più, repliche comprese' },
+          { nome: 'w3', descrizione: 'Mw 3 o più' },
+          { nome: 'w35', descrizione: 'Mw 3,5 o più' },
+          { nome: 'w4', descrizione: 'Mw 4 o più' },
+          { nome: 'w45', descrizione: 'Mw 4,5 o più' },
+          { nome: 'w5', descrizione: 'Mw 5 o più' },
+          { nome: 'ind25', descrizione: 'terremoti in terraferma di Mw 2,5 o più, senza repliche' },
+          { nome: 'ind3', descrizione: 'senza repliche, Mw 3 o più' },
+          { nome: 'ind35', descrizione: 'senza repliche, Mw 3,5 o più' },
+          { nome: 'ind4', descrizione: 'senza repliche, Mw 4 o più' },
+          { nome: 'ind45', descrizione: 'senza repliche, Mw 4,5 o più' },
+          { nome: 'ind5', descrizione: 'senza repliche, Mw 5 o più' },
+          { nome: 'cf25', descrizione: 'terremoti di Mw 2,5 o più entro 8 km dal centro della caldera dei Campi Flegrei' },
+          { nome: 'cf3', descrizione: 'gli stessi, Mw 3 o più' },
+          { nome: 'cf4', descrizione: 'gli stessi, Mw 4 o più' },
+          { nome: 'tutteIta', descrizione: 'tutti i terremoti in terraferma, di qualunque magnitudo' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'tempo-terremoto',
+    titolo: 'Terremoti, stagioni, ore del giorno e tempo meteorologico, 1985–2024',
+    articolo: 'tempo-da-terremoto',
+    contenuto:
+      'Se i terremoti italiani preferiscono certi mesi, certe ore o un certo tempo: i conteggi per mese e per ora con il test statistico, e il confronto tra il tempo delle 24 ore prima di 171 terremoti e quello dei giorni vicini.',
+    fonti: [
+      INGV_FDSN,
+      {
+        nome: 'Zippenfenig, P. (2024). Open-Meteo.com Weather API, archivio storico (rianalisi ERA5 del Copernicus Climate Change Service). Zenodo',
+        url: 'https://doi.org/10.5281/zenodo.7970649',
+        licenza: 'CC BY 4.0 (Open-Meteo); ERA5: CC BY 4.0, Copernicus Climate Change Service',
+      },
+    ],
+    elaborazione: [
+      `${GARDNER_KNOPOFF} Le finestre sono uguali prima e dopo la scossa più forte.`,
+      'Conteggi per mese e per ora (ora italiana) e test del chi quadro con la probabilità calcolata «a rotazione»: 5000 calendari rimescolati che tengono interi i grappoli di scosse.',
+      'Per i terremoti indipendenti di magnitudo 4 o più (entro 40 km di profondità): temperatura massima, vento medio e pioggia delle 24 ore prima della scossa, confrontati con le stesse 24 ore dei 15 giorni prima e dei 15 giorni dopo, nello stesso punto.',
+    ],
+    limiti: [
+      'I dati meteo sono una rianalisi (una ricostruzione del tempo passato), non le misure di una stazione vicina all’epicentro.',
+      'Nelle ore del giorno conta anche il rumore: di notte la rete «sente» meglio le scosse piccole. Per questo i conteggi per ora usano i terremoti di magnitudo 2,5 o più, e a parte ci sono tutte le scosse per fascia di magnitudo.',
+    ],
+    script: 'scripts/build-weather-myth-data.mjs',
+    tabelle: [
+      {
+        file: 'tempo-terremoto-mesi.csv',
+        titolo: 'Terremoti indipendenti di magnitudo 2,5 o più per mese, 2005–2024',
+        colonne: [
+          { nome: 'mese', descrizione: 'mese (1 = gennaio), in ora italiana' },
+          { nome: 'scosse', descrizione: 'terremoti indipendenti (repliche tolte) di magnitudo 2,5 o più' },
+          { nome: 'attese', descrizione: 'quante se ne aspetterebbero se le scosse non preferissero nessun mese (in proporzione ai giorni del mese)' },
+        ],
+      },
+      {
+        file: 'tempo-terremoto-ore.csv',
+        titolo: 'Terremoti per ora del giorno (ora italiana)',
+        colonne: [
+          { nome: 'ora', descrizione: 'ora del giorno, da 0 a 23, in ora italiana' },
+          { nome: 'indipendenti25', descrizione: 'terremoti indipendenti di magnitudo 2,5 o più, 2005–2024' },
+          { nome: 'tutteMeno1', descrizione: 'tutte le scosse 2015–2024 (repliche comprese) di magnitudo inferiore a 1' },
+          { nome: 'tutte1a2', descrizione: 'tutte le scosse 2015–2024, magnitudo da 1 a meno di 2' },
+          { nome: 'tutte2a3', descrizione: 'tutte le scosse 2015–2024, magnitudo da 2 a meno di 3' },
+          { nome: 'tutte3piu', descrizione: 'tutte le scosse 2015–2024, magnitudo 3 o più' },
+        ],
+      },
+      {
+        file: 'tempo-terremoto-meteo.csv',
+        titolo: 'Il tempo delle 24 ore prima di 171 terremoti indipendenti di magnitudo 4 o più, rispetto ai 30 giorni vicini',
+        nota: 'Per ogni terremoto, la «posizione» delle 24 ore prima della scossa tra i 31 giorni: 0 = le più fredde (o le meno ventose), 1 = le più calde (o le più ventose). Se il tempo non c’entra, la media è vicina a 0,5 e i cinque quinti sono simili.',
+        colonne: [
+          { nome: 'grandezza', descrizione: 'caldo (temperatura massima a 2 m) o vento (velocità media a 10 m)' },
+          { nome: 'terremoti', descrizione: 'terremoti con dati meteo completi' },
+          { nome: 'media', descrizione: 'posizione media, da 0 a 1' },
+          { nome: 'incertezza95', descrizione: 'mezza ampiezza dell’intervallo al 95% della media, se le posizioni fossero a caso' },
+          { nome: 'quinto1', descrizione: 'terremoti con posizione da 0 a 0,2' },
+          { nome: 'quinto2', descrizione: 'da 0,2 a 0,4' },
+          { nome: 'quinto3', descrizione: 'da 0,4 a 0,6' },
+          { nome: 'quinto4', descrizione: 'da 0,6 a 0,8' },
+          { nome: 'quinto5', descrizione: 'da 0,8 a 1' },
+        ],
+      },
+      {
+        file: 'tempo-terremoto-grandi.csv',
+        titolo: 'Il tempo prima dei terremoti di magnitudo 5,8 o più (catalogo così com’è, repliche comprese)',
+        colonne: [
+          { nome: 'data', descrizione: 'data, in ora italiana' },
+          { nome: 'ora', descrizione: 'ora e minuti, in ora italiana' },
+          { nome: 'luogo', descrizione: 'località come la scrive il catalogo INGV' },
+          { nome: 'mag', descrizione: 'magnitudo preferita del catalogo' },
+          { nome: 'tipoMag', descrizione: 'tipo di magnitudo' },
+          { nome: 'tmax24h', descrizione: 'temperatura massima a 2 m nelle 24 ore prima (°C)' },
+          { nome: 'ventoMedio24h', descrizione: 'velocità media del vento a 10 m nelle 24 ore prima (km/h)' },
+          { nome: 'pioggia24h', descrizione: 'pioggia nelle 24 ore prima (mm)' },
+          { nome: 'caldo', descrizione: 'posizione della temperatura tra i 31 giorni (0–1)' },
+          { nome: 'vento', descrizione: 'posizione del vento tra i 31 giorni (0–1)' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'sito',
+    titolo: 'Quanto il terreno amplifica lo scuotimento, dalle registrazioni italiane',
+    articolo: 'effetti-di-sito',
+    contenuto:
+      'Di quante volte, in media, lo scuotimento è più forte sui terreni soffici che sulla roccia, a parità di terremoto e di distanza: 2895 registrazioni di 40 terremoti italiani dal 2008, divise per categoria di sottosuolo (da A, roccia, a E).',
+    fonti: [
+      {
+        nome: 'Lanzano, G., Luzi, L., Russo, E., Felicetta, C., D’Amico, M. C., Sgobba, S. & Pacor, F. (2018). Engineering Strong Motion Database (ESM) flatfile. INGV (scaricato dal servizio web di ESM)',
+        url: 'https://doi.org/10.13127/esm/flatfile.1.0',
+        licenza: 'CC BY 4.0',
+      },
+      {
+        nome: 'Luzi, L., Lanzano, G., Felicetta, C., D’Amico, M. C., Russo, E., Sgobba, S., Pacor, F. & ORFEUS Working Group 5 (2020). Engineering Strong Motion Database (ESM), version 2.0. INGV',
+        url: 'https://doi.org/10.13127/esm.2',
+        licenza: 'CC BY 4.0',
+      },
+    ],
+    elaborazione: [
+      'Scelta delle registrazioni: terremoti superficiali (fino a 30 km) in Italia di magnitudo 4,5 o più dal 2008, stazioni entro 150 km, categoria di sottosuolo nota, sensori non dentro edifici, una registrazione per stazione e terremoto.',
+      'Una regressione toglie l’effetto del terremoto (un termine per ognuno) e della distanza, e stima un termine per ogni categoria rispetto alla roccia: ln Y = a_terremoto + b·ln√(R² + h²) + c·R + s_categoria, con R distanza Joyner-Boore, h = 6 km e s_A = 0.',
+      'Incertezza con il bootstrap per stazioni (500 ricampionamenti delle stazioni), intervallo al 90%; prove di robustezza su sottoinsiemi dei dati.',
+    ],
+    limiti: [
+      'È un fattore medio per categoria: dentro la stessa categoria le stazioni sono molto diverse (vedi la tabella della dispersione). Non dice quanto amplifica il terreno sotto una casa precisa: per quello serve la microzonazione sismica.',
+      'Le categorie D ed E hanno poche stazioni: i loro fattori sono incerti.',
+    ],
+    script: 'scripts/build-sito-data.mjs',
+    tabelle: [
+      {
+        file: 'sito-fattori.csv',
+        titolo: 'Fattore di amplificazione medio per categoria di sottosuolo, rispetto alla roccia (categoria A)',
+        colonne: [
+          { nome: 'grandezza', descrizione: 'pga (accelerazione di picco) o sa1 (accelerazione spettrale a 1 secondo), componente orizzontale RotD50' },
+          { nome: 'categoria', descrizione: 'categoria di sottosuolo dell’Eurocodice 8 e delle NTC, da A (roccia) a E' },
+          { nome: 'fattore', descrizione: 'quante volte lo scuotimento medio è più forte che su roccia (A = 1)' },
+          { nome: 'min90', descrizione: 'estremo inferiore dell’intervallo al 90% (bootstrap per stazioni)' },
+          { nome: 'max90', descrizione: 'estremo superiore dell’intervallo al 90%' },
+          { nome: 'registrazioni', descrizione: 'registrazioni usate della categoria' },
+          { nome: 'stazioni', descrizione: 'stazioni della categoria' },
+        ],
+      },
+      {
+        file: 'sito-dispersione.csv',
+        titolo: 'Quanto sono diverse le stazioni della stessa categoria (PGA)',
+        nota: 'Per ogni stazione con almeno 3 registrazioni: il fattore medio rispetto alla previsione «su roccia» del modello. Poi, per categoria, i percentili di questi fattori.',
+        colonne: [
+          { nome: 'categoria', descrizione: 'categoria di sottosuolo, da A a E' },
+          { nome: 'stazioni', descrizione: 'stazioni con almeno 3 registrazioni' },
+          { nome: 'p10', descrizione: '10° percentile del fattore di stazione' },
+          { nome: 'p50', descrizione: 'mediana' },
+          { nome: 'p90', descrizione: '90° percentile' },
+        ],
+      },
+      {
+        file: 'sito-robustezza.csv',
+        titolo: 'Prove di robustezza: i fattori calcolati su sottoinsiemi dei dati',
+        colonne: [
+          { nome: 'prova', descrizione: 'nome breve della prova' },
+          { nome: 'descrizione', descrizione: 'quali registrazioni tiene' },
+          { nome: 'registrazioni', descrizione: 'registrazioni usate' },
+          { nome: 'terremoti', descrizione: 'terremoti usati' },
+          { nome: 'stazioniA', descrizione: 'stazioni su roccia (categoria A), il riferimento' },
+          { nome: 'pgaB', descrizione: 'fattore per la PGA, categoria B' },
+          { nome: 'pgaC', descrizione: 'fattore per la PGA, categoria C' },
+          { nome: 'pgaD', descrizione: 'fattore per la PGA, categoria D' },
+          { nome: 'pgaE', descrizione: 'fattore per la PGA, categoria E' },
+          { nome: 'sa1B', descrizione: 'fattore per l’accelerazione spettrale a 1 s, categoria B' },
+          { nome: 'sa1C', descrizione: 'fattore per l’accelerazione spettrale a 1 s, categoria C' },
+          { nome: 'sa1D', descrizione: 'fattore per l’accelerazione spettrale a 1 s, categoria D' },
+          { nome: 'sa1E', descrizione: 'fattore per l’accelerazione spettrale a 1 s, categoria E' },
+        ],
+      },
+      {
+        file: 'sito-24-agosto-2016.csv',
+        titolo: 'Una scossa da vicino: accelerazioni di picco del 24 agosto 2016 (Mw 6,0, Amatrice) per distanza',
+        colonne: [
+          { nome: 'distanzaKm', descrizione: 'distanza Joyner-Boore dalla faglia (km)' },
+          { nome: 'pgaCmS2', descrizione: 'accelerazione di picco orizzontale RotD50 (cm/s²)' },
+          { nome: 'categoria', descrizione: 'categoria di sottosuolo della stazione' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'intensita',
+    titolo: 'Intensità dai questionari e intensità prevista dalla formula, 2007–2024',
+    articolo: 'magnitudo-e-intensita',
+    contenuto:
+      'Quanto si è sentito un terremoto secondo i questionari dei cittadini («Hai Sentito Il Terremoto», INGV), confrontato con la formula che il sito usa per «Si è sentita qui?»: per classe di magnitudo e, comune per comune, per quattro scosse.',
+    fonti: [
+      {
+        nome: 'Tosi, P., De Rubeis, V., Sbarra, P. & Sorrentino, D. (2026). Hai Sentito Il Terremoto (HSIT) – Macroseismic intensity database 2007-2024, version 4. INGV',
+        url: 'https://doi.org/10.13127/HSIT/I.4',
+        licenza: 'CC BY 4.0',
+      },
+      INGV_FDSN,
+      {
+        nome: 'Allen, T. I., Wald, D. J. & Worden, C. B. (2012). Intensity attenuation for active crustal regions. Journal of Seismology, 16(3) (la formula)',
+        url: 'https://doi.org/10.1007/s10950-012-9278-7',
+        licenza: 'articolo scientifico: usiamo solo la formula',
+      },
+    ],
+    elaborazione: [
+      'La distanza di ogni comune (municipio, coordinate ISTAT) dall’epicentro e dall’ipocentro.',
+      'L’intensità prevista dalla formula di Allen, Wald e Worden (2012), versione con la distanza ipocentrale, e lo scarto tra intensità dei questionari e formula.',
+      'Statistiche dello scarto per classe di magnitudo, per le scosse nella crosta (fino a 40 km) e i comuni entro 300 km; mediane per fasce di distanza per quattro scosse.',
+    ],
+    limiti: [
+      'Nel database l’intensità 1 vuol dire «non sentito». I confronti li tengono: togliendoli, la formula sembrerebbe stimare troppo poco (lo mostra la selezione «soloSentiti», che è l’errore da non fare).',
+      'Con pochi questionari l’intensità di un comune è incerta: usiamo solo i comuni con almeno 3 questionari (10 nella selezione «q10»).',
+    ],
+    script: 'scripts/build-intensita-data.mjs',
+    tabelle: [
+      {
+        file: 'intensita-confronto.csv',
+        titolo: 'Intensità dei questionari meno intensità della formula, per classe di magnitudo',
+        nota: 'Ogni riga del calcolo è una coppia comune–terremoto. Scarti in gradi della scala MCS: positivo vuol dire che la scossa si è sentita più di quanto dica la formula.',
+        colonne: [
+          { nome: 'selezione', descrizione: 'tutti (comuni con almeno 3 questionari), q10 (almeno 10), soloSentiti (almeno 3 e intensità 2 o più)' },
+          { nome: 'magDa', descrizione: 'magnitudo da (compresa)' },
+          { nome: 'magA', descrizione: 'magnitudo fino a (esclusa)' },
+          { nome: 'terremoti', descrizione: 'terremoti nella classe' },
+          { nome: 'coppie', descrizione: 'coppie comune–terremoto' },
+          { nome: 'scartoMediano', descrizione: 'mediana dello scarto (gradi MCS)' },
+          { nome: 'scartoMedio', descrizione: 'media dello scarto' },
+          { nome: 'deviazioneStandard', descrizione: 'deviazione standard dello scarto' },
+          { nome: 'entroUnGrado', descrizione: 'percentuale di coppie con scarto di un grado al massimo' },
+          { nome: 'nonSentitoEntrambi', descrizione: 'percentuale in cui il comune dice «non sentito» e anche la formula dà meno di 1,5' },
+          { nome: 'nonSentito', descrizione: 'percentuale di coppie con intensità 1 («non sentito»)' },
+          { nome: 'distanzaMedianaKm', descrizione: 'distanza ipocentrale mediana (km)' },
+        ],
+      },
+      {
+        file: 'intensita-quattro-scosse.csv',
+        titolo: 'Intensità per comune di quattro scosse (comuni con almeno 3 questionari)',
+        colonne: [
+          { nome: 'scossa', descrizione: 'ischia (21/8/2017), emilia (20/5/2012), norcia (30/10/2016), policastro (31/10/2022)' },
+          { nome: 'distanzaKm', descrizione: 'distanza del comune dall’epicentro (km)' },
+          { nome: 'intensita', descrizione: 'intensità MCS dai questionari (1 = non sentito)' },
+          { nome: 'aSud', descrizione: '1 se il comune è più a sud dell’epicentro, 0 altrimenti' },
+        ],
+      },
+      {
+        file: 'intensita-mediane.csv',
+        titolo: 'Intensità mediana per fascia di distanza, per le stesse quattro scosse',
+        colonne: [
+          { nome: 'scossa', descrizione: 'come nella tabella precedente' },
+          { nome: 'daKm', descrizione: 'distanza dall’epicentro da (km, compresa)' },
+          { nome: 'aKm', descrizione: 'fino a (km, esclusa)' },
+          { nome: 'comuni', descrizione: 'comuni nella fascia' },
+          { nome: 'intensitaMediana', descrizione: 'intensità MCS mediana' },
+          { nome: 'sentito', descrizione: 'percentuale di comuni dove la scossa si è sentita (intensità 2 o più)' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'localizzazione',
+    titolo: 'Prime stime e localizzazione finale dei terremoti, 2024–2025',
+    articolo: 'come-si-trova-un-terremoto',
+    contenuto:
+      'Di quanto si spostano le prime localizzazioni automatiche e quella della sala di sorveglianza rispetto a quella finale del Bollettino Sismico Italiano, per tutte le scosse di magnitudo 3 o più del 2024 e del 2025; e una scossa raccontata da vicino (Pietrapaola, 1° agosto 2024).',
+    fonti: [
+      INGV_FDSN,
+      {
+        nome: 'BSI Working Group (2015). Bollettino Sismico Italiano (BSI). INGV',
+        url: 'https://doi.org/10.13127/bsi',
+        licenza: 'CC BY 4.0',
+      },
+    ],
+    elaborazione: [
+      'Per ogni scossa, tra tutte le localizzazioni che il catalogo conserva: la prima automatica, l’ultima automatica prima della revisione dei sismologi e la prima della sala di sorveglianza.',
+      'Per ognuna: dopo quanti secondi è stata calcolata, di quanti km si sposta l’epicentro rispetto al Bollettino, quanto cambia la profondità, quante stazioni ha usato.',
+    ],
+    limiti: [
+      'Solo le scosse che il Bollettino aveva già rivisto quando abbiamo scaricato i dati (254 su 406).',
+      'Il tempo di ogni stima è quello di creazione scritto nel catalogo per quella localizzazione.',
+    ],
+    script: 'scripts/build-location-data.mjs',
+    tabelle: [
+      {
+        file: 'localizzazione-confronti.csv',
+        titolo: 'Scosse di magnitudo 3 o più del 2024 e del 2025: prime stime rispetto al Bollettino Sismico Italiano',
+        nota: 'Tempi in secondi dopo l’ora origine del Bollettino; distanze dalla posizione finale del Bollettino. Campi vuoti: quella stima non c’è.',
+        colonne: [
+          { nome: 'mag', descrizione: 'magnitudo preferita' },
+          { nome: 'magTipo', descrizione: 'tipo di magnitudo' },
+          { nome: 'primaS', descrizione: 'prima localizzazione automatica: dopo quanti secondi' },
+          { nome: 'primaKm', descrizione: 'prima automatica: distanza dell’epicentro da quello finale (km)' },
+          { nome: 'primaProfKm', descrizione: 'prima automatica: differenza di profondità (km, in valore assoluto)' },
+          { nome: 'primaStaz', descrizione: 'prima automatica: stazioni usate' },
+          { nome: 'autoS', descrizione: 'ultima automatica prima della revisione: dopo quanti secondi' },
+          { nome: 'autoKm', descrizione: 'ultima automatica: distanza dall’epicentro finale (km)' },
+          { nome: 'autoProfKm', descrizione: 'ultima automatica: differenza di profondità (km)' },
+          { nome: 'autoStaz', descrizione: 'ultima automatica: stazioni usate' },
+          { nome: 'salaS', descrizione: 'prima localizzazione della sala di sorveglianza: dopo quanti secondi' },
+          { nome: 'salaKm', descrizione: 'sala: distanza dall’epicentro finale (km)' },
+          { nome: 'salaProfKm', descrizione: 'sala: differenza di profondità (km)' },
+          { nome: 'salaStaz', descrizione: 'sala: stazioni usate' },
+        ],
+      },
+      {
+        file: 'localizzazione-pietrapaola.csv',
+        titolo: 'Tutte le localizzazioni della scossa di Pietrapaola (CS), 1° agosto 2024, Mw 5,0',
+        colonne: [
+          { nome: 'tipo', descrizione: 'automatica, sala (sala di sorveglianza) o bollettino' },
+          { nome: 'autore', descrizione: 'il programma o il gruppo che l’ha calcolata, come lo scrive il catalogo' },
+          { nome: 'dopoSecondi', descrizione: 'dopo quanti secondi dall’ora origine finale' },
+          { nome: 'stazioni', descrizione: 'stazioni usate' },
+          { nome: 'profKm', descrizione: 'profondità (km)' },
+          { nome: 'profIncKm', descrizione: 'incertezza sulla profondità (km), se c’è' },
+          { nome: 'orizIncKm', descrizione: 'incertezza orizzontale (km), se c’è' },
+          { nome: 'spostamentoKm', descrizione: 'distanza dall’epicentro finale del Bollettino (km)' },
+        ],
+      },
+      {
+        file: 'localizzazione-pietrapaola-arrivi.csv',
+        titolo: 'Pietrapaola: arrivi delle onde P e S alle stazioni (localizzazione del Bollettino)',
+        colonne: [
+          { nome: 'stazione', descrizione: 'rete e codice della stazione' },
+          { nome: 'distanzaKm', descrizione: 'distanza dall’epicentro (km)' },
+          { nome: 'P', descrizione: 'arrivo dell’onda P, secondi dopo l’ora origine' },
+          { nome: 'S', descrizione: 'arrivo dell’onda S, secondi dopo l’ora origine' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'zone',
+    titolo: 'Zone sismiche dei comuni, abitanti e storia della classificazione',
+    articolo: 'le-zone-sismiche',
+    contenuto:
+      'Quanti comuni e quanti abitanti ci sono in ogni zona sismica, Regione per Regione (maggio 2025); e come le categorie dei decreti fino al 1984 sono diventate le zone del 2003.',
+    fonti: [
+      {
+        nome: 'Dipartimento della Protezione Civile — Classificazione sismica: elenco dei comuni aggiornato a maggio 2025 e tabella degli atti regionali',
+        url: 'https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/',
+        licenza: 'CC BY 4.0 — Fonte: Dipartimento della Protezione Civile-Presidenza del Consiglio dei Ministri',
+      },
+      {
+        nome: 'ISTAT — Popolazione residente per comune al 1° gennaio 2025 (POSAS)',
+        url: 'https://demo.istat.it/app/?i=POS&l=it',
+        licenza: 'CC BY 4.0',
+      },
+      OPCM_3274,
+      {
+        nome: 'Gruppo di Lavoro MPS (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 [dati]. INGV',
+        url: 'https://doi.org/10.13127/sh/mps04/ag',
+        licenza: 'CC BY 4.0 (l’INGV chiede di non usarla a fini commerciali)',
+      },
+    ],
+    elaborazione: [
+      'Conteggi di comuni per zona e per Regione; la «zona principale» di un comune diviso tra più zone è la più pericolosa (il numero più basso).',
+      'Unione con la popolazione ISTAT sul codice del comune.',
+      'Passaggi dalle categorie del 1984 alle zone del 2003; quanti comuni di ogni Regione hanno ancora la zona del 2003 (unione sul nome del comune, perché i codici sono cambiati).',
+      'Dalla mappa MPS04: la distanza tra i punti della griglia e i valori più alti (nel file JSON).',
+    ],
+    limiti: [
+      'La zona serve alle norme e alle regole edilizie: non dice quando arriverà un terremoto né quanto è sicura una casa.',
+      'Alcune Regioni dividono le zone in sottozone (per esempio 2A e 2B) con criteri propri: qui contano come la zona principale.',
+    ],
+    script: 'scripts/build-zone-data.mjs',
+    tabelle: [
+      {
+        file: 'zone-regioni.csv',
+        titolo: 'Comuni e abitanti per zona sismica, per Regione e Provincia autonoma (maggio 2025)',
+        colonne: [
+          { nome: 'regione', descrizione: 'Regione o Provincia autonoma che classifica i comuni' },
+          { nome: 'attoTipo', descrizione: 'tipo dell’atto di classificazione in vigore' },
+          { nome: 'attoNumero', descrizione: 'numero dell’atto' },
+          { nome: 'attoData', descrizione: 'data dell’atto' },
+          { nome: 'comuni', descrizione: 'comuni' },
+          { nome: 'comuniZona1', descrizione: 'comuni in zona 1 (zona principale)' },
+          { nome: 'comuniZona2', descrizione: 'comuni in zona 2' },
+          { nome: 'comuniZona3', descrizione: 'comuni in zona 3' },
+          { nome: 'comuniZona4', descrizione: 'comuni in zona 4' },
+          { nome: 'abitantiZona1', descrizione: 'abitanti al 1° gennaio 2025 dei comuni in zona 1' },
+          { nome: 'abitantiZona2', descrizione: 'abitanti dei comuni in zona 2' },
+          { nome: 'abitantiZona3', descrizione: 'abitanti dei comuni in zona 3' },
+          { nome: 'abitantiZona4', descrizione: 'abitanti dei comuni in zona 4' },
+          { nome: 'abitantiComuniDivisi', descrizione: 'abitanti dei comuni divisi tra zone con numeri diversi (già contati nella zona principale)' },
+          { nome: 'trovati2003', descrizione: 'comuni ritrovati per nome nell’elenco del 2003' },
+          { nome: 'uguali2003', descrizione: 'comuni che hanno ancora la zona del 2003' },
+          { nome: 'nonTrovati2003', descrizione: 'comuni non ritrovati nell’elenco del 2003 (nuovi, fusi o con nome cambiato)' },
+        ],
+      },
+      {
+        file: 'zone-storia.csv',
+        titolo: 'Dalle categorie dei decreti fino al 1984 alle zone del 2003 (OPCM 3274, Allegato A)',
+        nota: 'Comuni con i confini e i codici del 2001. I 10 comuni nuovi senza categoria del 1984 non sono nelle righe.',
+        colonne: [
+          { nome: 'categoria', descrizione: 'categoria sismica: I, II, III, oppure N.C. (non classificato)' },
+          { nome: 'comuni1984', descrizione: 'comuni in questa categoria con i decreti fino al 1984' },
+          { nome: 'comuniProposta1998', descrizione: 'comuni in questa categoria nella proposta del gruppo di lavoro del 1998' },
+          { nome: 'aZona1', descrizione: 'comuni di questa categoria del 1984 messi in zona 1 nel 2003' },
+          { nome: 'aZona2', descrizione: 'messi in zona 2' },
+          { nome: 'aZona3', descrizione: 'messi in zona 3' },
+          { nome: 'aZona4', descrizione: 'messi in zona 4' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'antisismica',
+    titolo: 'Edifici residenziali per epoca e classificazione sismica del comune',
+    articolo: 'casa-antisismica',
+    contenuto:
+      'Quanti edifici residenziali italiani sono stati costruiti in ogni epoca (censimento 2011), per materiale e secondo la classificazione sismica che il loro comune aveva fino al 1984 e nel 2003; e i periodi di ritorno delle norme tecniche del 2018.',
+    fonti: [
+      {
+        nome: 'ISTAT — 15° Censimento generale della popolazione e delle abitazioni 2011, Edifici residenziali per epoca di costruzione e materiale (DICA_EDIFICIRES)',
+        url: 'https://esploradati.istat.it/databrowser/DWL/censtatv5db/Popolazione/DICA_EDIFICIRES-data.zip',
+        licenza: 'CC BY 4.0',
+      },
+      OPCM_3274,
+      {
+        nome: 'DM 17 gennaio 2018, Norme Tecniche per le Costruzioni (NTC 2018), GU n. 42 del 20 febbraio 2018, S.O. n. 8 (formula [3.2.0] e tabelle 2.4.I, 2.4.II e 3.2.I)',
+        url: 'https://www.gazzettaufficiale.it/eli/gu/2018/02/20/42/so/8/sg/pdf',
+        licenza: 'atto normativo pubblico',
+      },
+    ],
+    elaborazione: [
+      'L’unione dei due elenchi comune per comune: prima sul codice e il nome, poi solo sul nome, perché tra il 2001 e il 2011 molti comuni hanno cambiato provincia e codice. I comuni che non si ritrovano sono contati ed elencati nel file JSON.',
+      'Somme e quote degli edifici per epoca, per gruppi di comuni secondo la categoria fino al 1984 e la zona del 2003.',
+      'I periodi di ritorno dell’azione sismica con la formula delle NTC 2018: TR = −VR / ln(1 − PVR).',
+    ],
+    limiti: [
+      'L’epoca di costruzione dice quali regole valevano allora nel comune, non com’è fatto davvero un edificio (né se è stato rinforzato dopo). Per una casa precisa serve la verifica di un tecnico abilitato.',
+      'Il censimento conta gli edifici, non le abitazioni né le persone.',
+      'Nel file JSON, la parte «pubblicati» contiene numeri copiati da norme e studi, con la fonte accanto: non sono calcoli nostri.',
+    ],
+    script: 'scripts/build-antisismica-data.mjs',
+    tabelle: [
+      {
+        file: 'antisismica-epoche.csv',
+        titolo: 'Edifici residenziali per epoca di costruzione e materiale, Italia (censimento 2011)',
+        colonne: [
+          { nome: 'epoca', descrizione: 'epoca di costruzione, come nel censimento («2006 e dopo» arriva al 9 ottobre 2011)' },
+          { nome: 'muratura', descrizione: 'edifici in muratura portante' },
+          { nome: 'cementoArmato', descrizione: 'edifici in calcestruzzo armato' },
+          { nome: 'altro', descrizione: 'edifici di altro materiale' },
+          { nome: 'tutti', descrizione: 'tutti gli edifici residenziali' },
+        ],
+      },
+      {
+        file: 'antisismica-gruppi.csv',
+        titolo: 'Edifici residenziali per epoca, secondo la classificazione sismica del comune',
+        nota: 'Le prime righe raggruppano i comuni per categoria fino al 1984; le righe con la freccia per passaggio dalla categoria del 1984 alla zona del 2003 (per esempio «N.C.→3»). Le epoche sono quelle del censimento.',
+        colonne: [
+          { nome: 'gruppo', descrizione: 'gruppo di comuni (vedi la nota)' },
+          { nome: 'comuni', descrizione: 'comuni del gruppo' },
+          { nome: 'edifici', descrizione: 'edifici residenziali del gruppo' },
+          { nome: 'e1918', descrizione: 'edifici costruiti nel 1918 e prima' },
+          { nome: 'e1919_1945', descrizione: '1919–1945' },
+          { nome: 'e1946_1960', descrizione: '1946–1960' },
+          { nome: 'e1961_1970', descrizione: '1961–1970' },
+          { nome: 'e1971_1980', descrizione: '1971–1980' },
+          { nome: 'e1981_1990', descrizione: '1981–1990' },
+          { nome: 'e1991_2000', descrizione: '1991–2000' },
+          { nome: 'e2001_2005', descrizione: '2001–2005' },
+          { nome: 'e2006', descrizione: '2006 e dopo' },
+        ],
+      },
+      {
+        file: 'antisismica-periodi-ritorno.csv',
+        titolo: 'Periodi di ritorno dell’azione sismica di progetto (NTC 2018, vita nominale 50 anni)',
+        colonne: [
+          { nome: 'classeUso', descrizione: 'classe d’uso dell’edificio (II = abitazioni ordinarie)' },
+          { nome: 'coefficienteUso', descrizione: 'coefficiente d’uso CU' },
+          { nome: 'vitaRiferimentoAnni', descrizione: 'vita di riferimento VR = 50 anni × CU' },
+          { nome: 'SLO', descrizione: 'periodo di ritorno per lo stato limite di operatività (anni)' },
+          { nome: 'SLD', descrizione: 'stato limite di danno (anni)' },
+          { nome: 'SLV', descrizione: 'stato limite di salvaguardia della vita (anni)' },
+          { nome: 'SLC', descrizione: 'stato limite di prevenzione del collasso (anni)' },
+        ],
+      },
+    ],
+  },
+];
+
+/* ---------- Estratti e calcoli da manuale ---------- */
+
+export const EXTRACTS: Extract[] = [
+  {
+    id: 'magnitudo',
+    titolo: 'Tutte le stime di magnitudo di sette terremoti italiani',
+    articolo: 'perche-la-magnitudo-cambia',
+    fonte: INGV_FDSN,
+    script: 'scripts/build-magnitude-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'seq-centro-italia',
+    titolo: 'Sequenza dell’Italia centrale 2016–2017, scossa per scossa',
+    articolo: 'repliche-e-sequenze',
+    fonte: INGV_FDSN,
+    script: 'scripts/build-sequence-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'norcia2016',
+    titolo: 'Sequenza dell’Italia centrale: scosse al giorno, agosto 2016 – febbraio 2017',
+    articolo: 'repliche-e-sequenze',
+    fonte: INGV_FDSN,
+    script: 'scripts/build-learn-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'seq-campi-flegrei',
+    titolo: 'Campi Flegrei, scossa per scossa',
+    articolo: 'campi-flegrei',
+    fonte: INGV_FDSN,
+    script: 'scripts/build-sequence-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'campi-flegrei',
+    titolo: 'Campi Flegrei: terremoti al mese dal 2000',
+    articolo: 'campi-flegrei',
+    fonte: INGV_FDSN,
+    script: 'scripts/build-learn-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'slab',
+    titolo: 'Profondità dei terremoti lungo una sezione dallo Ionio al Tirreno',
+    articolo: 'perche-l-italia-trema',
+    fonte: INGV_FDSN,
+    calcolo: 'Abbiamo solo proiettato gli ipocentri sulla sezione.',
+    script: 'scripts/build-learn-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'gr-italia',
+    titolo: 'Terremoti del 2025 contati per magnitudo',
+    articolo: 'tante-piccole-poche-grandi',
+    fonte: INGV_FDSN,
+    calcolo: 'Calcolo da manuale: valore b con il metodo di Aki e Utsu e magnitudo di completezza con la massima curvatura (più 0,2).',
+    script: 'scripts/build-learn-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'faglie',
+    titolo: 'Meccanismi focali dei terremoti di magnitudo 3,5 o più, 2006–2025',
+    articolo: 'le-faglie',
+    fonte: INGV_FDSN,
+    calcolo: 'Il tipo di faglia viene dall’angolo di scorrimento (rake), con la convenzione di Aki e Richards. Le coste della mappa sono di Natural Earth (pubblico dominio).',
+    script: 'scripts/build-fault-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'cpti15',
+    titolo: 'I terremoti più forti della storia d’Italia',
+    articolo: 'grandi-terremoti-della-storia',
+    fonte: {
+      nome: 'Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV',
+      url: 'https://doi.org/10.13127/CPTI/CPTI15.4',
+      licenza: 'CC BY 4.0, citazione obbligatoria',
+    },
+    script: 'scripts/build-history-data.py',
+    copia: true,
+  },
+  {
+    id: 'crolli',
+    titolo: 'Danni agli edifici e curve di fragilità',
+    articolo: 'perche-gli-edifici-crollano',
+    fonte: {
+      nome: 'Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo',
+      url: 'https://doi.org/10.1007/s10518-021-01248-0',
+      licenza: 'quelle degli studi',
+    },
+    calcolo: 'I numeri sono trascritti a mano dagli studi, con la fonte accanto a ogni valore; noi abbiamo solo ridisegnato le curve con i loro parametri. Per usarli, vai agli studi.',
+    script: 'scripts/build-crolli-data.mjs',
+    copia: false,
+  },
+];
+
+/** Una data di download: una stringa ISO, o una per fonte ({ fdsn: '…', horus: '…' }). */
+export type Downloaded = string | Record<string, string> | null;
+
+/** L'anno del download più recente tra le raccolte: è l'anno della citazione. */
+export function latestYear(dates: Downloaded[]): number {
+  const all = dates.flatMap((d) => (d === null ? [] : typeof d === 'string' ? [d] : Object.values(d)));
+  return Math.max(...all.map((d) => Number(d.slice(0, 4))));
+}
+
+/** La citazione del pacchetto: con il DOI quando c'è, altrimenti con l'indirizzo della pagina. */
+export function citationOf(year: number, site: string): string {
+  return `${OPEN_DATA.autore} (${year}). ${OPEN_DATA.titolo}, versione ${OPEN_DATA.versione} [Data set]. ${OPEN_DATA.doi ?? `${site}/dati`}`;
+}
+
+/** La raccolta (con elaborazione nostra o estratto) che usa un articolo, se c'è: per il link «Scarica i dati». */
+export function dataForArticle(slug: string): { id: string } | undefined {
+  return ANALYSES.find((a) => a.articolo === slug) ?? EXTRACTS.find((e) => e.articolo === slug && e.copia);
+}

@@ -192,6 +192,7 @@ export function Layout() {
             <Link to="/termini">Termini d’uso</Link>
             <Link to="/informazioni">Informazioni e crediti</Link>
             <Link to="/come-scriviamo">Come scriviamo gli articoli</Link>
+            <Link to="/dati">Dati aperti</Link>
             <Link to="/impostazioni">Impostazioni</Link>
             <Link to="/analisi">Analisi per esperti</Link>
           </p>

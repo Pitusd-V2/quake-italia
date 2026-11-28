@@ -159,6 +159,10 @@ export function InfoPage() {
           Il codice è distribuito con licenza AGPL-3.0, i testi con licenza CC BY-SA 4.0. Se sei un sismologo, un
           geologo o lavori nella protezione civile e trovi un errore, le segnalazioni sono benvenute.
         </p>
+        <p>
+          I numeri dei grafici degli articoli, con le fonti e gli script per rifare i conti, si scaricano dalla pagina{' '}
+          <Link to="/dati">Dati aperti</Link>.
+        </p>
         <ExternalLink href="https://github.com/Pitusd-V2/quake-italia" className="btn btn--secondary">
           Il codice su GitHub
         </ExternalLink>
