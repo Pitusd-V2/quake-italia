@@ -98,6 +98,7 @@ domanda: A cosa serve un articolo di prova?
 percorso: le-basi
 ordine: 1
 minuti: 3
+scritto: 2026-11-01
 verificato: 2026-11-01
 riassunto: [Primo punto., Secondo punto.]
 fonti:

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
-import { Activity, BookOpen, ChevronDown, ChevronRight, CircleCheck, Ear, HeartHandshake, Info, LifeBuoy, MapPin, Phone, Siren, Smartphone, TriangleAlert } from 'lucide-react';
+import { Activity, ChevronDown, ChevronRight, CircleCheck, Ear, HeartHandshake, Info, LifeBuoy, MapPin, Phone, Siren, Smartphone, TriangleAlert } from 'lucide-react';
 import { FirstSteps, useFirstSteps } from '../components/FirstSteps';
 import { PrepareReminder } from '../components/PrepareSummary';
 import { readRaw, writeJson } from '../lib/storage';
@@ -20,6 +20,7 @@ import { QuakeCard } from '../components/QuakeCard';
 import { PlacePicker } from '../components/PlacePicker';
 import { SpeakButton } from '../components/Actions';
 import { ErrorBox, LoadingCards } from '../components/ui';
+import { HomeReading } from '../learn/HomeReading';
 
 type Tone = 'ok' | 'info' | 'warn' | 'danger';
 
@@ -370,6 +371,9 @@ export function HomePage() {
       <div id="home-more" className="stack-lg home-more" hidden={!moreOpen}>
         {moreOpen && <HomeMore data={data} home={home} radiusKm={settings.radiusKm} now={now} />}
       </div>
+
+      {/* Gli articoli di «Capire», sempre visibili ma sotto le notizie: durante una sequenza, le domande di quel momento. */}
+      <HomeReading now={now} sequence={data?.sequence} />
     </div>
   );
 }
@@ -380,7 +384,7 @@ type HomeData = {
   zones: ReturnType<typeof activeZones>;
 };
 
-/** La parte che si apre con "Vedi altro": ultime scosse, zone attive e i due consigli. */
+/** La parte che si apre con "Vedi altro": ultime scosse, zone attive e il consiglio su cosa fare. */
 function HomeMore({ data, home, radiusKm, now }: { data: HomeData | null; home: Place | null; radiusKm: number; now: Date }) {
   return (
     <>
@@ -443,13 +447,6 @@ function HomeMore({ data, home, radiusKm, now }: { data: HomeData | null; home: 
         </span>
       </Link>
 
-      <Link to="/capire" className="tip">
-        <BookOpen aria-hidden="true" />
-        <span>
-          <span className="strong">Capire i terremoti</span>
-          <span className="muted"> Magnitudo, repliche, perché l’Italia trema: brevi letture con dati veri.</span>
-        </span>
-      </Link>
     </>
   );
 }

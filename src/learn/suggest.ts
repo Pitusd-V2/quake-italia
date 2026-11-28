@@ -39,6 +39,9 @@ export const SUGGESTED = [
   'campi-flegrei',
   'terremoti-e-vulcani',
   'repliche-e-sequenze',
+  'foreshock',
+  'agibilita-dopo-una-scossa',
+  'allerta-sismica-precoce',
   'magnitudo-e-intensita',
   'effetti-di-sito',
   'come-si-trova-un-terremoto',
@@ -64,12 +67,19 @@ export function slugsForQuake(q: QuakeContext): string[] {
 
   // 2. Dopo una scossa che ne porta altre, la prima domanda è quanto durerà.
   if (q.sequence) add('repliche-e-sequenze');
+  // …e la seconda è se ne arriverà una più forte.
+  if (q.sequence || q.mag >= 4) add('foreshock');
 
   // 3. Si è sentita a casa: perché qui è arrivata così, e non come dice il numero.
+  // Con danni in casa, prima di tutto: si può restare? (sempre con il rimando ai tecnici, nell'articolo).
+  if (q.feltAtHome === 'damage') add('agibilita-dopo-una-scossa');
   if (q.feltAtHome === 'damage' || q.feltAtHome === 'strong' || q.feltAtHome === 'felt') {
     add('magnitudo-e-intensita');
     add('effetti-di-sito');
   }
+
+  // Dopo una scossa forte e recente molti si chiedono perché il telefono non ha suonato.
+  if (q.mag >= 4.5 && q.ageMin < 24 * 60) add('allerta-sismica-precoce'); // «perché il telefono non ha suonato?»
 
   // 4. Primi minuti e primi giorni: i numeri possono cambiare, e una magnitudo «Md» o «ML» non è quella che gira altrove.
   if (q.ageMin < 60) add('come-si-trova-un-terremoto');

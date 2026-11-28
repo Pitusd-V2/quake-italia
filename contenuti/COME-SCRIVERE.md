@@ -54,6 +54,7 @@ domanda: "Cos’è la liquefazione, e perché è successa in Emilia?"
 percorso: le-basi          # uno di: le-basi, italia, storia, vulcani, sicurezza, scienza, miti, persone
 ordine: 6                  # posizione nel percorso (non due articoli con lo stesso numero)
 minuti: 5                  # tempo di lettura
+scritto: 2026-11-03        # data in cui l’articolo è stato scritto (il giorno del primo commit): non cambia più
 verificato: 2026-11-03     # data in cui hai ricontrollato a mano le affermazioni sulle fonti
 riassuntoTitolo: "In 30 secondi"   # facoltativo (di base: «In breve»)
 riassunto:                 # da 2 a 5 punti: l'essenziale, comprensibile da chiunque

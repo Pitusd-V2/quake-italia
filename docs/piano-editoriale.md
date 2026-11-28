@@ -30,7 +30,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 9 | Come l’INGV localizza un terremoto in pochi minuti | Cosa succede nella sala di sorveglianza dopo una scossa? | Scritto: `come-si-trova-un-terremoto` (4/11/2026) | ✅ ★ |
 | 10 | La profondità conta | Perché alcune scosse piccole si sentono fortissimo? | Catalogo INGV; Allen, Wald & Worden (2012) | 🆕 |
 | 11 | Il terreno amplifica: gli effetti di sito | Perché due case vicine tremano in modo diverso? | Scritto: `effetti-di-sito` (8/11/2026) | ✅ ★ |
-| 12 | Foreshock: avvisano prima? | Una scossa può annunciarne una più forte? | Scritto: `foreshock` (28/11/2026), da leggere | ✅ ★ |
+| 12 | Foreshock: avvisano prima? | Una scossa può annunciarne una più forte? | Scritto: `foreshock` (28/11/2026) | ✅ ★ |
 | 13 | Gli sciami sismici | Tante scosse simili: cosa vuol dire? | INGV *(da individuare: studi italiani sugli sciami)* | 🆕 |
 | 14 | Quando il terreno diventa liquido | Cos’è la liquefazione, e perché è successa in Emilia? | INGV EMERGEO; ISPRA | 🆕 ★ |
 | 15 | Frane e terremoti | Una scossa può far franare una montagna? | ISPRA; CFTI5Med (casi storici) | 🆕 |

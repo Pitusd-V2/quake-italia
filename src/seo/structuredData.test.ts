@@ -14,15 +14,17 @@ describe('Dati strutturati', () => {
     expect(ofType('/', 'Organization')?.url).toBe(`${SITE}/`);
   });
 
-  it('ogni articolo ha titolo, data vera dell’ultimo controllo e percorso', () => {
+  it('ogni articolo ha titolo, date vere (scritto, ultimo aggiornamento) e percorso', () => {
     for (const card of CATALOG) {
       const path = `/capire/${card.slug}`;
       const article = ofType(path, 'Article');
+      const latest = card.verificato > card.scritto ? card.verificato : card.scritto;
       expect(article?.headline).toBe(card.titolo);
+      expect(article?.datePublished).toBe(card.scritto);
       expect(article?.dateModified).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-      expect(article?.dateModified).toBe(card.verificato);
-      // Nessuna data di pubblicazione inventata.
-      expect(article).not.toHaveProperty('datePublished');
+      expect(article?.dateModified).toBe(latest);
+      // L'aggiornamento non può venire prima della scrittura.
+      expect(String(article?.dateModified) >= String(article?.datePublished)).toBe(true);
       const crumbs = (ofType(path, 'BreadcrumbList')?.itemListElement ?? []) as Node[];
       expect(crumbs.map((c) => c.name)).toEqual([
         'Quake Italia',
@@ -31,7 +33,7 @@ describe('Dati strutturati', () => {
         card.titolo,
       ]);
       expect(crumbs.at(-1)).not.toHaveProperty('item');
-      expect(lastModified(path)).toBe(card.verificato);
+      expect(lastModified(path)).toBe(latest);
     }
   });
 

@@ -20,6 +20,8 @@ export interface ArticleData {
   percorso: string;
   ordine: number;
   minuti: number;
+  /** Data (AAAA-MM-GG) in cui l'articolo è stato scritto: quella del primo salvataggio nella storia del progetto (git). */
+  scritto: string;
   /** Data (AAAA-MM-GG) dell'ultimo controllo a mano delle affermazioni sulle fonti. */
   verificato: string;
   /** Solo se un esperto esterno ha davvero rivisto l'articolo. */
@@ -36,7 +38,7 @@ export interface ArticleData {
 /** Quello che sta nel pacchetto principale dell'app: solo il necessario per elenchi, ricerca e Google. */
 export type ArticleCard = Pick<
   ArticleData,
-  'slug' | 'titolo' | 'sottotitolo' | 'domanda' | 'percorso' | 'ordine' | 'minuti' | 'verificato' | 'revisione' | 'correlati' | 'paroleChiave'
+  'slug' | 'titolo' | 'sottotitolo' | 'domanda' | 'percorso' | 'ordine' | 'minuti' | 'scritto' | 'verificato' | 'revisione' | 'correlati' | 'paroleChiave'
 > & {
   /** Le parti degli articoli «a strati», con i minuti di lettura di ognuna (calcolati al build). Vuoto per gli altri. */
   parti: Parte[];

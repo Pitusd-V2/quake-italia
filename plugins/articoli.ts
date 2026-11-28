@@ -73,6 +73,7 @@ export function check(slug: string, d: Record<string, unknown>, today: string): 
   if (percorso && !PERCORSI.some((p) => p.id === percorso)) errors.push(`percorso «${percorso}» sconosciuto (vedi src/learn/percorsi.ts)`);
   const ordine = int('ordine', 1, 999);
   const minuti = int('minuti', 1, 60);
+  const scritto = date('scritto', d.scritto);
   const verificato = date('verificato', d.verificato);
   if (DATE.test(verificato)) {
     const days = (Date.parse(today) - Date.parse(verificato)) / 86_400_000;
@@ -121,6 +122,7 @@ export function check(slug: string, d: Record<string, unknown>, today: string): 
     percorso,
     ordine,
     minuti,
+    scritto,
     verificato,
     revisione,
     correlati: list('correlati'),
@@ -173,6 +175,7 @@ export const toCard = (a: ArticleData, parti: Parte[] = []): ArticleCard => ({
   percorso: a.percorso,
   ordine: a.ordine,
   minuti: a.minuti,
+  scritto: a.scritto,
   verificato: a.verificato,
   revisione: a.revisione,
   correlati: a.correlati,

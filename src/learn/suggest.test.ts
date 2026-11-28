@@ -50,6 +50,11 @@ describe('Articoli proposti accanto a una scossa', () => {
 
   it('segue quello che è successo: sequenza, scossa sentita a casa, primi minuti, scossa forte, microscossa', () => {
     expect(slugsForQuake(quake({ sequence: true }))[0]).toBe('repliche-e-sequenze');
+    expect(slugsForQuake(quake({ sequence: true })).slice(0, 2)).toEqual(['repliche-e-sequenze', 'foreshock']);
+    expect(slugsForQuake(quake({ mag: 4.2 }))[0]).toBe('foreshock');
+    expect(slugsForQuake(quake({ feltAtHome: 'damage' }))[0]).toBe('agibilita-dopo-una-scossa');
+    expect(slugsForQuake(quake({ mag: 4.8, ageMin: 30 }))).toContain('allerta-sismica-precoce');
+    expect(slugsForQuake(quake({ mag: 4.8 }))).not.toContain('allerta-sismica-precoce');
     expect(slugsForQuake(quake({ feltAtHome: 'strong' })).slice(0, 2)).toEqual(['magnitudo-e-intensita', 'effetti-di-sito']);
     expect(slugsForQuake(quake({ ageMin: 10 }))).toContain('come-si-trova-un-terremoto');
     expect(slugsForQuake(quake({ mag: 4, ageMin: 120 }))).toContain('perche-la-magnitudo-cambia');

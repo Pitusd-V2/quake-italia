@@ -96,7 +96,7 @@ export function llmsTxt(site: string, summaries: Summaries = {}): string {
       `## Capire — ${percorso.titolo}`,
       '',
       ...articoli.flatMap((a) => [
-        `- [${a.titolo}](${site}/capire/${a.slug}): ${a.domanda} ${a.sottotitolo} (fonti verificate il ${a.verificato})`,
+        `- [${a.titolo}](${site}/capire/${a.slug}): ${a.domanda} ${a.sottotitolo} (scritto il ${a.scritto}, fonti verificate il ${a.verificato})`,
         ...(summaries[a.slug] ?? []).map((p) => `  - ${p}`),
       ]),
       '',

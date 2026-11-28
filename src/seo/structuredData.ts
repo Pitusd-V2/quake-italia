@@ -1,8 +1,9 @@
 /**
  * Dati strutturati (schema.org, in JSON-LD) per Google e Bing: righe invisibili a chi legge che dicono cosa è la pagina.
  *  - home: il sito e chi lo cura (Quake Italia);
- *  - articoli di «Capire»: titolo, descrizione, data dell'ultimo controllo delle fonti, percorso (Capire › percorso).
- * Le date sono solo quelle vere (`verificato` dell'articolo): nessuna data di pubblicazione inventata.
+ *  - articoli di «Capire»: titolo, descrizione, date, percorso (Capire › percorso).
+ * Le date sono solo quelle vere: `scritto` (il primo salvataggio dell'articolo nel codice aperto del progetto) e
+ * `verificato` (l'ultimo controllo delle fonti). Nessuna data inventata.
  * Il blocco `<script type="application/ld+json">` contiene dati, non codice: il browser non lo esegue e la CSP non lo blocca.
  */
 import { CATALOG } from '../learn/catalog';
@@ -60,7 +61,9 @@ export function structuredData(path: string, site: string): Json[] {
     inLanguage: 'it-IT',
     url,
     mainEntityOfPage: url,
-    dateModified: card.verificato,
+    datePublished: card.scritto,
+    // Se le fonti sono state controllate il giorno prima del salvataggio, vale la data più recente.
+    dateModified: card.verificato > card.scritto ? card.verificato : card.scritto,
     image: [`${site}/og-image.png`],
     author: { '@id': `${site}/#organizzazione` },
     publisher: { '@id': `${site}/#organizzazione` },
@@ -88,5 +91,7 @@ export function structuredDataTags(path: string, site: string): string {
 /** Data dell'ultimo aggiornamento per la mappa del sito: solo per gli articoli, che hanno una data vera. */
 export function lastModified(path: string): string | undefined {
   const m = path.match(/^\/capire\/([a-z0-9-]+)$/);
-  return m ? CATALOG.find((c) => c.slug === m[1])?.verificato : undefined;
+  const card = m ? CATALOG.find((c) => c.slug === m[1]) : undefined;
+  if (!card) return undefined;
+  return card.verificato > card.scritto ? card.verificato : card.scritto;
 }
