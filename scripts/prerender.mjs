@@ -39,6 +39,8 @@ function head(page) {
     `<meta property="og:title" content="${esc(page.title)}" />`,
     `<meta property="og:description" content="${esc(page.description)}" />`,
   ];
+  // Le pagine personali (fuori dalla mappa del sito, come «Impostazioni») non servono nei risultati di Google.
+  if (page.sitemap === false) tags.push(`<meta name="robots" content="noindex" />`);
   if (site) {
     const url = `${site}${page.path === '/' ? '/' : page.path}`;
     tags.push(
