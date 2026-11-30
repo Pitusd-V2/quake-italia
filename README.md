@@ -366,7 +366,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/campi-flegrei.mdx)
 
-- INGV – Osservatorio Vesuviano, Bollettino di sorveglianza Campi Flegrei, settembre 2026 — [link](https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-cf/anno-2026-3/2017-bollettino-mensile-campi-flegrei-2026-09/file)
+- INGV – Osservatorio Vesuviano, Bollettino di sorveglianza Campi Flegrei, ottobre 2026 (pubblicato il 9 novembre 2026) — [link](https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-cf/anno-2026-3/2027-bollettino-mensile-campi-flegrei-2026-10/file)
 - INGV – Osservatorio Vesuviano — I Campi Flegrei: inquadramento — [link](https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico/campi-flegrei)
 - Dipartimento della Protezione Civile — Il bradisismo ai Campi Flegrei: linea del tempo — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/campi-flegrei/il-bradisismo-ai-campi-flegrei/linea-del-tempo/)
 - AGI, «Campi Flegrei: confermata l’allerta gialla per rischio vulcanico» (fase 2 di Attenzione), 4 novembre 2025 — [link](https://www.agi.it/cronaca/news/2025-11-04/campi-flegrei-confermata-allerta-gialla-per-rischio-vulcanico-34020016/)

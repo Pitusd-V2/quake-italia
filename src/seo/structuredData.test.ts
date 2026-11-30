@@ -31,7 +31,7 @@ describe('Dati strutturati', () => {
     for (const card of CATALOG) {
       const path = `/capire/${card.slug}`;
       const article = ofType(path, 'Article');
-      const latest = card.verificato > card.scritto ? card.verificato : card.scritto;
+      const latest = [card.scritto, card.verificato, card.aggiornato ?? ''].sort().at(-1);
       expect(article?.headline).toBe(card.titolo);
       expect(article?.datePublished).toBe(card.scritto);
       expect(article?.dateModified).toMatch(/^\d{4}-\d{2}-\d{2}$/);

@@ -17,7 +17,7 @@ import { isAllowedLink } from '../src/lib/sanitize.ts';
 import { PERCORSI } from '../src/learn/percorsi.ts';
 import { fold, termKey } from '../src/learn/searchEngine.ts';
 import { articleParts, articleSections } from './testo-articolo.ts';
-import type { ArticleCard, ArticleData, ArticleText, Fonte, GlossaryEntry, Parte } from '../src/learn/articleTypes.ts';
+import type { ArticleCard, ArticleData, ArticleText, Fonte, GlossaryEntry, Parte, Situazione, VoceDiario } from '../src/learn/articleTypes.ts';
 
 export const ARTICLES_DIR = path.resolve(import.meta.dirname, '..', 'contenuti', 'articoli');
 
@@ -113,6 +113,13 @@ export function check(slug: string, d: Record<string, unknown>, today: string): 
   if (!fonti.some((f) => f.url)) errors.push('almeno una fonte deve avere un link, così chiunque può controllarla');
   const notaDati = d.notaDati == null ? undefined : str('notaDati', 600);
   const riassuntoTitolo = d.riassuntoTitolo == null ? undefined : str('riassuntoTitolo', 40);
+  const situazione = d.situazione == null ? undefined : checkSituazione(d.situazione, errors, warnings, date, today);
+  const diario = d.diario == null ? undefined : checkDiario(d.diario, errors, date);
+  // Ogni bollettino e ogni fonte del diario stanno anche tra le fonti dell'articolo: così finiscono nei crediti.
+  const urlFonti = new Set(fonti.map((f) => f.url));
+  for (const u of [situazione?.url, ...(diario ?? []).map((v) => v.fonte.url)]) {
+    if (u && !urlFonti.has(u)) errors.push(`il link ${u} (riquadro «La situazione» o diario) va aggiunto anche alle «fonti»`);
+  }
 
   const data: ArticleData = {
     slug,
@@ -132,8 +139,83 @@ export function check(slug: string, d: Record<string, unknown>, today: string): 
     glossario,
     fonti,
     notaDati,
+    situazione,
+    diario,
   };
   return { data: errors.length ? null : data, errors, warnings };
+}
+
+type DateCheck = (k: string, v: unknown) => string;
+const text = (v: unknown, max: number) => typeof v === 'string' && v.trim() !== '' && v.length <= max;
+const link = (v: unknown) => typeof v === 'string' && isAllowedLink(v);
+
+/**
+ * «La situazione»: ogni numero ha voce e valore, il bollettino ha un link ammesso e due date vere. Se il bollettino ha
+ * più giorni di `giorniValidita`, il build lo ricorda (avviso, non errore: il sito lo dice da solo ai lettori).
+ */
+function checkSituazione(raw: unknown, errors: string[], warnings: string[], date: DateCheck, today: string): Situazione | undefined {
+  const s = raw as Record<string, unknown>;
+  const before = errors.length;
+  if (!text(s?.bollettino, 200)) errors.push('«situazione.bollettino» manca o è troppo lungo');
+  if (!text(s?.periodo, 40)) errors.push('«situazione.periodo» manca (per esempio «ottobre 2026»)');
+  if (!link(s?.url)) errors.push(`«situazione.url» manca o non è un link ammesso: ${String(s?.url)}`);
+  if (!link(s?.elenco)) errors.push(`«situazione.elenco» manca o non è un link ammesso: ${String(s?.elenco)}`);
+  const pubblicato = date('situazione.pubblicato', s?.pubblicato);
+  const letto = date('situazione.letto', s?.letto);
+  if (DATE.test(pubblicato) && DATE.test(letto) && letto < pubblicato) errors.push('«situazione.letto» viene prima di «situazione.pubblicato»');
+  const giorni = s?.giorniValidita;
+  if (typeof giorni !== 'number' || !Number.isInteger(giorni) || giorni < 7 || giorni > 400) errors.push('«situazione.giorniValidita» deve essere un numero di giorni tra 7 e 400');
+  const datiRaw = Array.isArray(s?.dati) ? (s.dati as Record<string, unknown>[]) : [];
+  if (!datiRaw.length || datiRaw.length > 8) errors.push('«situazione.dati» deve avere da 1 a 8 numeri');
+  const dati = datiRaw.map((x, i) => {
+    if (!text(x?.voce, 80) || !text(x?.valore, 80)) errors.push(`«situazione.dati» n. ${i + 1}: servono «voce» e «valore» (brevi)`);
+    if (x?.nota != null && !text(x.nota, 200)) errors.push(`«situazione.dati» n. ${i + 1}: «nota» troppo lunga`);
+    if (x?.pagina != null && (typeof x.pagina !== 'number' || !Number.isInteger(x.pagina) || x.pagina < 1)) errors.push(`«situazione.dati» n. ${i + 1}: «pagina» deve essere un numero`);
+    if (x?.breve != null && typeof x.breve !== 'boolean') errors.push(`«situazione.dati» n. ${i + 1}: «breve» è sì o no (true/false)`);
+    return { voce: String(x?.voce ?? '').trim(), valore: String(x?.valore ?? '').trim(), nota: x?.nota == null ? undefined : String(x.nota).trim(), pagina: x?.pagina as number | undefined, breve: x?.breve === true };
+  });
+  const v = s?.valutazione as Record<string, unknown> | undefined;
+  if (v != null && !text(v.testo, 400)) errors.push('«situazione.valutazione.testo» manca o è troppo lungo');
+  const brevi = datiRaw.filter((x) => x?.breve === true).length;
+  if (datiRaw.length && (brevi < 1 || brevi > 4)) errors.push('«situazione.dati»: segna da 1 a 4 numeri con «breve: true» (la versione breve per le altre pagine)');
+  if (errors.length > before) return undefined;
+  if (typeof giorni === 'number' && (Date.parse(today) - Date.parse(pubblicato)) / 86_400_000 > giorni) {
+    warnings.push(`«La situazione» usa un bollettino di più di ${giorni} giorni fa (${pubblicato}): c’è un bollettino più nuovo da leggere?`);
+  }
+  return {
+    bollettino: String(s.bollettino).trim(),
+    periodo: String(s.periodo).trim(),
+    url: String(s.url),
+    pubblicato,
+    letto,
+    elenco: String(s.elenco),
+    giorniValidita: giorni as number,
+    dati,
+    valutazione: v == null ? undefined : { testo: String(v.testo).trim(), pagina: v.pagina as number | undefined },
+  };
+}
+
+/** Il diario: ogni voce ha data, testo e una fonte ufficiale con link; dal fatto più recente al più vecchio. */
+function checkDiario(raw: unknown, errors: string[], date: DateCheck): VoceDiario[] | undefined {
+  if (!Array.isArray(raw)) {
+    errors.push('«diario» deve essere un elenco');
+    return undefined;
+  }
+  const before = errors.length;
+  const voci = (raw as Record<string, unknown>[]).map((x, i) => {
+    const f = x?.fonte as Record<string, unknown> | undefined;
+    if (!text(x?.testo, 400)) errors.push(`«diario» n. ${i + 1}: «testo» manca o è troppo lungo`);
+    if (!text(f?.testo, 250) || !link(f?.url)) errors.push(`«diario» n. ${i + 1}: serve una fonte ufficiale con «testo» e un link ammesso`);
+    return { data: date(`diario n. ${i + 1}`, x?.data), testo: String(x?.testo ?? '').trim(), fonte: { testo: String(f?.testo ?? '').trim(), url: String(f?.url ?? '') } };
+  });
+  if (voci.some((v, i) => i > 0 && v.data > voci[i - 1].data)) errors.push('«diario»: le voci vanno dalla più recente alla più vecchia');
+  return errors.length > before ? undefined : voci;
+}
+
+/** L'ultimo aggiornamento vero di un articolo «vivo»: la lettura del bollettino o il fatto più recente del diario. */
+export function lastUpdate(a: Pick<ArticleData, 'situazione' | 'diario'>): string | undefined {
+  const dates = [a.situazione?.letto, a.diario?.[0]?.data].filter((x): x is string => !!x).sort();
+  return dates.at(-1);
 }
 
 /** Tutti gli articoli, controllati. Lancia un errore (che ferma il build) se qualcosa non va. */
@@ -181,6 +263,8 @@ export const toCard = (a: ArticleData, parti: Parte[] = []): ArticleCard => ({
   correlati: a.correlati,
   paroleChiave: a.paroleChiave,
   parti,
+  ...(lastUpdate(a) ? { aggiornato: lastUpdate(a) } : {}),
+  ...(a.situazione ? { situazione: a.situazione } : {}),
 });
 
 /**

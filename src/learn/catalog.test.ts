@@ -2,7 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { readArticles } from '../../plugins/articoli.ts';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { MemoryRouter } from 'react-router';
+import { lastUpdate, readArticles } from '../../plugins/articoli.ts';
+import { daysSince, SituazioneBox, SituazioneBreve } from './Situazione';
 import { CATALOG, hasArticleFile } from './catalog';
 import { PERCORSI } from './percorsi';
 import { formatInt } from '../lib/format';
@@ -128,5 +132,94 @@ fonti:
 
   it('nome del file non valido: errore', () => {
     expect(() => readArticles(write('Prova Strana.mdx', good), '2026-11-03')).toThrow(/nome del file/);
+  });
+
+  const situazione = `situazione:
+  bollettino: bollettino di prova
+  periodo: ottobre 2026
+  url: https://doi.org/10.1/abc
+  pubblicato: 2026-11-05
+  letto: 2026-11-10
+  elenco: https://www.ov.ingv.it/
+  giorniValidita: 45
+  dati:
+    - voce: Terremoti nel mese
+      valore: "207"
+      pagina: 2
+      breve: true
+diario:
+  - data: 2026-07-31
+    testo: Un fatto importante.
+    fonte: { testo: Bollettino, url: "https://doi.org/10.1/abc" }
+  - data: 2025-11-04
+    testo: Un fatto più vecchio.
+    fonte: { testo: Comunicato, url: "https://doi.org/10.1/abc" }`;
+
+  it('«La situazione» e diario in regola: passano, e l’articolo prende la data dell’aggiornamento', () => {
+    const { articles, warnings } = readArticles(write('prova.mdx', `${good}\n${situazione}`), '2026-11-20');
+    expect(articles[0].situazione?.dati[0].valore).toBe('207');
+    expect(articles[0].diario).toHaveLength(2);
+    expect(lastUpdate(articles[0])).toBe('2026-11-10');
+    expect(warnings).toEqual([]);
+  });
+
+  it('bollettino troppo vecchio: il build lo ricorda (avviso, non errore)', () => {
+    const { warnings } = readArticles(write('prova.mdx', `${good}\n${situazione}`), '2027-01-10');
+    expect(warnings.join()).toMatch(/più di 45 giorni/);
+  });
+
+  it('diario fuori ordine, fonte senza link ammesso o data nel futuro: errore', () => {
+    const disordinato = situazione.replace('2026-07-31', '2024-01-01');
+    expect(() => readArticles(write('prova.mdx', `${good}\n${disordinato}`), '2026-11-20')).toThrow(/dalla più recente/);
+    const linkCattivo = situazione.replace('Bollettino, url: "https://doi.org/10.1/abc"', 'Bollettino, url: "https://sito-a-caso.example/y"');
+    expect(() => readArticles(write('prova.mdx', `${good}\n${linkCattivo}`), '2026-11-20')).toThrow(/fonte ufficiale/);
+    const fuoriFonti = situazione.replace('  url: https://doi.org/10.1/abc', '  url: https://www.ov.ingv.it/x');
+    expect(() => readArticles(write('prova.mdx', `${good}\n${fuoriFonti}`), '2026-11-20')).toThrow(/aggiunto anche alle/);
+    expect(() => readArticles(write('prova.mdx', `${good}\n${situazione}`), '2026-11-07')).toThrow(/situazione.letto.*futuro/);
+  });
+});
+
+describe('Riquadro «La situazione»', () => {
+  const s = {
+    bollettino: 'bollettino di prova',
+    periodo: 'ottobre 2026',
+    url: 'https://www.ov.ingv.it/x',
+    pubblicato: '2026-11-09',
+    letto: '2026-11-30',
+    elenco: 'https://www.ov.ingv.it/',
+    giorniValidita: 45,
+    dati: [{ voce: 'Terremoti nel mese', valore: '207', pagina: 49 }],
+  };
+  const at = (iso: string) => Date.parse(`${iso}T12:00:00Z`);
+
+  it('mostra i numeri con la pagina del bollettino', () => {
+    const html = renderToStaticMarkup(createElement(SituazioneBox, { s, now: at('2026-12-01') }));
+    expect(html).toContain('207');
+    expect(html).toContain('pag. 49');
+    expect(html).not.toContain('Potrebbero esserci numeri più nuovi');
+  });
+
+  it('se il bollettino è vecchio, lo dice e rimanda all’elenco ufficiale', () => {
+    expect(daysSince('2026-11-09', at('2026-12-24'))).toBe(45);
+    const html = renderToStaticMarkup(createElement(SituazioneBox, { s, now: at('2027-01-10') }));
+    expect(html).toContain('Potrebbero esserci numeri più nuovi');
+    expect(html).toContain('https://www.ov.ingv.it/');
+  });
+});
+
+describe('Versione breve di «La situazione» (scheda terremoto, Il mio comune, pagina iniziale)', () => {
+  const render = (slug: string) =>
+    renderToStaticMarkup(createElement(MemoryRouter, null, createElement(SituazioneBreve, { slug, nome: 'Prova', now: Date.parse('2026-12-01T12:00:00Z') })));
+
+  it('mostra solo i numeri «breve» dell’articolo, con il periodo e il link alla spiegazione', () => {
+    const s = CATALOG.find((c) => c.slug === 'campi-flegrei')!.situazione!;
+    const html = render('campi-flegrei');
+    for (const d of s.dati) expect(html.includes(d.valore)).toBe(!!d.breve);
+    expect(html).toContain(s.periodo);
+    expect(html).toContain('/capire/campi-flegrei#situazione-titolo');
+  });
+
+  it('per un articolo senza riquadro non mostra niente', () => {
+    expect(render('cos-e-un-terremoto')).toBe('');
   });
 });

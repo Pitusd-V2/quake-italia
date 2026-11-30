@@ -12,6 +12,7 @@ import { QuakeList } from '../components/QuakeCard';
 import { PlacePicker } from '../components/PlacePicker';
 import { ExternalLink, LoadingCards, Notice, PageHeader } from '../components/ui';
 import { VolcanoZones } from '../components/VolcanoZones';
+import { SituazioneBreve } from '../learn/Situazione';
 import { PrepareSummary } from '../components/PrepareSummary';
 import { TownHistory } from '../components/TownHistory';
 import { volcanoZonesFor } from '../lib/volcanoZones';
@@ -161,6 +162,10 @@ export function MyTownPage() {
 
       {/* ---------- Vesuvio e Campi Flegrei ---------- */}
       {z && <VolcanoZones comune={z.comune} sigla={z.sigla} />}
+      {/* Nei comuni dei Campi Flegrei, i numeri dell'ultimo bollettino (dall'articolo) e il link a cosa vogliono dire. */}
+      {z && volcanoZonesFor(z.comune, z.sigla).some((v) => v.volcano === 'campi-flegrei') && (
+        <SituazioneBreve slug="campi-flegrei" nome="Campi Flegrei" />
+      )}
 
       {/* ---------- Nella storia: mille anni di terremoti sentiti qui (DBMI15, INGV) ---------- */}
       {z && <TownHistory comune={z.comune} sigla={z.sigla} />}

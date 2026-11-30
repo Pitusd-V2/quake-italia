@@ -11,6 +11,48 @@ export interface Revisione {
   data: string;
 }
 
+/** Un numero del riquadro «La situazione», copiato da un bollettino ufficiale. */
+export interface DatoSituazione {
+  voce: string;
+  valore: string;
+  nota?: string;
+  /** La pagina del bollettino dove si legge, per chi vuole controllare. */
+  pagina?: number;
+  /** Da mostrare anche nella versione breve (scheda di un terremoto, «Il mio comune», pagina iniziale): al massimo 4. */
+  breve?: boolean;
+}
+
+/**
+ * «La situazione»: i numeri che cambiano ogni mese (articoli su fenomeni in corso, come i Campi Flegrei), tenuti in un
+ * solo posto e presi da un solo bollettino ufficiale. Il testo dell'articolo spiega; il riquadro dà i numeri del momento.
+ */
+export interface Situazione {
+  /** Il bollettino da cui vengono i numeri, per esteso. */
+  bollettino: string;
+  /** Il periodo che il bollettino descrive, in breve: «ottobre 2026». */
+  periodo: string;
+  url: string;
+  /** Il giorno in cui l'ente ha pubblicato il bollettino (AAAA-MM-GG). */
+  pubblicato: string;
+  /** Il giorno in cui l'abbiamo letto e riportato qui (AAAA-MM-GG): è la data dell'aggiornamento. */
+  letto: string;
+  /** La pagina con l'elenco dei bollettini: il sito ci rimanda se i numeri sono vecchi. */
+  elenco: string;
+  /** Dopo quanti giorni dalla pubblicazione il sito avvisa che potrebbe esserci un bollettino più nuovo. */
+  giorniValidita: number;
+  dati: DatoSituazione[];
+  /** La valutazione dell'ente, citata alla lettera. */
+  valutazione?: { testo: string; pagina?: number };
+}
+
+/** Una voce del diario: un fatto importante, con la sua fonte ufficiale. Non una notizia di ogni giorno. */
+export interface VoceDiario {
+  /** Il giorno del fatto (AAAA-MM-GG). */
+  data: string;
+  testo: string;
+  fonte: { testo: string; url: string };
+}
+
 export interface ArticleData {
   slug: string;
   titolo: string;
@@ -33,6 +75,9 @@ export interface ArticleData {
   glossario: { termine: string; definizione: string }[];
   fonti: Fonte[];
   notaDati?: string;
+  situazione?: Situazione;
+  /** Dal fatto più recente al più vecchio. */
+  diario?: VoceDiario[];
 }
 
 /** Quello che sta nel pacchetto principale dell'app: solo il necessario per elenchi, ricerca e Google. */
@@ -42,6 +87,10 @@ export type ArticleCard = Pick<
 > & {
   /** Le parti degli articoli «a strati», con i minuti di lettura di ognuna (calcolati al build). Vuoto per gli altri. */
   parti: Parte[];
+  /** L'ultimo aggiornamento vero dei contenuti (riquadro «La situazione» o diario), se l'articolo ne ha. */
+  aggiornato?: string;
+  /** I numeri del riquadro, anche nel catalogo leggero: le altre pagine ne mostrano una versione breve. */
+  situazione?: Situazione;
 };
 
 export interface Parte {

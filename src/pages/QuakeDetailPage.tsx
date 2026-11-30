@@ -19,6 +19,8 @@ import { ShareButton, SpeakButton } from '../components/Actions';
 import { ErrorBox, ExternalLink, LoadingCards, Notice } from '../components/ui';
 import { ArticleQuestions } from '../learn/ArticleQuestions';
 import { contextOf, slugsForQuake } from '../learn/suggest';
+import { SituazioneBreve } from '../learn/Situazione';
+import { volcanoNear } from '../lib/volcanoAreas';
 
 const QuakeMap = lazy(() => import('../components/QuakeMap'));
 
@@ -153,6 +155,9 @@ export function QuakeDetailPage() {
       </section>
 
       {home && <FeltLikeCard quake={quake} place={home} />}
+
+      {/* Ai Campi Flegrei, subito dopo una scossa: i numeri dell'ultimo bollettino e il link alla spiegazione. */}
+      {volcanoNear(quake)?.name === 'Campi Flegrei' && <SituazioneBreve slug="campi-flegrei" nome="Campi Flegrei" />}
 
       <ArticleQuestions slugs={ask} title="Per capire questa scossa" />
 

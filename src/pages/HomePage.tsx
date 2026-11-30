@@ -2,6 +2,8 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { Activity, ChevronDown, ChevronRight, CircleCheck, Ear, HeartHandshake, Info, LifeBuoy, MapPin, Phone, Siren, Smartphone, TriangleAlert } from 'lucide-react';
 import { FirstSteps, useFirstSteps } from '../components/FirstSteps';
+import { SituazioneBreve } from '../learn/Situazione';
+import { volcanoNear } from '../lib/volcanoAreas';
 import { PrepareReminder } from '../components/PrepareSummary';
 import { readRaw, writeJson } from '../lib/storage';
 import { SEQUENCE_MIN_MAG, SEQUENCE_RADIUS_KM } from './SequencePage';
@@ -156,14 +158,15 @@ function StatusPanel({ status }: { status: Status }) {
             <Phone aria-hidden="true" /> Se qualcuno è ferito o in pericolo: chiama il 112
           </a>
         )}
-        <div className="row">
-          {status.quake && (
+        {/* «Ascolta» solo quando il riquadro parla di una scossa: quando è tutto tranquillo si legge in un attimo. */}
+        {status.quake && (
+          <div className="row">
             <Link to={`/terremoto/${status.quake.id}`} className="btn btn--secondary">
               Dettagli della scossa
             </Link>
-          )}
-          <SpeakButton text={speech} />
-        </div>
+            <SpeakButton text={speech} />
+          </div>
+        )}
         {status.showSafety && (
           <p className="small">
             Leggi con calma <Link to="/cosa-fare#sec-dopo">cosa fare dopo una scossa</Link> e, se vedi crepe o danni,{' '}
@@ -350,6 +353,9 @@ export function HomePage() {
           <ChevronRight aria-hidden="true" />
         </Link>
       )}
+
+      {/* Chi abita ai Campi Flegrei vede i numeri dell'ultimo bollettino (e il link a cosa vogliono dire). */}
+      {home && volcanoNear(home)?.name === 'Campi Flegrei' && <SituazioneBreve slug="campi-flegrei" nome="Campi Flegrei" />}
 
       {/* Ogni tanto, e solo nei giorni tranquilli, un promemoria per preparare la casa (regole in lib/prepareReminder.ts).
           La scheda del comune non c'è più: zona e storia stanno in «Il mio comune», a un tocco dal menu. */}

@@ -62,6 +62,10 @@ function datasets(site: string): Json[] {
   }));
 }
 
+/** La data più recente vera di un articolo: scrittura, verifica delle fonti o aggiornamento dei dati («La situazione»). */
+export const latestDate = (card: { scritto: string; verificato: string; aggiornato?: string }) =>
+  [card.scritto, card.verificato, card.aggiornato ?? ''].sort().at(-1) as string;
+
 /** I blocchi JSON-LD per una pagina (vuoto se la pagina non ne ha). */
 export function structuredData(path: string, site: string): Json[] {
   if (path === '/') return [{ '@context': 'https://schema.org', '@graph': [website(site), organization(site)] }];
@@ -90,7 +94,7 @@ export function structuredData(path: string, site: string): Json[] {
     mainEntityOfPage: url,
     datePublished: card.scritto,
     // Se le fonti sono state controllate il giorno prima del salvataggio, vale la data più recente.
-    dateModified: card.verificato > card.scritto ? card.verificato : card.scritto,
+    dateModified: latestDate(card),
     image: [`${site}/og-image.png`],
     author: { '@id': `${site}/#organizzazione` },
     publisher: { '@id': `${site}/#organizzazione` },
@@ -120,5 +124,5 @@ export function lastModified(path: string): string | undefined {
   const m = path.match(/^\/capire\/([a-z0-9-]+)$/);
   const card = m ? CATALOG.find((c) => c.slug === m[1]) : undefined;
   if (!card) return undefined;
-  return card.verificato > card.scritto ? card.verificato : card.scritto;
+  return latestDate(card);
 }

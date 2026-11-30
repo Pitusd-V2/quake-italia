@@ -27,6 +27,7 @@ import { LEGAL } from '../legal/config';
 import { norm } from '../lib/seismicZones';
 import { CATALOG, findCard, loadArticle, type ArticleModule } from './catalog';
 import { dataForArticle } from '../data/openData';
+import { SituazioneBox } from './Situazione';
 import type { ArticleCard } from './articleTypes';
 import { PERCORSI } from './percorsi';
 import { Part } from './LearnPart';
@@ -494,6 +495,8 @@ function ArticleBody({ card }: { card: ArticleCard }) {
         <ReadAloud target={bodyRef} />
       </section>
 
+      {fm.situazione && <SituazioneBox s={fm.situazione} diario={fm.diario} />}
+
       {card.parti.length > 1 && (
         <nav className="learn-toc" aria-labelledby="toc-titolo">
           <h2 id="toc-titolo">In questo articolo</h2>
@@ -619,6 +622,12 @@ export function ArticlePage() {
         <p className="small learn-dates">
           Scritto il <time dateTime={card.scritto}>{dateText(card.scritto)}</time> · Fonti verificate il{' '}
           <time dateTime={card.verificato}>{dateText(card.verificato)}</time>
+          {card.aggiornato && (
+            <>
+              {' '}
+              · Dati aggiornati il <time dateTime={card.aggiornato}>{dateText(card.aggiornato)}</time>
+            </>
+          )}
         </p>
         {/* Trasparenza sull'IA già all'inizio dell'articolo (AI Act, art. 50): non solo nella pagina sul metodo. */}
         <p className="small muted">
