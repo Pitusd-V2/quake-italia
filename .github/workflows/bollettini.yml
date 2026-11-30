@@ -1,0 +1,43 @@
+# Ogni settimana controlla se l'Osservatorio Vesuviano ha pubblicato un bollettino mensile più nuovo di quello usato
+# nel riquadro «La situazione» dei Campi Flegrei. Se sì (o se non riesce a controllare) apre una segnalazione (issue):
+# GitHub la manda per email. Non cambia mai i numeri da solo: il bollettino lo legge una persona.
+name: Bollettini
+
+on:
+  schedule:
+    - cron: '0 7 * * 3' # ogni mercoledì mattina (i mensili escono di solito nella prima metà del mese)
+  workflow_dispatch: # e quando lo avvii a mano da GitHub (Actions → Bollettini → Run workflow)
+
+permissions:
+  contents: read # legge il codice
+  issues: write # può solo aprire la segnalazione
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      # Nessuna libreria da installare: lo script usa solo Node.
+      - id: check
+        run: |
+          set +e
+          node scripts/check-bulletins.mjs
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: Apri una segnalazione (se non ce n'è già una uguale aperta)
+        if: steps.check.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE=$(head -n 1 bollettini-check.md | sed 's/^## //')
+          OPEN=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$TITLE\" in:title" --json number --jq 'length')
+          if [ "$OPEN" = "0" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file bollettini-check.md
+          else
+            echo "Segnalazione già aperta: non ne apro un'altra."
+          fi
