@@ -12,6 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { spaceBetweenTags } from './html-spacing.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const dist = path.join(root, 'dist');
@@ -78,7 +79,8 @@ async function content(page) {
   if (/<script/i.test(html)) throw new Error(`Script in linea nella pagina ${page.path}`);
   if (/\sstyle=/i.test(html)) throw new Error(`Stile in linea rimasto nella pagina ${page.path}`);
   if (!html.includes('<h1')) throw new Error(`La pagina ${page.path} non ha un titolo <h1>: qualcosa non è stato disegnato`);
-  return html;
+  // Spazi tra titolo e descrizione delle schede, voci del menu…: senza, Google legge «terremotiPrevisioni».
+  return spaceBetweenTags(html);
 }
 
 const fileFor = (p) => path.join(dist, `${p.slice(1)}.html`); // /capire/x → dist/capire/x.html (indirizzo /capire/x)
