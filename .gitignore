@@ -34,3 +34,6 @@ CLAUDE-SECURITY-*/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Export di Search Console e rapporti sulle ricerche (npm run ricerche): dati del sito, non del progetto.
+ricerche/
