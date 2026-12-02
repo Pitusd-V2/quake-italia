@@ -130,6 +130,11 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'www.jsee.ir',
   'www.ign.es',
   'earthquake.usgs.gov',
+  // Fonti di «Si possono prevedere i terremoti?» (processo dell’Aquila, intelligenza artificiale)
+  'eos.org',
+  'www.aaas.org',
+  'physicstoday.aip.org',
+  'news.utexas.edu',
   // Il codice aperto del sito
   'github.com',
   'www.gnu.org',

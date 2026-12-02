@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 291 fonti in 25 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 302 fonti in 25 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -197,9 +197,22 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 *Le basi* · [leggi l’articolo](contenuti/articoli/si-possono-prevedere.mdx)
 
 - INGV — FAQ, domande frequenti sui terremoti — [link](https://ingvterremoti.com/faq/faq-domande-frequenti-sui-terremoti/)
-- INGV — Terremoto a Roma l’11 maggio 2011 (sulla falsa previsione) — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/news/terremoto-a-roma-l11-maggio-2011)
-- INGV — Mappa di pericolosità sismica (MPS04) — [link](https://zonesismiche.mi.ingv.it/)
 - Dipartimento della Protezione Civile — Descrizione del rischio sismico — [link](https://rischi.protezionecivile.gov.it/it/sismico/descrizione-del-rischio/)
+- Dipartimento della Protezione Civile — Commissione internazionale sulla previsione dei terremoti (ICEF): prefazione e riassunto del rapporto finale in italiano, 30 maggio 2011 — [link](https://rischi.protezionecivile.gov.it/static/e74687ef8ed552217a628020a31a5e80/ICEF_Final_Report_IT_prefazione_e_riassunto_DLC.pdf)
+- Dipartimento della Protezione Civile — Short-term seismic hazard: meeting with INGV and regions, 15 febbraio 2023 — [link](https://www.protezionecivile.gov.it/en/notizia/short-term-seismic-hazard-meeting-ingv-and-regions/)
+- INGV — Comunicato sulla sentenza della Corte di Cassazione (20 novembre 2015) sul processo alla Commissione Grandi Rischi, 23 novembre 2015 — [link](https://www.ingv.it/en/urp-press/Press-office/News/verdict-of-the-supreme-court)
+- Gruppo di Lavoro MPS (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 (Ordinanza PCM 3519 del 28 aprile 2006, All. 1b). INGV — [link](https://doi.org/10.13127/sh/mps04/ag)
+- USGS — Can you predict earthquakes? — [link](https://www.usgs.gov/faqs/can-you-predict-earthquakes)
+- USGS — Can the position of the moon or the planets affect seismicity? — [link](https://www.usgs.gov/faqs/can-position-moon-or-planets-affect-seismicity-are-there-more-earthquakes-morningin-eveningat)
+- Jordan, T. H., Chen, Y.-T., Gasparini, P., Madariaga, R., Main, I., Marzocchi, W., Papadopoulos, G., Sobolev, G., Yamaoka, K. e Zschau, J. (ICEF, 2011). Operational Earthquake Forecasting. State of Knowledge and Guidelines for Utilization. Rapporto della commissione internazionale nominata dalla Protezione Civile; pubblicato su Annals of Geophysics, 54(4), doi 10.4401/ag-5350 — [link](https://rischi.protezionecivile.gov.it/static/b263aeefdd6803efac719b5a4131b912/ICEF_FinalReport_enpdf.pdf)
+- Spassiani, I., Falcone, G., Murru, M. e Marzocchi, W. (2023). Operational Earthquake Forecasting in Italy: validation after 10 yr of operativity. Geophysical Journal International, 234(3), 2501–2518 — [link](https://doi.org/10.1093/gji/ggad256)
+- Woith, H., Petersen, G. M., Hainzl, S. e Dahm, T. (2018). Review: Can Animals Predict Earthquakes? Bulletin of the Seismological Society of America, 108(3A), 1031–1045 (letto attraverso il comunicato del GFZ, 18 aprile 2018) — [link](https://doi.org/10.1785/0120170313)
+- Ide, S., Yabe, S. e Tanaka, Y. (2016). Earthquake potential revealed by tidal influence on earthquake size–frequency statistics. Nature Geoscience, 9(11), 834–837 — [link](https://doi.org/10.1038/ngeo2796)
+- Beroza, G. C., Segou, M. e Mousavi, S. M. (2021). Machine learning and earthquake forecasting—next steps. Nature Communications, 12, 4761 — [link](https://doi.org/10.1038/s41467-021-24952-6)
+- AAAS — Quake experts convicted in Italy, 22 ottobre 2012 — [link](https://www.aaas.org/news/quake-experts-convicted-italy)
+- Rosen, J. — Six of the L’Aquila Seven Acquitted in Appeal. Eos (AGU), 18 novembre 2014 — [link](https://eos.org/articles/six-laquila-seven-acquitted-appeal)
+- Physics Today (AIP) — Italian scientists acquitted in L’Aquila earthquake case, 24 novembre 2015 — [link](https://physicstoday.aip.org/news/italian-scientists-acquitted-in-laquila-earthquake-case)
+- University of Texas at Austin — AI-Driven Earthquake Forecasting Shows Promise in Trials, 5 ottobre 2023 (sullo studio di Saad, O. M. e altri, Bulletin of the Seismological Society of America, 113(6), 2023) — [link](https://news.utexas.edu/2023/10/05/ai-driven-earthquake-forecasting-shows-promise-in-trials/)
 
 #### Le faglie: tre modi di rompersi, e quali si muovono in Italia
 
@@ -581,7 +594,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 45 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 46 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -608,6 +621,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - INGV — La magnitudo del terremoto del 30 ottobre 2016 — [link](https://ingvterremoti.com/2016/10/31/la-magnitudo-del-terremoto-del-30-ottobre-2016/)
 - USGS — Earthquake Facts & Earthquake Fantasy (in inglese) — [link](https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy)
 - USGS — Can you predict earthquakes? (in inglese) — [link](https://www.usgs.gov/faqs/can-you-predict-earthquakes)
+- Jordan, T. H. e altri (ICEF, 2011). Operational Earthquake Forecasting. State of Knowledge and Guidelines for Utilization. Rapporto della commissione internazionale nominata dalla Protezione Civile (in inglese) — [link](https://rischi.protezionecivile.gov.it/static/b263aeefdd6803efac719b5a4131b912/ICEF_FinalReport_enpdf.pdf)
 - INGV — Over 15,000 earthquakes in Italy in 2025, comunicato stampa, 2026 (in inglese) — [link](https://www.ingv.it/en/urp-press/Press-office/Press-releases/Over-15-000-earthquakes-in-Italy-in-2025)
 - USGS — Why are we having so many earthquakes? Has naturally occurring earthquake activity been increasing? (in inglese) — [link](https://www.usgs.gov/faqs/why-are-we-having-so-many-earthquakes-has-naturally-occurring-earthquake-activity-been)
 - Il Post — La bufala sul governo che avrebbe abbassato la magnitudo del terremoto, 2016 — [link](https://www.ilpost.it/2016/08/26/magnitudo-terremoto-bufala/)

@@ -27,9 +27,9 @@ export const RUMORS: Rumor[] = [
     verdict: 'falso',
     answer: [
       'Oggi nessuno al mondo sa prevedere un terremoto, cioè dire giorno, luogo e forza di una scossa futura. Né l’INGV né nessun altro.',
-      'Gli scienziati possono solo dire quanto è probabile, in molti anni, un terremoto forte in una zona: per questo esistono le zone sismiche.',
+      'Gli scienziati possono solo calcolare probabilità: quanto è probabile un terremoto forte in una zona in molti anni (per questo esistono le zone sismiche) e, durante una sequenza, nei giorni seguenti. Anche quando sale, la probabilità di una scossa forte resta di solito sotto l’1% al giorno.',
     ],
-    more: { to: '/capire/la-profezia-su-roma', label: 'La storia della «profezia» su Roma dell’11 maggio 2011' },
+    more: { to: '/capire/si-possono-prevedere', label: 'Si possono prevedere i terremoti? E come riconoscere una falsa «previsione»' },
   },
   {
     id: 'sciame',

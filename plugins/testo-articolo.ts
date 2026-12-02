@@ -67,6 +67,8 @@ export function articleParts(source: string): { n: number; kicker: string; titol
 export function articleSections(source: string): Sezione[] {
   let s = source.replace(/^\uFEFF/, '').replace(/\r\n/g, '\n');
   s = s.replace(/^---\n[\s\S]*?\n---\n/, '');
+  // Negli articoli «a strati» la parte cambia solo ai titoli delle parti, non a ogni titolo di paragrafo «##».
+  const partTitles = new Set([...s.matchAll(/<Part\b[^>]*>([\s\S]*?)<\/Part>/g)].map((m) => clean(m[1].trim())));
   // I titoli delle parti («a strati») diventano righe di titolo.
   s = s.replace(/<Part\b[^>]*>([\s\S]*?)<\/Part>/g, (_m, title: string) => `\n## ${title.trim()}\n`);
   s = stripBraces(s);
@@ -99,7 +101,7 @@ export function articleSections(source: string): Sezione[] {
     if (heading) {
       endSection();
       const titolo = clean(heading[2]);
-      if (heading[1].length <= 2) parte = titolo;
+      if (partTitles.size ? partTitles.has(titolo) : heading[1].length <= 2) parte = titolo;
       current = { titolo, parte, paragraphs: [] };
       continue;
     }

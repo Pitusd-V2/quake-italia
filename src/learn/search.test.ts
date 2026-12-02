@@ -55,7 +55,8 @@ describe('Ricerca di «Capire»: sugli articoli veri', () => {
   it('trova con le parole di tutti i giorni', () => {
     expect(top('assestamento')).toContain('articolo:repliche-e-sequenze');
     expect(top('scossa di assestamento')).toContain('articolo:repliche-e-sequenze');
-    expect(top('previsioni')).toContain('articolo:si-possono-prevedere');
+    // Prima vengono le parole del glossario «Previsione», «… probabilistica», «… operativa», che rimandano allo stesso articolo.
+    expect(top('previsioni', 4)).toContain('articolo:si-possono-prevedere');
     expect(top('paura', 5)).toContain('articolo:mal-da-terremoto');
     expect(top('capogiri')).toContain('articolo:mal-da-terremoto');
     expect(top('richter mercalli differenza')).toContain('articolo:magnitudo-e-intensita');
