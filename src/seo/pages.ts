@@ -34,7 +34,7 @@ const page = (path: string, title: string, description: string, prerender: PageM
 
 export const PAGES: PageMeta[] = [
   { path: '/', title: HOME_TITLE, description: HOME_DESCRIPTION, prerender: 'none', sitemap: true },
-  page('/terremoti', 'Terremoti in Italia', 'Tutti i terremoti registrati dall’INGV in Italia e nei mari vicini, dal più recente, in elenco e sulla mappa.', 'meta'),
+  page('/terremoti', 'Terremoti in Italia', 'Tutti i terremoti registrati dall’INGV in Italia e nei mari vicini, dal più recente, in elenco e sulla mappa.', 'full'),
   page('/ho-sentito', 'Ho sentito una scossa', 'Hai sentito tremare? Cerchiamo tra i terremoti registrati dall’INGV quello che potresti aver sentito, e ti diciamo cosa fare.', 'meta'),
   page('/il-mio-comune', 'Il mio comune', 'La zona sismica ufficiale del tuo comune, i terremoti più forti nei dintorni dal 1985 e come preparare la casa.', 'meta'),
   page('/cosa-fare', 'Cosa fare in caso di terremoto', 'Cosa fare subito dopo una scossa, cosa sapere per il momento in cui trema e come preparare la casa: i consigli della Protezione Civile, in ordine.', 'full'),

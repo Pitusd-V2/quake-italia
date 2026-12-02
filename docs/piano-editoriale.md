@@ -23,7 +23,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 2 | Magnitudo e intensità | Perché una scossa ha un solo numero ma effetti diversi? | Riscritto: `magnitudo-e-intensita` (8/11/2026) | ✅ ★ |
 | 3 | Tante piccole, poche grandi | Perché le scosse piccole sono così tante? | Catalogo INGV; Gutenberg & Richter (1944) | 🔁 ★ |
 | 4 | Repliche e sequenze | Quanto dura, dopo una scossa forte? | Catalogo INGV; Utsu et al. (1995); Båth (1965) | 🔁 ★ |
-| 5 | Si possono prevedere i terremoti? | Qualcuno sa quando arriverà il prossimo? | Riscritto: `si-possono-prevedere` (2/12/2026), da leggere | ✅ ★ |
+| 5 | Si possono prevedere i terremoti? | Qualcuno sa quando arriverà il prossimo? | Riscritto: `si-possono-prevedere` (2/12/2026) | ✅ ★ |
 | 6 | Le faglie: come si rompe la crosta | Faglie normali, inverse, trascorrenti: che differenza fa? | Scritto: `le-faglie` (5/11/2026) | ✅ ★ |
 | 7 | Onde e sismografi: come si «ascolta» la Terra | Come fanno gli strumenti a sentire una scossa lontana? | INGV, Rete Sismica Nazionale | 🆕 ★ |
 | 8 | ML, Md, Mw: perché la magnitudo cambia | Perché due siti danno numeri diversi per la stessa scossa? | Scritto: `perche-la-magnitudo-cambia` (4/11/2026) | ✅ ★ |

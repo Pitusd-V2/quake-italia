@@ -1,5 +1,5 @@
 import { Fragment, lazy, Suspense, useId, useMemo, useRef, useState } from 'react';
-import { useSearchParams } from 'react-router';
+import { Link, useSearchParams } from 'react-router';
 import { ChevronDown, ChevronUp, SlidersHorizontal } from 'lucide-react';
 import { useSettings } from '../state/settings';
 import { useQuakeFeed } from '../state/quakes';
@@ -238,6 +238,52 @@ export function QuakesPage() {
           </aside>
         </div>
       )}
+
+      <QuakesGuide />
     </div>
+  );
+}
+
+/**
+ * Come leggere l'elenco: poche righe fisse in fondo alla pagina, per chi non sa cosa guardare. Non cambiano con i dati,
+ * quindi sono anche nell'HTML generato al build (Google legge una pagina con del testo, non solo «in caricamento»).
+ * Niente numeri che invecchiano: ogni fatto viene da un articolo, che ha le fonti.
+ */
+function QuakesGuide() {
+  return (
+    <section className="card stack quakes-guide" aria-labelledby="quakes-guide-title">
+      <h2 id="quakes-guide-title" className="h3">
+        Come leggere questo elenco
+      </h2>
+      <p>
+        <span className="strong">Da dove arrivano.</span> Sono i terremoti che la rete sismica dell’INGV registra in Italia e nei mari vicini;
+        la pagina li riprende dall’INGV e si aggiorna da sola ogni minuto. Dopo circa 2 minuti arriva una stima automatica, che i
+        sismologi di turno rivedono di solito entro mezz’ora: per questo magnitudo e luogo possono cambiare un po’.{' '}
+        <Link to="/capire/come-si-trova-un-terremoto">Come l’INGV trova un terremoto</Link>.
+      </p>
+      <p>
+        <span className="strong">La magnitudo.</span> Misura quanto è grande la scossa alla sorgente, non quanto si sente in un posto. La
+        scala non è lineare: ogni punto in più vuol dire circa 32 volte più energia. Sotto magnitudo 2 le persone di solito non sentono
+        niente. <Link to="/capire/magnitudo-e-intensita">Magnitudo e intensità</Link>.
+      </p>
+      <p>
+        <span className="strong">Luogo e profondità.</span> Il luogo è l’epicentro, il punto in superficie sopra quello in cui la rottura è
+        cominciata. A parità di magnitudo, una scossa superficiale si sente più forte vicino all’epicentro; sotto la Calabria ci sono
+        anche terremoti a centinaia di chilometri di profondità. <Link to="/capire/perche-l-italia-trema">Perché l’Italia trema</Link>.
+      </p>
+      <p>
+        <span className="strong">Perché sono così tanti.</span> Ogni giorno l’INGV ne registra decine, quasi tutti piccolissimi: le scosse
+        deboli sono moltissime, quelle forti rare. <Link to="/capire/tante-piccole-poche-grandi">Tante piccole, poche grandi</Link> ·{' '}
+        <Link to="/capire/i-terremoti-sono-aumentati">I terremoti sono aumentati?</Link>
+      </p>
+      <p>
+        <span className="strong">Cosa non dice.</span> L’elenco racconta cosa è già successo: nessuno sa dire se dopo una scossa ne arriverà
+        una più forte. <Link to="/capire/si-possono-prevedere">Si possono prevedere i terremoti?</Link> ·{' '}
+        <Link to="/capire/repliche-e-sequenze">Repliche e sequenze</Link>
+      </p>
+      <p className="small muted">
+        Hai sentito tremare? <Link to="/ho-sentito">Cerca la tua scossa</Link> · <Link to="/cosa-fare">Cosa fare in caso di terremoto</Link>
+      </p>
+    </section>
   );
 }

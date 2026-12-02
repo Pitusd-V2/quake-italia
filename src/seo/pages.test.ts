@@ -24,9 +24,14 @@ describe('Pagine per Google e anteprime dei link', () => {
   });
 
   it('le pagine con dati dal vivo non vengono scritte nell’HTML fisso (invecchierebbero)', () => {
-    for (const path of ['/', '/terremoti', '/ho-sentito', '/il-mio-comune']) {
+    for (const path of ['/', '/ho-sentito', '/il-mio-comune']) {
       expect(PAGES.find((p) => p.path === path)?.prerender, path).not.toBe('full');
     }
+  });
+
+  it('/terremoti ha il testo fisso «Come leggere questo elenco», ma al build non scarica i terremoti', () => {
+    // Al build le richieste ai dati sono spente (entry-server.tsx): nell'HTML resta solo «in caricamento» più la guida.
+    expect(PAGES.find((p) => p.path === '/terremoti')?.prerender).toBe('full');
   });
 
   it('metaFor riconosce le pagine, anche con la barra finale, e per le altre usa quelli generali', () => {
