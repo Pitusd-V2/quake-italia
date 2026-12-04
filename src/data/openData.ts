@@ -695,6 +695,15 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'profondita',
+    titolo: 'A che profondità avvengono i terremoti in Italia (2005–2025, magnitudo 2,5 o più)',
+    articolo: 'cos-e-un-terremoto',
+    fonte: INGV_FDSN,
+    calcolo: 'Abbiamo solo contato i terremoti per fascia di profondità, tutti e solo quelli vicino a un comune italiano (sigla della provincia nel nome del luogo).',
+    script: 'scripts/build-profondita-data.mjs',
+    copia: true,
+  },
+  {
     id: 'gr-italia',
     titolo: 'Terremoti del 2025 contati per magnitudo',
     articolo: 'tante-piccole-poche-grandi',

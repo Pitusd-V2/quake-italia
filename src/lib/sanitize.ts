@@ -135,6 +135,8 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'www.aaas.org',
   'physicstoday.aip.org',
   'news.utexas.edu',
+  // Fonte di «Cos’è un terremoto»: il rapporto di Reid del 1910, scansionato
+  'archive.org',
   // Il codice aperto del sito
   'github.com',
   'www.gnu.org',

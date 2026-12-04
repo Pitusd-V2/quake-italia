@@ -29,7 +29,7 @@ describe('Articoli letti e tempi di lettura', () => {
       expect(Math.abs(sum - a.minuti), a.slug).toBeLessThanOrEqual(parti.length - 1);
       for (const p of parti) expect(p.titolo && p.kicker, a.slug).toBeTruthy();
     }
-    expect(readingParts(articles.find((a) => a.slug === 'cos-e-un-terremoto')!)).toEqual([]);
+    expect(readingParts(articles.find((a) => a.slug === 'tante-piccole-poche-grandi')!)).toEqual([]);
     expect(readingParts(articles.find((a) => a.slug === 'effetti-di-sito')!)).toHaveLength(3);
   });
 

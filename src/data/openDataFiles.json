@@ -203,6 +203,11 @@
       "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2005-01-01&endtime=2026-01-01&minmag=2.5&minlat=37&maxlat=41.5&minlon=13&maxlon=18",
       "byte": 18928
     },
+    "profondita": {
+      "scaricato": "2026-12-04",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&starttime=2005-04-16&endtime=2026-01-01&minmag=2.5&minlat=35&maxlat=48&minlon=6&maxlon=19",
+      "byte": 1407
+    },
     "gr-italia": {
       "scaricato": "2026-10-21",
       "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2025-01-01&endtime=2026-01-01&minlat=35&maxlat=48&minlon=6&maxlon=19",

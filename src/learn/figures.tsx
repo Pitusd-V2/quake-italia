@@ -9,6 +9,7 @@ import type { ReactNode } from 'react';
 import slab from '../data/learn/slab.json';
 import norcia from '../data/learn/norcia2016.json';
 import gr from '../data/learn/gr-italia.json';
+import profondita from '../data/learn/profondita.json';
 import { useWidth } from '../components/charts/ChartFrame';
 import { linear, niceTicks } from '../components/charts/scales';
 import { formatInt } from '../lib/format';
@@ -263,6 +264,51 @@ export function GRBars() {
               <span style={{ width: `${6 + (Math.log10(n) / max) * 94}%` }} />
             </span>
             <span className="hbars__value">{formatInt(n)}</span>
+          </li>
+        ))}
+      </ul>
+    </Figure>
+  );
+}
+
+/* ---------- 5b. A che profondità avvengono i terremoti in Italia (DATI VERI) ---------- */
+
+const pct = (n: number) => `${String(n).replace('.', ',')}%`;
+
+export function DepthBars() {
+  const t = profondita.terraferma;
+  const r = profondita.riquadro;
+  const max = Math.max(...t.fasce.map((f) => f.percento));
+  return (
+    <Figure
+      title="A che profondità avvengono i terremoti in Italia"
+      caption={
+        <>
+          Terremoti di magnitudo 2,5 o più localizzati dall’INGV vicino a un comune italiano, dal 2005 al 2025 (
+          {formatInt(t.totale)} in tutto). Nei primi 20 km di profondità ce n’è il <strong>{pct(t.entro20)}</strong>; metà
+          sono più superficiali di {String(t.mediana).replace('.', ',')} km.
+        </>
+      }
+      source="INGV, catalogo dei terremoti (richiesta FDSN)"
+      sourceHref={profondita.richiesta}
+      table={
+        <p>
+          Contando anche i mari e le zone vicine ({formatInt(r.totale)} terremoti), quelli più profondi di 60 km sono il{' '}
+          {pct(r.oltre60)}: quasi tutti sotto il Tirreno meridionale, fino a {String(r.massima).replace('.', ',')} km. La
+          profondità di una scossa piccola può avere un’incertezza di qualche chilometro. Dati scaricati il {profondita.scaricato}.
+        </p>
+      }
+    >
+      <ul className="hbars" aria-label="Percentuale di terremoti per fascia di profondità">
+        {t.fasce.map((f) => (
+          <li key={f.da}>
+            <span className="hbars__label">
+              {f.da === 0 ? 'meno di 5 km' : `da ${f.da} a ${f.a} km`}
+            </span>
+            <span className="hbars__track" aria-hidden="true">
+              <span style={{ width: `${Math.max(1, (f.percento / max) * 100)}%` }} />
+            </span>
+            <span className="hbars__value">{pct(f.percento)}</span>
           </li>
         ))}
       </ul>

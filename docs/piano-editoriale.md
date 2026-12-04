@@ -19,7 +19,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 
 | # | Titolo provvisorio | La domanda | Fonti principali previste | |
 |---|---|---|---|---|
-| 1 | Cos’è un terremoto | Cosa succede sottoterra quando trema? | INGV FAQ; Reid (1910); Wells & Coppersmith (1994) | 🔁 ★ |
+| 1 | Cos’è un terremoto | Cosa succede sottoterra quando trema? | Riscritto: `cos-e-un-terremoto` (4/12/2026), da leggere | ✅ ★ |
 | 2 | Magnitudo e intensità | Perché una scossa ha un solo numero ma effetti diversi? | Riscritto: `magnitudo-e-intensita` (8/11/2026) | ✅ ★ |
 | 3 | Tante piccole, poche grandi | Perché le scosse piccole sono così tante? | Catalogo INGV; Gutenberg & Richter (1944) | 🔁 ★ |
 | 4 | Repliche e sequenze | Quanto dura, dopo una scossa forte? | Catalogo INGV; Utsu et al. (1995); Båth (1965) | 🔁 ★ |

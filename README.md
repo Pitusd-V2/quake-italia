@@ -144,15 +144,30 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 302 fonti in 25 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 316 fonti in 25 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
 *Le basi* · [leggi l’articolo](contenuti/articoli/cos-e-un-terremoto.mdx)
 
 - INGV — FAQ, domande frequenti sui terremoti — [link](https://ingvterremoti.com/faq/faq-domande-frequenti-sui-terremoti/)
-- Reid, H. F. (1910). The Mechanics of the Earthquake. The California Earthquake of April 18, 1906, Report of the State Investigation Commission, vol. 2
-- Wells, D. L. & Coppersmith, K. J. (1994). New empirical relationships among magnitude, rupture length… Bulletin of the Seismological Society of America, 84(4) — [link](https://doi.org/10.1785/BSSA0840040974)
+- INGV — Glossario (terremoto, faglia, ipocentro, epicentro, onde P, onde S) — [link](https://ingvterremoti.com/glossario/)
+- INGV — Guida al sito terremoti.ingv.it: localizzazione dell’epicentro e profondità — [link](https://terremoti.ingv.it/en/help)
+- INGV, Osservatorio Vesuviano e Regione Molise — Cos’è il terremoto? (quaderno di protezione civile) — [link](https://www.ov.ingv.it/ov/doc/terremoti.pdf)
+- INGV — Le reti GPS aiutano a comprendere il potenziale delle faglie dell’Appennino centrale, blog INGVterremoti, 23 settembre 2020 (sullo studio di Carafa, M. M. C. e altri, Journal of Geophysical Research: Solid Earth, 2020) — [link](https://ingvterremoti.com/2020/09/23/le-reti-gps-aiutano-a-comprendere-il-potenziale-delle-faglie-dellappennino-centrale/)
+- Gruppo di Lavoro INGV sul terremoto in centro Italia (2016). Rapporto di sintesi sul terremoto in centro Italia Mw 6.5 del 30 ottobre 2016 (preliminare) — [link](https://doi.org/10.5281/zenodo.166019)
+- INGV e CNR-IREA — First results on the October 30, 2016 earthquake obtained from radar images of the Sentinel-1 constellation (risultati preliminari) — [link](https://www.ingv.it/en/urp-press/Press-office/press-notes/first-results-on-the-earthquake-of-30-October-2016-obtained-from-radar-images-of-the-Sentinel-1-constellation)
+- ISIDe Working Group (2007). Italian Seismological Instrumental and Parametric Database (ISIDe). INGV. Dati del grafico sulle profondità, elaborazione di Quake Italia — [link](https://doi.org/10.13127/ISIDe)
+- USGS — 1906 Marked the Dawn of the Scientific Revolution — [link](https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/revolution.php)
+- USGS — At what depth do earthquakes occur? What is the significance of the depth? — [link](https://www.usgs.gov/faqs/what-depth-do-earthquakes-occur-what-significance-depth)
+- Reid, H. F. (1910). The Mechanics of the Earthquake. The California Earthquake of April 18, 1906, Report of the State Earthquake Investigation Commission, vol. 2. Carnegie Institution of Washington — [link](https://archive.org/details/californiaearthq0002harr)
+- Zoback, M. L. (2006). The 1906 earthquake and a century of progress in understanding earthquakes and their hazards. GSA Today, 16(4/5), 4–11 — [link](https://doi.org/10.1130/GSAT01604.1)
+- Civico, R., Pucci, S., Villani, F., Pizzimenti, L., De Martini, P. M., Nappi, R. e Open EMERGEO Working Group (2018). Surface ruptures following the 30 October 2016 Mw 6.5 Norcia earthquake, central Italy. Journal of Maps, 14(2), 151–160 — [link](https://doi.org/10.1080/17445647.2018.1441756)
+- Gori, S. e altri (2018). Surface faulting caused by the 2016 central Italy seismic sequence: field mapping and LiDAR/UAV imaging. Earthquake Spectra, 34(4), 1585–1610 — [link](https://doi.org/10.1193/111417EQS236MR)
+- D’Agostino, N. (2014). Complete seismic release of tectonic strain and earthquake recurrence in the Apennines (Italy). Geophysical Research Letters, 41(4), 1155–1162 — [link](https://doi.org/10.1002/2014GL059230)
+- Anderlini, L., Serpelloni, E. e Belardinelli, M. E. (2016). Creep and locking of a low-angle normal fault: insights from the Altotiberina fault in the Northern Apennines (Italy). Geophysical Research Letters, 43(9), 4321–4329 — [link](https://doi.org/10.1002/2016GL068604)
+- Wells, D. L. e Coppersmith, K. J. (1994). New empirical relationships among magnitude, rupture length, rupture width, rupture area, and surface displacement. Bulletin of the Seismological Society of America, 84(4), 974–1002 — [link](https://doi.org/10.1785/BSSA0840040974)
+- Kanamori, H. e Brodsky, E. E. (2004). The physics of earthquakes. Reports on Progress in Physics, 67(8), 1429–1496 — [link](https://doi.org/10.1088/0034-4885/67/8/R03)
 
 #### Magnitudo e intensità: perché la stessa scossa fa effetti diversi
 
