@@ -41,7 +41,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 
 | # | Titolo provvisorio | La domanda | Fonti principali previste | |
 |---|---|---|---|---|
-| 18 | Perché l’Italia trema | Perché proprio noi? | Riscritto: `perche-l-italia-trema` (4/12/2026), | ✅ ★ |
+| 18 | Perché l’Italia trema | Perché proprio noi? | Riscritto: `perche-l-italia-trema` (4/12/2026) | ✅ ★ |
 | 19 | L’Appennino che si allarga | Perché L’Aquila e Norcia? | INGV; studi GPS sull’estensione appenninica | 🆕 ★ |
 | 20 | Calabria e Sicilia: la placca che sprofonda | Perché lì ci sono terremoti a 500 km di profondità? | Catalogo INGV; studi sulla subduzione ionica | 🆕 |
 | 21 | Friuli e Alpi orientali | Perché trema anche il Nord-Est? | INGV; DISS; CFTI5Med | 🆕 |
@@ -59,7 +59,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 
 | # | Titolo provvisorio | La domanda | Fonti principali previste | |
 |---|---|---|---|---|
-| 28 | I grandi terremoti della storia d’Italia | Quali sono stati i più forti? | CPTI15; CFTI5Med | 🔁 ★ |
+| 28 | I grandi terremoti della storia d’Italia | Quali sono stati i più forti? | Riscritto: `grandi-terremoti-della-storia` (4/12/2026) | ✅ ★ |
 | 29 | 1456, l’Italia centro-meridionale | Il più grande terremoto dell’Appennino? | CFTI5Med | 🆕 |
 | 30 | 1693, il Val di Noto | Come un terremoto ha creato il barocco siciliano? | CFTI5Med | 🆕 ★ |
 | 31 | 1783, la Calabria | Una sequenza che cambiò il paesaggio | CFTI5Med | 🆕 |

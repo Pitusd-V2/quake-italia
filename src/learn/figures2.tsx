@@ -120,7 +120,7 @@ export function CenturyBars() {
   return (
     <Figure
       title="Terremoti di magnitudo 6 o più, secolo per secolo"
-      caption="Sembra che oggi tremi più che nel Medioevo, ma non è così: dei secoli antichi ci sono arrivati meno documenti, quindi molti terremoti non sono stati registrati. I sismologi dicono che il catalogo è “incompleto” per i periodi antichi. Il XXI secolo arriva solo fino al 2020."
+      caption="Sembra che oggi tremi più che nel Medioevo, ma la differenza viene soprattutto dai documenti: dei secoli antichi ci sono arrivati meno documenti, quindi molti terremoti non sono stati registrati. I sismologi dicono che il catalogo è “incompleto” per i periodi antichi. Il XXI secolo arriva solo fino al 2020."
       source={CPTI_SRC}
       sourceHref={CPTI_URL}
     >

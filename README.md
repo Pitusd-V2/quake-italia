@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 367 fonti in 25 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 377 fonti in 25 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -421,14 +421,24 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 
 *Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/grandi-terremoti-della-storia.mdx)
 
-- Rovida A., Locati M., Camassi R., Lolli B., Gasperini P., Antonucci A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
-- INGV — CFTI5Med, Catalogo dei Forti Terremoti in Italia — [link](https://storing.ingv.it/cfti/cfti5/)
-- INGV — CFTI, linea del tempo dei forti terremoti — [link](https://cfti.ingv.it/timeline/)
-- INGV — CFTI, scheda del terremoto del Friuli del 6 maggio 1976 — [link](https://storing.ingv.it/cfti/cfti4/quakes/38902.html)
-- INGVterremoti — La “catastrofe sismica” del 28 dicembre 1908 — [link](https://ingvterremoti.com/2015/12/28/i-terremoti-del-900-la-catastrofe-sismica-del-28-dicembre-1908/)
-- Protezione Civile — The Irpinia earthquake — [link](https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/irpinia-earthquake/)
-- Protezione Civile — The Abruzzo earthquake — [link](https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/abruzzo-earthquake/)
-- Protezione Civile — The earthquake in Central Italy — [link](https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/earthquake-central-italy/)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Dati dei grafici, elaborazione di Quake Italia — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- INGV — Descrizione del catalogo CPTI15 v4.0 (storia dei cataloghi parametrici, metodo Boxer, calibrazione delle magnitudo) — [link](https://emidius.mi.ingv.it/CPTI15-DBMI15/description_CPTI15.htm)
+- Locati, M., Camassi, R., Rovida, A., Ercolani, E., Bernardini, F., Castelli, V. e altri (2022). Database Macrosismico Italiano (DBMI15), versione 4.0. INGV — [link](https://doi.org/10.13127/DBMI/DBMI15.4)
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV. Schede dei terremoti del 1456, 1638, 1688, 1693, 1783, 1857, 1883, 1908, 1915, 1930, 1968 e 1976 — [link](https://doi.org/10.6092/ingv.it-cfti5)
+- INGV — I terremoti del ’900: la «catastrofe sismica» del 28 dicembre 1908, blog INGVterremoti, 28 dicembre 2015 — [link](https://ingvterremoti.com/2015/12/28/i-terremoti-del-900-la-catastrofe-sismica-del-28-dicembre-1908/)
+- Protezione Civile — Il terremoto e il maremoto di Messina e Reggio Calabria (1908) — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-e-il-maremoto-di-messina-e-reggio-calabria/)
+- Protezione Civile — Il terremoto del Belice (1968) — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-del-belice/)
+- Protezione Civile — Il terremoto del Friuli (1976) — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-del-friuli/)
+- Protezione Civile — Il terremoto dell’Irpinia (1980) — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-dellirpinia/)
+- Protezione Civile — Il terremoto di Umbria e Marche (1997) — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-di-umbria-e-marche/)
+- Protezione Civile — La tragedia di San Giuliano di Puglia (2002) — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/la-tragedia-di-san-giuliano-di-puglia/)
+- Protezione Civile — Il terremoto in Abruzzo (2009) — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-abruzzo/)
+- Protezione Civile — Il terremoto nel Nord Italia (2012) — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-nel-nord-italia/)
+- Protezione Civile — Terremoto Centro Italia 2016 — [link](https://emergenze.protezionecivile.gov.it/it/sismiche/terremoto-centro-italia-2016/)
+- Guidoboni, E. e Valensise, G. (a cura di) (2013). L’Italia dei disastri. Dati e riflessioni sull’impatto degli eventi naturali 1861-2013. Bononia University Press. Scheda del libro sul portale CFTI dell’INGV — [link](https://cfti.ingv.it/collections/index.php/en/libri/144-l-italia-dei-disastri-dati-e-riflessioni-sull-impatto-degli-eventi-naturali-1861-2013-2013-1)
+- Guidoboni, E., Ferrari, G., Tarabusi, G., Sgattoni, G., Comastri, A., Mariotti, D., Ciuccarelli, C., Bianchi, M. G. e Valensise, G. (2019). CFTI5Med, the new release of the catalogue of strong earthquakes in Italy and in the Mediterranean area. Scientific Data, 6, 80 — [link](https://doi.org/10.1038/s41597-019-0091-9)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B. e Gasperini, P. (2020). The Italian earthquake catalogue CPTI15. Bulletin of Earthquake Engineering, 18(7) — [link](https://doi.org/10.1007/s10518-020-00818-y)
+- Camassi, R. (2004). Catalogues of historical earthquakes in Italy. Annals of Geophysics, 47(2/3), 645–657 — [link](https://doi.org/10.4401/ag-3329)
 
 #### Terremoti e vulcani: Etna, Vesuvio, Campi Flegrei
 

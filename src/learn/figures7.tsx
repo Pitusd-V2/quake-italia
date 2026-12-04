@@ -7,6 +7,7 @@ import type { ReactNode } from 'react';
 import { useWidth, LegendItem } from '../components/charts/ChartFrame';
 import { Figure } from './figures';
 import fortiMappa from '../data/learn/forti-mappa.json';
+import { anniZone, righeZone, totaleFuori, totaleZone } from './facts/zoneStoriche';
 import { conta, crostali, faglieData, notevoli, PROF_MAX, profonde, profondeSud, ZONE, zone, type Riga } from './facts/faglie';
 
 const COLORE = ['var(--chart-1)', 'var(--chart-2)', 'var(--chart-3)'];
@@ -317,6 +318,84 @@ export function StrongQuakesMap() {
       </div>
       <p className="chart-legend">
         {CLASSI.map((c) => (
+          <LegendItem key={c.nome} kind="dot" color={c.colore}>
+            Magnitudo {c.nome}
+          </LegendItem>
+        ))}
+      </p>
+    </Figure>
+  );
+}
+
+/* ---------- Le stesse zone, più volte (articolo «I grandi terremoti della storia d’Italia») ---------- */
+
+export function RepeatZonesChart() {
+  const { ref, width } = useWidth<HTMLDivElement>();
+  const ROW = 50;
+  const M = { top: 6, right: 14, bottom: 30, left: 10 };
+  const H = M.top + righeZone.length * ROW + M.bottom;
+  const [da, a] = anniZone;
+  const x = (anno: number) => M.left + ((anno - da) / (a - da)) * (width - M.left - M.right);
+  const r = (m: number) => 3 + (m - 6) * 5;
+  return (
+    <Figure
+      title="Le stesse zone, più volte"
+      caption={
+        <>
+          Ogni cerchio è un terremoto di magnitudo momento 6 o più del catalogo storico CPTI15 dell’INGV, dal {da} al {a}:{' '}
+          {totaleZone} in Italia e nei suoi mari, divisi in sette grandi zone (ne restano fuori {totaleFuori} con l’epicentro
+          oltre confine). Per questa soglia il catalogo è completo dal 1620 circa. I cerchi più grandi sono i più forti. Le
+          zone le abbiamo disegnate noi, raggruppando le «aree epicentrali» del catalogo.
+        </>
+      }
+      source="INGV, catalogo CPTI15 v4.0"
+      sourceHref="https://doi.org/10.13127/CPTI/CPTI15.4"
+      table={
+        <ul className="advice">
+          {righeZone.map((z) => (
+            <li key={z.nome}>
+              {z.nome} ({z.eventi.length}): {z.eventi.map((e) => `${e.anno} ${e.area} ${e.mw.toFixed(2).replace('.', ',')}`).join('; ')}
+            </li>
+          ))}
+        </ul>
+      }
+    >
+      <div ref={ref} className="learn-chart" style={{ height: H }}>
+        {width > 0 && (
+          <svg width={width} height={H} role="img" aria-label={`Terremoti di magnitudo 6 o più dal ${da} al ${a}, zona per zona: le stesse zone sono state colpite più volte`}>
+            <g className="grid">
+              {[1600, 1700, 1800, 1900, 2000].map((yr) => (
+                <line key={yr} x1={x(yr)} x2={x(yr)} y1={M.top} y2={H - M.bottom} />
+              ))}
+            </g>
+            {righeZone.map((z, i) => {
+              const y0 = M.top + i * ROW;
+              return (
+                <g key={z.nome}>
+                  <text className="axis-label strong-label" x={M.left} y={y0 + 14}>
+                    {`${z.nome}: ${z.eventi.length}`}
+                  </text>
+                  <line x1={M.left} x2={width - M.right} y1={y0 + 34} y2={y0 + 34} className="learn-zone-line" stroke="var(--border)" />
+                  {z.eventi.map((e, k) => (
+                    <circle key={k} cx={x(e.anno)} cy={y0 + 34} r={r(e.mw)} fill={CLASSI[classe(e.mw)].colore} fillOpacity={0.8} stroke="var(--surface)" strokeWidth={1.5}>
+                      <title>{`${e.anno}, ${e.area}: magnitudo ${mw1(e.mw)}`}</title>
+                    </circle>
+                  ))}
+                </g>
+              );
+            })}
+            <g className="axis">
+              {[1600, 1700, 1800, 1900, 2000].map((yr) => (
+                <text key={yr} x={x(yr)} y={H - M.bottom + 20} textAnchor="middle">
+                  {yr}
+                </text>
+              ))}
+            </g>
+          </svg>
+        )}
+      </div>
+      <p className="chart-legend">
+        {CLASSI.slice(1).map((c) => (
           <LegendItem key={c.nome} kind="dot" color={c.colore}>
             Magnitudo {c.nome}
           </LegendItem>
