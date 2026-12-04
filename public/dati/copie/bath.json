@@ -1,0 +1,242 @@
+{
+  "titolo": "La replica più forte nelle sequenze italiane con scossa principale di magnitudo momento 5,5 o più, 1960-2025",
+  "fonte": "Lolli, Randazzo, Vannucci e Gasperini (2020), catalogo HORUS, INGV (CC BY 4.0)",
+  "doi": "10.13127/HORUS",
+  "richiesta": "https://horus.bo.ingv.it/DataFolder/HORUS_Ita_Catalog.zip",
+  "scaricato": "2026-12-04",
+  "metodo": {
+    "anni": [
+      1960,
+      2025
+    ],
+    "sogliaPrincipale": 5.5,
+    "sogliaRepliche": 4,
+    "finestre": "Gardner e Knopoff (1974), forma di van Stiphout e altri (2012)",
+    "solo": "epicentro della scossa principale sulla terraferma italiana (colonna Geo-Ita di HORUS)"
+  },
+  "bath": 1.2,
+  "n": 14,
+  "media": 0.68,
+  "mediana": 0.76,
+  "entroMezzoPunto": 6,
+  "oltreBath": 2,
+  "minima": 0.02,
+  "massima": 1.45,
+  "sequenze": [
+    {
+      "nome": "Irpinia 1962",
+      "data": "1962-08-21",
+      "lat": 41.23,
+      "lon": 14.93,
+      "mw": 6.21,
+      "replica": {
+        "data": "1962-08-21",
+        "mw": 5.34
+      },
+      "differenza": 0.87,
+      "prima": {
+        "data": "1962-08-21",
+        "mw": 5.68
+      }
+    },
+    {
+      "nome": "Valle del Belice 1968",
+      "data": "1968-01-15",
+      "lat": 37.7,
+      "lon": 13.1,
+      "mw": 5.67,
+      "replica": {
+        "data": "1968-01-16",
+        "mw": 5.59
+      },
+      "differenza": 0.08,
+      "prima": {
+        "data": "1968-01-15",
+        "mw": 5.27
+      }
+    },
+    {
+      "nome": "Friuli 1976",
+      "data": "1976-05-06",
+      "lat": 46.25,
+      "lon": 13.25,
+      "mw": 6.45,
+      "replica": {
+        "data": "1976-09-15",
+        "mw": 5.95
+      },
+      "differenza": 0.5,
+      "prima": {
+        "data": "1976-05-06",
+        "mw": 4.54
+      }
+    },
+    {
+      "nome": "Valnerina 1979",
+      "data": "1979-09-19",
+      "lat": 42.72,
+      "lon": 12.95,
+      "mw": 5.83,
+      "replica": {
+        "data": "1980-02-28",
+        "mw": 4.97
+      },
+      "differenza": 0.86,
+      "prima": {
+        "data": "1978-11-16",
+        "mw": 4.52
+      }
+    },
+    {
+      "nome": "Irpinia 1980",
+      "data": "1980-11-23",
+      "lat": 40.8,
+      "lon": 15.37,
+      "mw": 6.81,
+      "replica": {
+        "data": "1980-11-25",
+        "mw": 5.39
+      },
+      "differenza": 1.42,
+      "prima": {
+        "data": "1978-09-24",
+        "mw": 5.05
+      }
+    },
+    {
+      "nome": "Gubbio 1984",
+      "data": "1984-04-29",
+      "lat": 43.2,
+      "lon": 12.59,
+      "mw": 5.62,
+      "replica": {
+        "data": "1984-05-11",
+        "mw": 4.86
+      },
+      "differenza": 0.76,
+      "prima": null
+    },
+    {
+      "nome": "Val Comino 1984",
+      "data": "1984-05-07",
+      "lat": 41.67,
+      "lon": 13.82,
+      "mw": 5.86,
+      "replica": {
+        "data": "1984-05-11",
+        "mw": 5.47
+      },
+      "differenza": 0.39,
+      "prima": {
+        "data": "1983-08-12",
+        "mw": 4.76
+      }
+    },
+    {
+      "nome": "Potentino 1990",
+      "data": "1990-05-05",
+      "lat": 40.65,
+      "lon": 15.88,
+      "mw": 5.77,
+      "replica": {
+        "data": "1990-05-05",
+        "mw": 4.81
+      },
+      "differenza": 0.96,
+      "prima": {
+        "data": "1990-05-05",
+        "mw": 4.7
+      }
+    },
+    {
+      "nome": "Umbria-Marche 1997",
+      "data": "1997-09-26",
+      "lat": 43.01,
+      "lon": 12.85,
+      "mw": 5.97,
+      "replica": {
+        "data": "1997-10-14",
+        "mw": 5.62
+      },
+      "differenza": 0.35,
+      "prima": {
+        "data": "1997-09-26",
+        "mw": 5.66
+      }
+    },
+    {
+      "nome": "Pollino 1998",
+      "data": "1998-09-09",
+      "lat": 40.06,
+      "lon": 15.95,
+      "mw": 5.53,
+      "replica": {
+        "data": "1999-01-16",
+        "mw": 4.08
+      },
+      "differenza": 1.45,
+      "prima": null
+    },
+    {
+      "nome": "Molise 2002",
+      "data": "2002-10-31",
+      "lat": 41.72,
+      "lon": 14.89,
+      "mw": 5.74,
+      "replica": {
+        "data": "2002-11-01",
+        "mw": 5.72
+      },
+      "differenza": 0.02,
+      "prima": null
+    },
+    {
+      "nome": "L’Aquila 2009",
+      "data": "2009-04-06",
+      "lat": 42.34,
+      "lon": 13.38,
+      "mw": 6.29,
+      "replica": {
+        "data": "2009-04-07",
+        "mw": 5.54
+      },
+      "differenza": 0.75,
+      "prima": {
+        "data": "2009-03-30",
+        "mw": 4.36
+      }
+    },
+    {
+      "nome": "Emilia 2012",
+      "data": "2012-05-20",
+      "lat": 44.9,
+      "lon": 11.26,
+      "mw": 6.09,
+      "replica": {
+        "data": "2012-05-29",
+        "mw": 5.88
+      },
+      "differenza": 0.21,
+      "prima": {
+        "data": "2011-07-17",
+        "mw": 4.68
+      }
+    },
+    {
+      "nome": "Italia centrale 2016",
+      "data": "2016-10-30",
+      "lat": 42.83,
+      "lon": 13.11,
+      "mw": 6.61,
+      "replica": {
+        "data": "2017-01-18",
+        "mw": 5.7
+      },
+      "differenza": 0.91,
+      "prima": {
+        "data": "2016-08-24",
+        "mw": 6.18
+      }
+    }
+  ]
+}

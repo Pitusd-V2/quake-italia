@@ -704,6 +704,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'bath',
+    titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
+    articolo: 'repliche-e-sequenze',
+    fonte: {
+      nome: 'Lolli, B., Randazzo, D., Vannucci, G. & Gasperini, P. (2020). The Homogenized instRUmental Seismic catalog (HORUS) of Italy. INGV',
+      url: 'https://doi.org/10.13127/HORUS',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Scosse principali di magnitudo momento 5,5 o più sulla terraferma italiana; sequenze definite con le finestre di Gardner e Knopoff (1974). Per ognuna la replica più forte (magnitudo 4 o più) e la scossa più forte prima, nella stessa finestra.',
+    script: 'scripts/build-bath-data.mjs',
+    copia: true,
+  },
+  {
     id: 'gr-italia',
     titolo: 'Terremoti del 2025 contati per magnitudo',
     articolo: 'tante-piccole-poche-grandi',

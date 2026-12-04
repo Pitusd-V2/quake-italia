@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 331 fonti in 25 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 346 fonti in 25 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -217,10 +217,26 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 
 *Le basi* · [leggi l’articolo](contenuti/articoli/repliche-e-sequenze.mdx)
 
-- INGV — catalogo dei terremoti, richiesta usata per il grafico — [link](https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2016-08-20&endtime=2017-03-01&minmag=2.5&lat=42.8&lon=13.2&maxradiuskm=40)
-- INGVterremoti — Sequenza sismica in Italia Centrale 2016–2017 — [link](https://ingvterremoti.com/category/terremoti_italia/sequenza-sismica-amatrice/)
-- Utsu, T., Ogata, Y. & Matsu’ura, R. S. (1995). The centenary of the Omori formula for a decay law of aftershock activity. Journal of Physics of the Earth, 43(1) — [link](https://doi.org/10.4294/jpe1952.43.1)
-- Båth, M. (1965). Lateral inhomogeneities of the upper mantle. Tectonophysics, 2(6) — [link](https://doi.org/10.1016/0040-1951%2865%2990003-X)
+- INGV — Catalogo dei terremoti (servizio FDSN), richiesta usata per il grafico di Norcia: terremoti di magnitudo 2,5 o più entro 40 km, 20 agosto 2016 – 28 febbraio 2017 — [link](https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2016-08-20&endtime=2017-03-01&minmag=2.5&lat=42.8&lon=13.2&maxradiuskm=40)
+- INGV — Una story map per raccontare la lunga sequenza sismica in Italia centrale del 2016-17 e la risposta dell’INGV, blog INGVterremoti, 20 agosto 2026 — [link](https://ingvterremoti.com/2026/08/20/una-story-map-per-raccontare-la-lunga-sequenza-sismica-in-italia-centrale-del-2016-17-e-la-risposta-dellingv/)
+- INGV — Dieci anni dalla sequenza in Italia centrale: cosa abbiamo imparato dalla scienza, blog INGVterremoti, 24 agosto 2026 — [link](https://ingvterremoti.com/2026/08/24/dieci-anni-dalla-sequenza-in-italia-centrale-cosa-abbiamo-imparato-dalla-scienza/)
+- INGV — Speciale 2025, un anno di terremoti, blog INGVterremoti, 12 gennaio 2026 — [link](https://ingvterremoti.com/2026/01/12/speciale-2025-un-anno-di-terremoti/)
+- F. Mele e A. Amato (INGV), L’inizio e la fine della sequenza sismica dell’Aquila, blog INGVterremoti, 9 novembre 2014 — [link](https://ingvterremoti.com/2014/11/09/linizio-e-la-fine-della-sequenza-sismica-dellaquila/)
+- INGV — Terremoti in Pianura Padana, 10 anni dopo: i numeri della sequenza e la dashboard, blog INGVterremoti, 21 maggio 2022 — [link](https://ingvterremoti.com/2022/05/21/terremoti-in-pianura-padana-10-anni-dopo-i-numeri-della-sequenza-e-la-dashboard/)
+- Gruppo di Lavoro INGV sul Terremoto in centro Italia (2017). Relazione sullo stato delle conoscenze sulla sequenza sismica in centro Italia 2016-2017 (aggiornamento al 2 febbraio 2017) — [link](https://doi.org/10.5281/zenodo.267984)
+- Dipartimento della Protezione Civile — Manuale per la compilazione della scheda di 1° livello di rilevamento danno, pronto intervento e agibilità per edifici ordinari nell’emergenza post-sismica (AeDES) — [link](https://www.protezionecivile.gov.it/static/bc2c874ed1793dfb858d876377d291db/manualeglaedes.pdf)
+- USGS — Aftershock Forecast Scientific Background — [link](https://earthquake.usgs.gov/data/oaf/background.php)
+- Utsu, T., Ogata, Y. e Matsu’ura, R. S. (1995). The centenary of the Omori formula for a decay law of aftershock activity. Journal of Physics of the Earth, 43(1), 1–33 — [link](https://doi.org/10.4294/jpe1952.43.1)
+- Lolli, B., Randazzo, D., Vannucci, G. e Gasperini, P. (2020). Catalogo HORUS (Homogenized instRUmental Seismic catalog). INGV. Dati del grafico «La replica più forte, in Italia», elaborazione di Quake Italia — [link](https://doi.org/10.13127/HORUS)
+- Lolli, B., Randazzo, D., Vannucci, G. e Gasperini, P. (2020). The Homogenized Instrumental Seismic Catalog (HORUS) of Italy from 1960 to Present. Seismological Research Letters, 91(6), 3208–3222 — [link](https://doi.org/10.1785/0220200148)
+- Gardner, J. K. e Knopoff, L. (1974). Is the sequence of earthquakes in Southern California, with aftershocks removed, Poissonian? Bulletin of the Seismological Society of America, 64(5), 1363–1367 — [link](https://doi.org/10.1785/BSSA0640051363)
+- King, G. C. P., Stein, R. S. e Lin, J. (1994). Static stress changes and the triggering of earthquakes. Bulletin of the Seismological Society of America, 84(3), 935–953 — [link](https://doi.org/10.1785/BSSA0840030935)
+- Lolli, B. e Gasperini, P. (2003). Aftershocks hazard in Italy part I: estimation of time-magnitude distribution model parameters and computation of probabilities of occurrence. Journal of Seismology, 7(2), 235–257 — [link](https://doi.org/10.1023/A:1023588007122)
+- Reasenberg, P. A. e Jones, L. M. (1989). Earthquake hazard after a mainshock in California. Science, 243(4895), 1173–1176 — [link](https://doi.org/10.1126/science.243.4895.1173)
+- Console, R., Lombardi, A. M., Murru, M. e Rhoades, D. (2003). Båth’s law and the self-similarity of earthquakes. Journal of Geophysical Research, 108(B2), 2128 — [link](https://doi.org/10.1029/2001JB001651)
+- Helmstetter, A. e Sornette, D. (2003). Båth’s law derived from the Gutenberg-Richter law and from aftershock properties. Geophysical Research Letters, 30(20), 2069 — [link](https://doi.org/10.1029/2003GL018186)
+- Passarelli, L., Hainzl, S., Cesca, S. e altri (2015). Aseismic transient driving the swarm-like seismic sequence in the Pollino range, Southern Italy. Geophysical Journal International, 201(3) — [link](https://doi.org/10.1093/gji/ggv111)
+- Dieterich, J. (1994). A constitutive law for rate of earthquake production and its application to earthquake clustering. Journal of Geophysical Research, 99(B2), 2601–2618 — [link](https://doi.org/10.1029/93JB02581)
 
 #### Si possono prevedere i terremoti?
 

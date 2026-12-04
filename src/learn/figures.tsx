@@ -12,6 +12,7 @@ import gr from '../data/learn/gr-italia.json';
 import profondita from '../data/learn/profondita.json';
 import aumentati from '../data/learn/aumentati.json';
 import cpti15 from '../data/learn/cpti15.json';
+import bath from '../data/learn/bath.json';
 import { useWidth } from '../components/charts/ChartFrame';
 import { linear, niceTicks } from '../components/charts/scales';
 import { formatInt } from '../lib/format';
@@ -377,6 +378,60 @@ export function DepthBars() {
               <span style={{ width: `${Math.max(1, (f.percento / max) * 100)}%` }} />
             </span>
             <span className="hbars__value">{pct(f.percento)}</span>
+          </li>
+        ))}
+      </ul>
+    </Figure>
+  );
+}
+
+/* ---------- 5c. La replica più forte nelle sequenze italiane (DATI VERI, HORUS) ---------- */
+
+type BathSeq = { nome: string; data: string; mw: number; replica: { data: string; mw: number } | null; differenza: number | null; prima: { data: string; mw: number } | null };
+const BATH_SEQ = bath.sequenze as BathSeq[];
+const BATH_MAX = 1.5;
+const bathDiff = (d: number) => (d < 0.05 ? 'meno di 0,1' : d.toFixed(1).replace('.', ','));
+
+export function BathBars() {
+  const [da, a] = bath.metodo.anni;
+  return (
+    <Figure
+      title="La replica più forte, in Italia"
+      caption={
+        <>
+          Di quanto la replica più forte è stata più debole della scossa principale, in punti di magnitudo momento, nelle{' '}
+          {bath.n} sequenze italiane con una scossa principale di magnitudo 5,5 o più sulla terraferma ({da}–{a}). In media{' '}
+          <strong>{oneDec(bath.media)} punti</strong>, contro l’1,2 della legge di Båth; in{' '}
+          {bath.entroMezzoPunto} sequenze su {bath.n} mezzo punto o meno. Sequenze definite con le finestre di Gardner e
+          Knopoff: un calcolo nostro.
+        </>
+      }
+      source="INGV, catalogo HORUS"
+      sourceHref="https://doi.org/10.13127/HORUS"
+      table={
+        <ul className="advice">
+          {BATH_SEQ.map((s) => (
+            <li key={s.data}>
+              {s.nome}: scossa principale il {s.data}, Mw {oneDec(s.mw)}; replica più forte
+              {s.replica ? ` il ${s.replica.data}, Mw ${oneDec(s.replica.mw)}` : ': nessuna di magnitudo 4 o più'}
+              {s.prima && s.prima.mw >= s.mw - 1 ? `; prima c’era stata una scossa di Mw ${oneDec(s.prima.mw)} (${s.prima.data})` : ''}.
+            </li>
+          ))}
+          <li>
+            HORUS aggiunge una seconda cifra decimale casuale alle magnitudo di partenza: differenze di qualche centesimo non
+            hanno significato. Dati scaricati il {bath.scaricato}.
+          </li>
+        </ul>
+      }
+    >
+      <ul className="hbars" aria-label="Differenza di magnitudo tra scossa principale e replica più forte, per sequenza">
+        {BATH_SEQ.map((s) => (
+          <li key={s.data}>
+            <span className="hbars__label">{s.nome}</span>
+            <span className="hbars__track" aria-hidden="true">
+              <span style={{ width: `${Math.max(1, ((s.differenza ?? 0) / BATH_MAX) * 100)}%` }} />
+            </span>
+            <span className="hbars__value">{s.differenza == null ? '—' : bathDiff(s.differenza)}</span>
           </li>
         ))}
       </ul>
