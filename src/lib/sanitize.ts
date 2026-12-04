@@ -137,6 +137,8 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'news.utexas.edu',
   // Fonte di «Cos’è un terremoto»: il rapporto di Reid del 1910, scansionato
   'archive.org',
+  // Fonte di «Allerta precoce»: le pagine dei convegni INGV
+  'istituto.ingv.it',
   // Il codice aperto del sito
   'github.com',
   'www.gnu.org',

@@ -482,7 +482,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 *Case e sicurezza* · [leggi l’articolo](contenuti/articoli/allerta-sismica-precoce.mdx)
 
 - Io non rischio (Dipartimento della Protezione Civile) — Terremoto, cosa fare — [link](https://iononrischio.protezionecivile.it/it/preparati/terremoto/cosa-fare/)
-- INGV — Earthquakes at the INGV: the international workshop on early warning systems «Earthquake Early Warning: Strategies for Italy» (17 febbraio 2026) — [link](https://www.ingv.it/en/urp-press/Press-office/News/Earthquakes-at-the-INGV%3A-the-international-workshop-on-early-warning-systems)
+- INGV — First Workshop on Earthquake Early Warning: Strategies for Italy, Roma, 17-18 febbraio 2026 (programma e riassunti degli interventi) — [link](https://istituto.ingv.it/it/attivita-di-ricerca/workshop/first-workshop-on-earthquake-early-warning-strategies-for-italy.html)
 - USGS — Earthquake Early Warning: Overview (ShakeAlert) — [link](https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-overview)
 - USGS — Earthquake early warning: new study examines safety potentials and limits (27 marzo 2018, sullo studio di Minson e colleghi) — [link](https://www.usgs.gov/news/national-news-release/earthquake-early-warning-new-study-examines-safety-potentials-and-limits)
 - Japan Meteorological Agency — Earthquakes and Tsunamis: Disaster Prevention and Mitigation Efforts (marzo 2025), pp. 10–11 e 26 — [link](https://www.jma.go.jp/jma/kishou/books/jishintsunami/en/jishintsunami_en.pdf)
