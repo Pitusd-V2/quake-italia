@@ -139,6 +139,8 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'archive.org',
   // Fonte di «Allerta precoce»: le pagine dei convegni INGV
   'istituto.ingv.it',
+  // Fonte di «Tante piccole, poche grandi»: l'archivio dell'Università di Hokkaido (Utsu 1972)
+  'hdl.handle.net',
   // Il codice aperto del sito
   'github.com',
   'www.gnu.org',

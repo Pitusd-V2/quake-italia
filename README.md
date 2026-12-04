@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 316 fonti in 25 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 331 fonti in 25 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -194,9 +194,24 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 
 *Le basi* · [leggi l’articolo](contenuti/articoli/tante-piccole-poche-grandi.mdx)
 
-- INGV — catalogo dei terremoti, richiesta usata per il grafico — [link](https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2025-01-01&endtime=2026-01-01&minlat=35&maxlat=48&minlon=6&maxlon=19)
-- Gutenberg, B. & Richter, C. F. (1944). Frequency of earthquakes in California. Bulletin of the Seismological Society of America, 34(4) — [link](https://doi.org/10.1785/BSSA0340040185)
-- Aki, K. (1965). Maximum likelihood estimate of b in the formula log N = a − bM and its confidence limits. Bulletin of the Earthquake Research Institute, 43
+- INGV — Over 15.000 events in Italy in 2025, comunicato stampa, 12 gennaio 2026 — [link](https://www.ingv.it/en/urp-press/Press-office/Press-releases/Over-15-000-earthquakes-in-Italy-in-2025)
+- INGV — La sequenza sismica in Umbria e lo “scarico” di energia, blog INGVterremoti, 1 aprile 2014 — [link](https://ingvterremoti.com/2014/04/01/la-sequenza-sismica-in-umbria-e-lo-scarico-di-energia/)
+- A. Amato (INGV), Alcune riflessioni in caso di una sequenza sismica, blog INGVterremoti, 11 novembre 2019 — [link](https://ingvterremoti.com/2019/11/11/alcune-riflessioni-in-caso-di-una-sequenza-sismica-come-quella-di-sora-balsorano-del-7-novembre-2019/)
+- ISIDe Working Group (2007). Italian Seismological Instrumental and Parametric Database (ISIDe). INGV. Dati del grafico sul 2025, elaborazione di Quake Italia — [link](https://doi.org/10.13127/ISIDe)
+- Lolli, B., Randazzo, D., Vannucci, G. e Gasperini, P. (2020). Catalogo HORUS (Homogenized instRUmental Seismic catalog). INGV. Dati del grafico «Quanto spesso, in Italia», elaborazione di Quake Italia — [link](https://doi.org/10.13127/HORUS)
+- Lolli, B., Randazzo, D., Vannucci, G. e Gasperini, P. (2020). The Homogenized Instrumental Seismic Catalog (HORUS) of Italy from 1960 to Present. Seismological Research Letters, 91(6), 3208–3222 — [link](https://doi.org/10.1785/0220200148)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Gardner, J. K. e Knopoff, L. (1974). Is the sequence of earthquakes in Southern California, with aftershocks removed, Poissonian? Bulletin of the Seismological Society of America, 64(5) — [link](https://doi.org/10.1785/BSSA0640051363)
+- Meletti, C., Marzocchi, W., D’Amico, V., Lanzano, G., Luzi, L., Martinelli, F., Pace, B., Rovida, A., Taroni, M., Visini, F. e MPS19 Working Group (2021). The new Italian Seismic Hazard Model (MPS19). Annals of Geophysics, 64(1), SE112 — [link](https://doi.org/10.4401/ag-8579)
+- USGS — Earthquake Facts & Earthquake Fantasy — [link](https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy)
+- Gutenberg, B. e Richter, C. F. (1944). Frequency of earthquakes in California. Bulletin of the Seismological Society of America, 34(4), 185–188 — [link](https://doi.org/10.1785/BSSA0340040185)
+- Utsu, T. (1972). Aftershocks and Earthquake Statistics (III). Journal of the Faculty of Science, Hokkaido University, Series VII (Geophysics), 3(5), 379–441 — [link](https://hdl.handle.net/2115/8688)
+- Marzocchi, W. e Sandri, L. (2003). A review and new insights on the estimation of the b-value and its uncertainty. Annals of Geophysics, 46(6), 1271–1282 — [link](https://doi.org/10.4401/ag-3472)
+- Mirwald, A., Schmid, N., Mizrahi, L., Han, M., Rohnacher, A., Ritz, V. A. e Wiemer, S. (2026). SeismoStats: A Python Package for Statistical Seismology. Seismological Research Letters — [link](https://doi.org/10.1785/0220250266)
+- Petruccelli, A., Gasperini, P., Tormann, T., Schorlemmer, D., Rinaldi, A. P., Vannucci, G. e Wiemer, S. (2019). Simultaneous dependence of the earthquake-size distribution on faulting style and depth. Geophysical Research Letters, 46(20), 11044–11053 — [link](https://doi.org/10.1029/2019GL083997)
+- Gulia, L. e Wiemer, S. (2010). The influence of tectonic regimes on the earthquake size distribution: A case study for Italy. Geophysical Research Letters, 37, L10305 — [link](https://doi.org/10.1029/2010GL043066)
+- Tramelli, A., Godano, C., Ricciolino, P., Giudicepietro, F. e altri (2021). Statistics of seismicity to investigate the Campi Flegrei caldera unrest. Scientific Reports, 11, 7211 — [link](https://doi.org/10.1038/s41598-021-86506-6)
+- Godano, C., Tramelli, A., Petrillo, G. e Convertito, V. (2024). Testing the Predictive Power of b Value for Italian Seismicity. Seismica, 3(1) — [link](https://doi.org/10.26443/seismica.v3i1.1084)
 
 #### Repliche e sequenze
 

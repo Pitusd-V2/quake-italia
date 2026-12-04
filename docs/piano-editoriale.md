@@ -21,7 +21,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 |---|---|---|---|---|
 | 1 | Cos’è un terremoto | Cosa succede sottoterra quando trema? | Riscritto: `cos-e-un-terremoto` (4/12/2026) | ✅ ★ |
 | 2 | Magnitudo e intensità | Perché una scossa ha un solo numero ma effetti diversi? | Riscritto: `magnitudo-e-intensita` (8/11/2026) | ✅ ★ |
-| 3 | Tante piccole, poche grandi | Perché le scosse piccole sono così tante? | Catalogo INGV; Gutenberg & Richter (1944) | 🔁 ★ |
+| 3 | Tante piccole, poche grandi | Perché le scosse piccole sono così tante? | Riscritto: `tante-piccole-poche-grandi` (4/12/2026) | ✅ ★ |
 | 4 | Repliche e sequenze | Quanto dura, dopo una scossa forte? | Catalogo INGV; Utsu et al. (1995); Båth (1965) | 🔁 ★ |
 | 5 | Si possono prevedere i terremoti? | Qualcuno sa quando arriverà il prossimo? | Riscritto: `si-possono-prevedere` (2/12/2026) | ✅ ★ |
 | 6 | Le faglie: come si rompe la crosta | Faglie normali, inverse, trascorrenti: che differenza fa? | Scritto: `le-faglie` (5/11/2026) | ✅ ★ |

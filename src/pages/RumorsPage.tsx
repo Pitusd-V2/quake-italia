@@ -48,6 +48,7 @@ export const RUMORS: Rumor[] = [
     answer: [
       'Le scosse piccole liberano pochissima energia. Per arrivare all’energia di una sola scossa di magnitudo 6 servirebbero circa 32.000 scosse di magnitudo 3, e scosse così, in una stessa zona, non ce ne sono mai abbastanza.',
     ],
+    more: { to: '/capire/tante-piccole-poche-grandi', label: 'Tante piccole, poche grandi: il conto dell’energia, con i dati italiani' },
   },
   {
     id: 'aumentati',

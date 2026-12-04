@@ -10,6 +10,8 @@ import slab from '../data/learn/slab.json';
 import norcia from '../data/learn/norcia2016.json';
 import gr from '../data/learn/gr-italia.json';
 import profondita from '../data/learn/profondita.json';
+import aumentati from '../data/learn/aumentati.json';
+import cpti15 from '../data/learn/cpti15.json';
 import { useWidth } from '../components/charts/ChartFrame';
 import { linear, niceTicks } from '../components/charts/scales';
 import { formatInt } from '../lib/format';
@@ -264,6 +266,72 @@ export function GRBars() {
               <span style={{ width: `${6 + (Math.log10(n) / max) * 94}%` }} />
             </span>
             <span className="hbars__value">{formatInt(n)}</span>
+          </li>
+        ))}
+      </ul>
+    </Figure>
+  );
+}
+
+/* ---------- 5a. Quanto spesso, in Italia: HORUS 1960-2025 e CPTI15 (DATI VERI) ---------- */
+
+const HORUS = aumentati.horus as { legenda: string[]; anni: number[][] };
+const horusCol = (k: string) => HORUS.anni.map((r) => r[HORUS.legenda.indexOf(k)]);
+const yearsH = HORUS.anni.length;
+const perYear = (k: string) => horusCol(k).reduce((s, v) => s + v, 0) / yearsH;
+const noneYears = (k: string) => horusCol(k).filter((v) => v === 0).length;
+/** Mw 6 o più per secolo nel CPTI15: la media dal 1600 al 1999 (secoli interi, catalogo considerato completo). */
+const MW6_SECOLI = (cpti15.mw6PerSecolo as [number, number][]).filter(([s]) => s >= 17 && s <= 20);
+const mw6PerCentury = MW6_SECOLI.reduce((s, [, v]) => s + v, 0) / MW6_SECOLI.length;
+
+export const FREQUENZA = {
+  anni: [HORUS.anni[0][0], HORUS.anni[yearsH - 1][0]] as [number, number],
+  righe: [
+    { m: '4', anno: perYear('w4'), senzaRepliche: perYear('ind4') },
+    { m: '4,5', anno: perYear('w45'), senzaRepliche: perYear('ind45') },
+    { m: '5', anno: perYear('w5'), senzaRepliche: perYear('ind5'), anniSenza: noneYears('w5') },
+    { m: '6', anno: mw6PerCentury / 100, secolo: mw6PerCentury },
+  ],
+};
+
+const oneDec = (v: number) => String(Math.round(v * 10) / 10).replace('.', ',');
+
+export function FrequencyBars() {
+  const rows = FREQUENZA.righe;
+  const max = Math.log10(rows[0].anno);
+  const min = Math.log10(rows[rows.length - 1].anno);
+  const [da, a] = FREQUENZA.anni;
+  const label = (r: (typeof rows)[number]) =>
+    r.secolo ? `circa ${Math.round(r.secolo)} per secolo` : r.anno >= 2 ? `circa ${Math.round(r.anno)} l’anno` : `circa ${oneDec(r.anno)} l’anno`;
+  return (
+    <Figure
+      title="Quanto spesso, in Italia"
+      caption={
+        <>
+          Quanti terremoti di almeno questa magnitudo momento ci sono in media ogni anno in Italia. Per ogni punto di
+          magnitudo in più, sono circa dieci volte meno. Fino a magnitudo 5: catalogo omogeneo HORUS dell’INGV, terraferma, {da}–{a}, repliche
+          comprese. Magnitudo 6: catalogo storico CPTI15, media dei secoli dal Seicento al Novecento. Barre in scala logaritmica.
+        </>
+      }
+      source="INGV, cataloghi HORUS e CPTI15"
+      sourceHref="https://doi.org/10.13127/HORUS"
+      table={
+        <p>
+          Senza contare le repliche: circa {oneDec(rows[0].senzaRepliche!)} scosse di magnitudo 4 o più l’anno,{' '}
+          {oneDec(rows[1].senzaRepliche!)} di magnitudo 4,5 o più, {oneDec(rows[2].senzaRepliche!)} di magnitudo 5 o più. In{' '}
+          {rows[2].anniSenza} anni su {yearsH} non c’è stata nessuna scossa di magnitudo 5 o più sulla terraferma. Magnitudo 6 o
+          più nel CPTI15: {MW6_SECOLI.map(([s, v]) => `${v} nel ${s - 1}00`).join(', ')}.
+        </p>
+      }
+    >
+      <ul className="hbars" aria-label="Terremoti all’anno per magnitudo minima">
+        {rows.map((r) => (
+          <li key={r.m}>
+            <span className="hbars__label">Magnitudo {r.m} o più</span>
+            <span className="hbars__track" aria-hidden="true">
+              <span style={{ width: `${8 + ((Math.log10(r.anno) - min) / (max - min)) * 92}%` }} />
+            </span>
+            <span className="hbars__value">{label(r)}</span>
           </li>
         ))}
       </ul>

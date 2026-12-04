@@ -1,3 +1,6 @@
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { readArticles, readingParts } from '../../plugins/articoli.ts';
 import { CATALOG } from './catalog';
@@ -29,7 +32,10 @@ describe('Articoli letti e tempi di lettura', () => {
       expect(Math.abs(sum - a.minuti), a.slug).toBeLessThanOrEqual(parti.length - 1);
       for (const p of parti) expect(p.titolo && p.kicker, a.slug).toBeTruthy();
     }
-    expect(readingParts(articles.find((a) => a.slug === 'tante-piccole-poche-grandi')!)).toEqual([]);
+    // Un articolo senza <Part> non ha parti (file di prova: gli articoli veri ormai sono quasi tutti a strati).
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'articolo-'));
+    fs.writeFileSync(path.join(dir, 'senza-parti.mdx'), '---\ntitolo: "Prova"\n---\n\nUn testo senza parti.\n');
+    expect(readingParts({ ...articles[0], slug: 'senza-parti' }, dir)).toEqual([]);
     expect(readingParts(articles.find((a) => a.slug === 'effetti-di-sito')!)).toHaveLength(3);
   });
 
