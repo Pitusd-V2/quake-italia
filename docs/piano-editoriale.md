@@ -41,7 +41,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 
 | # | Titolo provvisorio | La domanda | Fonti principali previste | |
 |---|---|---|---|---|
-| 18 | Perché l’Italia trema | Perché proprio noi? | GPS (D’Agostino et al.); catalogo INGV | 🔁 ★ |
+| 18 | Perché l’Italia trema | Perché proprio noi? | Riscritto: `perche-l-italia-trema` (4/12/2026), | ✅ ★ |
 | 19 | L’Appennino che si allarga | Perché L’Aquila e Norcia? | INGV; studi GPS sull’estensione appenninica | 🆕 ★ |
 | 20 | Calabria e Sicilia: la placca che sprofonda | Perché lì ci sono terremoti a 500 km di profondità? | Catalogo INGV; studi sulla subduzione ionica | 🆕 |
 | 21 | Friuli e Alpi orientali | Perché trema anche il Nord-Est? | INGV; DISS; CFTI5Med | 🆕 |

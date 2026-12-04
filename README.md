@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 346 fonti in 25 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 367 fonti in 25 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -156,7 +156,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - INGV, Osservatorio Vesuviano e Regione Molise — Cos’è il terremoto? (quaderno di protezione civile) — [link](https://www.ov.ingv.it/ov/doc/terremoti.pdf)
 - INGV — Le reti GPS aiutano a comprendere il potenziale delle faglie dell’Appennino centrale, blog INGVterremoti, 23 settembre 2020 (sullo studio di Carafa, M. M. C. e altri, Journal of Geophysical Research: Solid Earth, 2020) — [link](https://ingvterremoti.com/2020/09/23/le-reti-gps-aiutano-a-comprendere-il-potenziale-delle-faglie-dellappennino-centrale/)
 - Gruppo di Lavoro INGV sul terremoto in centro Italia (2016). Rapporto di sintesi sul terremoto in centro Italia Mw 6.5 del 30 ottobre 2016 (preliminare) — [link](https://doi.org/10.5281/zenodo.166019)
-- INGV e CNR-IREA — First results on the October 30, 2016 earthquake obtained from radar images of the Sentinel-1 constellation (risultati preliminari) — [link](https://www.ingv.it/en/urp-press/Press-office/press-notes/first-results-on-the-earthquake-of-30-October-2016-obtained-from-radar-images-of-the-Sentinel-1-constellation)
+- INGV e CNR-IREA — Primi risultati sul terremoto del 30 ottobre 2016 ottenuti dalle immagini radar della costellazione Sentinel-1 (risultati preliminari) — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/note-stampa/primi-risultati-sul-terremoto-del-30-ottobre-2016-ottenuti-dalle-immagini-radar-della-costellazione-sentinel-1)
 - ISIDe Working Group (2007). Italian Seismological Instrumental and Parametric Database (ISIDe). INGV. Dati del grafico sulle profondità, elaborazione di Quake Italia — [link](https://doi.org/10.13127/ISIDe)
 - USGS — 1906 Marked the Dawn of the Scientific Revolution — [link](https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/revolution.php)
 - USGS — At what depth do earthquakes occur? What is the significance of the depth? — [link](https://www.usgs.gov/faqs/what-depth-do-earthquakes-occur-what-significance-depth)
@@ -194,7 +194,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 
 *Le basi* · [leggi l’articolo](contenuti/articoli/tante-piccole-poche-grandi.mdx)
 
-- INGV — Over 15.000 events in Italy in 2025, comunicato stampa, 12 gennaio 2026 — [link](https://www.ingv.it/en/urp-press/Press-office/Press-releases/Over-15-000-earthquakes-in-Italy-in-2025)
+- INGV — Nel 2025 localizzati in Italia oltre 15.000 eventi, comunicato stampa, 12 gennaio 2026 — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/terremoti-nel-2025-localizzati-in-italia-oltre-15-000-eventi)
 - INGV — La sequenza sismica in Umbria e lo “scarico” di energia, blog INGVterremoti, 1 aprile 2014 — [link](https://ingvterremoti.com/2014/04/01/la-sequenza-sismica-in-umbria-e-lo-scarico-di-energia/)
 - A. Amato (INGV), Alcune riflessioni in caso di una sequenza sismica, blog INGVterremoti, 11 novembre 2019 — [link](https://ingvterremoti.com/2019/11/11/alcune-riflessioni-in-caso-di-una-sequenza-sismica-come-quella-di-sora-balsorano-del-7-novembre-2019/)
 - ISIDe Working Group (2007). Italian Seismological Instrumental and Parametric Database (ISIDe). INGV. Dati del grafico sul 2025, elaborazione di Quake Italia — [link](https://doi.org/10.13127/ISIDe)
@@ -246,7 +246,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Dipartimento della Protezione Civile — Descrizione del rischio sismico — [link](https://rischi.protezionecivile.gov.it/it/sismico/descrizione-del-rischio/)
 - Dipartimento della Protezione Civile — Commissione internazionale sulla previsione dei terremoti (ICEF): prefazione e riassunto del rapporto finale in italiano, 30 maggio 2011 — [link](https://rischi.protezionecivile.gov.it/static/e74687ef8ed552217a628020a31a5e80/ICEF_Final_Report_IT_prefazione_e_riassunto_DLC.pdf)
 - Dipartimento della Protezione Civile — Short-term seismic hazard: meeting with INGV and regions, 15 febbraio 2023 — [link](https://www.protezionecivile.gov.it/en/notizia/short-term-seismic-hazard-meeting-ingv-and-regions/)
-- INGV — Comunicato sulla sentenza della Corte di Cassazione (20 novembre 2015) sul processo alla Commissione Grandi Rischi, 23 novembre 2015 — [link](https://www.ingv.it/en/urp-press/Press-office/News/verdict-of-the-supreme-court)
+- INGV — Comunicato sulla sentenza della Corte di Cassazione (20 novembre 2015) sul processo alla Commissione Grandi Rischi, 23 novembre 2015 (copia dell’Internet Archive: la pagina dell’INGV non è più raggiungibile) — [link](https://web.archive.org/web/20260814192754/https://www.ingv.it/en/urp-press/Press-office/News/verdict-of-the-supreme-court)
 - Gruppo di Lavoro MPS (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 (Ordinanza PCM 3519 del 28 aprile 2006, All. 1b). INGV — [link](https://doi.org/10.13127/sh/mps04/ag)
 - USGS — Can you predict earthquakes? — [link](https://www.usgs.gov/faqs/can-you-predict-earthquakes)
 - USGS — Can the position of the moon or the planets affect seismicity? — [link](https://www.usgs.gov/faqs/can-position-moon-or-planets-affect-seismicity-are-there-more-earthquakes-morningin-eveningat)
@@ -369,10 +369,30 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 
 *L’Italia che trema* · [leggi l’articolo](contenuti/articoli/perche-l-italia-trema.mdx)
 
-- INGV — catalogo dei terremoti, richiesta usata per il grafico — [link](https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2005-01-01&endtime=2026-01-01&minmag=2.5&minlat=37&maxlat=41.5&minlon=13&maxlon=18)
-- D’Agostino, N. et al. (2001). Active crustal extension in the central Apennines (Italy) inferred from GPS measurements in the interval 1994–1999. Geophysical Research Letters (archivio INGV Earth-prints) — [link](https://www.earth-prints.org/handle/2122/2051)
-- Studi INGV/EGU sulla convergenza Africa–Eurasia e sulla microplacca adriatica (EGU General Assembly 2008, abstract A-03934)
-- INGV — FAQ, domande frequenti sui terremoti — [link](https://ingvterremoti.com/faq/faq-domande-frequenti-sui-terremoti/)
+- INGV — Catalogo dei terremoti (servizio FDSN), richiesta usata per il grafico della sezione Ionio-Tirreno: terremoti di magnitudo 2,5 o più, 2005-2025 (licenza CC BY 4.0) — [link](https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2005-01-01&endtime=2026-01-01&minmag=2.5&minlat=37&maxlat=41.5&minlon=13&maxlon=18)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Dati della mappa dei terremoti forti, elaborazione di Quake Italia — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B. e Gasperini, P. (2020). The Italian earthquake catalogue CPTI15. Bulletin of Earthquake Engineering, 18(7) — [link](https://doi.org/10.1007/s10518-020-00818-y)
+- INGV — FAQ, domande frequenti sui terremoti (sezioni «Dove avvengono i terremoti in Italia?» e mappa di pericolosità), blog INGVterremoti — [link](https://ingvterremoti.com/faq/faq-domande-frequenti-sui-terremoti/)
+- INGV — Evento sismico del 2 giugno 2026 (ML 6.2, Mw 6.1) e i terremoti profondi nel mar Tirreno, blog INGVterremoti, 2 giugno 2026 — [link](https://ingvterremoti.com/2026/06/02/evento-sismico-del-2-giugno-2026-ml-6-2-mw-6-1-e-i-terremoti-profondi-nel-mar-tirreno/)
+- INGV — Terremoti profondi nel Mar Tirreno: caratteristiche e risentimento, blog INGVterremoti, 10 marzo 2026 — [link](https://ingvterremoti.com/2026/03/10/terremoti-profondi-nel-mar-tirreno-caratteristiche-e-risentimento/)
+- INGV — Terremoto profondo nel Mar Tirreno nella notte tra 26 e 27 ottobre 2023, blog INGVterremoti, 27 ottobre 2023 — [link](https://ingvterremoti.com/2023/10/27/terremoto-profondo-nel-mar-tirreno-nella-notte-tra-26-e-27-ottobre-2023/)
+- P. Vannoli e M. Tiberti (INGV), Il terremoto del 7 ottobre 2019, Mw 4.0 in provincia di Catanzaro: approfondimento geologico, blog INGVterremoti, 9 ottobre 2019 — [link](https://ingvterremoti.com/2019/10/09/il-terremoto-del-7-ottobre-2019-mw-4-0-in-provincia-di-catanzaro-approfondimento-geologico/)
+- INGV — GPS e faglie attive: Daniele Cheloni premiato dall’Associazione per la Geofisica «Licio Cernobori», blog INGVterremoti, 6 dicembre 2014 — [link](https://ingvterremoti.com/2014/12/06/gps-e-faglie-attive-daniele-cheloni-premiato-dallassociazione-per-la-geofisica-licio-cernobori/)
+- C. Piromallo e N. A. Pino (INGV), L’età della subduzione e la condizione di sforzo controllano la sismicità intermedia e profonda, blog INGVterremoti, 16 dicembre 2022 — [link](https://ingvterremoti.com/2022/12/16/leta-della-subduzione-e-la-condizione-di-sforzo-controllano-la-sismicita-intermedia-e-profonda/)
+- Cimini, G. B., Marchetti, A. e Silvestri, M. (2016). L’esperimento Sardinia Passive Array (SPA). INGV, Rapporti tecnici n. 334 — [link](https://collane-editoriali.ingv.it/index.php/rt/article/view/368)
+- Danciu, L., Giardini, D., Weatherill, G. e altri (2024). The 2020 European Seismic Hazard Model: overview and results. Natural Hazards and Earth System Sciences, 24, 3049–3073 (modello ESHM20 dell’EFEHR) — [link](https://doi.org/10.5194/nhess-24-3049-2024)
+- Frohlich, C. (1987). Kiyoo Wadati and early research on deep focus earthquakes: Introduction to Special Section on Deep and Intermediate Focus Earthquakes. Journal of Geophysical Research, 92(B13), 13777–13788 — [link](https://doi.org/10.1029/JB092iB13p13777)
+- Caputo, M., Panza, G. F. e Postpischl, D. (1970). Deep structure of the Mediterranean Basin. Journal of Geophysical Research, 75(26), 4919–4923 — [link](https://doi.org/10.1029/JB075i026p04919)
+- Selvaggi, G. e Chiarabba, C. (1995). Seismicity and P-wave velocity image of the southern Tyrrhenian subduction zone. Geophysical Journal International, 121(3), 818–826 — [link](https://doi.org/10.1111/j.1365-246X.1995.tb06441.x)
+- D’Agostino, N., Giuliani, R., Mattone, M. e Bonci, L. (2001). Active crustal extension in the central Apennines (Italy) inferred from GPS measurements in the interval 1994–1999. Geophysical Research Letters, 28(10), 2121–2124 — [link](https://doi.org/10.1029/2000GL012462)
+- Devoti, R., D’Agostino, N., Serpelloni, E. e altri (2017). A combined velocity field of the Mediterranean region. Annals of Geophysics, 60(2), S0215 — [link](https://doi.org/10.4401/ag-7059)
+- Nocquet, J.-M. (2012). Present-day kinematics of the Mediterranean: a comprehensive overview of GPS results. Tectonophysics, 579, 220–242 — [link](https://doi.org/10.1016/j.tecto.2012.03.037)
+- Le Breton, E., Handy, M. R., Molli, G. e Ustaszewski, K. (2017). Post-20 Ma motion of the Adriatic plate: new constraints from surrounding orogens and implications for crust-mantle decoupling. Tectonics, 36(12), 3135–3154 — [link](https://doi.org/10.1002/2016TC004443)
+- Malinverno, A. e Ryan, W. B. F. (1986). Extension in the Tyrrhenian Sea and shortening in the Apennines as result of arc migration driven by sinking of the lithosphere. Tectonics, 5(2), 227–245 — [link](https://doi.org/10.1029/TC005i002p00227)
+- Chiarabba, C. e Palano, M. (2017). Progressive migration of slab break-off along the southern Tyrrhenian plate boundary: constraints for the present day kinematics. Journal of Geodynamics, 105, 51–61 — [link](https://doi.org/10.1016/j.jog.2017.01.006)
+- Maesano, F. E., Tiberti, M. M. e Basili, R. (2017). The Calabrian Arc: three-dimensional modelling of the subduction interface. Scientific Reports, 7, 8887 — [link](https://doi.org/10.1038/s41598-017-09074-8)
+- Cheloni, D., D’Agostino, N. e Selvaggi, G. (2014). Interseismic coupling, seismic potential, and earthquake recurrence on the southern front of the Eastern Alps (NE Italy). Journal of Geophysical Research: Solid Earth, 119, 4448–4468 — [link](https://doi.org/10.1002/2014JB010954)
+- Nappi, R., Gaudiosi, G., Alessio, G., De Lucia, M. e Porfido, S. (2017). The environmental effects of the 1743 Salento earthquake (Apulia, southern Italy): a contribution to seismic hazard assessment of the Salento Peninsula. Natural Hazards, 86, 295–324 — [link](https://doi.org/10.1007/s11069-016-2548-x)
 
 #### Le zone sismiche, spiegate
 
@@ -591,8 +611,8 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 
 *Miti e verità* · [leggi l’articolo](contenuti/articoli/i-terremoti-sono-aumentati.mdx)
 
-- INGV — «Over 15,000 earthquakes in Italy in 2025», comunicato stampa, 12 gennaio 2026 — [link](https://www.ingv.it/en/urp-press/Press-office/Press-releases/Over-15-000-earthquakes-in-Italy-in-2025)
-- INGV — «2016, a year of earthquakes», nota per la stampa, febbraio 2017 — [link](https://www.ingv.it/en/urp-press/Press-office/press-notes/2016-a-year-of-earthquakes)
+- INGV — «Nel 2025 localizzati in Italia oltre 15.000 eventi», comunicato stampa, 12 gennaio 2026 — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/terremoti-nel-2025-localizzati-in-italia-oltre-15-000-eventi)
+- INGV — «2016, un anno di terremoti», nota per la stampa, 25 febbraio 2017 — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/note-stampa/2016-un-anno-di-terremoti)
 - INGV — «1985-2025: 40 anni del Bollettino Sismico Italiano», blog INGVterremoti, 16 giugno 2025 — [link](https://ingvterremoti.com/2025/06/16/1985-2025-40-anni-del-bollettino-sismico-italiano/)
 - Meletti, C. (INGV) — «Quanti terremoti avvengono ogni anno nel mondo?», blog INGVterremoti, 16 luglio 2019 — [link](https://ingvterremoti.com/2019/07/16/quanti-terremoti-avvengono-ogni-anno-nel-mondo/)
 - INGV, Osservatorio Vesuviano — Bollettino di sorveglianza dei Campi Flegrei, settembre 2026 — [link](https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-cf/anno-2026-3/2017-bollettino-mensile-campi-flegrei-2026-09/file)
@@ -668,7 +688,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - USGS — Earthquake Facts & Earthquake Fantasy (in inglese) — [link](https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy)
 - USGS — Can you predict earthquakes? (in inglese) — [link](https://www.usgs.gov/faqs/can-you-predict-earthquakes)
 - Jordan, T. H. e altri (ICEF, 2011). Operational Earthquake Forecasting. State of Knowledge and Guidelines for Utilization. Rapporto della commissione internazionale nominata dalla Protezione Civile (in inglese) — [link](https://rischi.protezionecivile.gov.it/static/b263aeefdd6803efac719b5a4131b912/ICEF_FinalReport_enpdf.pdf)
-- INGV — Over 15,000 earthquakes in Italy in 2025, comunicato stampa, 2026 (in inglese) — [link](https://www.ingv.it/en/urp-press/Press-office/Press-releases/Over-15-000-earthquakes-in-Italy-in-2025)
+- INGV — Nel 2025 localizzati in Italia oltre 15.000 eventi, comunicato stampa, 12 gennaio 2026 — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/terremoti-nel-2025-localizzati-in-italia-oltre-15-000-eventi)
 - USGS — Why are we having so many earthquakes? Has naturally occurring earthquake activity been increasing? (in inglese) — [link](https://www.usgs.gov/faqs/why-are-we-having-so-many-earthquakes-has-naturally-occurring-earthquake-activity-been)
 - Il Post — La bufala sul governo che avrebbe abbassato la magnitudo del terremoto, 2016 — [link](https://www.ilpost.it/2016/08/26/magnitudo-terremoto-bufala/)
 - Focus — Terremoto: perché i dati sulle magnitudo sono diversi — [link](https://www.focus.it/scienza/scienze/terremoto-perche-i-dati-sulle-magnitudo-sono-diversi)

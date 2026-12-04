@@ -6,6 +6,7 @@
 import type { ReactNode } from 'react';
 import { useWidth, LegendItem } from '../components/charts/ChartFrame';
 import { Figure } from './figures';
+import fortiMappa from '../data/learn/forti-mappa.json';
 import { conta, crostali, faglieData, notevoli, PROF_MAX, profonde, profondeSud, ZONE, zone, type Riga } from './facts/faglie';
 
 const COLORE = ['var(--chart-1)', 'var(--chart-2)', 'var(--chart-3)'];
@@ -243,6 +244,81 @@ export function ZoneBars() {
         {NOMI.map((nome, k) => (
           <LegendItem key={nome} kind="bar" color={COLORE[k]}>
             {nome[0].toUpperCase() + nome.slice(1)}
+          </LegendItem>
+        ))}
+      </p>
+    </Figure>
+  );
+}
+
+/* ---------- La mappa: dove sono stati i terremoti forti (CPTI15) — articolo «Perché l’Italia trema» ---------- */
+
+type Forte = { anno: number; mese: number | null; giorno: number | null; area: string; mw: number; lat: number; lon: number };
+const FORTI = fortiMappa.eventi as Forte[];
+const CLASSI = [
+  { da: 5.5, a: 6, nome: 'da 5,5 a 6', colore: 'var(--chart-3)' },
+  { da: 6, a: 6.5, nome: 'da 6 a 6,5', colore: 'var(--chart-2)' },
+  { da: 6.5, a: 10, nome: '6,5 o più', colore: 'var(--chart-1)' },
+];
+const classe = (m: number) => CLASSI.findIndex((c) => m >= c.da && m < c.a);
+const mw1 = (m: number) => m.toFixed(1).replace('.', ',');
+
+export function StrongQuakesMap() {
+  const { ref, width } = useWidth<HTMLDivElement>();
+  const mw = Math.min(width, 560);
+  const PAD = 8; // spazio per i cerchi più grandi vicino ai bordi (per esempio lo Ionio del 1743)
+  const s = (mw - 2 * PAD) / ((LON1 - LON0) * K);
+  const mh = (LAT1 - LAT0) * s + 2 * PAD;
+  const x = (lon: number) => PAD + (lon - LON0) * K * s;
+  const y = (lat: number) => PAD + (LAT1 - lat) * s;
+  const r = (m: number) => 2 + (m - 5.5) * 4;
+  const punti = [...FORTI].sort((a, b) => a.mw - b.mw);
+  const piuForti = FORTI.filter((e) => e.mw >= 6.5);
+  const [da, a] = fortiMappa.anni;
+  return (
+    <Figure
+      title={`Dove sono stati i terremoti forti: ${fortiMappa.totale} dal ${da} al ${a}`}
+      caption={
+        <>
+          Ogni punto è un terremoto di magnitudo momento 5,5 o più del catalogo storico CPTI15 dell’INGV; i punti più grandi
+          sono i più forti ({fortiMappa.almeno6} di magnitudo 6 o più, {fortiMappa.almeno65} di 6,5 o più). Per i secoli più
+          lontani il catalogo si basa sui documenti storici: è completo per le scosse di magnitudo 6 o più dal Seicento circa,
+          mentre tra 5,5 e 6 ne mancano soprattutto nelle zone allora poco abitate e in mare. Il catalogo è italiano: copre
+          l’Italia, i suoi mari e le zone di confine, non i Balcani né il Nord Africa.
+        </>
+      }
+      source="INGV, catalogo CPTI15 v4.0"
+      sourceHref="https://doi.org/10.13127/CPTI/CPTI15.4"
+      table={
+        <>
+          <p>
+            I terremoti di magnitudo 6,5 o più:{' '}
+            {piuForti.map((e) => `${e.anno}, ${e.area}, ${mw1(e.mw)}`).join('; ')}.
+          </p>
+          <p>
+            Il catalogo arriva al {a}. Coste: Natural Earth (pubblico dominio). Dati scaricati il {fortiMappa.scaricato}.
+          </p>
+        </>
+      }
+    >
+      <div ref={ref} className="learn-chart learn-map">
+        {width > 0 && (
+          <svg width={mw} height={mh} role="img" aria-label="Mappa dell'Italia con i terremoti forti dal 1600: si addensano lungo l'Appennino, in Calabria, nella Sicilia orientale e nelle Alpi orientali">
+            {faglieData.coste.map((c, k) => (
+              <path key={k} d={c.map(([lo, la], j) => `${j ? 'L' : 'M'}${x(lo).toFixed(1)},${y(la).toFixed(1)}`).join('')} className="learn-map__coast" />
+            ))}
+            {punti.map((p, k) => (
+              <circle key={k} cx={x(p.lon)} cy={y(p.lat)} r={r(p.mw)} fill={CLASSI[classe(p.mw)].colore} className="learn-map__dot">
+                <title>{`${p.anno}, ${p.area}: magnitudo ${mw1(p.mw)}`}</title>
+              </circle>
+            ))}
+          </svg>
+        )}
+      </div>
+      <p className="chart-legend">
+        {CLASSI.map((c) => (
+          <LegendItem key={c.nome} kind="dot" color={c.colore}>
+            Magnitudo {c.nome}
           </LegendItem>
         ))}
       </p>

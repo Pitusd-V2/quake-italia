@@ -213,6 +213,11 @@
       "richiesta": null,
       "byte": 4958
     },
+    "forti-mappa": {
+      "scaricato": "2026-12-04",
+      "richiesta": "https://emidius.mi.ingv.it/CPTI15-DBMI15/data/CPTI15_v4.0.xlsx",
+      "byte": 27684
+    },
     "gr-italia": {
       "scaricato": "2026-10-21",
       "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2025-01-01&endtime=2026-01-01&minlat=35&maxlat=48&minlon=6&maxlon=19",

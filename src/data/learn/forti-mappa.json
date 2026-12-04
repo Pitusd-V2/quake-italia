@@ -1,0 +1,1833 @@
+{
+ "titolo": "Terremoti di magnitudo momento 5,5 o più nel catalogo CPTI15, 1600-2020",
+ "fonte": "Rovida, Locati, Camassi, Lolli, Gasperini e Antonucci (2022), CPTI15 v4.0, INGV (CC BY 4.0)",
+ "doi": "10.13127/CPTI/CPTI15.4",
+ "url": "https://emidius.mi.ingv.it/CPTI15-DBMI15/data/CPTI15_v4.0.xlsx",
+ "scaricato": "2026-12-04",
+ "soglia": 5.5,
+ "anni": [
+  1600,
+  2020
+ ],
+ "riquadro": {
+  "minLat": 36.3,
+  "maxLat": 47.2,
+  "minLon": 6.5,
+  "maxLon": 19
+ },
+ "totale": 201,
+ "almeno6": 68,
+ "almeno65": 30,
+ "almeno7": 8,
+ "eventi": [
+  {
+   "anno": 1609,
+   "mese": 7,
+   "giorno": 20,
+   "area": "Calabria centrale",
+   "mw": 5.8,
+   "lat": 38.925,
+   "lon": 16.373
+  },
+  {
+   "anno": 1613,
+   "mese": 8,
+   "giorno": 25,
+   "area": "Monti Nebrodi",
+   "mw": 5.56,
+   "lat": 38.122,
+   "lon": 14.788
+  },
+  {
+   "anno": 1618,
+   "mese": 1,
+   "giorno": 18,
+   "area": "Alpes Niçoises",
+   "mw": 5.64,
+   "lat": 43.961,
+   "lon": 7.311
+  },
+  {
+   "anno": 1624,
+   "mese": 10,
+   "giorno": 3,
+   "area": "Monti Iblei settentrionali",
+   "mw": 5.56,
+   "lat": 37.27,
+   "lon": 14.742
+  },
+  {
+   "anno": 1625,
+   "mese": 8,
+   "giorno": null,
+   "area": "Vulture",
+   "mw": 5.8,
+   "lat": 40.961,
+   "lon": 15.818
+  },
+  {
+   "anno": 1626,
+   "mese": 4,
+   "giorno": 4,
+   "area": "Calabria centrale",
+   "mw": 6.07,
+   "lat": 38.851,
+   "lon": 16.456
+  },
+  {
+   "anno": 1627,
+   "mese": 7,
+   "giorno": 30,
+   "area": "Capitanata",
+   "mw": 6.66,
+   "lat": 41.737,
+   "lon": 15.342
+  },
+  {
+   "anno": 1627,
+   "mese": 7,
+   "giorno": 30,
+   "area": "Capitanata",
+   "mw": 5.8,
+   "lat": 41.685,
+   "lon": 15.381
+  },
+  {
+   "anno": 1627,
+   "mese": 8,
+   "giorno": 7,
+   "area": "Capitanata",
+   "mw": 6.03,
+   "lat": 41.758,
+   "lon": 15.328
+  },
+  {
+   "anno": 1627,
+   "mese": 9,
+   "giorno": 6,
+   "area": "Capitanata",
+   "mw": 5.8,
+   "lat": 41.597,
+   "lon": 15.358
+  },
+  {
+   "anno": 1638,
+   "mese": 3,
+   "giorno": 27,
+   "area": "Calabria centrale",
+   "mw": 7.09,
+   "lat": 39.048,
+   "lon": 16.289
+  },
+  {
+   "anno": 1638,
+   "mese": 6,
+   "giorno": 8,
+   "area": "Crotonese",
+   "mw": 6.76,
+   "lat": 39.279,
+   "lon": 16.812
+  },
+  {
+   "anno": 1639,
+   "mese": 10,
+   "giorno": 7,
+   "area": "Monti della Laga",
+   "mw": 6.21,
+   "lat": 42.639,
+   "lon": 13.261
+  },
+  {
+   "anno": 1640,
+   "mese": 6,
+   "giorno": 19,
+   "area": "Calabria centrale",
+   "mw": 5.8,
+   "lat": 38.632,
+   "lon": 16.491
+  },
+  {
+   "anno": 1644,
+   "mese": 2,
+   "giorno": 15,
+   "area": "Alpes Niçoises",
+   "mw": 5.74,
+   "lat": 43.978,
+   "lon": 7.228
+  },
+  {
+   "anno": 1646,
+   "mese": 4,
+   "giorno": 28,
+   "area": "Monti della Laga",
+   "mw": 5.9,
+   "lat": 42.615,
+   "lon": 13.247
+  },
+  {
+   "anno": 1646,
+   "mese": 5,
+   "giorno": 31,
+   "area": "Gargano",
+   "mw": 6.72,
+   "lat": 41.905,
+   "lon": 15.993
+  },
+  {
+   "anno": 1647,
+   "mese": 5,
+   "giorno": 5,
+   "area": "Gargano",
+   "mw": 5.69,
+   "lat": 41.732,
+   "lon": 15.558
+  },
+  {
+   "anno": 1648,
+   "mese": null,
+   "giorno": null,
+   "area": "Costa croata settentrionale",
+   "mw": 5.56,
+   "lat": 44.98,
+   "lon": 14.9
+  },
+  {
+   "anno": 1654,
+   "mese": 7,
+   "giorno": 24,
+   "area": "Sorano",
+   "mw": 6.33,
+   "lat": 41.635,
+   "lon": 13.683
+  },
+  {
+   "anno": 1657,
+   "mese": 1,
+   "giorno": 29,
+   "area": "Capitanata",
+   "mw": 5.96,
+   "lat": 41.726,
+   "lon": 15.393
+  },
+  {
+   "anno": 1659,
+   "mese": 11,
+   "giorno": 5,
+   "area": "Calabria centrale",
+   "mw": 6.57,
+   "lat": 38.694,
+   "lon": 16.249
+  },
+  {
+   "anno": 1661,
+   "mese": 3,
+   "giorno": 22,
+   "area": "Appennino forlivese",
+   "mw": 6.05,
+   "lat": 44.021,
+   "lon": 11.898
+  },
+  {
+   "anno": 1672,
+   "mese": 4,
+   "giorno": 14,
+   "area": "Riminese",
+   "mw": 5.59,
+   "lat": 43.941,
+   "lon": 12.576
+  },
+  {
+   "anno": 1688,
+   "mese": 4,
+   "giorno": 11,
+   "area": "Romagna",
+   "mw": 5.84,
+   "lat": 44.39,
+   "lon": 11.942
+  },
+  {
+   "anno": 1688,
+   "mese": 6,
+   "giorno": 5,
+   "area": "Sannio",
+   "mw": 7.06,
+   "lat": 41.283,
+   "lon": 14.561
+  },
+  {
+   "anno": 1690,
+   "mese": 12,
+   "giorno": 4,
+   "area": "Carinthia, Villach",
+   "mw": 6.16,
+   "lat": 46.633,
+   "lon": 13.88
+  },
+  {
+   "anno": 1690,
+   "mese": 12,
+   "giorno": 23,
+   "area": "Costa anconetana",
+   "mw": 5.58,
+   "lat": 43.55,
+   "lon": 13.594
+  },
+  {
+   "anno": 1692,
+   "mese": 3,
+   "giorno": 4,
+   "area": "Irpinia",
+   "mw": 5.88,
+   "lat": 40.903,
+   "lon": 15.196
+  },
+  {
+   "anno": 1693,
+   "mese": 1,
+   "giorno": 9,
+   "area": "Sicilia sud-orientale",
+   "mw": 6.07,
+   "lat": 37.141,
+   "lon": 15.035
+  },
+  {
+   "anno": 1693,
+   "mese": 1,
+   "giorno": 11,
+   "area": "Sicilia sud-orientale",
+   "mw": 7.32,
+   "lat": 37.14,
+   "lon": 15.013
+  },
+  {
+   "anno": 1694,
+   "mese": 9,
+   "giorno": 8,
+   "area": "Irpinia-Basilicata",
+   "mw": 6.73,
+   "lat": 40.862,
+   "lon": 15.406
+  },
+  {
+   "anno": 1695,
+   "mese": 2,
+   "giorno": 25,
+   "area": "Asolano",
+   "mw": 6.4,
+   "lat": 45.861,
+   "lon": 11.91
+  },
+  {
+   "anno": 1695,
+   "mese": 6,
+   "giorno": 11,
+   "area": "Lazio settentrionale",
+   "mw": 5.8,
+   "lat": 42.613,
+   "lon": 12.11
+  },
+  {
+   "anno": 1698,
+   "mese": 1,
+   "giorno": 1,
+   "area": "Monti Iblei settentrionali",
+   "mw": 5.66,
+   "lat": 37.292,
+   "lon": 14.789
+  },
+  {
+   "anno": 1700,
+   "mese": 7,
+   "giorno": 28,
+   "area": "Carnia",
+   "mw": 5.7,
+   "lat": 46.433,
+   "lon": 12.868
+  },
+  {
+   "anno": 1702,
+   "mese": 3,
+   "giorno": 14,
+   "area": "Sannio-Irpinia",
+   "mw": 6.56,
+   "lat": 41.12,
+   "lon": 14.989
+  },
+  {
+   "anno": 1703,
+   "mese": 1,
+   "giorno": 14,
+   "area": "Valnerina",
+   "mw": 6.92,
+   "lat": 42.708,
+   "lon": 13.071
+  },
+  {
+   "anno": 1703,
+   "mese": 2,
+   "giorno": 2,
+   "area": "Aquilano",
+   "mw": 6.67,
+   "lat": 42.434,
+   "lon": 13.292
+  },
+  {
+   "anno": 1706,
+   "mese": 11,
+   "giorno": 3,
+   "area": "Maiella",
+   "mw": 6.84,
+   "lat": 42.076,
+   "lon": 14.08
+  },
+  {
+   "anno": 1708,
+   "mese": 1,
+   "giorno": 26,
+   "area": "Pollino",
+   "mw": 5.56,
+   "lat": 39.93,
+   "lon": 16.105
+  },
+  {
+   "anno": 1719,
+   "mese": 6,
+   "giorno": 27,
+   "area": "Valnerina",
+   "mw": 5.59,
+   "lat": 42.876,
+   "lon": 13.047
+  },
+  {
+   "anno": 1721,
+   "mese": 1,
+   "giorno": 12,
+   "area": "Costa croata settentrionale",
+   "mw": 6.5,
+   "lat": 45.3,
+   "lon": 14.4
+  },
+  {
+   "anno": 1725,
+   "mese": 10,
+   "giorno": 29,
+   "area": "Appennino tosco-emiliano",
+   "mw": 5.67,
+   "lat": 44.207,
+   "lon": 11.573
+  },
+  {
+   "anno": 1730,
+   "mese": 5,
+   "giorno": 12,
+   "area": "Valnerina",
+   "mw": 6.04,
+   "lat": 42.753,
+   "lon": 13.12
+  },
+  {
+   "anno": 1731,
+   "mese": 3,
+   "giorno": 20,
+   "area": "Tavoliere delle Puglie",
+   "mw": 6.33,
+   "lat": 41.274,
+   "lon": 15.757
+  },
+  {
+   "anno": 1732,
+   "mese": 11,
+   "giorno": 29,
+   "area": "Irpinia",
+   "mw": 6.75,
+   "lat": 41.064,
+   "lon": 15.059
+  },
+  {
+   "anno": 1740,
+   "mese": 3,
+   "giorno": 6,
+   "area": "Garfagnana",
+   "mw": 5.64,
+   "lat": 44.074,
+   "lon": 10.489
+  },
+  {
+   "anno": 1741,
+   "mese": 4,
+   "giorno": 24,
+   "area": "Fabrianese",
+   "mw": 6.17,
+   "lat": 43.425,
+   "lon": 13.005
+  },
+  {
+   "anno": 1743,
+   "mese": 2,
+   "giorno": 20,
+   "area": "Ionio settentrionale",
+   "mw": 6.68,
+   "lat": 39.847,
+   "lon": 18.774
+  },
+  {
+   "anno": 1743,
+   "mese": 12,
+   "giorno": 7,
+   "area": "Calabria centrale",
+   "mw": 5.88,
+   "lat": 38.704,
+   "lon": 16.354
+  },
+  {
+   "anno": 1744,
+   "mese": 3,
+   "giorno": 21,
+   "area": "Sila Piccola",
+   "mw": 5.74,
+   "lat": 39.04,
+   "lon": 16.781
+  },
+  {
+   "anno": 1747,
+   "mese": 4,
+   "giorno": 17,
+   "area": "Appennino umbro-marchigiano",
+   "mw": 6.05,
+   "lat": 43.204,
+   "lon": 12.769
+  },
+  {
+   "anno": 1749,
+   "mese": 8,
+   "giorno": null,
+   "area": "Messina",
+   "mw": 5.8,
+   "lat": 38.185,
+   "lon": 15.555
+  },
+  {
+   "anno": 1751,
+   "mese": 7,
+   "giorno": 27,
+   "area": "Appennino umbro-marchigiano",
+   "mw": 6.38,
+   "lat": 43.225,
+   "lon": 12.739
+  },
+  {
+   "anno": 1755,
+   "mese": 12,
+   "giorno": 9,
+   "area": "Vallese, Brig-Naters",
+   "mw": 5.7,
+   "lat": 46.32,
+   "lon": 7.98
+  },
+  {
+   "anno": 1762,
+   "mese": 10,
+   "giorno": 6,
+   "area": "Aquilano",
+   "mw": 5.54,
+   "lat": 42.308,
+   "lon": 13.585
+  },
+  {
+   "anno": 1767,
+   "mese": 7,
+   "giorno": 14,
+   "area": "Valle del Crati",
+   "mw": 5.89,
+   "lat": 39.375,
+   "lon": 16.279
+  },
+  {
+   "anno": 1768,
+   "mese": 10,
+   "giorno": 19,
+   "area": "Appennino forlivese",
+   "mw": 5.99,
+   "lat": 43.943,
+   "lon": 11.904
+  },
+  {
+   "anno": 1776,
+   "mese": 7,
+   "giorno": 10,
+   "area": "Prealpi Friulane",
+   "mw": 5.82,
+   "lat": 46.233,
+   "lon": 12.706
+  },
+  {
+   "anno": 1780,
+   "mese": 3,
+   "giorno": 28,
+   "area": "Sicilia nord-orientale",
+   "mw": 5.52,
+   "lat": 37.866,
+   "lon": 15.316
+  },
+  {
+   "anno": 1781,
+   "mese": 4,
+   "giorno": 4,
+   "area": "Faentino",
+   "mw": 6.12,
+   "lat": 44.251,
+   "lon": 11.798
+  },
+  {
+   "anno": 1781,
+   "mese": 6,
+   "giorno": 3,
+   "area": "Cagliese",
+   "mw": 6.51,
+   "lat": 43.596,
+   "lon": 12.512
+  },
+  {
+   "anno": 1781,
+   "mese": 7,
+   "giorno": 17,
+   "area": "Faentino",
+   "mw": 5.61,
+   "lat": 44.268,
+   "lon": 11.987
+  },
+  {
+   "anno": 1783,
+   "mese": 2,
+   "giorno": 5,
+   "area": "Calabria meridionale",
+   "mw": 7.1,
+   "lat": 38.297,
+   "lon": 15.97
+  },
+  {
+   "anno": 1783,
+   "mese": 2,
+   "giorno": 7,
+   "area": "Calabria centrale",
+   "mw": 6.74,
+   "lat": 38.58,
+   "lon": 16.201
+  },
+  {
+   "anno": 1783,
+   "mese": 3,
+   "giorno": 28,
+   "area": "Calabria centrale",
+   "mw": 7.03,
+   "lat": 38.785,
+   "lon": 16.464
+  },
+  {
+   "anno": 1785,
+   "mese": 10,
+   "giorno": 9,
+   "area": "Monti Reatini",
+   "mw": 5.76,
+   "lat": 42.536,
+   "lon": 12.788
+  },
+  {
+   "anno": 1786,
+   "mese": 3,
+   "giorno": 10,
+   "area": "Golfo di Patti",
+   "mw": 6.14,
+   "lat": 38.102,
+   "lon": 15.021
+  },
+  {
+   "anno": 1786,
+   "mese": 12,
+   "giorno": 25,
+   "area": "Riminese",
+   "mw": 5.66,
+   "lat": 43.991,
+   "lon": 12.565
+  },
+  {
+   "anno": 1789,
+   "mese": 9,
+   "giorno": 30,
+   "area": "Alta Valtiberina",
+   "mw": 5.89,
+   "lat": 43.51,
+   "lon": 12.217
+  },
+  {
+   "anno": 1791,
+   "mese": 10,
+   "giorno": 11,
+   "area": "Appennino umbro-marchigiano",
+   "mw": 5.57,
+   "lat": 42.95,
+   "lon": 12.861
+  },
+  {
+   "anno": 1791,
+   "mese": 10,
+   "giorno": 13,
+   "area": "Calabria centrale",
+   "mw": 6.14,
+   "lat": 38.636,
+   "lon": 16.268
+  },
+  {
+   "anno": 1794,
+   "mese": 6,
+   "giorno": 7,
+   "area": "Prealpi Friulane",
+   "mw": 5.96,
+   "lat": 46.306,
+   "lon": 12.821
+  },
+  {
+   "anno": 1799,
+   "mese": 7,
+   "giorno": 28,
+   "area": "Appennino marchigiano",
+   "mw": 6.18,
+   "lat": 43.193,
+   "lon": 13.151
+  },
+  {
+   "anno": 1802,
+   "mese": 5,
+   "giorno": 12,
+   "area": "Valle dell'Oglio",
+   "mw": 5.6,
+   "lat": 45.424,
+   "lon": 9.839
+  },
+  {
+   "anno": 1805,
+   "mese": 7,
+   "giorno": 26,
+   "area": "Molise",
+   "mw": 6.68,
+   "lat": 41.5,
+   "lon": 14.474
+  },
+  {
+   "anno": 1806,
+   "mese": 8,
+   "giorno": 26,
+   "area": "Colli Albani",
+   "mw": 5.61,
+   "lat": 41.718,
+   "lon": 12.725
+  },
+  {
+   "anno": 1808,
+   "mese": 4,
+   "giorno": 2,
+   "area": "Val Pellice",
+   "mw": 5.64,
+   "lat": 44.838,
+   "lon": 7.248
+  },
+  {
+   "anno": 1812,
+   "mese": 10,
+   "giorno": 25,
+   "area": "Pordenonese",
+   "mw": 5.62,
+   "lat": 46.027,
+   "lon": 12.589
+  },
+  {
+   "anno": 1815,
+   "mese": 9,
+   "giorno": 3,
+   "area": "Valnerina",
+   "mw": 5.58,
+   "lat": 42.832,
+   "lon": 13.015
+  },
+  {
+   "anno": 1818,
+   "mese": 2,
+   "giorno": 20,
+   "area": "Catanese",
+   "mw": 6.28,
+   "lat": 37.603,
+   "lon": 15.14
+  },
+  {
+   "anno": 1818,
+   "mese": 3,
+   "giorno": 1,
+   "area": "Monti Iblei",
+   "mw": 5.57,
+   "lat": 37.204,
+   "lon": 14.756
+  },
+  {
+   "anno": 1821,
+   "mese": 11,
+   "giorno": 22,
+   "area": "Costa molisana",
+   "mw": 5.59,
+   "lat": 41.975,
+   "lon": 15.214
+  },
+  {
+   "anno": 1823,
+   "mese": 3,
+   "giorno": 5,
+   "area": "Sicilia settentrionale",
+   "mw": 5.81,
+   "lat": 38.185,
+   "lon": 14.344
+  },
+  {
+   "anno": 1826,
+   "mese": 2,
+   "giorno": 1,
+   "area": "Potentino",
+   "mw": 5.74,
+   "lat": 40.52,
+   "lon": 15.726
+  },
+  {
+   "anno": 1828,
+   "mese": 10,
+   "giorno": 9,
+   "area": "Oltrepò Pavese",
+   "mw": 5.72,
+   "lat": 44.821,
+   "lon": 9.047
+  },
+  {
+   "anno": 1831,
+   "mese": 1,
+   "giorno": 2,
+   "area": "Appennino lucano",
+   "mw": 5.53,
+   "lat": 40.082,
+   "lon": 15.786
+  },
+  {
+   "anno": 1831,
+   "mese": 5,
+   "giorno": 26,
+   "area": "Liguria occidentale",
+   "mw": 5.56,
+   "lat": 43.855,
+   "lon": 7.849
+  },
+  {
+   "anno": 1832,
+   "mese": 1,
+   "giorno": 13,
+   "area": "Valle Umbra",
+   "mw": 6.43,
+   "lat": 42.98,
+   "lon": 12.605
+  },
+  {
+   "anno": 1832,
+   "mese": 3,
+   "giorno": 8,
+   "area": "Crotonese",
+   "mw": 6.65,
+   "lat": 39.079,
+   "lon": 16.919
+  },
+  {
+   "anno": 1832,
+   "mese": 3,
+   "giorno": 13,
+   "area": "Reggiano",
+   "mw": 5.51,
+   "lat": 44.765,
+   "lon": 10.494
+  },
+  {
+   "anno": 1834,
+   "mese": 2,
+   "giorno": 14,
+   "area": "Val di Taro-Lunigiana",
+   "mw": 5.96,
+   "lat": 44.432,
+   "lon": 9.859
+  },
+  {
+   "anno": 1835,
+   "mese": 10,
+   "giorno": 12,
+   "area": "Cosentino",
+   "mw": 5.89,
+   "lat": 39.33,
+   "lon": 16.293
+  },
+  {
+   "anno": 1836,
+   "mese": 4,
+   "giorno": 25,
+   "area": "Calabria settentrionale",
+   "mw": 6.18,
+   "lat": 39.567,
+   "lon": 16.737
+  },
+  {
+   "anno": 1836,
+   "mese": 6,
+   "giorno": 12,
+   "area": "Asolano",
+   "mw": 5.53,
+   "lat": 45.803,
+   "lon": 11.825
+  },
+  {
+   "anno": 1836,
+   "mese": 11,
+   "giorno": 20,
+   "area": "Appennino lucano",
+   "mw": 5.86,
+   "lat": 40.142,
+   "lon": 15.776
+  },
+  {
+   "anno": 1837,
+   "mese": 4,
+   "giorno": 11,
+   "area": "Lunigiana",
+   "mw": 5.94,
+   "lat": 44.175,
+   "lon": 10.182
+  },
+  {
+   "anno": 1846,
+   "mese": 8,
+   "giorno": 14,
+   "area": "Colline Pisane",
+   "mw": 6.04,
+   "lat": 43.47,
+   "lon": 10.562
+  },
+  {
+   "anno": 1848,
+   "mese": 1,
+   "giorno": 11,
+   "area": "Golfo di Catania",
+   "mw": 5.51,
+   "lat": 37.428,
+   "lon": 15.25
+  },
+  {
+   "anno": 1851,
+   "mese": 8,
+   "giorno": 14,
+   "area": "Vulture",
+   "mw": 6.52,
+   "lat": 40.96,
+   "lon": 15.669
+  },
+  {
+   "anno": 1853,
+   "mese": 4,
+   "giorno": 9,
+   "area": "Irpinia",
+   "mw": 5.6,
+   "lat": 40.818,
+   "lon": 15.215
+  },
+  {
+   "anno": 1854,
+   "mese": 2,
+   "giorno": 12,
+   "area": "Valle Umbra",
+   "mw": 5.57,
+   "lat": 43.055,
+   "lon": 12.543
+  },
+  {
+   "anno": 1854,
+   "mese": 2,
+   "giorno": 12,
+   "area": "Cosentino",
+   "mw": 6.34,
+   "lat": 39.256,
+   "lon": 16.295
+  },
+  {
+   "anno": 1854,
+   "mese": 12,
+   "giorno": 29,
+   "area": "Liguria occidentale",
+   "mw": 5.72,
+   "lat": 43.433,
+   "lon": 7.584
+  },
+  {
+   "anno": 1855,
+   "mese": 7,
+   "giorno": 25,
+   "area": "Vallese, Stalden-Visp",
+   "mw": 6.2,
+   "lat": 46.23,
+   "lon": 7.85
+  },
+  {
+   "anno": 1855,
+   "mese": 7,
+   "giorno": 26,
+   "area": "Vallese, Stalden-Visp",
+   "mw": 5.5,
+   "lat": 46.23,
+   "lon": 7.88
+  },
+  {
+   "anno": 1857,
+   "mese": 12,
+   "giorno": 16,
+   "area": "Basilicata",
+   "mw": 7.12,
+   "lat": 40.352,
+   "lon": 15.842
+  },
+  {
+   "anno": 1859,
+   "mese": 8,
+   "giorno": 22,
+   "area": "Valnerina",
+   "mw": 5.73,
+   "lat": 42.825,
+   "lon": 13.097
+  },
+  {
+   "anno": 1870,
+   "mese": 3,
+   "giorno": 1,
+   "area": "Costa croata settentrionale",
+   "mw": 5.62,
+   "lat": 45.456,
+   "lon": 14.334
+  },
+  {
+   "anno": 1870,
+   "mese": 10,
+   "giorno": 4,
+   "area": "Cosentino",
+   "mw": 6.24,
+   "lat": 39.22,
+   "lon": 16.331
+  },
+  {
+   "anno": 1870,
+   "mese": 10,
+   "giorno": 30,
+   "area": "Forlivese",
+   "mw": 5.61,
+   "lat": 44.133,
+   "lon": 12.062
+  },
+  {
+   "anno": 1873,
+   "mese": 3,
+   "giorno": 12,
+   "area": "Appennino marchigiano",
+   "mw": 5.85,
+   "lat": 43.089,
+   "lon": 13.244
+  },
+  {
+   "anno": 1873,
+   "mese": 6,
+   "giorno": 29,
+   "area": "Alpago Cansiglio",
+   "mw": 6.29,
+   "lat": 46.159,
+   "lon": 12.383
+  },
+  {
+   "anno": 1875,
+   "mese": 3,
+   "giorno": 17,
+   "area": "Costa romagnola",
+   "mw": 5.74,
+   "lat": 44.209,
+   "lon": 12.659
+  },
+  {
+   "anno": 1875,
+   "mese": 12,
+   "giorno": 6,
+   "area": "Gargano",
+   "mw": 5.86,
+   "lat": 41.689,
+   "lon": 15.677
+  },
+  {
+   "anno": 1878,
+   "mese": 9,
+   "giorno": 23,
+   "area": "Costa croata settentrionale",
+   "mw": 5.56,
+   "lat": 45,
+   "lon": 14.9
+  },
+  {
+   "anno": 1879,
+   "mese": 2,
+   "giorno": 23,
+   "area": "Valnerina",
+   "mw": 5.59,
+   "lat": 42.766,
+   "lon": 13.043
+  },
+  {
+   "anno": 1886,
+   "mese": 3,
+   "giorno": 6,
+   "area": "Cosentino",
+   "mw": 5.57,
+   "lat": 39.338,
+   "lon": 16.191
+  },
+  {
+   "anno": 1887,
+   "mese": 2,
+   "giorno": 23,
+   "area": "Liguria occidentale",
+   "mw": 6.27,
+   "lat": 43.891,
+   "lon": 7.992
+  },
+  {
+   "anno": 1887,
+   "mese": 12,
+   "giorno": 3,
+   "area": "Calabria settentrionale",
+   "mw": 5.55,
+   "lat": 39.564,
+   "lon": 16.221
+  },
+  {
+   "anno": 1891,
+   "mese": 6,
+   "giorno": 7,
+   "area": "Valle d'Illasi",
+   "mw": 5.87,
+   "lat": 45.564,
+   "lon": 11.165
+  },
+  {
+   "anno": 1894,
+   "mese": 11,
+   "giorno": 16,
+   "area": "Calabria meridionale",
+   "mw": 6.12,
+   "lat": 38.288,
+   "lon": 15.87
+  },
+  {
+   "anno": 1895,
+   "mese": 4,
+   "giorno": 14,
+   "area": "Ljubljana",
+   "mw": 5.98,
+   "lat": 46.125,
+   "lon": 14.514
+  },
+  {
+   "anno": 1895,
+   "mese": 5,
+   "giorno": 18,
+   "area": "Fiorentino",
+   "mw": 5.5,
+   "lat": 43.703,
+   "lon": 11.264
+  },
+  {
+   "anno": 1898,
+   "mese": 6,
+   "giorno": 27,
+   "area": "Reatino",
+   "mw": 5.5,
+   "lat": 42.414,
+   "lon": 12.903
+  },
+  {
+   "anno": 1904,
+   "mese": 2,
+   "giorno": 24,
+   "area": "Marsica",
+   "mw": 5.68,
+   "lat": 42.097,
+   "lon": 13.316
+  },
+  {
+   "anno": 1905,
+   "mese": 9,
+   "giorno": 8,
+   "area": "Calabria centrale",
+   "mw": 6.95,
+   "lat": 38.811,
+   "lon": 16
+  },
+  {
+   "anno": 1907,
+   "mese": 10,
+   "giorno": 23,
+   "area": "Aspromonte",
+   "mw": 5.96,
+   "lat": 38.086,
+   "lon": 15.985
+  },
+  {
+   "anno": 1908,
+   "mese": 12,
+   "giorno": 28,
+   "area": "Stretto di Messina",
+   "mw": 7.1,
+   "lat": 38.146,
+   "lon": 15.687
+  },
+  {
+   "anno": 1910,
+   "mese": 6,
+   "giorno": 7,
+   "area": "Irpinia-Basilicata",
+   "mw": 5.76,
+   "lat": 40.898,
+   "lon": 15.421
+  },
+  {
+   "anno": 1913,
+   "mese": 6,
+   "giorno": 28,
+   "area": "Calabria settentrionale",
+   "mw": 5.64,
+   "lat": 39.531,
+   "lon": 16.239
+  },
+  {
+   "anno": 1914,
+   "mese": 10,
+   "giorno": 27,
+   "area": "Lucchesia",
+   "mw": 5.63,
+   "lat": 43.912,
+   "lon": 10.598
+  },
+  {
+   "anno": 1915,
+   "mese": 1,
+   "giorno": 13,
+   "area": "Marsica",
+   "mw": 7.08,
+   "lat": 42.014,
+   "lon": 13.53
+  },
+  {
+   "anno": 1916,
+   "mese": 5,
+   "giorno": 17,
+   "area": "Riminese",
+   "mw": 5.82,
+   "lat": 44.119,
+   "lon": 12.748
+  },
+  {
+   "anno": 1916,
+   "mese": 8,
+   "giorno": 16,
+   "area": "Riminese",
+   "mw": 5.82,
+   "lat": 44.019,
+   "lon": 12.737
+  },
+  {
+   "anno": 1916,
+   "mese": 11,
+   "giorno": 16,
+   "area": "Alto Reatino",
+   "mw": 5.5,
+   "lat": 42.646,
+   "lon": 13.169
+  },
+  {
+   "anno": 1917,
+   "mese": 4,
+   "giorno": 26,
+   "area": "Alta Valtiberina",
+   "mw": 5.99,
+   "lat": 43.467,
+   "lon": 12.129
+  },
+  {
+   "anno": 1918,
+   "mese": 11,
+   "giorno": 10,
+   "area": "Appennino forlivese",
+   "mw": 5.96,
+   "lat": 43.917,
+   "lon": 11.933
+  },
+  {
+   "anno": 1919,
+   "mese": 6,
+   "giorno": 29,
+   "area": "Mugello",
+   "mw": 6.38,
+   "lat": 43.957,
+   "lon": 11.482
+  },
+  {
+   "anno": 1920,
+   "mese": 9,
+   "giorno": 6,
+   "area": "Garfagnana",
+   "mw": 5.61,
+   "lat": 44.25,
+   "lon": 10.283
+  },
+  {
+   "anno": 1920,
+   "mese": 9,
+   "giorno": 7,
+   "area": "Garfagnana",
+   "mw": 6.53,
+   "lat": 44.185,
+   "lon": 10.278
+  },
+  {
+   "anno": 1926,
+   "mese": 1,
+   "giorno": 1,
+   "area": "Carniola interna",
+   "mw": 5.72,
+   "lat": 45.76,
+   "lon": 14.281
+  },
+  {
+   "anno": 1928,
+   "mese": 3,
+   "giorno": 7,
+   "area": "Calabria centro-meridionale",
+   "mw": 5.87,
+   "lat": 38.686,
+   "lon": 15.936
+  },
+  {
+   "anno": 1928,
+   "mese": 3,
+   "giorno": 26,
+   "area": "Carnia",
+   "mw": 5.71,
+   "lat": 46.49,
+   "lon": 13.18
+  },
+  {
+   "anno": 1928,
+   "mese": 3,
+   "giorno": 27,
+   "area": "Carnia",
+   "mw": 6.02,
+   "lat": 46.372,
+   "lon": 12.975
+  },
+  {
+   "anno": 1930,
+   "mese": 7,
+   "giorno": 23,
+   "area": "Irpinia",
+   "mw": 6.67,
+   "lat": 41.068,
+   "lon": 15.318
+  },
+  {
+   "anno": 1930,
+   "mese": 10,
+   "giorno": 30,
+   "area": "Senigallia",
+   "mw": 5.83,
+   "lat": 43.689,
+   "lon": 13.385
+  },
+  {
+   "anno": 1932,
+   "mese": 1,
+   "giorno": 2,
+   "area": "Ionio settentrionale",
+   "mw": 5.52,
+   "lat": 39.065,
+   "lon": 17.555
+  },
+  {
+   "anno": 1933,
+   "mese": 9,
+   "giorno": 26,
+   "area": "Maiella",
+   "mw": 5.9,
+   "lat": 42.079,
+   "lon": 14.093
+  },
+  {
+   "anno": 1936,
+   "mese": 10,
+   "giorno": 18,
+   "area": "Alpago Cansiglio",
+   "mw": 6.06,
+   "lat": 46.089,
+   "lon": 12.38
+  },
+  {
+   "anno": 1941,
+   "mese": 3,
+   "giorno": 16,
+   "area": "Tirreno meridionale",
+   "mw": 5.91,
+   "lat": 38.3,
+   "lon": 12.2
+  },
+  {
+   "anno": 1943,
+   "mese": 10,
+   "giorno": 3,
+   "area": "Ascolano",
+   "mw": 5.67,
+   "lat": 42.94,
+   "lon": 13.626
+  },
+  {
+   "anno": 1946,
+   "mese": 1,
+   "giorno": 25,
+   "area": "Vallese, Sierre",
+   "mw": 5.8,
+   "lat": 46.35,
+   "lon": 7.4
+  },
+  {
+   "anno": 1946,
+   "mese": 5,
+   "giorno": 30,
+   "area": "Vallese, Sierre",
+   "mw": 5.5,
+   "lat": 46.3,
+   "lon": 7.417
+  },
+  {
+   "anno": 1947,
+   "mese": 5,
+   "giorno": 11,
+   "area": "Calabria centrale",
+   "mw": 5.7,
+   "lat": 38.652,
+   "lon": 16.518
+  },
+  {
+   "anno": 1948,
+   "mese": 8,
+   "giorno": 18,
+   "area": "Gargano",
+   "mw": 5.55,
+   "lat": 41.575,
+   "lon": 15.748
+  },
+  {
+   "anno": 1950,
+   "mese": 9,
+   "giorno": 5,
+   "area": "Gran Sasso",
+   "mw": 5.69,
+   "lat": 42.547,
+   "lon": 13.457
+  },
+  {
+   "anno": 1962,
+   "mese": 8,
+   "giorno": 21,
+   "area": "Irpinia",
+   "mw": 5.68,
+   "lat": 41.248,
+   "lon": 15.069
+  },
+  {
+   "anno": 1962,
+   "mese": 8,
+   "giorno": 21,
+   "area": "Irpinia",
+   "mw": 6.15,
+   "lat": 41.23,
+   "lon": 14.953
+  },
+  {
+   "anno": 1963,
+   "mese": 7,
+   "giorno": 19,
+   "area": "Mar Ligure",
+   "mw": 5.95,
+   "lat": 43.34,
+   "lon": 8.12
+  },
+  {
+   "anno": 1968,
+   "mese": 1,
+   "giorno": 15,
+   "area": "Valle del Belice",
+   "mw": 6.41,
+   "lat": 37.756,
+   "lon": 12.981
+  },
+  {
+   "anno": 1968,
+   "mese": 1,
+   "giorno": 15,
+   "area": "Valle del Belice",
+   "mw": 5.53,
+   "lat": 37.78,
+   "lon": 12.92
+  },
+  {
+   "anno": 1971,
+   "mese": 7,
+   "giorno": 15,
+   "area": "Parmense",
+   "mw": 5.51,
+   "lat": 44.814,
+   "lon": 10.345
+  },
+  {
+   "anno": 1976,
+   "mese": 5,
+   "giorno": 6,
+   "area": "Friuli",
+   "mw": 6.45,
+   "lat": 46.241,
+   "lon": 13.119
+  },
+  {
+   "anno": 1976,
+   "mese": 9,
+   "giorno": 11,
+   "area": "Friuli",
+   "mw": 5.6,
+   "lat": 46.256,
+   "lon": 13.233
+  },
+  {
+   "anno": 1976,
+   "mese": 9,
+   "giorno": 15,
+   "area": "Friuli",
+   "mw": 5.93,
+   "lat": 46.285,
+   "lon": 13.203
+  },
+  {
+   "anno": 1976,
+   "mese": 9,
+   "giorno": 15,
+   "area": "Friuli",
+   "mw": 5.95,
+   "lat": 46.3,
+   "lon": 13.174
+  },
+  {
+   "anno": 1977,
+   "mese": 12,
+   "giorno": 30,
+   "area": "Golfo di Policastro",
+   "mw": 5.9,
+   "lat": 39.98,
+   "lon": 15.449
+  },
+  {
+   "anno": 1978,
+   "mese": 4,
+   "giorno": 15,
+   "area": "Golfo di Patti",
+   "mw": 6.03,
+   "lat": 38.385,
+   "lon": 15.086
+  },
+  {
+   "anno": 1978,
+   "mese": 12,
+   "giorno": 27,
+   "area": "Tirreno centrale",
+   "mw": 5.86,
+   "lat": 41.078,
+   "lon": 13.557
+  },
+  {
+   "anno": 1979,
+   "mese": 9,
+   "giorno": 19,
+   "area": "Valnerina",
+   "mw": 5.83,
+   "lat": 42.73,
+   "lon": 12.956
+  },
+  {
+   "anno": 1980,
+   "mese": 5,
+   "giorno": 28,
+   "area": "Tirreno meridionale",
+   "mw": 5.66,
+   "lat": 38.483,
+   "lon": 14.27
+  },
+  {
+   "anno": 1980,
+   "mese": 11,
+   "giorno": 23,
+   "area": "Irpinia-Basilicata",
+   "mw": 6.81,
+   "lat": 40.842,
+   "lon": 15.283
+  },
+  {
+   "anno": 1984,
+   "mese": 4,
+   "giorno": 29,
+   "area": "Umbria settentrionale",
+   "mw": 5.62,
+   "lat": 43.262,
+   "lon": 12.525
+  },
+  {
+   "anno": 1984,
+   "mese": 5,
+   "giorno": 7,
+   "area": "Monti della Meta",
+   "mw": 5.86,
+   "lat": 41.667,
+   "lon": 14.057
+  },
+  {
+   "anno": 1990,
+   "mese": 5,
+   "giorno": 5,
+   "area": "Potentino",
+   "mw": 5.77,
+   "lat": 40.738,
+   "lon": 15.741
+  },
+  {
+   "anno": 1990,
+   "mese": 12,
+   "giorno": 13,
+   "area": "Sicilia sud-orientale",
+   "mw": 5.61,
+   "lat": 37.306,
+   "lon": 15.429
+  },
+  {
+   "anno": 1994,
+   "mese": 1,
+   "giorno": 5,
+   "area": "Tirreno meridionale",
+   "mw": 5.82,
+   "lat": 39.163,
+   "lon": 15.177
+  },
+  {
+   "anno": 1997,
+   "mese": 9,
+   "giorno": 26,
+   "area": "Appennino umbro-marchigiano",
+   "mw": 5.66,
+   "lat": 43.022,
+   "lon": 12.891
+  },
+  {
+   "anno": 1997,
+   "mese": 9,
+   "giorno": 26,
+   "area": "Appennino umbro-marchigiano",
+   "mw": 5.97,
+   "lat": 43.014,
+   "lon": 12.853
+  },
+  {
+   "anno": 1997,
+   "mese": 10,
+   "giorno": 14,
+   "area": "Valnerina",
+   "mw": 5.62,
+   "lat": 42.898,
+   "lon": 12.898
+  },
+  {
+   "anno": 1998,
+   "mese": 4,
+   "giorno": 12,
+   "area": "Slovenia nord-occidentale",
+   "mw": 5.64,
+   "lat": 46.31,
+   "lon": 13.63
+  },
+  {
+   "anno": 1998,
+   "mese": 9,
+   "giorno": 9,
+   "area": "Appennino lucano",
+   "mw": 5.53,
+   "lat": 40.06,
+   "lon": 15.949
+  },
+  {
+   "anno": 2002,
+   "mese": 9,
+   "giorno": 6,
+   "area": "Tirreno meridionale",
+   "mw": 5.92,
+   "lat": 38.364,
+   "lon": 13.687
+  },
+  {
+   "anno": 2002,
+   "mese": 10,
+   "giorno": 31,
+   "area": "Molise",
+   "mw": 5.74,
+   "lat": 41.716,
+   "lon": 14.893
+  },
+  {
+   "anno": 2002,
+   "mese": 11,
+   "giorno": 1,
+   "area": "Molise",
+   "mw": 5.72,
+   "lat": 41.741,
+   "lon": 14.843
+  },
+  {
+   "anno": 2006,
+   "mese": 10,
+   "giorno": 26,
+   "area": "Tirreno meridionale",
+   "mw": 5.79,
+   "lat": 38.761,
+   "lon": 15.395
+  },
+  {
+   "anno": 2009,
+   "mese": 4,
+   "giorno": 6,
+   "area": "Aquilano",
+   "mw": 6.29,
+   "lat": 42.309,
+   "lon": 13.51
+  },
+  {
+   "anno": 2009,
+   "mese": 4,
+   "giorno": 7,
+   "area": "Aquilano",
+   "mw": 5.54,
+   "lat": 42.303,
+   "lon": 13.486
+  },
+  {
+   "anno": 2012,
+   "mese": 5,
+   "giorno": 20,
+   "area": "Pianura emiliana",
+   "mw": 6.09,
+   "lat": 44.895,
+   "lon": 11.263
+  },
+  {
+   "anno": 2012,
+   "mese": 5,
+   "giorno": 29,
+   "area": "Pianura emiliana",
+   "mw": 5.9,
+   "lat": 44.841,
+   "lon": 11.065
+  },
+  {
+   "anno": 2012,
+   "mese": 5,
+   "giorno": 29,
+   "area": "Pianura emiliana",
+   "mw": 5.5,
+   "lat": 44.865,
+   "lon": 10.979
+  },
+  {
+   "anno": 2016,
+   "mese": 8,
+   "giorno": 24,
+   "area": "Monti della Laga",
+   "mw": 6.18,
+   "lat": 42.698,
+   "lon": 13.233
+  },
+  {
+   "anno": 2016,
+   "mese": 8,
+   "giorno": 24,
+   "area": "Valnerina",
+   "mw": 5.55,
+   "lat": 42.792,
+   "lon": 13.15
+  },
+  {
+   "anno": 2016,
+   "mese": 10,
+   "giorno": 26,
+   "area": "Valnerina",
+   "mw": 5.51,
+   "lat": 42.874,
+   "lon": 13.124
+  },
+  {
+   "anno": 2016,
+   "mese": 10,
+   "giorno": 26,
+   "area": "Valnerina",
+   "mw": 6.07,
+   "lat": 42.904,
+   "lon": 13.09
+  },
+  {
+   "anno": 2016,
+   "mese": 10,
+   "giorno": 28,
+   "area": "Tirreno meridionale",
+   "mw": 5.81,
+   "lat": 39.358,
+   "lon": 13.523
+  },
+  {
+   "anno": 2016,
+   "mese": 10,
+   "giorno": 30,
+   "area": "Valnerina",
+   "mw": 6.61,
+   "lat": 42.83,
+   "lon": 13.109
+  },
+  {
+   "anno": 2017,
+   "mese": 1,
+   "giorno": 18,
+   "area": "Aquilano",
+   "mw": 5.7,
+   "lat": 42.531,
+   "lon": 13.283
+  },
+  {
+   "anno": 2017,
+   "mese": 1,
+   "giorno": 18,
+   "area": "Aquilano",
+   "mw": 5.63,
+   "lat": 42.503,
+   "lon": 13.277
+  }
+ ]
+}

@@ -718,6 +718,19 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'forti-mappa',
+    titolo: 'I terremoti di magnitudo 5,5 o più in Italia dal 1600 al 2020 (catalogo CPTI15)',
+    articolo: 'perche-l-italia-trema',
+    fonte: {
+      nome: 'Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV',
+      url: 'https://doi.org/10.13127/CPTI/CPTI15.4',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo: 'Abbiamo solo scelto i terremoti con magnitudo momento 5,5 o più, dal 1600 al 2020, con l’epicentro dentro il riquadro della mappa.',
+    script: 'scripts/build-forti-mappa-data.mjs',
+    copia: true,
+  },
+  {
     id: 'gr-italia',
     titolo: 'Terremoti del 2025 contati per magnitudo',
     articolo: 'tante-piccole-poche-grandi',
