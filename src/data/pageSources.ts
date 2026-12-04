@@ -58,7 +58,7 @@ export const RUMOR_SOURCES: Source[] = [
     label: 'Jordan, T. H. e altri (ICEF, 2011). Operational Earthquake Forecasting. State of Knowledge and Guidelines for Utilization. Rapporto della commissione internazionale nominata dalla Protezione Civile (in inglese)',
     url: 'https://rischi.protezionecivile.gov.it/static/b263aeefdd6803efac719b5a4131b912/ICEF_FinalReport_enpdf.pdf',
   },
-  { label: 'INGV — Over 15,000 earthquakes in Italy in 2025, comunicato stampa, 2026 (in inglese)', url: 'https://www.ingv.it/en/urp-press/Press-office/Press-releases/Over-15-000-earthquakes-in-Italy-in-2025' },
+  { label: 'INGV — Nel 2025 localizzati in Italia oltre 15.000 eventi, comunicato stampa, 12 gennaio 2026', url: 'https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/terremoti-nel-2025-localizzati-in-italia-oltre-15-000-eventi' },
   {
     label: 'USGS — Why are we having so many earthquakes? Has naturally occurring earthquake activity been increasing? (in inglese)',
     url: 'https://www.usgs.gov/faqs/why-are-we-having-so-many-earthquakes-has-naturally-occurring-earthquake-activity-been',
