@@ -20,6 +20,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | # | Titolo provvisorio | La domanda | Fonti principali previste | |
 |---|---|---|---|---|
 | 1 | Cos’è un terremoto | Cosa succede sottoterra quando trema? | Riscritto: `cos-e-un-terremoto` (4/12/2026) | ✅ ★ |
+| 1.5 | Quanto dura un terremoto? | Quanto dura una scossa, e perché alcune sembrano non finire mai? | Scritto: `quanto-dura-un-terremoto` (5/12/2026) | ✅ ★ |
 | 2 | Magnitudo e intensità | Perché una scossa ha un solo numero ma effetti diversi? | Riscritto: `magnitudo-e-intensita` (8/11/2026) | ✅ ★ |
 | 3 | Tante piccole, poche grandi | Perché le scosse piccole sono così tante? | Riscritto: `tante-piccole-poche-grandi` (4/12/2026) | ✅ ★ |
 | 4 | Repliche e sequenze | Quanto dura, dopo una scossa forte? | Riscritto: `repliche-e-sequenze` (4/12/2026) | ✅ ★ |

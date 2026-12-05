@@ -52,7 +52,7 @@ sottotitolo: "La liquefazione: perché durante una scossa la sabbia può comport
 # La domanda che le persone si fanno davvero (dal piano editoriale): compare negli elenchi e aiuta la ricerca.
 domanda: "Cos’è la liquefazione, e perché è successa in Emilia?"
 percorso: le-basi          # uno di: le-basi, italia, storia, vulcani, sicurezza, scienza, miti, persone
-ordine: 6                  # posizione nel percorso (non due articoli con lo stesso numero)
+ordine: 6                  # posizione nel percorso (non due articoli con lo stesso numero; 1.5 per stare tra 1 e 2)
 minuti: 5                  # tempo di lettura
 scritto: 2026-11-03        # data in cui l’articolo è stato scritto (il giorno del primo commit): non cambia più
 verificato: 2026-11-03     # data in cui hai ricontrollato a mano le affermazioni sulle fonti

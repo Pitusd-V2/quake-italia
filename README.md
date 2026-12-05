@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 398 fonti in 25 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 414 fonti in 26 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -168,6 +168,28 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Anderlini, L., Serpelloni, E. e Belardinelli, M. E. (2016). Creep and locking of a low-angle normal fault: insights from the Altotiberina fault in the Northern Apennines (Italy). Geophysical Research Letters, 43(9), 4321–4329 — [link](https://doi.org/10.1002/2016GL068604)
 - Wells, D. L. e Coppersmith, K. J. (1994). New empirical relationships among magnitude, rupture length, rupture width, rupture area, and surface displacement. Bulletin of the Seismological Society of America, 84(4), 974–1002 — [link](https://doi.org/10.1785/BSSA0840040974)
 - Kanamori, H. e Brodsky, E. E. (2004). The physics of earthquakes. Reports on Progress in Physics, 67(8), 1429–1496 — [link](https://doi.org/10.1088/0034-4885/67/8/R03)
+
+#### Quanto dura un terremoto?
+
+*Le basi* · [leggi l’articolo](contenuti/articoli/quanto-dura-un-terremoto.mdx)
+
+- INGV — Perché si comunica la magnitudo Richter e non la durata del terremoto?, blog INGVterremoti, 29 marzo 2023 — [link](https://ingvterremoti.com/2023/03/29/perche-si-comunica-la-magnitudo-richter-e-non-la-durata-del-terremoto/)
+- INGV, Osservatorio Vesuviano e Regione Molise — Cos’è il terremoto? (quaderno di protezione civile, circa 2003) — [link](https://www.ov.ingv.it/ov/doc/terremoti.pdf)
+- Amato, A. e Selvaggi, G. — TERREMOTO80: la scossa principale e la sequenza sismica, blog INGVterremoti, 22 dicembre 2020 — [link](https://ingvterremoti.com/2020/12/22/terremoto80-la-scossa-principale-e-la-sequenza-sismica/)
+- Gruppo di Lavoro INGV sul terremoto in centro Italia (2016). Rapporto di sintesi sul terremoto in centro Italia Mw 6.5 del 30 ottobre 2016 (preliminare) — [link](https://doi.org/10.5281/zenodo.166019)
+- Dipartimento della Protezione Civile — In caso di terremoto — [link](https://www.protezionecivile.gov.it/it/approfondimento/in-caso-di-terremoto/)
+- USGS — M 7.8 Pazarcik earthquake, Kahramanmaras earthquake sequence (6 febbraio 2023), pagina dell’evento — [link](https://earthquake.usgs.gov/earthquakes/eventpage/us6000jllz)
+- Vallée, M. e Douet, V. (2016). A new database of source time functions (STFs) extracted from the SCARDEC method. Physics of the Earth and Planetary Interiors, 257, 149–157. Database SCARDEC (IPGP), dati del grafico: terremoti dal 1992 al 2024, elaborazione di Quake Italia — [link](https://doi.org/10.1016/j.pepi.2016.05.012)
+- Vallée, M. (2013). Source time function properties indicate a strain drop independent of earthquake depth and magnitude. Nature Communications, 4, 2606 — [link](https://doi.org/10.1038/ncomms3606)
+- Bello, S., de Nardis, R., Scarpa, R., Brozzetti, F., Cirillo, D., Ferrarini, F. e altri (2021). Fault Pattern and Seismotectonic Style of the Campania–Lucania 1980 Earthquake (Mw 6.9, Southern Italy): New Multidisciplinary Constraints. Frontiers in Earth Science, 8, 608063 — [link](https://doi.org/10.3389/feart.2020.608063)
+- Ishii, M., Shearer, P. M., Houston, H. e Vidale, J. E. (2005). Extent, duration and speed of the 2004 Sumatra–Andaman earthquake imaged by the Hi-Net array. Nature, 435, 933–936 — [link](https://doi.org/10.1038/nature03675)
+- Simons, M. e altri (2011). The 2011 Magnitude 9.0 Tohoku-Oki Earthquake: Mosaicking the Megathrust from Seconds to Centuries. Science, 332, 1421–1425 — [link](https://doi.org/10.1126/science.1206731)
+- Ammon, C. J., Kanamori, H., Lay, T. e Velasco, A. A. (2006). The 17 July 2006 Java tsunami earthquake. Geophysical Research Letters, 33, L24308 — [link](https://doi.org/10.1029/2006GL028005)
+- O’Rourke, M. J., Serna, R. e Johnson, R. U. (1982). Duration of Earthquakes, Comparison Between Ground Motion and Structural Motion. Rapporto CE-82-3, Rensselaer Polytechnic Institute (con le definizioni di Bolt, 1973, e di Trifunac e Brady, 1975) — [link](https://nehrpsearch.nist.gov/static/files/NSF/PB82233834.pdf)
+- Cruz-Atienza, V. M., Tago, J., Sanabria-Gómez, J. D., Chaljub, E., Etienne, V., Virieux, J. e Quintanar, L. (2016). Long Duration of Ground Motion in the Paradigmatic Valley of Mexico. Scientific Reports, 6, 38807 — [link](https://doi.org/10.1038/srep38807)
+- Klin, P., Laurenzano, G., Romano, M. A., Priolo, E. e Martelli, L. (2019). ER3D: a structural and geophysical 3-D model of central Emilia-Romagna (northern Italy) for numerical simulation of earthquake ground motion. Solid Earth, 10, 931–949 — [link](https://doi.org/10.5194/se-10-931-2019)
+- Hancock, J. e Bommer, J. J. (2006). A State-of-Knowledge Review of the Influence of Strong-Motion Duration on Structural Damage. Earthquake Spectra, 22(3), 827–845 — [link](https://doi.org/10.1193/1.2220576)
+- Obara, K. e Kato, A. (2016). Connecting slow earthquakes to huge earthquakes. Science, 353(6296), 253–257 — [link](https://doi.org/10.1126/science.aaf1512)
 
 #### Magnitudo e intensità: perché la stessa scossa fa effetti diversi
 
@@ -692,7 +714,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 46 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 47 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -756,6 +778,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Gruppo di Lavoro MPS (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 \[dati\]. INGV — [link](https://doi.org/10.13127/sh/mps04/ag)
 - ISTAT — 15° Censimento generale della popolazione e delle abitazioni 2011, Edifici residenziali per epoca di costruzione e materiale (DICA\_EDIFICIRES) — [link](https://esploradati.istat.it/databrowser/DWL/censtatv5db/Popolazione/DICA_EDIFICIRES-data.zip)
 - DM 17 gennaio 2018, Norme Tecniche per le Costruzioni (NTC 2018), GU n. 42 del 20 febbraio 2018, S.O. n. 8 (formula \[3.2.0\] e tabelle 2.4.I, 2.4.II e 3.2.I) — [link](https://www.gazzettaufficiale.it/eli/gu/2018/02/20/42/so/8/sg/pdf)
+- Vallée, M. & Douet, V. (2016). A new database of source time functions (STFs) extracted from the SCARDEC method. Physics of the Earth and Planetary Interiors, 257, 149–157. Database SCARDEC, IPGP — [link](https://doi.org/10.1016/j.pepi.2016.05.012)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

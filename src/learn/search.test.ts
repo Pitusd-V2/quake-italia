@@ -61,7 +61,8 @@ describe('Ricerca di «Capire»: sugli articoli veri', () => {
     expect(top('capogiri')).toContain('articolo:mal-da-terremoto');
     expect(top('richter mercalli differenza')).toContain('articolo:magnitudo-e-intensita');
     // La domanda a cui risponde l'articolo conta come le parole chiave.
-    expect(top('quanto dura', 1)).toEqual(['articolo:repliche-e-sequenze']);
+    expect(top('quanto dura', 1)).toEqual(['articolo:quanto-dura-un-terremoto']);
+    expect(top('quanto dura dopo una scossa forte', 1)).toEqual(['articolo:repliche-e-sequenze']);
     expect(top('perché sento tremare', 1)).toEqual(['articolo:mal-da-terremoto']);
   });
 

@@ -713,6 +713,19 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'durata-rottura',
+    titolo: 'Quanto dura la rottura dei terremoti nel mondo, secondo la magnitudo (1992–2024)',
+    articolo: 'quanto-dura-un-terremoto',
+    fonte: {
+      nome: 'Vallée, M. & Douet, V. (2016). A new database of source time functions (STFs) extracted from the SCARDEC method. Physics of the Earth and Planetary Interiors, 257, 149–157. Database SCARDEC, IPGP',
+      url: 'https://doi.org/10.1016/j.pepi.2016.05.012',
+      licenza: 'non indicata per i dati: pubblichiamo solo i valori calcolati da noi',
+    },
+    calcolo: 'Per ogni terremoto abbiamo misurato la durata della rottura come l’intervallo in cui il tasso di rilascio del momento sismico supera il 10% del suo massimo; poi, per fasce di magnitudo di 0,2, la durata tipica (mediana) e la fascia tra il 10° e il 90° percentile. I dati SCARDEC si scaricano dal sito del database.',
+    script: 'scripts/build-durata-rottura-data.mjs',
+    copia: false,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

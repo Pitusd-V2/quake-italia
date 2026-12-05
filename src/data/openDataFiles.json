@@ -213,6 +213,10 @@
       "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2005-04-16&endtime=2026-01-01&minmag=1&lat=40.821&lon=14.426&maxradiuskm=5",
       "byte": 4256
     },
+    "durata-rottura": {
+      "scaricato": null,
+      "richiesta": "https://scardec.projects.sismo.ipgp.fr/"
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

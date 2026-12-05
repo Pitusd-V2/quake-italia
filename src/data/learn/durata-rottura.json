@@ -1,0 +1,172 @@
+{
+ "titolo": "Durata della rottura dei terremoti nel mondo secondo la magnitudo (1992–2024, magnitudo 5,8 circa o più)",
+ "fonte": "Database SCARDEC delle funzioni sorgente (Vallée e Douet 2016), IPGP — elaborazione di Quake Italia",
+ "url": "https://scardec.projects.sismo.ipgp.fr/",
+ "doi": "https://doi.org/10.1016/j.pepi.2016.05.012",
+ "soglia": 0.1,
+ "terremoti": 4364,
+ "fasce": [
+  {
+   "da": 5.6,
+   "a": 5.8,
+   "terremoti": 247,
+   "p10": 1.8,
+   "mediana": 3.2,
+   "p90": 7.8
+  },
+  {
+   "da": 5.8,
+   "a": 6,
+   "terremoti": 891,
+   "p10": 1.8,
+   "mediana": 4.5,
+   "p90": 10.1
+  },
+  {
+   "da": 6,
+   "a": 6.2,
+   "terremoti": 968,
+   "p10": 2.3,
+   "mediana": 5.8,
+   "p90": 11.7
+  },
+  {
+   "da": 6.2,
+   "a": 6.4,
+   "terremoti": 774,
+   "p10": 3,
+   "mediana": 7.2,
+   "p90": 14.8
+  },
+  {
+   "da": 6.4,
+   "a": 6.6,
+   "terremoti": 496,
+   "p10": 3.7,
+   "mediana": 8.3,
+   "p90": 21.2
+  },
+  {
+   "da": 6.6,
+   "a": 6.8,
+   "terremoti": 340,
+   "p10": 5.1,
+   "mediana": 10.6,
+   "p90": 26.5
+  },
+  {
+   "da": 6.8,
+   "a": 7,
+   "terremoti": 256,
+   "p10": 5.4,
+   "mediana": 12.5,
+   "p90": 31
+  },
+  {
+   "da": 7,
+   "a": 7.2,
+   "terremoti": 150,
+   "p10": 7,
+   "mediana": 14.1,
+   "p90": 28.3
+  },
+  {
+   "da": 7.2,
+   "a": 7.4,
+   "terremoti": 73,
+   "p10": 10.2,
+   "mediana": 15,
+   "p90": 32.1
+  },
+  {
+   "da": 7.4,
+   "a": 7.6,
+   "terremoti": 67,
+   "p10": 10.1,
+   "mediana": 22.6,
+   "p90": 42.4
+  },
+  {
+   "da": 7.6,
+   "a": 7.8,
+   "terremoti": 46,
+   "p10": 13.4,
+   "mediana": 26.9,
+   "p90": 56.6
+  },
+  {
+   "da": 7.8,
+   "a": 8,
+   "terremoti": 25,
+   "p10": 24,
+   "mediana": 52.3,
+   "p90": 87.8
+  },
+  {
+   "da": 8,
+   "a": 8.2,
+   "terremoti": 13,
+   "p10": 38,
+   "mediana": 50.7,
+   "p90": 97
+  }
+ ],
+ "noti": [
+  {
+   "nome": "Colfiorito 1997",
+   "italia": true,
+   "anno": 1997,
+   "mw": 5.9,
+   "durata": 8
+  },
+  {
+   "nome": "Emilia 2012",
+   "italia": true,
+   "anno": 2012,
+   "mw": 6.1,
+   "durata": 9
+  },
+  {
+   "nome": "L’Aquila 2009",
+   "italia": true,
+   "anno": 2009,
+   "mw": 6.2,
+   "durata": 9
+  },
+  {
+   "nome": "Amatrice 2016",
+   "italia": true,
+   "anno": 2016,
+   "mw": 6.2,
+   "durata": 7
+  },
+  {
+   "nome": "Norcia 2016",
+   "italia": true,
+   "anno": 2016,
+   "mw": 6.5,
+   "durata": 9
+  },
+  {
+   "nome": "Turchia 2023",
+   "italia": false,
+   "anno": 2023,
+   "mw": 8,
+   "durata": 116
+  },
+  {
+   "nome": "Cile 2010",
+   "italia": false,
+   "anno": 2010,
+   "mw": 8.8,
+   "durata": 97
+  },
+  {
+   "nome": "Giappone 2011",
+   "italia": false,
+   "anno": 2011,
+   "mw": 9,
+   "durata": 89
+  }
+ ]
+}

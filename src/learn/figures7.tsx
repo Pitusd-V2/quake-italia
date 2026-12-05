@@ -9,6 +9,7 @@ import { Figure } from './figures';
 import fortiMappa from '../data/learn/forti-mappa.json';
 import { anniZone, righeZone, totaleFuori, totaleZone } from './facts/zoneStoriche';
 import vulcaniProf from '../data/learn/vulcani-profondita.json';
+import durataRottura from '../data/learn/durata-rottura.json';
 import { formatInt } from '../lib/format';
 import { conta, crostali, faglieData, notevoli, PROF_MAX, profonde, profondeSud, ZONE, zone, type Riga } from './facts/faglie';
 
@@ -486,6 +487,137 @@ export function VolcanoDepthChart() {
       <p className="chart-legend">
         <LegendItem kind="dot" color="var(--chart-2)">Vulcani</LegendItem>
         <LegendItem kind="dot" color="var(--chart-1)">Appennino (confronto)</LegendItem>
+      </p>
+    </Figure>
+  );
+}
+
+/* ---------- Quanto dura la rottura: durata secondo la magnitudo (SCARDEC) ---------- */
+
+type FasciaDurata = { da: number; a: number; terremoti: number; p10: number; mediana: number; p90: number };
+type DurataNota = { nome: string; italia: boolean; anno: number; mw: number; durata: number };
+const sec = (v: number) => (v < 10 ? v.toFixed(1).replace('.', ',') : String(Math.round(v)));
+const mag1 = (v: number) => v.toFixed(1).replace('.', ',');
+
+export function RuptureDurationChart() {
+  const { ref, width } = useWidth<HTMLDivElement>();
+  const fasce = durataRottura.fasce as FasciaDurata[];
+  const noti = durataRottura.noti as DurataNota[];
+  const giganti = noti.filter((n) => n.mw > fasce[fasce.length - 1].a);
+  const italiani = noti.filter((n) => n.italia);
+  const righe = [
+    ...fasce.map((f) => ({ key: `f${f.da}`, etichetta: `${mag1(f.da)}–${mag1(f.a)}`, f, n: undefined as DurataNota | undefined })),
+    ...giganti.map((n) => ({ key: n.nome, etichetta: `${n.nome} (${mag1(n.mw)})`, f: undefined as FasciaDurata | undefined, n })),
+  ];
+  const ROW = 24;
+  const LAB = 118;
+  const M = { top: 22, right: 14, bottom: 34, left: 6 };
+  const H = M.top + righe.length * ROW + M.bottom;
+  const [MIN, MAX] = [1, 200];
+  const x = (s: number) =>
+    M.left + LAB + ((Math.log10(Math.max(MIN, Math.min(s, MAX))) - Math.log10(MIN)) / (Math.log10(MAX) - Math.log10(MIN))) * (width - M.left - LAB - M.right);
+  // Su schermo stretto le tacche vicine (100 e 200) si sovrappongono: meno tacche.
+  const ticks = width < 420 ? [1, 3, 10, 30, 100] : [1, 2, 5, 10, 20, 50, 100, 200];
+  const rigaDi = (mw: number) => fasce.findIndex((f) => mw >= f.da - 1e-9 && mw < f.a - 1e-9);
+  return (
+    <Figure
+      title="Quanto dura la rottura"
+      caption={
+        <>
+          Ogni riga è una fascia di magnitudo: la barra va dal 10° al 90° percentile della durata della rottura (ci stanno 8
+          terremoti su 10), il punto è la durata tipica (la mediana). La scala dei secondi è logaritmica: tra 1 e 10 secondi
+          c’è lo stesso spazio che tra 10 e 100. I triangoli sono cinque forti terremoti italiani poco profondi del database; in fondo, due giganti, ognuno
+          da solo. Sono {formatInt(durataRottura.terremoti)} terremoti nel mondo dal 1992 al 2024, quasi tutti di magnitudo 5,8
+          o più. La durata l’abbiamo misurata noi sulla curva di ogni terremoto, finché il ritmo di rilascio del momento
+          sismico resta sopra il 10% del suo massimo: con questa scelta le code più deboli restano fuori, e per i giganti la
+          rottura completa dura di più.
+          Le magnitudo sono quelle stimate da SCARDEC.
+        </>
+      }
+      source="Database SCARDEC (Vallée e Douet 2016, IPGP); elaborazione di Quake Italia"
+      sourceHref="https://scardec.projects.sismo.ipgp.fr/"
+      table={
+        <ul className="advice">
+          {fasce.map((f) => (
+            <li key={f.da}>
+              Magnitudo {mag1(f.da)}–{mag1(f.a)}: {formatInt(f.terremoti)} terremoti; durata tipica {sec(f.mediana)} s; 8 su 10 tra{' '}
+              {sec(f.p10)} e {sec(f.p90)} s.
+            </li>
+          ))}
+          {noti.map((n) => (
+            <li key={n.nome}>
+              {n.nome}: magnitudo {mag1(n.mw)}, rottura di circa {n.durata} s.
+            </li>
+          ))}
+        </ul>
+      }
+    >
+      <div ref={ref} className="learn-chart" style={{ height: H }}>
+        {width > 0 && (
+          <svg width={width} height={H} role="img" aria-label="Durata della rottura secondo la magnitudo: pochi secondi sotto magnitudo 6, una decina di secondi verso 6,5-7, decine di secondi oltre 7,5, più di un minuto per i giganti">
+            <text className="axis-label" x={M.left} y={12}>
+              magnitudo
+            </text>
+            <g className="grid">
+              {ticks.map((t) => (
+                <line key={t} x1={x(t)} x2={x(t)} y1={M.top - 4} y2={H - M.bottom} />
+              ))}
+            </g>
+            {righe.map((r, i) => {
+              const y = M.top + i * ROW + ROW / 2;
+              return (
+                <g key={r.key}>
+                  <text className="axis-label" x={M.left} y={y} dy="0.32em">
+                    {r.etichetta}
+                  </text>
+                  {r.f && (
+                    <>
+                      <line x1={x(r.f.p10)} x2={x(r.f.p90)} y1={y} y2={y} stroke="var(--chart-2)" strokeWidth={8} strokeLinecap="round" opacity={0.4} />
+                      <circle cx={x(r.f.mediana)} cy={y} r={5} fill="var(--chart-2)" stroke="var(--surface)" strokeWidth={2}>
+                        <title>{`Magnitudo ${mag1(r.f.da)}–${mag1(r.f.a)}: durata tipica ${sec(r.f.mediana)} s, 8 su 10 tra ${sec(r.f.p10)} e ${sec(r.f.p90)} s (${r.f.terremoti} terremoti)`}</title>
+                      </circle>
+                    </>
+                  )}
+                  {r.n && (
+                    <circle cx={x(r.n.durata)} cy={y} r={5} fill="var(--chart-2)" stroke="var(--surface)" strokeWidth={2}>
+                      <title>{`${r.n.nome}: magnitudo ${mag1(r.n.mw)}, circa ${r.n.durata} s`}</title>
+                    </circle>
+                  )}
+                </g>
+              );
+            })}
+            {italiani.map((n) => {
+              const i = rigaDi(n.mw);
+              if (i < 0) return null;
+              const cx = x(n.durata);
+              const cy = M.top + i * ROW + ROW / 2;
+              return (
+                <path key={n.nome} d={`M${cx},${cy - 8} l5,8 h-10 z`} fill="var(--chart-1)" stroke="var(--surface)" strokeWidth={1}>
+                  <title>{`${n.nome}: magnitudo ${mag1(n.mw)}, circa ${n.durata} s`}</title>
+                </path>
+              );
+            })}
+            <g className="axis">
+              {ticks.map((t) => (
+                <text key={t} x={x(t)} y={H - M.bottom + 18} textAnchor="middle">
+                  {t}
+                </text>
+              ))}
+              <text x={width - M.right} y={H - 2} textAnchor="end">
+                durata della rottura (secondi)
+              </text>
+            </g>
+          </svg>
+        )}
+      </div>
+      <p className="chart-legend">
+        <LegendItem kind="dot" color="var(--chart-2)">Terremoti nel mondo</LegendItem>
+        <span className="chart-legend__item">
+          <svg width="12" height="10" aria-hidden="true">
+            <path d="M6,0 l6,10 h-12 z" fill="var(--chart-1)" />
+          </svg>
+          Terremoti italiani
+        </span>
       </p>
     </Figure>
   );

@@ -71,7 +71,9 @@ export function check(slug: string, d: Record<string, unknown>, today: string): 
   if (domanda && !domanda.endsWith('?')) errors.push('«domanda» deve essere una domanda, con il punto interrogativo alla fine');
   const percorso = str('percorso', 40);
   if (percorso && !PERCORSI.some((p) => p.id === percorso)) errors.push(`percorso «${percorso}» sconosciuto (vedi src/learn/percorsi.ts)`);
-  const ordine = int('ordine', 1, 999);
+  // «ordine» può avere un decimale (1.5): così un articolo nuovo si mette tra due esistenti senza rinumerarli.
+  const ordine = typeof d.ordine === 'number' && Number.isInteger(d.ordine * 10) && d.ordine >= 1 && d.ordine <= 999 ? d.ordine : 0;
+  if (!ordine) errors.push('«ordine» deve essere un numero tra 1 e 999, al massimo con un decimale (per esempio 2 o 2.5)');
   const minuti = int('minuti', 1, 60);
   const scritto = date('scritto', d.scritto);
   const verificato = date('verificato', d.verificato);
