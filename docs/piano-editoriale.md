@@ -84,7 +84,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 
 | # | Titolo provvisorio | La domanda | Fonti principali previste | |
 |---|---|---|---|---|
-| 47 | Terremoti e vulcani | Perché vicino ai vulcani si sente di più? | CPTI15; INGV | 🔁 ★ |
+| 47 | Terremoti e vulcani | Perché vicino ai vulcani si sente di più? | Riscritto: `terremoti-e-vulcani` (4/12/2026) | ✅ ★ |
 | 48 | Campi Flegrei | Cosa sta succedendo a Pozzuoli? | Osservatorio Vesuviano (bollettini); Protezione Civile | 🔁 ★ |
 | 49 | Il Vesuvio | Cosa prevede il piano di emergenza? | Osservatorio Vesuviano; Protezione Civile | 🆕 ★ |
 | 50 | L’Etna: i terremoti dei fianchi | Perché a Fleri tanti danni con una scossa di Mw 4,9? | INGV Osservatorio Etneo | 🆕 ★ |

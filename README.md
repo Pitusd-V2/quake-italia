@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 377 fonti in 25 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 389 fonti in 25 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -440,16 +440,29 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Rovida, A., Locati, M., Camassi, R., Lolli, B. e Gasperini, P. (2020). The Italian earthquake catalogue CPTI15. Bulletin of Earthquake Engineering, 18(7) — [link](https://doi.org/10.1007/s10518-020-00818-y)
 - Camassi, R. (2004). Catalogues of historical earthquakes in Italy. Annals of Geophysics, 47(2/3), 645–657 — [link](https://doi.org/10.4401/ag-3329)
 
-#### Terremoti e vulcani: Etna, Vesuvio, Campi Flegrei
+#### Terremoti e vulcani
 
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/terremoti-e-vulcani.mdx)
 
-- Rovida A., Locati M., Camassi R., Lolli B., Gasperini P., Antonucci A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
-- INGV — Il terremoto sull’Etna del 26 dicembre e la rottura della faglia di Fiandaca — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/note-stampa/il-terremoto-sull-etna-del-26-dicembre-e-la-rottura-della-faglia-di-fiandaca)
-- INGVterremoti — La fagliazione superficiale prodotta dal terremoto etneo del 26 dicembre 2018, Mw 4.9 — [link](https://ingvterremoti.com/2019/03/06/la-fagliazione-superficiale-prodotta-dal-terremoto-etneo-del-26-dicembre-2018-mw-4-9/)
-- INGV — ASMI, 28 luglio 1883, Isola d’Ischia — [link](https://emidius.mi.ingv.it/ASMI/event/18830728_2025_000)
-- INGVterremoti — 28 luglio 1883, la catastrofe di Casamicciola — [link](https://ingvterremoti.com/2018/07/27/i-terremoti-nella-storia-28-luglio-1883-la-catastrofe-di-casamicciola-sullisola-dischia/)
-- INGV — catalogo dei terremoti (Vesuvio e Ischia 2017) — [link](https://webservices.ingv.it/fdsnws/event/1/query?format=text&starttime=1985-01-01&lat=40.821&lon=14.426&maxradiuskm=6&orderby=magnitude&limit=5)
+- INGV, Osservatorio Vesuviano — La storia dell’Osservatorio Vesuviano — [link](https://www.ov.ingv.it/index.php/la-sezione/chi-siamo/la-storia-dell-osservatorio-vesuviano)
+- INGV, Osservatorio Vesuviano — Vesuvio, stato attuale (bollettino di ottobre 2026) — [link](https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico/vesuvio/vesuvio-stato-attuale)
+- INGV, Osservatorio Vesuviano — Sala di Monitoraggio — [link](https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico-2/infrastrutture/sala-monitoraggio)
+- INGV, Osservatorio Etneo — La Sala Operativa — [link](https://www.ct.ingv.it/monitoraggio-e-sorveglianza/la-sala-operativa)
+- Protezione Civile — Rischio vulcanico: attività (chi sorveglia, livelli di allerta, Commissione Grandi Rischi) — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/attivita/)
+- Protezione Civile — Rischio vulcanico: i vulcani in Italia, con le schede di Vesuvio, Etna, Stromboli, Vulcano, Ischia, Colli Albani e vulcani sottomarini — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/)
+- Azzaro, R., Pucci, S., Nappi, R., De Martini, P. M., Branca, S. e altri (gruppo EMERGEO) — La fagliazione superficiale prodotta dal terremoto etneo del 26 dicembre 2018, Mw 4.9, blog INGVterremoti, 6 marzo 2019 — [link](https://ingvterremoti.com/2019/03/06/la-fagliazione-superficiale-prodotta-dal-terremoto-etneo-del-26-dicembre-2018-mw-4-9/)
+- Ciuccarelli, C. e Mariotti, D. — I terremoti nella storia: 28 luglio 1883, la catastrofe di Casamicciola sull’isola d’Ischia, blog INGVterremoti, 27 luglio 2018 — [link](https://ingvterremoti.com/2018/07/27/i-terremoti-nella-storia-28-luglio-1883-la-catastrofe-di-casamicciola-sullisola-dischia/)
+- INGVterremoti — Cinque anni dal terremoto di Casamicciola del 21 agosto 2017, 21 agosto 2022 — [link](https://ingvterremoti.com/2022/08/21/cinque-anni-dal-terremoto-di-casamicciola-del-21-agosto-2017/)
+- USGS Volcano Hazards Program — Monitoring volcano seismicity provides insight to volcanic structure — [link](https://www.usgs.gov/programs/VHP/monitoring-volcano-seismicity-provides-insight-volcanic-structure)
+- ISIDe Working Group (2007). Italian Seismological Instrumental and Parametric Database (ISIDe). INGV. Dati del grafico sulle profondità, elaborazione di Quake Italia — [link](https://doi.org/10.13127/ISIDe)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Dati del grafico su magnitudo e intensità — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Azzaro, R., Barbano, M. S., D’Amico, S. e Tuvè, T. (2006). The attenuation of seismic intensity in the Etna region and comparison with other Italian volcanic districts. Annals of Geophysics, 49 — [link](https://doi.org/10.4401/ag-3113)
+- Milana, G., Rovelli, A., De Sortis, A., Calderoni, G., Coco, G., Corrao, M. e Marsan, P. (2008). The Role of Long-Period Ground Motions on Magnitude and Damage of Volcanic Earthquakes on Mt. Etna, Italy. Bulletin of the Seismological Society of America, 98(6), 2724–2738 — [link](https://doi.org/10.1785/0120080072)
+- Pessina, V., Meroni, F., Azzaro, R. e D’Amico, S. (2021). Applying Simulated Seismic Damage Scenarios in the Volcanic Region of Mount Etna (Sicily): A Case-Study From the MW 4.9, 2018 Earthquake. Frontiers in Earth Science, 9, 629184 — [link](https://doi.org/10.3389/feart.2021.629184)
+- Urlaub, M., Petersen, F., Gross, F., Bonforte, A., Puglisi, G., Guglielmino, F. e altri (2018). Gravitational collapse of Mount Etna’s southeastern flank. Science Advances, 4, eaat9700 — [link](https://doi.org/10.1126/sciadv.aat9700)
+- Scarfì, L., Barreca, G., Cassisi, C. e Langer, H. (2025). Earthquake clustering and structural modelling unravel volcano-tectonic complexity beneath Mount Etna. Scientific Reports, 15, 18607 — [link](https://doi.org/10.1038/s41598-025-03321-z)
+- Biggs, J., Ebmeier, S. K., Aspinall, W. P., Lu, Z., Pritchard, M. E., Sparks, R. S. J. e Mather, T. A. (2014). Global link between deformation and volcanic eruption quantified by satellite imagery. Nature Communications, 5, 3471 — [link](https://doi.org/10.1038/ncomms4471)
+- Giordano, G. e De Astis, G. (2021). The summer 2019 basaltic Vulcanian eruptions (paroxysms) of Stromboli. Bulletin of Volcanology, 83 — [link](https://doi.org/10.1007/s00445-020-01423-2)
 
 #### Campi Flegrei: la caldera che respira
 

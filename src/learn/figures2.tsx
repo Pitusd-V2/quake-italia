@@ -149,13 +149,14 @@ export function VolcanicIntensityChart() {
   const volc = [...(cpti.flegreo.piuForti as CptiEvent[]), ...(cpti.etna.piuForti as CptiEvent[])]
     .map((e) => ({ ...e, i: ioNum(e.io) }))
     .filter((e) => e.i !== null);
-  // Etichette dirette: anno + parte del nome dell'area (nel 1883 ci fu un terremoto anche sull'Etna).
+  // Etichette dirette: anno + parte del nome dell'area (nel 1883 ci fu un terremoto anche sull'Etna). Etna 1914 ha la stessa intensità di
+  // Ischia 1883: la sua etichetta va sotto il punto, così le due non si sovrappongono sugli schermi stretti.
   const NAMED: [number, string, string][] = [[1883, 'Ischia', 'Ischia 1883'], [1914, 'Linera', 'Etna 1914'], [2018, 'Fleri', 'Fleri 2018']];
   const nameOf = (e: CptiEvent) => NAMED.find(([y, a]) => e.anno === y && e.area.includes(a))?.[2];
   return (
     <Figure
       title="Piccola magnitudo, grande intensità"
-      caption="In orizzontale la magnitudo, in verticale l’intensità massima (effetti). I terremoti vulcanici (arancio) hanno magnitudo molto più basse di quelli tettonici più forti (blu), ma vicino all’epicentro possono fare danni simili, perché nascono a pochissima profondità."
+      caption="In orizzontale la magnitudo, in verticale l’intensità massima (effetti). I terremoti vulcanici (arancio) hanno magnitudo molto più basse di quelli tettonici più forti (blu), ma vicino all’epicentro possono fare danni simili, soprattutto perché nascono a pochissima profondità."
       source={CPTI_SRC}
       sourceHref={CPTI_URL}
       table={
@@ -203,20 +204,20 @@ export function VolcanicIntensityChart() {
                 <text className="axis-title" x={4} y={14}>
                   Intensità
                 </text>
-                {tect.map((e) => (
-                  <circle key={`t${e.anno}${e.area}`} cx={x(e.mw)} cy={y(e.i!)} r={5} fill="var(--chart-1)" fillOpacity={0.8} stroke="var(--surface)" strokeWidth={2}>
+                {tect.map((e, i) => (
+                  <circle key={`t${i}`} cx={x(e.mw)} cy={y(e.i!)} r={5} fill="var(--chart-1)" fillOpacity={0.8} stroke="var(--surface)" strokeWidth={2}>
                     <title>{`${e.anno} ${e.area}: Mw ${dec(e.mw, 2)}, intensità ${e.io}`}</title>
                   </circle>
                 ))}
-                {volc.map((e) => (
-                  <circle key={`v${e.anno}${e.area}`} cx={x(e.mw)} cy={y(e.i!)} r={5} fill="var(--chart-2)" fillOpacity={0.9} stroke="var(--surface)" strokeWidth={2}>
+                {volc.map((e, i) => (
+                  <circle key={`v${i}`} cx={x(e.mw)} cy={y(e.i!)} r={5} fill="var(--chart-2)" fillOpacity={0.9} stroke="var(--surface)" strokeWidth={2}>
                     <title>{`${e.anno} ${e.area}: Mw ${dec(e.mw, 2)}, intensità ${e.io}`}</title>
                   </circle>
                 ))}
                 {volc
                   .filter((e) => nameOf(e))
                   .map((e) => (
-                    <text key={`l${e.anno}`} className="direct-label" x={x(e.mw) + 8} y={y(e.i!) - 8}>
+                    <text key={`l${e.anno}`} className="direct-label" x={x(e.mw) + 8} y={y(e.i!) + (e.anno === 1914 ? 18 : -8)}>
                       {nameOf(e)}
                     </text>
                   ))}

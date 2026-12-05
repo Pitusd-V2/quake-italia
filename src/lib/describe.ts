@@ -32,7 +32,7 @@ export const MAG_LEVELS: MagLevel[] = [
 export const SHALLOW_KM = 5;
 /**
  * Da questa magnitudo una scossa molto superficiale conta un livello in più: vicino all'epicentro fa molto più
- * di quanto dica il numero. Casi veri: Ischia 2017, Mw 3,9 a circa 1,5 km, crolli e vittime; Campi Flegrei,
+ * di quanto dica il numero. Casi veri: Ischia 2017, Mw 3,9 a circa 2 km, crolli e vittime; Campi Flegrei,
  * 20 maggio 2024, Md 4,4 a circa 2,6 km, crepe e tre palazzi sgomberati; 13 marzo 2025, Md 4,6, danni e un ferito;
  * 31 luglio 2026, Md 4,7, 26 feriti e crolli di edifici disabitati.
  */

@@ -70,6 +70,7 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'www.earth-prints.org',
   // Fonti degli articoli su storia e vulcani
   'www.ov.ingv.it',
+  'www.ct.ingv.it',
   'storing.ingv.it',
   'cfti.ingv.it',
   'collane-editoriali.ingv.it',

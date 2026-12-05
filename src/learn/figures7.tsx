@@ -8,6 +8,8 @@ import { useWidth, LegendItem } from '../components/charts/ChartFrame';
 import { Figure } from './figures';
 import fortiMappa from '../data/learn/forti-mappa.json';
 import { anniZone, righeZone, totaleFuori, totaleZone } from './facts/zoneStoriche';
+import vulcaniProf from '../data/learn/vulcani-profondita.json';
+import { formatInt } from '../lib/format';
 import { conta, crostali, faglieData, notevoli, PROF_MAX, profonde, profondeSud, ZONE, zone, type Riga } from './facts/faglie';
 
 const COLORE = ['var(--chart-1)', 'var(--chart-2)', 'var(--chart-3)'];
@@ -400,6 +402,90 @@ export function RepeatZonesChart() {
             Magnitudo {c.nome}
           </LegendItem>
         ))}
+      </p>
+    </Figure>
+  );
+}
+
+/* ---------- A che profondità tremano i vulcani (articolo «Terremoti e vulcani») ---------- */
+
+type AreaProf = { id: string; nome: string; vulcano: boolean; raggioKm: number; terremoti: number; p10: number; mediana: number; p90: number; entro5km: number };
+const km1 = (v: number) => v.toFixed(1).replace('.', ',');
+
+export function VolcanoDepthChart() {
+  const { ref, width } = useWidth<HTMLDivElement>();
+  const aree = vulcaniProf.aree as AreaProf[];
+  const ROW = 52;
+  const M = { top: 6, right: 16, bottom: 34, left: 10 };
+  const MAX = 30;
+  const H = M.top + aree.length * ROW + M.bottom;
+  const x = (d: number) => M.left + (Math.max(0, Math.min(d, MAX)) / MAX) * (width - M.left - M.right);
+  const ticks = [0, 5, 10, 15, 20, 25, 30];
+  return (
+    <Figure
+      title="A che profondità tremano i vulcani"
+      caption={
+        <>
+          Per ogni area, la barra va dal 10° al 90° percentile della profondità: ci stanno 8 terremoti su 10. Il punto è la
+          profondità tipica (la mediana). Sono i terremoti di magnitudo 1 o più del catalogo nazionale dell’INGV, dal 2005
+          al 2025, entro qualche chilometro da ogni vulcano (raggi scelti da noi); la zona di Norcia, nell’Appennino, serve
+          da confronto. Sotto Vesuvio, Ischia e Campi Flegrei quasi tutti nascono entro 5 km; l’Etna ha sia scosse molto
+          superficiali sia scosse profonde.
+        </>
+      }
+      source="INGV, catalogo dei terremoti (FDSN)"
+      sourceHref="https://doi.org/10.13127/ISIDe"
+      table={
+        <ul className="advice">
+          {aree.map((a) => (
+            <li key={a.id}>
+              {a.nome} (entro {a.raggioKm} km): {formatInt(a.terremoti)} terremoti; profondità tipica {km1(a.mediana)} km; 8 su 10
+              tra {km1(a.p10)} e {km1(a.p90)} km; {a.entro5km}% entro 5 km.
+            </li>
+          ))}
+          <li>Dati scaricati il {vulcaniProf.scaricato}.</li>
+        </ul>
+      }
+    >
+      <div ref={ref} className="learn-chart" style={{ height: H }}>
+        {width > 0 && (
+          <svg width={width} height={H} role="img" aria-label="Profondità dei terremoti: pochi chilometri sotto Vesuvio, Ischia e Campi Flegrei; da pochi a decine di chilometri sotto l'Etna; circa 10 km nell'Appennino">
+            <g className="grid">
+              {ticks.map((t) => (
+                <line key={t} x1={x(t)} x2={x(t)} y1={M.top} y2={H - M.bottom} />
+              ))}
+            </g>
+            {aree.map((a, i) => {
+              const y0 = M.top + i * ROW;
+              const colore = a.vulcano ? 'var(--chart-2)' : 'var(--chart-1)';
+              return (
+                <g key={a.id}>
+                  <text className="axis-label strong-label" x={M.left} y={y0 + 14}>
+                    {`${a.nome}: ${km1(a.mediana)} km`}
+                  </text>
+                  <line x1={x(a.p10)} x2={x(a.p90)} y1={y0 + 34} y2={y0 + 34} stroke={colore} strokeWidth={8} strokeLinecap="round" opacity={0.45} />
+                  <circle cx={x(a.mediana)} cy={y0 + 34} r={6} fill={colore} stroke="var(--surface)" strokeWidth={2}>
+                    <title>{`${a.nome}: profondità tipica ${km1(a.mediana)} km, 8 su 10 tra ${km1(a.p10)} e ${km1(a.p90)} km`}</title>
+                  </circle>
+                </g>
+              );
+            })}
+            <g className="axis">
+              {ticks.map((t) => (
+                <text key={t} x={x(t)} y={H - M.bottom + 18} textAnchor="middle">
+                  {t}
+                </text>
+              ))}
+              <text x={width - M.right} y={H - 2} textAnchor="end">
+                profondità (km)
+              </text>
+            </g>
+          </svg>
+        )}
+      </div>
+      <p className="chart-legend">
+        <LegendItem kind="dot" color="var(--chart-2)">Vulcani</LegendItem>
+        <LegendItem kind="dot" color="var(--chart-1)">Appennino (confronto)</LegendItem>
       </p>
     </Figure>
   );

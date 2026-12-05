@@ -1,0 +1,105 @@
+{
+ "titolo": "Profondità dei terremoti vicino ai vulcani italiani e, per confronto, nell’Appennino (2005–2025, magnitudo 1 o più)",
+ "fonte": "INGV — webservices.ingv.it (FDSN), licenza CC BY 4.0",
+ "doi": "https://doi.org/10.13127/ISIDe",
+ "periodo": [
+  "2005-04-16",
+  "2025-12-31"
+ ],
+ "magnitudoMinima": 1,
+ "scaricato": "2026-12-04",
+ "richieste": [
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2005-04-16&endtime=2026-01-01&minmag=1&lat=40.821&lon=14.426&maxradiuskm=5",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2005-04-16&endtime=2026-01-01&minmag=1&lat=40.736&lon=13.905&maxradiuskm=6",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2005-04-16&endtime=2026-01-01&minmag=1&lat=40.827&lon=14.139&maxradiuskm=6",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2005-04-16&endtime=2026-01-01&minmag=1&lat=37.748&lon=14.999&maxradiuskm=20",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2005-04-16&endtime=2015-08-24&minmag=1&lat=42.8&lon=13.15&maxradiuskm=20",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2015-08-24&endtime=2016-04-16&minmag=1&lat=42.8&lon=13.15&maxradiuskm=20",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2016-04-16&endtime=2016-08-12&minmag=1&lat=42.8&lon=13.15&maxradiuskm=20",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2016-08-12&endtime=2016-10-10&minmag=1&lat=42.8&lon=13.15&maxradiuskm=20",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2016-10-10&endtime=2016-11-08&minmag=1&lat=42.8&lon=13.15&maxradiuskm=20",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2016-11-08&endtime=2016-12-08&minmag=1&lat=42.8&lon=13.15&maxradiuskm=20",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2016-12-08&endtime=2017-04-05&minmag=1&lat=42.8&lon=13.15&maxradiuskm=20",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2017-04-05&endtime=2017-08-01&minmag=1&lat=42.8&lon=13.15&maxradiuskm=20",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2017-08-01&endtime=2018-03-26&minmag=1&lat=42.8&lon=13.15&maxradiuskm=20",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2018-03-26&endtime=2020-10-27&minmag=1&lat=42.8&lon=13.15&maxradiuskm=20",
+  "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2020-10-27&endtime=2026-01-01&minmag=1&lat=42.8&lon=13.15&maxradiuskm=20"
+ ],
+ "aree": [
+  {
+   "id": "vesuvio",
+   "nome": "Vesuvio",
+   "vulcano": true,
+   "centro": {
+    "lat": 40.821,
+    "lon": 14.426
+   },
+   "raggioKm": 5,
+   "terremoti": 668,
+   "p10": 0.1,
+   "mediana": 0.6,
+   "p90": 1.9,
+   "entro5km": 99
+  },
+  {
+   "id": "ischia",
+   "nome": "Ischia",
+   "vulcano": true,
+   "centro": {
+    "lat": 40.736,
+    "lon": 13.905
+   },
+   "raggioKm": 6,
+   "terremoti": 31,
+   "p10": 0.8,
+   "mediana": 1.4,
+   "p90": 2.4,
+   "entro5km": 100
+  },
+  {
+   "id": "flegrei",
+   "nome": "Campi Flegrei",
+   "vulcano": true,
+   "centro": {
+    "lat": 40.827,
+    "lon": 14.139
+   },
+   "raggioKm": 6,
+   "terremoti": 2386,
+   "p10": 0.9,
+   "mediana": 2.2,
+   "p90": 3,
+   "entro5km": 100
+  },
+  {
+   "id": "etna",
+   "nome": "Etna",
+   "vulcano": true,
+   "centro": {
+    "lat": 37.748,
+    "lon": 14.999
+   },
+   "raggioKm": 20,
+   "terremoti": 6573,
+   "p10": 1.5,
+   "mediana": 9.2,
+   "p90": 28.7,
+   "entro5km": 27
+  },
+  {
+   "id": "norcia",
+   "nome": "Appennino, zona di Norcia",
+   "vulcano": false,
+   "centro": {
+    "lat": 42.8,
+    "lon": 13.15
+   },
+   "raggioKm": 20,
+   "terremoti": 75329,
+   "p10": 8.3,
+   "mediana": 10.4,
+   "p90": 12.9,
+   "entro5km": 1
+  }
+ ]
+}

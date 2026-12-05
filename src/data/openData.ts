@@ -704,6 +704,15 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'vulcani-profondita',
+    titolo: 'A che profondità tremano i vulcani italiani, e per confronto l’Appennino (2005–2025, magnitudo 1 o più)',
+    articolo: 'terremoti-e-vulcani',
+    fonte: INGV_FDSN,
+    calcolo: 'Per ogni area (un punto e un raggio scelti da noi) abbiamo calcolato la profondità tipica (mediana), la fascia tra il 10° e il 90° percentile e la quota di terremoti entro 5 km.',
+    script: 'scripts/build-vulcani-profondita-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

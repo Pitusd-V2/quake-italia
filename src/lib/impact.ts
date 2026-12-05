@@ -33,7 +33,7 @@ export const impactRank = (i: Impact) => IMPACTS.indexOf(i);
  * Da che magnitudo parliamo di possibili danni. La formula, da sola, darebbe danni anche per scosse piccolissime e
  * superficiali; i casi veri dicono altro:
  * - di solito (terremoti a 10 km e più): da 4,5;
- * - molto superficiali (5 km o meno, come ai vulcani): da 3,8. Ischia 2017, Mw 3,9 a circa 1,5 km: crolli e vittime;
+ * - molto superficiali (5 km o meno, come ai vulcani): da 3,8. Ischia 2017, Mw 3,9 a circa 2 km: crolli e vittime;
  *   Campi Flegrei, 20 maggio 2024, Md 4,4 a circa 2,6 km: crepe e tre palazzi sgomberati; 13 marzo 2025, Md 4,6:
  *   danni e un ferito; 31 luglio 2026, Md 4,7: 26 feriti e crolli di edifici disabitati.
  * Stesse soglie dei livelli in describe.ts (SHALLOW_KM, SHALLOW_STRONG_MAG).

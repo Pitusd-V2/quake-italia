@@ -73,7 +73,7 @@ describe('intensità a casa tua (Allen, Wald & Worden 2012)', () => {
   it('scosse molto superficiali (vulcani): possibili danni già da 3,8, come nei casi veri', () => {
     // Campi Flegrei, 20 maggio 2024: Md 4,4 a circa 2,6 km, crepe e palazzi sgomberati.
     expect(impactAt(quakeAt(2, 4.4, 2.6), HOME)).toBe('damage');
-    // Ischia 2017: Mw 3,9 a circa 1,5 km, crolli e vittime.
+    // Ischia 2017: Mw 3,9 a circa 2 km, crolli e vittime.
     expect(impactAt(quakeAt(1, 3.9, 1.5), HOME)).toBe('damage');
     // Campi Flegrei, 31 luglio 2026: Md 4,7, 26 feriti.
     expect(impactAt(quakeAt(3, 4.7, 2.5), HOME)).toBe('damage');
