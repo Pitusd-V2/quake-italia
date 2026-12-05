@@ -22,11 +22,11 @@ const date = new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'long', y
 
 /* ---------- I tre tipi di faglia (disegno) ---------- */
 
-function Arrow({ d, id }: { d: string; id: string }) {
+export function Arrow({ d, id }: { d: string; id: string }) {
   return <path d={d} className="d-arrow" markerEnd={`url(#${id})`} />;
 }
 
-function Pannello({ id, titolo, sotto, children, label }: { id: string; titolo: string; sotto: string; children: ReactNode; label: string }) {
+export function Pannello({ id, titolo, sotto, children, label }: { id: string; titolo: string; sotto: string; children: ReactNode; label: string }) {
   return (
     <div className="fault-types__item">
       <svg viewBox="0 0 320 280" className="diagram" role="img" aria-label={label}>

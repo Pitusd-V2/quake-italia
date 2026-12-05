@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 414 fonti in 26 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 427 fonti in 27 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -386,6 +386,24 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - van der Elst, N. J. (2021). B-Positive: A Robust Estimator of Aftershock Magnitude Distribution in Transiently Incomplete Catalogs. Journal of Geophysical Research: Solid Earth, 126(2), e2020JB021027 — [link](https://doi.org/10.1029/2020JB021027)
 - Gulia, L., Wiemer, S., Biondini, E., Enescu, B. e Vannucci, G. (2024). Improving the Foreshock Traffic Light Systems for Real-Time Discrimination Between Foreshocks and Aftershocks. Seismological Research Letters, 95(6), 3579–3592 — [link](https://doi.org/10.1785/0220240163)
 - Spassiani, I., Falcone, G., Murru, M. e Marzocchi, W. (2023). Operational Earthquake Forecasting in Italy: validation after 10 yr of operativity. Geophysical Journal International, 234(3), 2501–2518 — [link](https://doi.org/10.1093/gji/ggad256)
+
+#### Quando il terreno diventa liquido
+
+*Le basi* · [leggi l’articolo](contenuti/articoli/quando-il-terreno-diventa-liquido.mdx)
+
+- Cinti, F. R. e De Martini, P. M. (INGV) — I terremoti dell’Emilia 2012, l’effetto della liquefazione e le conoscenze sismiche pregresse, blog INGVterremoti, 6 giugno 2014 — [link](https://ingvterremoti.com/2014/06/06/i-terremoti-dellemilia-2012-leffetto-della-liquefazione-e-le-conoscenze-sismiche-pregresse/)
+- INGV — Catalogo dei Forti Terremoti in Italia, versione 4 (CFTI4Med, Guidoboni e altri, 2007; la versione attuale è CFTI5Med), scheda del terremoto del 17 novembre 1570, Ferrara — [link](https://storing.ingv.it/cfti/cfti4/quakes/00755.html)
+- Regione Emilia-Romagna e Dipartimento della Protezione Civile, gruppo di lavoro sugli effetti di liquefazione dei terremoti del 20 e 29 maggio 2012 — Primo rapporto sugli effetti della liquefazione osservati a S. Carlo, frazione di S. Agostino (Provincia di Ferrara), Bologna, 25 giugno 2012 — [link](https://ambiente.regione.emilia-romagna.it/it/geologia/sismica/liquefazione-gruppo-di-lavoro/rapporto_sancarlo.pdf/@@download/file)
+- Commissione tecnica per la microzonazione sismica — Microzonazione sismica. Linee guida per la gestione del territorio in aree interessate da liquefazione (LQ), versione 1.0, Roma, 2017 (Dipartimento della Protezione Civile) — [link](https://rischi.protezionecivile.gov.it/static/2d6aec4cd40798596dc0ffd9cb06a293/linee-guida-la-gestione-del-territorio-aree-interessate-da-fenomeni-di-liquefazione.pdf)
+- Dipartimento della Protezione Civile — Microzonazione sismica — [link](https://rischi.protezionecivile.gov.it/it/sismico/attivita/microzonazione-sismica/)
+- Decreto ministeriale 17 gennaio 2018, Aggiornamento delle «Norme tecniche per le costruzioni», Gazzetta Ufficiale n. 42 del 20 febbraio 2018, paragrafo 7.11.3.4 (stabilità nei confronti della liquefazione) — [link](https://www.gazzettaufficiale.it/eli/id/2018/02/20/18A00716/sg)
+- USGS Earthquake Hazards Program — What are the Effects of Earthquakes? (sezione sulla liquefazione, da Hays, W. W., a cura di, 1981, USGS Professional Paper 1240-B) — [link](https://www.usgs.gov/programs/earthquake-hazards/what-are-effects-earthquakes)
+- Emergeo Working Group (2013). Liquefaction phenomena associated with the Emilia earthquake sequence of May–June 2012 (Northern Italy). Natural Hazards and Earth System Sciences, 13, 935–947 — [link](https://doi.org/10.5194/nhess-13-935-2013)
+- Papathanassiou, G., Caputo, R. e Rapti-Caputo, D. (2012). Liquefaction phenomena along the paleo-Reno River caused by the May 20, 2012, Emilia (northern Italy) earthquake. Annals of Geophysics, 55(4) — [link](https://doi.org/10.4401/ag-6147)
+- Caputo, R., Poli, M. E., Minarelli, L., Rapti, D., Sboras, S., Stefani, M. e Zanferrari, A. (2016). Palaeoseismological evidence for the 1570 Ferrara earthquake, Italy. Tectonics, 35, 1423–1445 — [link](https://doi.org/10.1002/2016TC004238)
+- Martino, S., Prestininzi, A. e Romeo, R. W. (2014). Earthquake-induced ground failures in Italy from a reviewed database. Natural Hazards and Earth System Sciences, 14, 799–814 — [link](https://doi.org/10.5194/nhess-14-799-2014)
+- Quigley, M. C., Bastin, S. e Bradley, B. A. (2013). Recurrent liquefaction in Christchurch, New Zealand, during the Canterbury earthquake sequence. Geology, 41(4), 419–422 — [link](https://doi.org/10.1130/G33944.1)
+- Fasano, G., De Sarno, D., Bilotta, E. e Flora, A. (2019). Design of horizontal drains for the mitigation of liquefaction risk. Soils and Foundations, 59(5), 1537–1551 — [link](https://doi.org/10.1016/j.sandf.2019.07.004)
 
 #### Perché l’Italia trema
 
