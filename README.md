@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 389 fonti in 25 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 398 fonti in 25 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -469,15 +469,24 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/campi-flegrei.mdx)
 
 - INGV – Osservatorio Vesuviano, Bollettino di sorveglianza Campi Flegrei, ottobre 2026 (pubblicato il 9 novembre 2026) — [link](https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-cf/anno-2026-3/2027-bollettino-mensile-campi-flegrei-2026-10/file)
-- INGV – Osservatorio Vesuviano — I Campi Flegrei: inquadramento — [link](https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico/campi-flegrei)
+- INGV – Osservatorio Vesuviano — I Campi Flegrei: inquadramento — [link](https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico/campi-flegrei/flegrei-inquadramento)
+- INGV – Osservatorio Vesuviano — Il bradisismo (Serapeo e crisi del 1969–72 e 1982–84) — [link](https://www.ov.ingv.it/index.php/il-bradisismo)
+- INGV – Osservatorio Vesuviano — L’eruzione di Monte Nuovo (1538) — [link](https://www.ov.ingv.it/index.php/flegrei-storia-eruttiva/le-eruzioni-principali/monte-nuovo)
+- INGV – Osservatorio Vesuviano — La storia dell’Osservatorio Vesuviano — [link](https://www.ov.ingv.it/index.php/la-sezione/chi-siamo/la-storia-dell-osservatorio-vesuviano)
+- INGV – Osservatorio Vesuviano — Comprendere i Campi Flegrei (domande e risposte) — [link](https://www.ov.ingv.it/index.php/divulgazione/comprendere-i-campi-flegrei)
 - Dipartimento della Protezione Civile — Il bradisismo ai Campi Flegrei: linea del tempo — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/campi-flegrei/il-bradisismo-ai-campi-flegrei/linea-del-tempo/)
-- AGI, «Campi Flegrei: confermata l’allerta gialla per rischio vulcanico» (fase 2 di Attenzione), 4 novembre 2025 — [link](https://www.agi.it/cronaca/news/2025-11-04/campi-flegrei-confermata-allerta-gialla-per-rischio-vulcanico-34020016/)
-- Astort A. e altri (2024). Tracking the 2007–2023 magma-driven unrest at Campi Flegrei caldera (Italy). Communications Earth & Environment 5 — [link](https://doi.org/10.1038/s43247-024-01665-4)
-- Caliro S. e altri (2025). Escalation of caldera unrest indicated by increasing emission of isotopically light sulfur. Nature Geoscience 18 — [link](https://doi.org/10.1038/s41561-024-01632-w)
+- Dipartimento della Protezione Civile — Il bradisismo ai Campi Flegrei: il fenomeno — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/campi-flegrei/il-bradisismo-ai-campi-flegrei/il-fenomeno/)
+- Dipartimento della Protezione Civile — Il bradisismo ai Campi Flegrei: gli eventi del passato — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/campi-flegrei/il-bradisismo-ai-campi-flegrei/gli-eventi-del-passato/)
+- Dipartimento della Protezione Civile — Il bradisismo. Sei preparato? — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/campi-flegrei/il-bradisismo-ai-campi-flegrei/sei-preparato/)
 - Dipartimento della Protezione Civile — Pianificazione nazionale di emergenza per il rischio vulcanico ai Campi Flegrei — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/campi-flegrei/la-pianificazione-nazionale-di-emergenza-il-rischio-vulcanico-i-campi-flegrei/)
 - Io non rischio — Campi Flegrei: cosa sapere — [link](https://iononrischio.protezionecivile.gov.it/it/preparati/vulcani/campi-flegrei/cosa-sapere/)
-- INGV — Miscellanea INGV sulle crisi bradisismiche del 1970–72 e 1982–84 — [link](https://collane-editoriali.ingv.it/index.php/mi/article/view/171/pdf)
 - INGV — catalogo dei terremoti, richiesta usata per i grafici — [link](https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2026-01-01&endtime=2027-01-01&lat=40.827&lon=14.139&maxradiuskm=8)
+- INGV — catalogo dei terremoti, richiesta per la scossa del 27 settembre 2023 — [link](https://webservices.ingv.it/fdsnws/event/1/query?format=text&starttime=2023-09-27T00:00:00&endtime=2023-09-28T00:00:00&lat=40.827&lon=14.139&maxradiuskm=10&minmag=2.5)
+- Giudicepietro, F. e D’Auria, L. (2013). Storia del dibattito scientifico sul Serapeo di Pozzuoli. Miscellanea INGV, 20 — [link](https://collane-editoriali.ingv.it/index.php/mi/article/view/171/pdf)
+- Astort, A., Trasatti, E., Caricchi, L., Polcari, M., De Martino, P., Acocella, V. e Di Vito, M. A. (2024). Tracking the 2007–2023 magma-driven unrest at Campi Flegrei caldera (Italy). Communications Earth & Environment, 5, 506 — [link](https://doi.org/10.1038/s43247-024-01665-4)
+- Caliro, S., Chiodini, G., Avino, R., Carandente, A. e altri (2025). Escalation of caldera unrest indicated by increasing emission of isotopically light sulfur. Nature Geoscience, 18, 167–174 — [link](https://doi.org/10.1038/s41561-024-01632-w)
+- Bini, G., Chiodini, G., Avino, R., Santi, A. e altri (2026). Escalating soil CO₂ degassing correlates with ground uplift and seismicity during the ongoing unrest of Campi Flegrei (2005–2025). Science Advances, 12(41), eaei8075 — [link](https://doi.org/10.1126/sciadv.aei8075)
+- Kilburn, C. R. J., Carlino, S., Danesi, S. e Pino, N. A. (2023). Potential for rupture before eruption at Campi Flegrei caldera, Southern Italy. Communications Earth & Environment, 4, 190 — [link](https://doi.org/10.1038/s43247-023-00842-1)
 
 #### Perché gli edifici crollano
 

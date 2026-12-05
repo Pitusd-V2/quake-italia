@@ -14,6 +14,14 @@ export interface Correzione {
 
 export const CORREZIONI: Correzione[] = [
   {
+    data: '2026-12-05',
+    pagina: 'Campi Flegrei: la caldera che respira',
+    link: '/capire/campi-flegrei',
+    prima:
+      'Diceva (anche nella correzione del 31 ottobre 2026) che il livello giallo è «diviso in due fasi» e che la fase 2 si chiama «disequilibrio medio»; il diario attribuiva queste frasi ad AGI, che non le scrive.',
+    ora: 'Il livello è giallo, con lo stato del vulcano a «disequilibrio medio»; la «fase 2 di attenzione» è la fase operativa della protezione civile, non una parte del livello. Fonte del diario: la linea del tempo della Protezione Civile.',
+  },
+  {
     data: '2026-10-31',
     pagina: 'Campi Flegrei: la caldera che respira',
     link: '/capire/campi-flegrei',

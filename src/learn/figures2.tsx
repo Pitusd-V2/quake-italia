@@ -333,14 +333,14 @@ export function UpliftBars() {
   const rows: [string, number, string][] = [
     ['1970–1972', 160, 'circa 1,5–1,7 m'],
     ['1982–1984', 180, 'circa 1,8 m'],
-    ['dal 2005 a oggi', 169.5, 'circa 169,5 cm (fino ad agosto 2026)'],
+    ['dal 2005 a oggi', 170.5, 'circa 170,5 cm (fino a ottobre 2026)'],
   ];
   return (
     <Figure
       title="Quanto si è alzato il suolo a Pozzuoli"
       caption="Sollevamento massimo del suolo nelle tre fasi di bradisismo. Le prime due crisi furono rapide (pochi anni); quella attuale è iniziata nel 2005 ed è stata più lenta, ma ha ormai raggiunto valori simili. Il dato attuale è quello della stazione GPS del Rione Terra (RITE)."
-      source="INGV – Osservatorio Vesuviano, Bollettino di sorveglianza Campi Flegrei, settembre 2026; pubblicazioni INGV sulle crisi del 1970–72 e 1982–84"
-      sourceHref="https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-cf/anno-2026-3/2017-bollettino-mensile-campi-flegrei-2026-09/file"
+      source="INGV – Osservatorio Vesuviano, Bollettino di sorveglianza Campi Flegrei, ottobre 2026; pubblicazioni INGV sulle crisi del 1970–72 e 1982–84"
+      sourceHref="https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-cf/anno-2026-3/2027-bollettino-mensile-campi-flegrei-2026-10/file"
     >
       <ul className="hbars hbars--wide-value" aria-label="Sollevamento del suolo nelle crisi di bradisismo">
         {rows.map(([label, cm, text]) => (
