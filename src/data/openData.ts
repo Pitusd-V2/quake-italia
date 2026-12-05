@@ -726,6 +726,20 @@ export const EXTRACTS: Extract[] = [
     copia: false,
   },
   {
+    id: 'stazioni',
+    titolo: 'Le stazioni attive della Rete Sismica Nazionale e il tipo di strumento',
+    articolo: 'onde-e-sismografi',
+    fonte: {
+      nome: 'INGV — servizio web FDSN delle stazioni, rete IV (Rete Sismica Nazionale)',
+      url: 'https://webservices.ingv.it/fdsnws/station/1/',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Canali ancora attivi il giorno della richiesta. Il tipo di stazione viene dal codice dei canali (convenzione SEED): larga banda se ha canali HH o BH, breve periodo se ha EH o SH, solo accelerometro se ha solo HN. Escluse le stazioni senza canali sismici. Le coste della mappa sono di Natural Earth (pubblico dominio).',
+    script: 'scripts/build-stazioni-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

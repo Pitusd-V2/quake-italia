@@ -217,6 +217,11 @@
       "scaricato": null,
       "richiesta": "https://scardec.projects.sismo.ipgp.fr/"
     },
+    "stazioni": {
+      "scaricato": "2026-12-05",
+      "richiesta": "https://webservices.ingv.it/fdsnws/station/1/query?network=IV&level=channel&format=text&endafter=2026-12-05",
+      "byte": 14763
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

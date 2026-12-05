@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 427 fonti in 27 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 445 fonti in 28 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -298,6 +298,29 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Scognamiglio, L., Tinti, E. & Michelini, A. (2009). Real-time determination of seismic moment tensor for the Italian region. Bulletin of the Seismological Society of America, 99(4) — [link](https://doi.org/10.1785/0120080104)
 - Civico, R. e altri (2018). Surface ruptures following the 30 October 2016 Mw 6.5 Norcia earthquake, central Italy. Journal of Maps, 14(2) — [link](https://doi.org/10.1080/17445647.2018.1441756)
 - Ciaccio, M. G. e altri (2021). First-motion focal mechanism solutions for 2015–2019 M ≥ 4.0 Italian earthquakes. Frontiers in Earth Science, 9 — [link](https://doi.org/10.3389/feart.2021.630116)
+
+#### Onde e sismografi: come si «ascolta» la Terra
+
+*Le basi* · [leggi l’articolo](contenuti/articoli/onde-e-sismografi.mdx)
+
+- INGV — Rete Sismica Nazionale (RNS), pagina «L’INGV e le sue reti» — [link](https://www.ingv.it/monitoraggio-e-infrastrutture/reti-di-monitoraggio/l-ingv-e-le-sue-reti/rns)
+- INGV (2005). Rete Sismica Nazionale (RSN), rete con codice IV. Insieme di dati, licenza CC BY 4.0 — [link](https://doi.org/10.13127/SD/X0FXNH7QFY)
+- INGV — servizio web FDSN delle stazioni, rete IV, canali attivi al 5 dicembre 2026 (dati della mappa, elaborazione di Quake Italia) — [link](https://webservices.ingv.it/fdsnws/station/1/query?network=IV&level=channel&format=text&endafter=2026-12-05)
+- INGV — 1985-2025: 40 anni del Bollettino Sismico Italiano, blog INGVterremoti, 16 giugno 2025 — [link](https://ingvterremoti.com/2025/06/16/1985-2025-40-anni-del-bollettino-sismico-italiano/)
+- Michelini, A., Margheriti, L., Cattaneo, M. e altri (2016). The Italian National Seismic Network and the earthquake and tsunami monitoring and surveillance systems. Advances in Geosciences, 43, 31–38 — [link](https://doi.org/10.5194/adgeo-43-31-2016)
+- Dipartimento della Protezione Civile — Ran, Rete Accelerometrica Nazionale — [link](https://rischi.protezionecivile.gov.it/it/approfondimento/ran-rete-accelerometrica-nazionale/)
+- Catalogo generale dei Beni culturali (ICCD) — Sismografo a carte affumicate scorrevoli Cecchi, schede ICCD15497674 e ICCD15497633 (secondo modello) — [link](https://sigecweb.beniculturali.it/sigec/item/print/ICCD15497674)
+- Schweitzer, J. e Lay, T. (2019). IASPEI: its origins and the promotion of global seismology. History of Geo- and Space Sciences, 10, 173–180 — [link](https://doi.org/10.5194/hgss-10-173-2019)
+- Wielandt, E. (2012). Seismic Sensors and their Calibration. In Bormann, P. (a cura di), New Manual of Seismological Observatory Practice 2 (NMSOP-2), capitolo 5. GFZ Potsdam — [link](https://doi.org/10.2312/GFZ.NMSOP-2_ch5)
+- IRIS (oggi EarthScope) — What is a seismograph and how does it work? — [link](https://www.iris.edu/hq/programs/epo/life_of_a_seismologist/its_instrumental/what_is_a_seismograph_and_how_does_it_work)
+- USGS — Seismometers, seismographs, seismograms: what’s the difference? How do they work? — [link](https://www.usgs.gov/faqs/seismometers-seismographs-seismograms-whats-difference-how-do-they-work)
+- Alaska Earthquake Center (University of Alaska Fairbanks) — Not all ground-motion sensors are created equal, 29 ottobre 2019 — [link](https://earthquake.alaska.edu/not-all-ground-motion-sensors-are-created-equal)
+- Lecocq, T. e altri (2020). Global quieting of high-frequency seismic noise due to COVID-19 pandemic lockdown measures. Science, 369, 1338–1343 — [link](https://doi.org/10.1126/science.abd2438)
+- Poli, P., Boaga, J., Molinari, I., Cascone, V. e Boschi, L. (2020). The 2020 coronavirus lockdown and seismic monitoring of anthropic activities in Northern Italy. Scientific Reports, 10, 9404 — [link](https://doi.org/10.1038/s41598-020-66368-0)
+- Pondrelli, S., Di Luccio, F., Scognamiglio, L., Molinari, I., Salimbeni, S., D’Alessandro, A. e Danecek, P. (2020). The First Very Broadband Mediterranean Network: 30 Yr of Data and Seismological Research. Seismological Research Letters, 91(2A) — [link](https://doi.org/10.1785/0220190195)
+- American Physical Society, APS News (2023) — September 1936: Seismologist Inge Lehmann Concludes That Earth Has an Inner Core — [link](https://www.aps.org/apsnews/2023/08/seismologist-lehmann-earth-inner-core)
+- Jousset, P., Currenti, G., Schwarz, B., Chalari, A., Tilmann, F., Reinsch, T., Zuccarello, L., Privitera, E. e Krawczyk, C. M. (2022). Fibre optic distributed acoustic sensing of volcanic events. Nature Communications, 13, 1753 — [link](https://doi.org/10.1038/s41467-022-29184-w)
+- Favali, P., Chierici, F., Marinaro, G. e altri (2013). NEMO-SN1 Abyssal Cabled Observatory in the Western Ionian Sea. IEEE Journal of Oceanic Engineering, 38(2), 358–374 — [link](https://doi.org/10.1109/JOE.2012.2224536)
 
 #### Una scossa, tante magnitudo: perché i numeri cambiano
 
@@ -732,7 +755,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 47 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 48 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -797,6 +820,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - ISTAT — 15° Censimento generale della popolazione e delle abitazioni 2011, Edifici residenziali per epoca di costruzione e materiale (DICA\_EDIFICIRES) — [link](https://esploradati.istat.it/databrowser/DWL/censtatv5db/Popolazione/DICA_EDIFICIRES-data.zip)
 - DM 17 gennaio 2018, Norme Tecniche per le Costruzioni (NTC 2018), GU n. 42 del 20 febbraio 2018, S.O. n. 8 (formula \[3.2.0\] e tabelle 2.4.I, 2.4.II e 3.2.I) — [link](https://www.gazzettaufficiale.it/eli/gu/2018/02/20/42/so/8/sg/pdf)
 - Vallée, M. & Douet, V. (2016). A new database of source time functions (STFs) extracted from the SCARDEC method. Physics of the Earth and Planetary Interiors, 257, 149–157. Database SCARDEC, IPGP — [link](https://doi.org/10.1016/j.pepi.2016.05.012)
+- INGV — servizio web FDSN delle stazioni, rete IV (Rete Sismica Nazionale) — [link](https://webservices.ingv.it/fdsnws/station/1/)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

@@ -26,7 +26,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 4 | Repliche e sequenze | Quanto dura, dopo una scossa forte? | Riscritto: `repliche-e-sequenze` (4/12/2026) | ✅ ★ |
 | 5 | Si possono prevedere i terremoti? | Qualcuno sa quando arriverà il prossimo? | Riscritto: `si-possono-prevedere` (2/12/2026) | ✅ ★ |
 | 6 | Le faglie: come si rompe la crosta | Faglie normali, inverse, trascorrenti: che differenza fa? | Scritto: `le-faglie` (5/11/2026) | ✅ ★ |
-| 7 | Onde e sismografi: come si «ascolta» la Terra | Come fanno gli strumenti a sentire una scossa lontana? | INGV, Rete Sismica Nazionale | 🆕 ★ |
+| 7 | Onde e sismografi: come si «ascolta» la Terra | Come fanno gli strumenti a sentire una scossa lontana? | Scritto: `onde-e-sismografi` (5/12/2026) | ✅ ★ |
 | 8 | ML, Md, Mw: perché la magnitudo cambia | Perché due siti danno numeri diversi per la stessa scossa? | Scritto: `perche-la-magnitudo-cambia` (4/11/2026) | ✅ ★ |
 | 9 | Come l’INGV localizza un terremoto in pochi minuti | Cosa succede nella sala di sorveglianza dopo una scossa? | Scritto: `come-si-trova-un-terremoto` (4/11/2026) | ✅ ★ |
 | 10 | La profondità conta | Perché alcune scosse piccole si sentono fortissimo? | Catalogo INGV; Allen, Wald & Worden (2012) | 🆕 |

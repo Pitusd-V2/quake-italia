@@ -134,6 +134,10 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'scardec.projects.sismo.ipgp.fr',
   'nehrpsearch.nist.gov',
   'ambiente.regione.emilia-romagna.it',
+  'earthquake.alaska.edu',
+  'sigecweb.beniculturali.it',
+  'www.aps.org',
+  'www.iris.edu',
   // Fonti di «Si possono prevedere i terremoti?» (processo dell’Aquila, intelligenza artificiale)
   'eos.org',
   'www.aaas.org',

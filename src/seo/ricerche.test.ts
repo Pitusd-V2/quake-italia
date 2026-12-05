@@ -8,7 +8,7 @@ const files = {
     'capire i terremoti,4,120,"3,33%","3,1"',
     'campi flegrei bradisismo,1,40,"2,5%","11,4"',
     'tempo da terremoto,0,60,"0%","4,2"',
-    'quanto costa un sismografo,0,12,"0%","15,0"',
+    'quanto costa un drone,0,12,"0%","15,0"',
     'ricerca troppo rara,0,1,"0%","30"',
   ].join('\n'),
   'Pagine.csv': ['Pagine principali,Clic,Impressioni,CTR,Posizione', 'https://quakeitalia.it/capire,4,130,"3,08%","3,5"'].join('\n'),
@@ -35,14 +35,14 @@ describe('Rapporto sulle ricerche (scripts/ricerche.mjs)', () => {
     const index = articleIndex();
     expect(answerFor(index, 'tempo da terremoto')).toMatchObject({ stato: 'sì', articolo: { slug: 'tempo-da-terremoto' } });
     expect(answerFor(index, 'campi flegrei bradisismo')).toMatchObject({ stato: 'sì', articolo: { slug: 'campi-flegrei' } });
-    expect(answerFor(index, 'quanto costa un sismografo').stato).not.toBe('sì');
+    expect(answerFor(index, 'quanto costa un drone').stato).not.toBe('sì');
   });
 
   it('mette ogni ricerca nella lista giusta e scrive il rapporto', () => {
     const a = analyze(readExport(files), articleIndex(), { minImp: 5 });
-    expect(a.quasi.map((r) => r.chiave)).toEqual(['campi flegrei bradisismo', 'quanto costa un sismografo']);
+    expect(a.quasi.map((r) => r.chiave)).toEqual(['campi flegrei bradisismo', 'quanto costa un drone']);
     expect(a.pocoCliccate.map((r) => r.chiave)).toEqual(['tempo da terremoto']);
-    expect(a.senzaArticolo.map((r) => r.chiave)).toContain('quanto costa un sismografo');
+    expect(a.senzaArticolo.map((r) => r.chiave)).toContain('quanto costa un drone');
     expect(a.senzaArticolo.map((r) => r.chiave)).not.toContain('ricerca troppo rara');
     const text = report(a, '2026-12-02');
     expect(text).toContain('dal 2026-11-28 al 2026-11-29 (2 giorni)');
