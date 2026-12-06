@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 460 fonti in 29 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 475 fonti in 30 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -244,6 +244,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - INGV — Dieci anni dalla sequenza in Italia centrale: cosa abbiamo imparato dalla scienza, blog INGVterremoti, 24 agosto 2026 — [link](https://ingvterremoti.com/2026/08/24/dieci-anni-dalla-sequenza-in-italia-centrale-cosa-abbiamo-imparato-dalla-scienza/)
 - INGV — Speciale 2025, un anno di terremoti, blog INGVterremoti, 12 gennaio 2026 — [link](https://ingvterremoti.com/2026/01/12/speciale-2025-un-anno-di-terremoti/)
 - F. Mele e A. Amato (INGV), L’inizio e la fine della sequenza sismica dell’Aquila, blog INGVterremoti, 9 novembre 2014 — [link](https://ingvterremoti.com/2014/11/09/linizio-e-la-fine-della-sequenza-sismica-dellaquila/)
+- INGVterremoti — Speciale 2014, un anno di terremoti, 9 febbraio 2015 (la sequenza del Pollino nel 2014) — [link](https://ingvterremoti.com/2015/02/09/speciale-2014-un-anno-di-terremoti/)
 - INGV — Terremoti in Pianura Padana, 10 anni dopo: i numeri della sequenza e la dashboard, blog INGVterremoti, 21 maggio 2022 — [link](https://ingvterremoti.com/2022/05/21/terremoti-in-pianura-padana-10-anni-dopo-i-numeri-della-sequenza-e-la-dashboard/)
 - Gruppo di Lavoro INGV sul Terremoto in centro Italia (2017). Relazione sullo stato delle conoscenze sulla sequenza sismica in centro Italia 2016-2017 (aggiornamento al 2 febbraio 2017) — [link](https://doi.org/10.5281/zenodo.267984)
 - Dipartimento della Protezione Civile — Manuale per la compilazione della scheda di 1° livello di rilevamento danno, pronto intervento e agibilità per edifici ordinari nell’emergenza post-sismica (AeDES) — [link](https://www.protezionecivile.gov.it/static/bc2c874ed1793dfb858d876377d291db/manualeglaedes.pdf)
@@ -411,6 +412,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 
 - Amato, A. (INGV) — Alcune riflessioni in caso di una sequenza sismica come quella di Sora-Balsorano del 7 novembre 2019. Blog INGVterremoti, 11 novembre 2019 — [link](https://ingvterremoti.com/2019/11/11/alcune-riflessioni-in-caso-di-una-sequenza-sismica-come-quella-di-sora-balsorano-del-7-novembre-2019/)
 - INGVterremoti — L’inizio e la fine della sequenza sismica dell’Aquila, 9 novembre 2014 — [link](https://ingvterremoti.com/2014/11/09/linizio-e-la-fine-della-sequenza-sismica-dellaquila/)
+- INGVterremoti — Speciale 2014, un anno di terremoti, 9 febbraio 2015 (la sequenza del Pollino nel 2014) — [link](https://ingvterremoti.com/2015/02/09/speciale-2014-un-anno-di-terremoti/)
 - INGV — Catalogo dei terremoti, servizio FDSN: scosse di magnitudo 3 o più entro 25 km dall’Aquila, ottobre 2008 – 6 aprile 2009 (consultato il 28 novembre 2026) — [link](https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&starttime=2008-10-01&endtime=2009-04-06T02:00:00&minmag=3.0&lat=42.35&lon=13.38&maxradiuskm=25)
 - INGV — Catalogo dei terremoti, servizio FDSN: scosse di magnitudo 5,4 o più in Italia centrale, agosto–ottobre 2016 (consultato il 28 novembre 2026) — [link](https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&starttime=2016-08-01&endtime=2016-10-31&minmag=5.4&lat=42.8&lon=13.2&maxradiuskm=40)
 - INGV — Catalogo dei terremoti, servizio FDSN: scosse di magnitudo 2 o più entro 20 km dall’epicentro di Amatrice, 1–24 agosto 2016 (consultato il 28 novembre 2026) — [link](https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&starttime=2016-08-01&endtime=2016-08-24T01:36:00&minmag=2.0&lat=42.6983&lon=13.2335&maxradiuskm=20)
@@ -432,6 +434,27 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - van der Elst, N. J. (2021). B-Positive: A Robust Estimator of Aftershock Magnitude Distribution in Transiently Incomplete Catalogs. Journal of Geophysical Research: Solid Earth, 126(2), e2020JB021027 — [link](https://doi.org/10.1029/2020JB021027)
 - Gulia, L., Wiemer, S., Biondini, E., Enescu, B. e Vannucci, G. (2024). Improving the Foreshock Traffic Light Systems for Real-Time Discrimination Between Foreshocks and Aftershocks. Seismological Research Letters, 95(6), 3579–3592 — [link](https://doi.org/10.1785/0220240163)
 - Spassiani, I., Falcone, G., Murru, M. e Marzocchi, W. (2023). Operational Earthquake Forecasting in Italy: validation after 10 yr of operativity. Geophysical Journal International, 234(3), 2501–2518 — [link](https://doi.org/10.1093/gji/ggad256)
+
+#### Gli sciami sismici
+
+*Le basi* · [leggi l’articolo](contenuti/articoli/gli-sciami-sismici.mdx)
+
+- INGV — Glossario del blog INGVterremoti, voci «Sciame sismico» e «Sequenza sismica» — [link](https://ingvterremoti.com/glossario/)
+- INGV — Sequenza nel Pollino: aggiornamento e approfondimento, blog INGVterremoti, 28 agosto 2012 — [link](https://ingvterremoti.com/2012/08/28/sequenza-nel-pollino-aggiornamento-e-approfondimento/)
+- INGV — Speciale terremoti Pollino: storia e attualità, blog INGVterremoti, 4 ottobre 2012 — [link](https://ingvterremoti.com/2012/10/04/speciale-terremoti-pollino-storia-e-attualita/)
+- Passarelli, L., Faenza, L., Todesco, M. e Zaccarelli, L. (INGV) — Terremoti in sciame: viaggio nel cuore del Pollino per svelare i misteri della Terra, blog INGVterremoti, 29 luglio 2025 — [link](https://ingvterremoti.com/2025/07/29/terremoti-in-sciame-viaggio-nel-cuore-del-pollino-per-svelare-i-misteri-della-terra/)
+- INGV — Evento sismico del 9 novembre 2022 Ml 5.7 (Mw 5.5) al largo della costa marchigiana pesarese, blog INGVterremoti — [link](https://ingvterremoti.com/2022/11/09/evento-sismico-del-09-novembre-2022-ml-5-7-mw-5-5-al-largo-della-costa-marchigiana-pesarese/)
+- Amato, A. (INGV) — Alcune riflessioni in caso di una sequenza sismica come quella di Sora-Balsorano del 7 novembre 2019. Blog INGVterremoti, 11 novembre 2019 — [link](https://ingvterremoti.com/2019/11/11/alcune-riflessioni-in-caso-di-una-sequenza-sismica-come-quella-di-sora-balsorano-del-7-novembre-2019/)
+- Amato, A. (INGV) — Sequenza sismica in provincia di Fermo, 4-10 maggio 2020. Blog INGVterremoti, 10 maggio 2020 — [link](https://ingvterremoti.com/2020/05/10/sequenza-sismica-in-provincia-di-fermo-4-10-maggio-2020/)
+- INGV — Catalogo dei terremoti, servizio web FDSN (scosse di magnitudo 2 o più nelle due aree del grafico; consultato il 6 dicembre 2026) — [link](https://webservices.ingv.it/fdsnws/event/1/)
+- Dipartimento della Protezione Civile, Io non rischio — Terremoto: cosa fare — [link](https://iononrischio.protezionecivile.it/it/preparati/terremoto/cosa-fare/)
+- Masi, A., Mucciarelli, M., Chiauzzi, L., Camassi, R., Loperte, G. e Santarsiero, G. (2014). Emergency preparedness activities performed during an evolving seismic swarm: the experience of the Pollino (southern Italy) sequence. Bollettino di Geofisica Teorica ed Applicata, 55(3), 665–682, doi 10.4430/bgta0115 — [link](https://bgo.ogs.it/provapage.php?id_articolo=635)
+- Passarelli, L., Hainzl, S., Cesca, S. e altri (2015). Aseismic transient driving the swarm-like seismic sequence in the Pollino range, Southern Italy. Geophysical Journal International, 201(3), 1553–1567 — [link](https://doi.org/10.1093/gji/ggv111)
+- Cheloni, D., D’Agostino, N., Selvaggi, G. e altri (2017). Aseismic transient during the 2010–2014 seismic swarm: evidence for longer recurrence of M ≥ 6.5 earthquakes in the Pollino gap (Southern Italy)? Scientific Reports, 7, 576 — [link](https://doi.org/10.1038/s41598-017-00649-z)
+- Vidale, J. E. e Shearer, P. M. (2006). A survey of 71 earthquake bursts across southern California: Exploring the role of pore fluid pressure fluctuations and aseismic slip as drivers. Journal of Geophysical Research: Solid Earth, 111(B5) — [link](https://doi.org/10.1029/2005JB004034)
+- Hainzl, S. e Ogata, Y. (2005). Detecting fluid signals in seismicity data through statistical earthquake modeling. Journal of Geophysical Research: Solid Earth, 110(B5) — [link](https://doi.org/10.1029/2004JB003247)
+- Shapiro, S. A., Huenges, E. e Borm, G. (1997). Estimating the crust permeability from fluid-injection-induced seismic emission at the KTB site. Geophysical Journal International, 131(2), F15–F18 — [link](https://doi.org/10.1111/j.1365-246X.1997.tb01215.x)
+- Ross, Z. E., Cochran, E. S., Trugman, D. T. e Smith, J. D. (2020). 3D fault architecture controls the dynamism of earthquake swarms. Science, 368(6497), 1357–1361 — [link](https://doi.org/10.1126/science.abb0779)
 
 #### Quando il terreno diventa liquido
 
@@ -778,7 +801,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 48 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 49 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -844,6 +867,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - DM 17 gennaio 2018, Norme Tecniche per le Costruzioni (NTC 2018), GU n. 42 del 20 febbraio 2018, S.O. n. 8 (formula \[3.2.0\] e tabelle 2.4.I, 2.4.II e 3.2.I) — [link](https://www.gazzettaufficiale.it/eli/gu/2018/02/20/42/so/8/sg/pdf)
 - Vallée, M. & Douet, V. (2016). A new database of source time functions (STFs) extracted from the SCARDEC method. Physics of the Earth and Planetary Interiors, 257, 149–157. Database SCARDEC, IPGP — [link](https://doi.org/10.1016/j.pepi.2016.05.012)
 - INGV — servizio web FDSN delle stazioni, rete IV (Rete Sismica Nazionale) — [link](https://webservices.ingv.it/fdsnws/station/1/)
+- INGV — servizio web FDSN degli eventi (catalogo dei terremoti) — [link](https://webservices.ingv.it/fdsnws/event/1/)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

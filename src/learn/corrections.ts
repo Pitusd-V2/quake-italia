@@ -14,6 +14,20 @@ export interface Correzione {
 
 export const CORREZIONI: Correzione[] = [
   {
+    data: '2026-12-06',
+    pagina: 'Foreshock: le scosse che si riconoscono solo dopo',
+    link: '/capire/foreshock',
+    prima: 'Diceva che la sequenza del Pollino «si esaurì nel maggio 2013».',
+    ora: 'Il maggio 2013 è la fine della parte principale secondo il metodo che l’INGV usa per delimitare le sequenze. Lo sciame nel suo insieme, iniziato nel 2010, è andato avanti più debole fino al 2014 (INGV, Speciale 2014).',
+  },
+  {
+    data: '2026-12-06',
+    pagina: 'Repliche e sequenze',
+    link: '/capire/repliche-e-sequenze',
+    prima: 'Diceva che lo sciame del Pollino, iniziato nell’ottobre 2010, «era ancora in corso nel 2015».',
+    ora: 'Lo sciame è andato avanti dal 2010 al 2014. Lo studio citato, che lo diceva ancora in corso, era stato scritto nel 2014 con dati fino a marzo di quell’anno.',
+  },
+  {
     data: '2026-12-05',
     pagina: 'Campi Flegrei: la caldera che respira',
     link: '/capire/campi-flegrei',

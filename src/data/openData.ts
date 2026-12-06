@@ -740,6 +740,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'sciami',
+    titolo: 'Sciame del Pollino e sequenza della costa marchigiana: le scosse di magnitudo 2 o più in 36 mesi',
+    articolo: 'gli-sciami-sismici',
+    fonte: {
+      nome: 'INGV — servizio web FDSN degli eventi (catalogo dei terremoti)',
+      url: 'https://webservices.ingv.it/fdsnws/event/1/',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Due rettangoli di latitudine e longitudine scelti da noi: Pollino (39,80–40,02° N, 15,85–16,20° E) dal 1° ottobre 2010 e costa marchigiana (43,80–44,20° N, 13,10–13,60° E) dal 1° ottobre 2022, 36 mesi ciascuno, magnitudo 2 o più. Per ogni caso: tempo in giorni dall’inizio e magnitudo di ogni scossa, scosse per mese, la più forte e quante scosse sono arrivate prima di lei. Le magnitudo sono quelle del catalogo, di tipo diverso (ML, Mw).',
+    script: 'scripts/build-sciami-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',
