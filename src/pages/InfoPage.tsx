@@ -26,8 +26,8 @@ export function InfoPage() {
         <p>
           <strong>Quake Italia è nato per loro</strong>, per chi vive ai Campi Flegrei e a Napoli: per dare una risposta
           chiara, vera e tranquilla, proprio quando serve. Poi abbiamo capito che le stesse domande se le fa tutta l’Italia,
-          da Norcia a Catania, e il progetto è cresciuto con lei. Con un secondo obiettivo: che, passata la paura, chi vuole possa
-          capire davvero cosa succede sotto i suoi piedi.
+          da Norcia a Catania, e il progetto è cresciuto con lei. E con quello che oggi ne è il cuore: che, passata la paura,
+          chi vuole possa capire davvero cosa succede sotto i suoi piedi, con gli articoli di «Capire».
         </p>
         <p>
           Sui terremoti in Italia si sa moltissimo. L’INGV registra ogni scossa, giorno e notte; ogni comune ha la sua

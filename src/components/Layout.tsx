@@ -32,9 +32,11 @@ const learnItem = (section: string[]): NavItem => ({ to: '/capire', label: 'Capi
 
 // Niente cassetto «Altro»: ogni voce dice cosa c'è dentro. Le stesse 5 voci, con le stesse icone, sul telefono
 // e sul computer. «Analisi» (per esperti) è dentro «Capire»; Impostazioni a destra su computer, in «Il mio comune» sul telefono.
-const MAIN_ITEMS: NavItem[] = [HOME_ITEM, QUAKES_ITEM, TOWN_ITEM, SAFETY_ITEM];
-const BOTTOM_NAV: NavItem[] = [...MAIN_ITEMS, learnItem(['/capire', '/e-vero', '/analisi', '/come-scriviamo'])];
-const TOP_NAV: NavItem[] = [...MAIN_ITEMS, learnItem(['/capire', '/e-vero', '/analisi', '/come-scriviamo'])];
+// «Capire» sta al centro: gli articoli sono l'anima del progetto (6/12/2026).
+const LEARN_ITEM = learnItem(['/capire', '/e-vero', '/analisi', '/come-scriviamo']);
+const NAV_ITEMS: NavItem[] = [HOME_ITEM, QUAKES_ITEM, LEARN_ITEM, TOWN_ITEM, SAFETY_ITEM];
+const BOTTOM_NAV = NAV_ITEMS;
+const TOP_NAV = NAV_ITEMS;
 
 /** true se `pathname` è la pagina `base` o una sua sotto-pagina (es. /capire/magnitudo). */
 function isUnder(pathname: string, base: string) {
@@ -160,8 +162,8 @@ export function Layout() {
             <NavLinks items={TOP_NAV} className="top-nav__link" />
           </nav>
           {/* Su computer: Impostazioni con la scritta, in stile leggero. Sul telefono stanno in «Il mio comune». */}
-          <NavLink to="/impostazioni" className="header-settings">
-            <Settings aria-hidden="true" /> Impostazioni
+          <NavLink to="/impostazioni" className="header-settings" title="Impostazioni">
+            <Settings aria-hidden="true" /> <span className="header-settings__label">Impostazioni</span>
           </NavLink>
           <Link to="/ho-sentito" className="btn--felt-small" aria-label="Ho sentito una scossa">
             <Ear aria-hidden="true" />

@@ -22,7 +22,8 @@ import { QuakeCard } from '../components/QuakeCard';
 import { PlacePicker } from '../components/PlacePicker';
 import { SpeakButton } from '../components/Actions';
 import { ErrorBox, LoadingCards } from '../components/ui';
-import { HomeReading } from '../learn/HomeReading';
+import { HomeReading, useFeaturedReading } from '../learn/HomeReading';
+import { CATALOG } from '../learn/catalog';
 
 type Tone = 'ok' | 'info' | 'warn' | 'danger';
 
@@ -203,9 +204,15 @@ function Welcome({ onPicked }: { onPicked: (home: Place) => void }) {
         </span>
         <ChevronRight aria-hidden="true" />
       </Link>
+      {/* Gli articoli sono l'anima del progetto (deciso con l'utente il 6/12/2026): lo dice già la presentazione. */}
       <p className="lead">
         Quake Italia è nato a Napoli, ai Campi Flegrei, per dare una risposta chiara, vera e tranquilla quando la terra
-        trema. Usa i dati ufficiali dell’INGV e, per ogni numero, ti dice da dove viene.
+        trema. Il suo cuore sono gli articoli di «Capire»:{' '}
+        <Link to="/capire" className="strong">
+          {CATALOG.length} articoli
+        </Link>{' '}
+        che spiegano i terremoti in modo semplice, con fonti ufficiali e scientifiche verificate. Per le scosse usa i dati ufficiali
+        dell’INGV e, per ogni numero, ti dice da dove viene.
       </p>
       <ul className="welcome-facts">
         <li>
@@ -304,6 +311,19 @@ export function HomePage() {
     data?.status.tone === 'warn' ||
     data?.status.tone === 'danger' ||
     !!feed.data?.some((q) => q.mag >= 4 && now.getTime() - q.time.getTime() <= 3 * 3_600_000);
+  /**
+   * Giorno tranquillo: niente da raccontare vicino a casa né in Italia. Sono quasi tutti i giorni, e in quei giorni gli
+   * articoli salgono subito sotto lo stato. Non durante il benvenuto né con «Per cominciare» aperto (hanno già le letture).
+   */
+  const calm =
+    data?.status.tone === 'ok' && !data.sequence && !urgent && !firstSteps.show && (!!home || settings.onboarded);
+  const reading = useFeaturedReading(now);
+  const featured = calm && !reading.closed;
+  /**
+   * Un solo blocco di letture alla volta: con «Per cominciare» aperto le letture sono già lì (legate al posto), e un
+   * secondo elenco più in basso confonderebbe. Fa eccezione una sequenza vicina: allora contano le domande di quel momento.
+   */
+  const listBelow = !featured && (!firstSteps.show || !!data?.sequence);
 
   return (
     <div className="container stack-lg">
@@ -361,6 +381,10 @@ export function HomePage() {
           La scheda del comune non c'è più: zona e storia stanno in «Il mio comune», a un tocco dal menu. */}
       {home && <PrepareReminder calm={data?.status.tone === 'ok'} />}
 
+      {/* Gli articoli in evidenza vengono DOPO gli avvisi del posto (situazione dei Campi Flegrei, promemoria e simili),
+          che restano sempre sopra. Si possono chiudere: allora torna il solito elenco in fondo. */}
+      {featured && <HomeReading now={now} featured onClose={reading.close} />}
+
       {/* Sopra c'è solo quello che serve subito; il resto si apre con un solo pulsante grande.
           Il focus resta sul pulsante (schema "disclosure"): il contenuto compare subito sotto. */}
       <button
@@ -378,8 +402,8 @@ export function HomePage() {
         {moreOpen && <HomeMore data={data} home={home} radiusKm={settings.radiusKm} now={now} />}
       </div>
 
-      {/* Gli articoli di «Capire», sempre visibili ma sotto le notizie: durante una sequenza, le domande di quel momento. */}
-      <HomeReading now={now} sequence={data?.sequence} />
+      {/* Gli articoli di «Capire» negli altri giorni: sotto le notizie; durante una sequenza, le domande di quel momento. */}
+      {listBelow && <HomeReading now={now} sequence={data?.sequence} />}
     </div>
   );
 }

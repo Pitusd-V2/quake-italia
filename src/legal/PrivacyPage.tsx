@@ -86,8 +86,8 @@ export function PrivacyPage() {
             <li>le voci della checklist «Prepara la tua casa» che hai spuntato;</li>
             <li>gli articoli di «Capire» che hai letto, per mostrarti da dove continuare;</li>
             <li>
-              lo stato di alcuni riquadri (per esempio se hai chiuso «Per cominciare» o quando ti abbiamo ricordato di
-              preparare la casa), per non mostrarteli più del necessario.
+              lo stato di alcuni riquadri (per esempio se hai chiuso «Per cominciare» o «Da leggere oggi», o quando ti abbiamo
+              ricordato di preparare la casa), per non mostrarteli più del necessario.
             </li>
           </ul>
           <p>

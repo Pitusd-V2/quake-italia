@@ -762,6 +762,15 @@
   /* Anche lo spazio tra icona e scritta in px: in rem cresceva con il testo e mandava a capo il menu. */
   .top-nav__link { gap: 6px; }
 }
+/* Tra 1100 e 1279px le cinque voci, «Impostazioni» e «Ho sentito» non stanno in una riga (mancano circa 20px):
+   «Impostazioni» diventa solo l'ingranaggio, con il nome per i lettori di schermo e al passaggio del mouse. */
+@media (min-width: 1100px) and (max-width: 1279px) {
+  .header-settings { min-width: 44px; justify-content: center; }
+  .header-settings__label {
+    position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+    clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+  }
+}
 @media (min-width: 1100px) and (max-width: 1399px) {
   .app-header__inner { gap: 14px; }
   .header-settings { padding: 0 2px; }

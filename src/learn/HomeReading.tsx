@@ -1,6 +1,9 @@
+import { useState } from 'react';
 import { Link } from 'react-router';
+import { readRaw, writeJson } from '../lib/storage';
 import { ArrowRight, BookOpen, ChevronRight } from 'lucide-react';
 import { CATALOG, findCard } from './catalog';
+import { PERCORSI } from './percorsi';
 import { contextOf, slugsForQuake } from './suggest';
 import type { ArticleCard } from './articleTypes';
 import type { Quake } from '../lib/types';
@@ -55,10 +58,99 @@ export function homeReadingItems(now: Date, sequence?: Quake): { urgent: boolean
   return { urgent: false, items };
 }
 
-/** Il blocco «Da leggere» della home: porta a «Capire», sotto le notizie (mai davanti). */
-export function HomeReading({ now, sequence }: { now: Date; sequence?: Quake }) {
+/** L'articolo in evidenza che la persona ha chiuso (solo sul dispositivo). */
+const CLOSED_KEY = 'quakeitalia:da-leggere-chiuso:v1';
+
+/** Lo stato salvato può essere stato modificato a mano: conta solo uno slug scritto bene. */
+export function closedSlug(raw: unknown): string | undefined {
+  const r = (raw && typeof raw === 'object' ? raw : {}) as Record<string, unknown>;
+  return typeof r.slug === 'string' && /^[a-z0-9-]+$/.test(r.slug) ? r.slug : undefined;
+}
+
+/**
+ * «Chiudi» sul riquadro in evidenza: nasconde QUELL'articolo. Quando in evidenza ne arriva un altro (un articolo nuovo),
+ * il riquadro torna. Intanto gli articoli restano nel solito elenco in fondo alla pagina.
+ */
+export function useFeaturedReading(now: Date) {
+  const current = homeReadingItems(now).items[0]?.card.slug;
+  const [closed, setClosed] = useState(() => closedSlug(readRaw(CLOSED_KEY)));
+  return {
+    closed: !!current && closed === current,
+    close: () => {
+      if (!current) return;
+      writeJson(CLOSED_KEY, { slug: current });
+      setClosed(current);
+    },
+  };
+}
+
+const percorsoDi = (id: string) => PERCORSI.find((p) => p.id === id)?.titolo;
+
+/**
+ * Il blocco «Da leggere» della home: porta a «Capire».
+ * - Nei giorni tranquilli (`featured`) sta subito sotto lo stato: il primo articolo è in evidenza, con la sua domanda
+ *   e il sottotitolo, gli altri due sotto come domande.
+ * - Negli altri giorni sta sotto le notizie (mai davanti), come elenco di domande.
+ */
+export function HomeReading({ now, sequence, featured = false, onClose }: { now: Date; sequence?: Quake; featured?: boolean; onClose?: () => void }) {
   const { urgent, items } = homeReadingItems(now, sequence);
   if (!items.length) return null;
+  if (featured && !urgent) {
+    const [first, ...rest] = items;
+    const percorso = percorsoDi(first.card.percorso);
+    return (
+      <section className="card stack home-reading home-reading--featured" aria-labelledby="home-reading-title">
+        <h2 id="home-reading-title" className="icon-title">
+          <BookOpen aria-hidden="true" /> Da leggere oggi
+        </h2>
+        <Link to={`/capire/${first.card.slug}`} className="home-feature">
+          <span className="home-feature__kicker">
+            {first.badge && <span className="badge-new">{first.badge}</span>}
+            {first.note ?? (percorso ? `Percorso «${percorso}»` : 'Capire')}
+          </span>
+          <span className="home-feature__q">{first.card.domanda}</span>
+          <span className="home-feature__sub">{first.card.sottotitolo}</span>
+          <span className="home-feature__meta">
+            {first.card.titolo} · {first.card.minuti} minuti
+            <span className="home-feature__go">
+              Leggi <ArrowRight aria-hidden="true" />
+            </span>
+          </span>
+        </Link>
+        {rest.length > 0 && (
+          <ul className="ask-list">
+            {rest.map(({ card, badge, note }) => (
+              <li key={card.slug}>
+                <Link to={`/capire/${card.slug}`} className="ask">
+                  <span>
+                    <span className="strong">
+                      {badge && <span className="badge-new">{badge}</span>}
+                      {card.domanda}
+                    </span>
+                    <span className="small muted">
+                      {note ? `${note} · ` : ''}
+                      {card.minuti} minuti
+                    </span>
+                  </span>
+                  <ChevronRight aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+        <div className="home-reading__foot">
+          <Link to="/capire" className="home-reading__all">
+            Tutti i {CATALOG.length} articoli di Capire <ArrowRight aria-hidden="true" />
+          </Link>
+          {onClose && (
+            <button type="button" className="btn btn--ghost" onClick={onClose} aria-label="Chiudi «Da leggere oggi»">
+              Chiudi
+            </button>
+          )}
+        </div>
+      </section>
+    );
+  }
   return (
     <section className="card stack home-reading" aria-labelledby="home-reading-title">
       <h2 id="home-reading-title" className="icon-title">
