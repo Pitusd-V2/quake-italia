@@ -42,6 +42,7 @@ export const SUGGESTED = [
   'foreshock',
   'agibilita-dopo-una-scossa',
   'allerta-sismica-precoce',
+  'la-profondita-conta',
   'magnitudo-e-intensita',
   'effetti-di-sito',
   'come-si-trova-un-terremoto',
@@ -74,6 +75,8 @@ export function slugsForQuake(q: QuakeContext): string[] {
   // Con danni in casa, prima di tutto: si può restare? (sempre con il rimando ai tecnici, nell'articolo).
   if (q.feltAtHome === 'damage') add('agibilita-dopo-una-scossa');
   if (q.feltAtHome === 'damage' || q.feltAtHome === 'strong' || q.feltAtHome === 'felt') {
+    // Scossa molto superficiale (come ai vulcani): «così piccola, perché così forte?».
+    if (q.depthKm <= 5) add('la-profondita-conta');
     add('magnitudo-e-intensita');
     add('effetti-di-sito');
   }

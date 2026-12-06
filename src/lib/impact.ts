@@ -11,14 +11,19 @@ import { distanceKm, formatKm, hypocentralKm } from './geo';
 import type { LatLon, Place, Quake } from './types';
 
 /**
- * Intensità stimata (scala Mercalli) in un punto, senza effetti di sito.
+ * Intensità stimata (scala Mercalli modificata, MMI) in un punto, senza effetti di sito.
  * Allen, Wald & Worden (2012), «Intensity attenuation for active crustal regions», J. Seismology 16:409–433,
  * versione con distanza ipocentrale (coefficienti come in OpenQuake, AllenEtAl2012Rhypo). Incertezza tipica ±1 grado.
  */
 export function intensityAt(q: Quake, at: LatLon): number {
-  const r = hypocentralKm(distanceKm(at, q), q.depthKm);
-  const rm = -0.209 + 2.042 * Math.exp(q.mag - 5);
-  let i = 2.085 + 1.428 * q.mag - 1.402 * Math.log(Math.sqrt(r * r + rm * rm));
+  return intensityAtDistance(q.mag, q.depthKm, distanceKm(at, q));
+}
+
+/** La stessa formula, dati magnitudo, profondità e distanza dall'epicentro (km): la usa anche il grafico di «La profondità conta». */
+export function intensityAtDistance(mag: number, depthKm: number, epicentralKm: number): number {
+  const r = hypocentralKm(epicentralKm, depthKm);
+  const rm = -0.209 + 2.042 * Math.exp(mag - 5);
+  let i = 2.085 + 1.428 * mag - 1.402 * Math.log(Math.sqrt(r * r + rm * rm));
   if (r > 50) i += 0.078 * Math.log(r / 50);
   return Math.max(1, i);
 }

@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 445 fonti in 28 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 460 fonti in 29 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -361,6 +361,29 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Mazza, S. e altri (2012). AIDA – Seismic data acquisition, processing, storage and distribution at the National Earthquake Center, INGV. Annals of Geophysics, 55(4) — [link](https://doi.org/10.4401/ag-6145)
 - Michelini, A. e altri (2016). The Italian National Seismic Network and the earthquake and tsunami monitoring and surveillance systems. Advances in Geosciences, 43 — [link](https://doi.org/10.5194/adgeo-43-31-2016)
 - Marchetti, A. e altri (2016). The Italian Seismic Bulletin: strategies, revised pickings and locations of the central Italy seismic sequence. Annals of Geophysics, 59 — [link](https://doi.org/10.4401/ag-7169)
+
+#### La profondità conta
+
+*Le basi* · [leggi l’articolo](contenuti/articoli/la-profondita-conta.mdx)
+
+- INGV, Osservatorio Vesuviano — Bollettino di sorveglianza Campi Flegrei, marzo 2025 — [link](https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-cf/anno-2025-3/1754-bollettino-mensile-campi-flegrei-2025-03/file)
+- INGV — Campi Flegrei: il terremoto del 13 marzo 2025 (Md 4.4) e il punto sul bradisismo, blog INGVterremoti, 14 marzo 2025 — [link](https://ingvterremoti.com/2025/03/14/campi-flegrei-il-terremoto-del-13-marzo-2025-md-4-4-e-il-punto-sul-bradisismo/)
+- Dipartimento della Protezione Civile — Decreto del Ministro del 13 marzo 2025, mobilitazione del Servizio nazionale per i Campi Flegrei — [link](https://www.protezionecivile.gov.it/static/d5fcd92d365ec2605106c80e0b191e17/dm-del-13-marzo-2025-mobilitazione-snpc-campi-flegrei.pdf)
+- INGV — Hai Sentito Il Terremoto, evento 41908352 (Campi Flegrei, 13 marzo 2025): intensità per comune — [link](https://e.hsit.it/41908352/index.html)
+- INGV — Evento sismico di magnitudo ML 4.2 (Mw 4.2) in provincia di Cosenza, 29 novembre 2024, blog INGVterremoti — [link](https://ingvterremoti.com/2024/11/29/mangone42/)
+- INGV — Terremoto Mw 4.1, 2 km E Mangone (CS), 29 novembre 2024: pagina dell’evento (Bollettino Sismico Italiano) — [link](https://terremoti.ingv.it/event/40949681)
+- INGV — Hai Sentito Il Terremoto, evento 40949681 (Mangone, 29 novembre 2024): intensità per comune — [link](https://e.hsit.it/40949681/index.html)
+- INGV — Il terremoto del 2 giugno 2026 (Mw 6.1, ML 6.2) e l’attenuazione delle onde sismiche nelle zone di subduzione, blog INGVterremoti, 17 giugno 2026 — [link](https://ingvterremoti.com/2026/06/17/il-terremoto-del-2-giugno-2026-mw-6-1-ml-6-2-e-lattenuazione-delle-onde-sismiche-nelle-zone-di-subduzione/)
+- INGV, Osservatorio Vesuviano e Regione Molise — Cos’è il terremoto? (quaderno divulgativo) — [link](https://www.ov.ingv.it/ov/doc/terremoti.pdf)
+- USGS — At what depth do earthquakes occur? What is the significance of the depth? — [link](https://www.usgs.gov/faqs/what-depth-do-earthquakes-occur-what-significance-depth)
+- USGS — Determining the Depth of an Earthquake — [link](https://www.usgs.gov/programs/earthquake-hazards/determining-depth-earthquake)
+- INGV — Terremoti profondi nel Mar Tirreno: caratteristiche e risentimento, blog INGVterremoti, 10 marzo 2026 — [link](https://ingvterremoti.com/2026/03/10/terremoti-profondi-nel-mar-tirreno-caratteristiche-e-risentimento/)
+- USGS — Earthquake Magnitude, Energy Release, and Shaking Intensity — [link](https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity)
+- Allen, T. I., Wald, D. J. e Worden, C. B. (2012). Intensity attenuation for active crustal regions. Journal of Seismology, 16(3), 409–433 — [link](https://doi.org/10.1007/s10950-012-9278-7)
+- Pasolini, C., Albarello, D., Gasperini, P., D’Amico, V. e Lolli, B. (2008). The Attenuation of Seismic Intensity in Italy, Part II: Modeling and Validation. Bulletin of the Seismological Society of America, 98(2), 692–708 — [link](https://doi.org/10.1785/0120070021)
+- Gomez-Capera, A. A., Santulin, M., D’Amico, M., D’Amico, V., Locati, M., Meletti, C. e Varini, E. (2024). Macroseismic intensity attenuation models calibrated in Mw for Italy. Bulletin of Earthquake Engineering, 22(3), 795–843 — [link](https://doi.org/10.1007/s10518-023-01822-8)
+- Carletti, F. e Gasperini, P. (2003). Lateral variations of seismic intensity attenuation in Italy. Geophysical Journal International, 155(3), 839–856 — [link](https://doi.org/10.1111/j.1365-246X.2003.02073.x)
+- Sbarra, P., Burrato, P., Tosi, P., Vannoli, P., De Rubeis, V. e Valensise, G. (2019). Inferring the depth of pre-instrumental earthquakes from macroseismic intensity data: a case-history from Northern Italy. Scientific Reports, 9, 15583 — [link](https://doi.org/10.1038/s41598-019-51966-4)
 
 #### Effetti di sito: perché due case vicine tremano in modo diverso
 

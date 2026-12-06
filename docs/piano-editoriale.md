@@ -29,7 +29,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 7 | Onde e sismografi: come si «ascolta» la Terra | Come fanno gli strumenti a sentire una scossa lontana? | Scritto: `onde-e-sismografi` (5/12/2026) | ✅ ★ |
 | 8 | ML, Md, Mw: perché la magnitudo cambia | Perché due siti danno numeri diversi per la stessa scossa? | Scritto: `perche-la-magnitudo-cambia` (4/11/2026) | ✅ ★ |
 | 9 | Come l’INGV localizza un terremoto in pochi minuti | Cosa succede nella sala di sorveglianza dopo una scossa? | Scritto: `come-si-trova-un-terremoto` (4/11/2026) | ✅ ★ |
-| 10 | La profondità conta | Perché alcune scosse piccole si sentono fortissimo? | Catalogo INGV; Allen, Wald & Worden (2012) | 🆕 |
+| 10 | La profondità conta | Perché alcune scosse piccole si sentono fortissimo? | Scritto: `la-profondita-conta` (6/12/2026) | ✅ |
 | 11 | Il terreno amplifica: gli effetti di sito | Perché due case vicine tremano in modo diverso? | Scritto: `effetti-di-sito` (8/11/2026) | ✅ ★ |
 | 12 | Foreshock: avvisano prima? | Una scossa può annunciarne una più forte? | Scritto: `foreshock` (28/11/2026) | ✅ ★ |
 | 13 | Gli sciami sismici | Tante scosse simili: cosa vuol dire? | INGV *(da individuare: studi italiani sugli sciami)* | 🆕 |
