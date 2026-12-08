@@ -104,6 +104,8 @@ export function SequencePage() {
 
   const p = placeText(main.place);
   const lvl = magLevel(main.mag, main.depthKm);
+  // Da «Forte» in su (o una scossa molto superficiale che sale di livello) sono possibili danni: consigli da scossa forte.
+  const strong = lvl.level >= 4;
   const summary = data
     ? `${capitalize(formatWhen(main.time, now))} c'è stata una scossa ${lvl.name.toLowerCase()} di magnitudo ${formatMag(main.mag)} vicino a ${p.main}. ` +
       (data.after.length
@@ -187,17 +189,31 @@ export function SequencePage() {
           <Info aria-hidden="true" /> Cosa è normale sapere
         </h2>
         <ul className="advice">
-          <li>Dopo una scossa forte è normale che ne arrivino altre (le <span className="strong">repliche</span>), anche per giorni o settimane.</li>
-          <li>Di solito le repliche sono più deboli e diventano meno frequenti col passare del tempo.</li>
-          <li>
-            Nessuno però può dire se arriverà una scossa più forte: per questo è giusto restare prudenti anche quando
-            sembra tutto calmo.
-          </li>
-          <li>Non rientrare in edifici danneggiati finché un tecnico non li ha controllati.</li>
-          <li>
-            Dopo giorni di scosse capita a molte persone di sentire tremare anche quando è tutto fermo: è il{' '}
-            <Link to="/capire/mal-da-terremoto">«mal da terremoto»</Link>. È comune e di solito passa da solo.
-          </li>
+          {strong ? (
+            <>
+              <li>Dopo una scossa forte è normale che ne arrivino altre (le <span className="strong">repliche</span>), anche per giorni o settimane.</li>
+              <li>Di solito le repliche sono più deboli e diventano meno frequenti col passare del tempo.</li>
+              <li>
+                Nessuno però può dire se arriverà una scossa più forte: per questo è giusto restare prudenti anche quando
+                sembra tutto calmo.
+              </li>
+              <li>Non rientrare in edifici danneggiati finché un tecnico non li ha controllati.</li>
+            </>
+          ) : (
+            <>
+              <li>
+                Anche dopo una scossa come questa possono arrivarne altre (le <span className="strong">repliche</span>): di solito
+                sono più deboli e diventano sempre più rare.
+              </li>
+              <li>Nessuno può dire in anticipo se arriverà una scossa più forte: succede di rado, ma è utile sapere cosa fare.</li>
+            </>
+          )}
+          {(strong || (data?.after.length ?? 0) >= 10) && (
+            <li>
+              Dopo giorni di scosse capita a molte persone di sentire tremare anche quando è tutto fermo: è il{' '}
+              <Link to="/capire/mal-da-terremoto">«mal da terremoto»</Link>. È comune e di solito passa da solo.
+            </li>
+          )}
           <li>
             Segui le fonti ufficiali: il tuo Comune, la Protezione Civile, l’INGV. Diffida delle «previsioni» sui social:{' '}
             <Link to="/e-vero">ecco le voci più comuni, e perché sono false</Link>.
