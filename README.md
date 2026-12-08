@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 491 fonti in 31 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 493 fonti in 31 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -168,6 +168,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Anderlini, L., Serpelloni, E. e Belardinelli, M. E. (2016). Creep and locking of a low-angle normal fault: insights from the Altotiberina fault in the Northern Apennines (Italy). Geophysical Research Letters, 43(9), 4321–4329 — [link](https://doi.org/10.1002/2016GL068604)
 - Wells, D. L. e Coppersmith, K. J. (1994). New empirical relationships among magnitude, rupture length, rupture width, rupture area, and surface displacement. Bulletin of the Seismological Society of America, 84(4), 974–1002 — [link](https://doi.org/10.1785/BSSA0840040974)
 - Kanamori, H. e Brodsky, E. E. (2004). The physics of earthquakes. Reports on Progress in Physics, 67(8), 1429–1496 — [link](https://doi.org/10.1088/0034-4885/67/8/R03)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV (magnitudo dell’Irpinia 1980) — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 
 #### Quanto dura un terremoto?
 
@@ -182,6 +183,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Vallée, M. e Douet, V. (2016). A new database of source time functions (STFs) extracted from the SCARDEC method. Physics of the Earth and Planetary Interiors, 257, 149–157. Database SCARDEC (IPGP), dati del grafico: terremoti dal 1992 al 2024, elaborazione di Quake Italia — [link](https://doi.org/10.1016/j.pepi.2016.05.012)
 - Vallée, M. (2013). Source time function properties indicate a strain drop independent of earthquake depth and magnitude. Nature Communications, 4, 2606 — [link](https://doi.org/10.1038/ncomms3606)
 - Bello, S., de Nardis, R., Scarpa, R., Brozzetti, F., Cirillo, D., Ferrarini, F. e altri (2021). Fault Pattern and Seismotectonic Style of the Campania–Lucania 1980 Earthquake (Mw 6.9, Southern Italy): New Multidisciplinary Constraints. Frontiers in Earth Science, 8, 608063 — [link](https://doi.org/10.3389/feart.2020.608063)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV (magnitudo dell’Irpinia 1980) — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Ishii, M., Shearer, P. M., Houston, H. e Vidale, J. E. (2005). Extent, duration and speed of the 2004 Sumatra–Andaman earthquake imaged by the Hi-Net array. Nature, 435, 933–936 — [link](https://doi.org/10.1038/nature03675)
 - Simons, M. e altri (2011). The 2011 Magnitude 9.0 Tohoku-Oki Earthquake: Mosaicking the Megathrust from Seconds to Centuries. Science, 332, 1421–1425 — [link](https://doi.org/10.1126/science.1206731)
 - Ammon, C. J., Kanamori, H., Lay, T. e Velasco, A. A. (2006). The 17 July 2006 Java tsunami earthquake. Geophysical Research Letters, 33, L24308 — [link](https://doi.org/10.1029/2006GL028005)
@@ -204,6 +206,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - INGV — La scala MCS (Database Fotografico Macrosismico) — [link](https://dfm.ingv.it/?page=scale.mcs)
 - INGV — «Hai Sentito Il Terremoto?»: informazioni sul sito e sui dati — [link](https://www.hsit.it/explain.html)
 - Tosi, P., De Rubeis, V., Sbarra, P. & Sorrentino, D. (2026). Hai Sentito Il Terremoto (HSIT) – Macroseismic intensity database 2007-2024, version 4. INGV — [link](https://doi.org/10.13127/HSIT/I.4)
+- ISPRA — Annuario dei dati ambientali 2017, capitolo 15 «Pericolosità geologiche», indicatore «Effetti ambientali dei terremoti» (scala ESI 2007) — [link](https://www.isprambiente.gov.it/files2018/pubblicazioni/stato-ambiente/annuario/15_Pericolositgeologiche_2017_finale.pdf)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/cpti/cpti15.4)
 - Grünthal, G. (a cura di) (2019). Scala Macrosismica Europea 1998 (EMS-98). Edizione italiana a cura di Tertulliani, A., Azzaro, R. & Buffarini, G. Cahiers du Centre Européen de Géodynamique et de Séismologie, 32 (originale: vol. 15, 1998) — [link](https://doi.org/10.2312/EMS-98.full.it)
 - Musson, R. M. W., Grünthal, G. & Stucchi, M. (2010). The comparison of macroseismic intensity scales. Journal of Seismology, 14(2), 413–428 — [link](https://doi.org/10.1007/s10950-009-9172-0)
@@ -471,6 +474,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Papathanassiou, G., Caputo, R. e Rapti-Caputo, D. (2012). Liquefaction phenomena along the paleo-Reno River caused by the May 20, 2012, Emilia (northern Italy) earthquake. Annals of Geophysics, 55(4) — [link](https://doi.org/10.4401/ag-6147)
 - Caputo, R., Poli, M. E., Minarelli, L., Rapti, D., Sboras, S., Stefani, M. e Zanferrari, A. (2016). Palaeoseismological evidence for the 1570 Ferrara earthquake, Italy. Tectonics, 35, 1423–1445 — [link](https://doi.org/10.1002/2016TC004238)
 - Martino, S., Prestininzi, A. e Romeo, R. W. (2014). Earthquake-induced ground failures in Italy from a reviewed database. Natural Hazards and Earth System Sciences, 14, 799–814 — [link](https://doi.org/10.5194/nhess-14-799-2014)
+- Martino, S. (2017). Earthquake-induced landslides in Italy: from the distribution of effects to the hazard mapping. Italian Journal of Engineering Geology and Environment, Special Issue 1, 53–67, doi 10.4408/IJEGE.2017-01.O-04 — [link](https://rosa.uniroma1.it/engineering_geology_environment/article/view/908)
 - Quigley, M. C., Bastin, S. e Bradley, B. A. (2013). Recurrent liquefaction in Christchurch, New Zealand, during the Canterbury earthquake sequence. Geology, 41(4), 419–422 — [link](https://doi.org/10.1130/G33944.1)
 - Fasano, G., De Sarno, D., Bilotta, E. e Flora, A. (2019). Design of horizontal drains for the mitigation of liquefaction risk. Soils and Foundations, 59(5), 1537–1551 — [link](https://doi.org/10.1016/j.sandf.2019.07.004)
 

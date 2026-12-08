@@ -14,6 +14,27 @@ export interface Correzione {
 
 export const CORREZIONI: Correzione[] = [
   {
+    data: '2026-12-08',
+    pagina: 'Quando il terreno diventa liquido',
+    link: '/capire/quando-il-terreno-diventa-liquido',
+    prima: 'Diceva che nel catalogo CEDIT della Sapienza le liquefazioni sono «circa il 18%» degli effetti al suolo, senza dire di quale versione.',
+    ora: 'Il 18% è della versione del 2014. Dopo l’aggiornamento del 2017, con la sequenza dell’Italia centrale, sono circa l’11% (Martino 2017).',
+  },
+  {
+    data: '2026-12-08',
+    pagina: 'Magnitudo e intensità: perché la stessa scossa fa effetti diversi',
+    link: '/capire/magnitudo-e-intensita',
+    prima: 'Diceva che gli effetti sulla natura, come frane e spaccature del terreno, «sono poco affidabili e servono solo come conferma», senza distinguere tra le scale.',
+    ora: 'Vale per le scale MCS ed EMS-98. La scala ESI 2007, usata dall’ISPRA, è fatta per questi effetti: dal grado 8 al 10 caratterizzano l’intensità, per i gradi 11 e 12 sono lo strumento più affidabile.',
+  },
+  {
+    data: '2026-12-08',
+    pagina: 'Quanto dura un terremoto? e Cos’è un terremoto',
+    link: '/capire/quanto-dura-un-terremoto',
+    prima: 'Davano al terremoto dell’Irpinia del 1980 magnitudo 6,9, mentre gli altri articoli e le mappe del sito usano 6,8.',
+    ora: 'Magnitudo momento 6,8 del catalogo CPTI15 dell’INGV, come nel resto del sito; si dice che altri studi danno 6,9.',
+  },
+  {
     data: '2026-12-06',
     pagina: 'Foreshock: le scosse che si riconoscono solo dopo',
     link: '/capire/foreshock',
