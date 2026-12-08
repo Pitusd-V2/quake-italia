@@ -1,9 +1,9 @@
 # Caricare i dati aperti su Zenodo
 
-**Stato:** versione 1.0 pubblicata il 28 novembre 2026 — <https://zenodo.org/records/24632930>.
-DOI di tutte le versioni (quello del sito, in `OPEN_DATA.doi`): `10.5281/zenodo.24632929`; DOI della versione 1.0:
-`10.5281/zenodo.24632930`. Da fare quando il sito è online: «Edit» sul record e aggiungere l’opera correlata
-`https://quakeitalia.it/dati` («Is documented by», tipo Other); la scheda si può modificare anche dopo la pubblicazione.
+**Stato:** versione 1.1 pubblicata l’8 dicembre 2026 — <https://zenodo.org/records/24988013> (DOI
+`10.5281/zenodo.24988013`), con la nuova raccolta «nomi-scosse» e l’opera correlata `https://quakeitalia.it/dati`
+(«Is documented by»). Versione 1.0 del 28 novembre 2026: <https://zenodo.org/records/24632930> (`10.5281/zenodo.24632930`).
+DOI di tutte le versioni (quello del sito, in `OPEN_DATA.doi`): `10.5281/zenodo.24632929`, porta sempre all’ultima.
 
 Il pacchetto da caricare è la cartella `public/dati/`, **senza la sottocartella `copie/`** (quelle sono copie di dati
 INGV: restano solo sul sito). Lo scrive `npm run dati` a partire da `src/data/openData.ts` e `src/data/learn/*.json`.
@@ -57,19 +57,24 @@ Da incollare così com’è (i titoli sono quelli di `src/data/openData.ts`: se 
 > ISTAT, database ESM, «Hai Sentito Il Terremoto», Open-Meteo/ERA5), elencate per ogni raccolta nel file LEGGIMI.md e
 > tra le opere correlate.
 >
-> Sette raccolte, ognuna con tabelle CSV, il file JSON completo e lo script che la ricostruisce:
+> Otto raccolte, ognuna con tabelle CSV, il file JSON completo e lo script che la ricostruisce:
 > - Terremoti per anno in Italia, 1960–2025
 > - Terremoti, stagioni, ore del giorno e tempo meteorologico, 1985–2024
 > - Quanto il terreno amplifica lo scuotimento, dalle registrazioni italiane
 > - Intensità dai questionari e intensità prevista dalla formula, 2007–2024
+> - I nomi delle scosse e la correzione italiana della formula dell’intensità, 2007–2024
 > - Prime stime e localizzazione finale dei terremoti, 2024–2025
 > - Zone sismiche dei comuni, abitanti e storia della classificazione
 > - Edifici residenziali per epoca e classificazione sismica del comune
 >
-> In English: seven small datasets derived from public Italian seismological data: yearly earthquake counts with and
+> In English: eight small datasets derived from public Italian seismological data: yearly earthquake counts with and
 > without aftershocks, seasonality and weather tests, site amplification factors, felt intensity versus a prediction
-> equation, early versus final locations, seismic zones and population, building stock by era and seismic
-> classification. Descriptions are in Italian (LEGGIMI.md). Please cite the original data sources listed for each dataset.
+> equation, an Italian correction of that equation and the shaking levels used to name earthquakes, early versus final
+> locations, seismic zones and population, building stock by era and seismic classification. Descriptions are in
+> Italian (LEGGIMI.md). Please cite the original data sources listed for each dataset.
+>
+> Versione 1.1: nuova raccolta «I nomi delle scosse e la correzione italiana della formula dell’intensità»; nella
+> raccolta «Intensità» cambia solo la descrizione della formula.
 
 ### Related works (opere correlate)
 

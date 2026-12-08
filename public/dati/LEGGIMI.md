@@ -2,7 +2,7 @@
 
 Versione 1.1. A cura di Quake Italia (https://quakeitalia.it). Licenza dei file: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-*In English:* 8 small datasets derived from public Italian seismological data (INGV, Civil Protection, ISTAT, ESM, HSIT, Open-Meteo/ERA5): yearly earthquake counts with and without aftershocks, seasonality and weather tests, site amplification factors, felt-intensity versus a prediction equation, early versus final locations, seismic zones and population, building stock by era and seismic classification. Each dataset has CSV tables, the full JSON file and the script that rebuilds it. Descriptions are in Italian. Please cite the original data sources listed for each dataset.
+*In English:* 8 small datasets derived from public Italian seismological data (INGV, Civil Protection, ISTAT, ESM, HSIT, Open-Meteo/ERA5): yearly earthquake counts with and without aftershocks, seasonality and weather tests, site amplification factors, felt-intensity versus a prediction equation, an Italian correction of that equation and the shaking levels used to name earthquakes, early versus final locations, seismic zones and population, building stock by era and seismic classification. Each dataset has CSV tables, the full JSON file and the script that rebuilds it. Descriptions are in Italian. Please cite the original data sources listed for each dataset.
 
 ## Prima di tutto: le fonti
 
