@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { feltHere, homeImpact, impactAt, intensityAt, isNightInItaly, shows112, speechText } from './impact';
+import { allenWaldWorden, intensityAtDistance, isVolcanic } from './intensity';
 import { sequenceTrend } from './trend';
 import { feltLike } from './feltLike';
 import type { Quake } from './types';
@@ -14,13 +15,43 @@ const quakeAt = (km: number, mag: number, depthKm = 10, minutesAgo = 5, id = Str
   depthKm, mag, magType: 'ML', place: 'Test', author: 'TEST', version: 1, type: 'earthquake',
 });
 
-describe('intensità a casa tua (Allen, Wald & Worden 2012)', () => {
+describe('intensità a casa tua (Allen, Wald & Worden 2012, con la correzione HSIT)', () => {
   it('riproduce la formula pubblicata', () => {
     // Epicentro sotto casa a 10 km di profondità: distanza ipocentrale 10 km.
-    expect(intensityAt(quakeAt(0, 4), HOME)).toBeCloseTo(4.57, 1);
-    expect(intensityAt(quakeAt(0, 5), HOME)).toBeCloseTo(5.97, 1);
+    expect(allenWaldWorden(4, 10, 0)).toBeCloseTo(4.57, 1);
+    expect(allenWaldWorden(5, 10, 0)).toBeCloseTo(5.97, 1);
     // Oltre 50 km entra il termine di attenuazione anelastica.
-    expect(intensityAt(quakeAt(150, 5), HOME)).toBeLessThan(3);
+    expect(allenWaldWorden(5, 10, 150)).toBeLessThan(3);
+  });
+
+  it('corregge con le risposte HSIT: ai Campi Flegrei la stessa scossa si sente meno lontano', () => {
+    // Md 3,5 a 2,6 km di profondità: a Fuorigrotta (7,7 km) le persone hanno segnalato il III; la formula da sola dava il IV.
+    expect(intensityAtDistance(3.5, 2.6, 7.7, true)).toBeCloseTo(3.43, 1);
+    expect(allenWaldWorden(3.5, 2.6, 7.7)).toBeCloseTo(4.14, 1);
+    expect(intensityAtDistance(3.5, 2.6, 12.9, true)).toBeCloseTo(2.84, 1);
+    // Fuori dai vulcani, vicino all'epicentro, cambia poco.
+    expect(intensityAtDistance(3.5, 10, 3)).toBeCloseTo(3.74, 1);
+  });
+
+  it('riconosce le aree vulcaniche solo per le scosse superficiali', () => {
+    expect(isVolcanic({ lat: 40.83, lon: 14.14, depthKm: 2.6 })).toBe(true); // Pozzuoli
+    expect(isVolcanic({ lat: 40.83, lon: 14.14, depthKm: 8 })).toBe(false);
+    expect(isVolcanic({ lat: 37.75, lon: 15.0, depthKm: 1 })).toBe(true); // Etna
+    expect(isVolcanic({ lat: 42.8, lon: 13.1, depthKm: 2 })).toBe(false); // Norcia
+  });
+
+  it('lontano dall’epicentro la correzione si spegne: oltre 50 km resta la formula pubblicata', () => {
+    for (const [m, d] of [[5, 60], [4, 120], [6, 300], [3.5, 50]]) expect(intensityAtDistance(m, 10, d)).toBeCloseTo(allenWaldWorden(m, 10, d), 6);
+    expect(intensityAt(quakeAt(150, 5), HOME)).toBeCloseTo(allenWaldWorden(5, 10, 150), 1);
+  });
+
+  it('per i danni resta prudente: la correzione non toglie mai un «possibili danni»', () => {
+    // Pozzuoli, 20 maggio 2024: Md 4,4 a 3 km di profondità, grado VI–VII segnalato a 2,6 km.
+    const pozzuoli = { ...quakeAt(0, 4.4, 3), lat: 40.83, lon: 14.14 };
+    const casa = { lat: 40.83 + 2.6 / KM_PER_DEG_LAT, lon: 14.14 };
+    expect(intensityAt(pozzuoli, casa)).toBeLessThan(5.5);
+    expect(impactAt(pozzuoli, casa)).toBe('damage');
+    expect(feltLike(pozzuoli, casa).degree).toBe(6);
   });
 
   it('una 4,2 a 10 km si sente bene ma non è un’emergenza', () => {

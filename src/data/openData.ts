@@ -68,7 +68,7 @@ export interface Extract {
 export const OPEN_DATA = {
   titolo: 'Quake Italia — Analisi di dati sismici italiani',
   autore: 'Quake Italia',
-  versione: '1.0',
+  versione: '1.1',
   licenza: { nome: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/deed.it' },
   /**
    * Il DOI di Zenodo «di tutte le versioni» (concept DOI): porta sempre all'ultima versione, quindi non cambia quando ne
@@ -350,7 +350,7 @@ export const ANALYSES: Analysis[] = [
     titolo: 'Intensità dai questionari e intensità prevista dalla formula, 2007–2024',
     articolo: 'magnitudo-e-intensita',
     contenuto:
-      'Quanto si è sentito un terremoto secondo i questionari dei cittadini («Hai Sentito Il Terremoto», INGV), confrontato con la formula che il sito usa per «Si è sentita qui?»: per classe di magnitudo e, comune per comune, per quattro scosse.',
+      'Quanto si è sentito un terremoto secondo i questionari dei cittadini («Hai Sentito Il Terremoto», INGV), confrontato con la formula internazionale da cui parte la stima del sito per «Si è sentita qui?»: per classe di magnitudo e, comune per comune, per quattro scosse. La correzione che il sito aggiunge è nella raccolta «nomi-scosse».',
     fonti: [
       {
         nome: 'Tosi, P., De Rubeis, V., Sbarra, P. & Sorrentino, D. (2026). Hai Sentito Il Terremoto (HSIT) – Macroseismic intensity database 2007-2024, version 4. INGV',
@@ -414,6 +414,87 @@ export const ANALYSES: Analysis[] = [
           { nome: 'comuni', descrizione: 'comuni nella fascia' },
           { nome: 'intensitaMediana', descrizione: 'intensità MCS mediana' },
           { nome: 'sentito', descrizione: 'percentuale di comuni dove la scossa si è sentita (intensità 2 o più)' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'nomi-scosse',
+    titolo: 'I nomi delle scosse e la correzione italiana della formula dell’intensità, 2007–2024',
+    articolo: 'magnitudo-e-intensita',
+    contenuto:
+      'Come il sito dà il nome a una scossa (Leggera, Moderata, Abbastanza forte…) e stima quanto si è sentita a casa tua: la formula di Allen, Wald e Worden (2012) corretta con i questionari «Hai Sentito Il Terremoto» dell’INGV, tarata sulle scosse fino al 2018 e verificata su quelle dal 2019.',
+    fonti: [
+      {
+        nome: 'Tosi, P., De Rubeis, V., Sbarra, P. & Sorrentino, D. (2026). Hai Sentito Il Terremoto (HSIT) – Macroseismic intensity database 2007-2024, version 4. INGV',
+        url: 'https://doi.org/10.13127/HSIT/I.4',
+        licenza: 'CC BY 4.0',
+      },
+      INGV_FDSN,
+      {
+        nome: 'Allen, T. I., Wald, D. J. & Worden, C. B. (2012). Intensity attenuation for active crustal regions. Journal of Seismology, 16(3) (la formula)',
+        url: 'https://doi.org/10.1007/s10950-012-9278-7',
+        licenza: 'articolo scientifico: usiamo solo la formula',
+      },
+    ],
+    elaborazione: [
+      'La correzione: per ogni coppia comune–terremoto (comuni con almeno 3 questionari entro 150 km; scosse fino a 40 km di profondità, magnitudo da 2 a 6,5; solo 2007–2018) lo scarto tra intensità dei questionari e formula, stimato con i minimi quadrati come k0 + k1·M + k2·ln r + vulcano·(k3 + k4·ln r), con r la distanza dall’ipocentro in km. Risultato: k = 0,0932; −0,2273; 0,2759; −0,3642; −0,1062. «Vulcano» vale 1 per le scosse fino a 6 km di profondità ai Campi Flegrei, a Ischia, al Vesuvio e all’Etna.',
+      'La correzione vale piena fino a 20 km dall’epicentro e si spegne a 50 km; da magnitudo 4,5 a 5 può abbassare la stima sempre meno, da 5 non la abbassa più. Per dire «possibili danni» a casa tua il sito usa la più alta tra formula corretta e formula da sola.',
+      'Il nome di una scossa è il grado atteso a 3 km dall’epicentro: sotto II Microscossa, II–III Leggera, IV Moderata, V Abbastanza forte, VI Forte, VII e oltre Molto forte. Il nome non scende sotto Moderata da magnitudo 4, sotto Forte da 4,5 e sotto Molto forte da 5 (mezzo punto prima per le scosse fino a 5 km di profondità). Oltre 70 km di profondità: un grado in più, la mediana della differenza tra il grado più alto segnalato e la stima (34 scosse).',
+      'La verifica, sulle scosse dal 2019 mai usate per tarare: per la correzione, la classe d’intensità di ogni coppia comune–terremoto; per i nomi, le scosse in terra del catalogo INGV (almeno 3 comuni entro 10 km) contro il grado più alto segnalato entro 10 km.',
+    ],
+    limiti: [
+      'Lontano dall’epicentro rispondono soprattutto le persone che la scossa l’hanno sentita: per questo la correzione si spegne a 50 km (piena, tra 150 e 400 km avrebbe dato stime troppo alte nel 22% dei comuni invece del 12% sulle scosse fino al 2018, nel 12% invece del 5% su quelle dal 2019).',
+      'Per i nomi, una scossa senza comuni vicini con almeno 3 questionari conta come «quasi nessuno l’ha sentita». Nelle sequenze lunghe le persone smettono di compilare il questionario: nel 2016–2017, 866 scosse di magnitudo 3–3,9 su 872 non hanno risposte vicine. Il gruppo più affidabile è quello «con risposte vicine».',
+      'Le scosse di magnitudo 4 o più sono poche (27 in terra dal 2019) e i questionari misurano bene come si sente una scossa, meno bene i danni: per i danni valgono le soglie scelte dai casi veri, non questa prova.',
+      'È una stima per il centro del comune: ai piani alti, su terreni morbidi o in case vecchie una scossa si sente di più.',
+    ],
+    script: 'scripts/build-correzione-intensita.mjs',
+    tabelle: [
+      {
+        file: 'nomi-scosse-correzione.csv',
+        titolo: 'La correzione alla prova: classi d’intensità giuste, troppo alte e troppo basse',
+        nota: 'Ogni riga del calcolo è una coppia comune–terremoto (comuni con almeno 3 questionari, entro 400 km). Classi: II o meno, III, IV, V, VI o più. Percentuali.',
+        colonne: [
+          { nome: 'periodo', descrizione: '2007–2018 (taratura) o 2019–2024 (verifica)' },
+          { nome: 'gruppo', descrizione: 'tutti, per distanza dall’epicentro, vulcani, magnitudo 4,5 o più' },
+          { nome: 'coppie', descrizione: 'coppie comune–terremoto nel gruppo' },
+          { nome: 'formulaGiusto', descrizione: 'formula di Allen, Wald e Worden da sola: classe giusta (%)' },
+          { nome: 'formulaAlto', descrizione: 'formula da sola: classe troppo alta (%)' },
+          { nome: 'formulaBasso', descrizione: 'formula da sola: classe troppo bassa (%)' },
+          { nome: 'sitoGiusto', descrizione: 'formula del sito (con la correzione che si spegne tra 20 e 50 km): classe giusta (%)' },
+          { nome: 'sitoAlto', descrizione: 'formula del sito: classe troppo alta (%)' },
+          { nome: 'sitoBasso', descrizione: 'formula del sito: classe troppo bassa (%)' },
+          { nome: 'pienaGiusto', descrizione: 'correzione piena, che non si spegne con la distanza: classe giusta (%)' },
+          { nome: 'pienaAlto', descrizione: 'correzione piena: classe troppo alta (%)' },
+          { nome: 'pienaBasso', descrizione: 'correzione piena: classe troppo bassa (%)' },
+        ],
+      },
+      {
+        file: 'nomi-scosse-nomi.csv',
+        titolo: 'I nomi alla prova: prima (solo magnitudo) e ora',
+        nota: 'Scosse del catalogo INGV in terra, fino a 40 km di profondità, magnitudo 2 o più. Il nome è giusto se corrisponde al grado più alto segnalato nei comuni entro 10 km dall’epicentro (con almeno 3 questionari). Percentuali.',
+        colonne: [
+          { nome: 'periodo', descrizione: '2013–2018 o 2019–2024' },
+          { nome: 'gruppo', descrizione: 'tutte, per magnitudo, vulcani, con risposte vicine, senza la sequenza del Centro Italia 2016–2017' },
+          { nome: 'scosse', descrizione: 'scosse nel gruppo' },
+          { nome: 'primaGiusto', descrizione: 'nomi usati fino a dicembre 2026 (solo magnitudo): giusto (%)' },
+          { nome: 'primaAlto', descrizione: 'nomi di prima: troppo alto (%)' },
+          { nome: 'primaBasso', descrizione: 'nomi di prima: troppo basso (%)' },
+          { nome: 'oraGiusto', descrizione: 'nomi di ora: giusto (%)' },
+          { nome: 'oraAlto', descrizione: 'nomi di ora: troppo alto (%)' },
+          { nome: 'oraBasso', descrizione: 'nomi di ora: troppo basso (%)' },
+        ],
+      },
+      {
+        file: 'nomi-scosse-profonde.csv',
+        titolo: 'Scosse profonde (oltre 70 km, magnitudo 3,5 o più): grado più alto segnalato e stima a 3 km dall’epicentro',
+        colonne: [
+          { nome: 'data', descrizione: 'data della scossa (UTC)' },
+          { nome: 'magnitudo', descrizione: 'magnitudo (quella preferita dall’INGV)' },
+          { nome: 'profonditaKm', descrizione: 'profondità (km)' },
+          { nome: 'gradoMassimo', descrizione: 'grado MCS più alto tra i comuni con almeno 3 questionari' },
+          { nome: 'stima3km', descrizione: 'grado stimato dalla formula del sito a 3 km dall’epicentro' },
         ],
       },
     ],

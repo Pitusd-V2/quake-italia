@@ -7,12 +7,15 @@ import { useQuake, useQuakeFeed } from '../state/quakes';
 import { useNow } from '../hooks/useNow';
 import { distanceKm, formatKm } from '../lib/geo';
 import { FeltLikeCard } from '../components/FeltLikeCard';
+import { LevelWhy } from '../components/LevelWhy';
 import { capitalize, depthNote, depthText, fromPlace, magLevel, placeText, shareText } from '../lib/describe';
 import { feltHere, speechText } from '../lib/impact';
 import { formatFull, formatMag, formatWhen, timeAgo } from '../lib/format';
 import { buildQueryUrl, ingvEventPage } from '../lib/ingv';
 import { quakeShareUrl } from '../preview/ogLayout';
-import { HSIT_FORM, hsitHint } from '../lib/hsit';
+import { comuneDiCasa, HSIT_FORM, HSIT_MIN_RISPOSTE, hsitHint } from '../lib/hsit';
+import { useHsitRisposte } from '../state/hsit';
+import { HsitAnswers } from '../components/HsitAnswers';
 import { MagBadge, LevelLabel } from '../components/MagBadge';
 import { QuakeList } from '../components/QuakeCard';
 import { ShareButton, SpeakButton } from '../components/Actions';
@@ -31,6 +34,8 @@ export function QuakeDetailPage() {
   const now = useNow();
   const { quake, isLoading, error } = useQuake(id, feed.data);
   const home = settings.home;
+  // Le risposte ai questionari dell'INGV: se il file non c'è (scosse piccole, o appena avvenute) non si mostra nulla.
+  const risposte = useHsitRisposte(quake).data ?? null;
 
   const nearby = useMemo(() => {
     if (!quake || !feed.data) return [];
@@ -61,7 +66,7 @@ export function QuakeDetailPage() {
   }
 
   const p = placeText(quake.place);
-  const lvl = magLevel(quake.mag, quake.depthKm);
+  const lvl = magLevel(quake.mag, quake.depthKm, quake);
   const note = depthNote(quake.depthKm);
   const hsit = hsitHint(quake);
   const felt = home ? feltHere(quake, home) : null;
@@ -69,6 +74,7 @@ export function QuakeDetailPage() {
   const followed = nearby.filter((q) => q.time > quake.time).length;
   const ask = slugsForQuake(contextOf(quake, now, { sequence: quake.mag >= SEQUENCE_MIN_MAG || followed >= 3, feltAtHome: felt?.key }));
   const pageUrl = quakeShareUrl(window.location.origin, quake.id, quake.mag);
+  const casaHsit = home && risposte ? comuneDiCasa(risposte, home) : null;
 
   return (
     <div className="container stack-lg">
@@ -77,11 +83,11 @@ export function QuakeDetailPage() {
       </Link>
 
       <header className="detail-hero">
-        <MagBadge mag={quake.mag} depthKm={quake.depthKm} size="lg" />
+        <MagBadge mag={quake.mag} depthKm={quake.depthKm} at={quake} size="lg" />
         <div className="stack-sm">
           <h1 tabIndex={-1}>{p.main}</h1>
           {p.sub && <p className="muted">{p.sub}</p>}
-          <LevelLabel mag={quake.mag} depthKm={quake.depthKm} />
+          <LevelLabel mag={quake.mag} depthKm={quake.depthKm} at={quake} />
         </div>
       </header>
 
@@ -90,6 +96,7 @@ export function QuakeDetailPage() {
         <p className="lead">
           Una scossa <span className="strong">{lvl.name.toLowerCase()}</span>. {lvl.feel}
         </p>
+        <LevelWhy quake={quake} />
         <div className="row">
           <SpeakButton text={speechText(quake, now, home)} />
           <ShareButton title="Terremoto" text={shareText(quake, now)} url={pageUrl} />
@@ -154,7 +161,9 @@ export function QuakeDetailPage() {
         </dl>
       </section>
 
-      {home && <FeltLikeCard quake={quake} place={home} />}
+      {home && <FeltLikeCard quake={quake} place={home} hsit={casaHsit && casaHsit.risposte >= HSIT_MIN_RISPOSTE ? casaHsit : null} />}
+
+      {risposte && risposte.totale > 0 && <HsitAnswers id={quake.id} risposte={risposte} casa={casaHsit} now={now} />}
 
       {/* Ai Campi Flegrei, subito dopo una scossa: i numeri dell'ultimo bollettino e il link alla spiegazione. */}
       {volcanoNear(quake)?.name === 'Campi Flegrei' && <SituazioneBreve slug="campi-flegrei" nome="Campi Flegrei" />}

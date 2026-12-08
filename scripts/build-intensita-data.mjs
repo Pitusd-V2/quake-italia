@@ -10,8 +10,9 @@
  *
  * Cosa calcoliamo noi (non è nel database):
  * - la distanza di ogni comune (municipio, coordinate ISTAT) dall'epicentro, con la formula dell'haversine;
- * - l'intensità prevista dalla formula che il sito usa per «Si è sentita qui?» (Allen, Wald & Worden 2012, versione con
- *   distanza ipocentrale, la stessa di src/lib/impact.ts: un test controlla che restino uguali);
+ * - l'intensità prevista dalla formula di Allen, Wald & Worden (2012), versione con distanza ipocentrale: è la base della
+ *   stima del sito per «Si è sentita qui?», che in più la corregge con le risposte HSIT (src/lib/intensity.ts,
+ *   allenWaldWorden è la formula senza correzione: un test controlla che restino uguali);
  * - le mediane per fasce di distanza e lo scarto tra intensità HSIT e formula.
  *
  * Nel database l'intensità 1 vuol dire «non sentito» (nessuno, o quasi, l'ha avvertita), −9 «nessun dato valido».
@@ -106,7 +107,8 @@ function distanzaKm(lat1, lon1, lat2, lon2) {
 }
 
 /**
- * La formula del sito (src/lib/impact.ts, intensityAt): Allen, Wald & Worden (2012), distanza ipocentrale r in km.
+ * La formula di partenza del sito (src/lib/intensity.ts, allenWaldWorden): Allen, Wald & Worden (2012), distanza
+ * ipocentrale r in km, senza la correzione HSIT.
  * Ricopiata qui perché lo script gira senza TypeScript; src/learn/facts/intensita.test.ts controlla che coincida.
  */
 export function formula(mag, r) {
@@ -322,7 +324,7 @@ fs.writeFileSync(
     scaricato,
     richieste,
     script: 'scripts/build-intensita-data.mjs',
-    formula: 'Allen, Wald & Worden (2012), distanza ipocentrale, come src/lib/impact.ts (intensityAt)',
+    formula: 'Allen, Wald & Worden (2012), distanza ipocentrale, come src/lib/intensity.ts (allenWaldWorden)',
     database,
     eventi,
     confronto: confrontoOut,

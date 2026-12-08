@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildQueryUrl, ITALY_BOUNDS, onlyWithin, parseCollection, parseIngvTime } from './ingv';
-import { distanceFrom, feltEstimate, fromPlace, magLevel, placeText } from './describe';
+import { distanceFrom, feltEstimate, fromPlace, levelStartMags, magLevel, placeText } from './describe';
 import { coarse, distanceKm } from './geo';
 import { groupStreets } from './geocode';
 import { formatWhen, timeAgo } from './format';
@@ -122,23 +122,52 @@ describe('Testi semplici', () => {
     expect(placeText('Vanuatu Islands [Sea: Vanuatu]').full).toBe('Vanuatu Islands');
   });
 
-  it('assegna i livelli di magnitudo', () => {
-    expect(magLevel(1.9).name).toBe('Microscossa');
-    expect(magLevel(2).name).toBe('Molto leggera');
-    expect(magLevel(3.4).name).toBe('Leggera');
-    expect(magLevel(4.0).name).toBe('Moderata');
-    // In Italia da 4,5 sono possibili danni lievi: non è più «moderata».
-    expect(magLevel(4.8).name).toBe('Forte');
+  it('dà il nome dal grado Mercalli atteso vicino all’epicentro (a 10 km di profondità)', () => {
+    expect(magLevel(2).name).toBe('Microscossa');
+    expect(magLevel(3).name).toBe('Leggera');
+    expect(magLevel(3.5)).toMatchObject({ name: 'Moderata', mcs: 'IV' });
+    expect(magLevel(4.3).name).toBe('Abbastanza forte');
+    // In Italia da 4,5 sono possibili danni lievi, da 5 anche gravi: il nome non scende mai sotto.
+    expect(magLevel(4.5).name).toBe('Forte');
     expect(magLevel(5).name).toBe('Molto forte');
-    // Molto superficiale (come ai vulcani): un livello in più da 3,8, e la spiegazione dice perché.
-    expect(magLevel(4.4, 2.6)).toMatchObject({ name: 'Forte', shallow: true });
-    expect(magLevel(4.7, 2.5).name).toBe('Molto forte');
-    expect(magLevel(3.9, 1.5).name).toBe('Moderata');
-    expect(magLevel(4.4, 2.6).feel).toContain('molto superficiale');
-    // Stessa magnitudo ma profonda: nessun livello in più.
-    expect(magLevel(4.4, 10).name).toBe('Moderata');
-    expect(magLevel(3.5, 2).name).toBe('Leggera');
     expect(magLevel(6.5).name).toBe('Molto forte');
+    // Senza profondità si usa 10 km.
+    expect(magLevel(3.5).level).toBe(magLevel(3.5, 10).level);
+  });
+
+  it('la profondità e i vulcani cambiano il nome', () => {
+    const pozzuoli = { lat: 40.83, lon: 14.14 };
+    // La scossa dei Campi Flegrei che ha fatto nascere l'algoritmo: Md 3,5 a 2,6 km. Non è «leggera».
+    expect(magLevel(3.5, 2.6, pozzuoli)).toMatchObject({ name: 'Moderata', shallow: true });
+    expect(magLevel(3.5, 2.6, pozzuoli).feel).toContain('area piccola');
+    expect(magLevel(3.9, 2.6, pozzuoli).name).toBe('Abbastanza forte');
+    // Molto superficiale: le soglie dei danni mezzo punto prima (Campi Flegrei 2024, 2025, 2026; Ischia 2017).
+    expect(magLevel(4.4, 2.6, pozzuoli)).toMatchObject({ name: 'Forte', shallow: true });
+    expect(magLevel(4.4, 2.6).feel).toContain('molto superficiale');
+    expect(magLevel(4.7, 2.5, pozzuoli).name).toBe('Molto forte');
+    // Più profonda: la stessa magnitudo si sente meno vicino all'epicentro.
+    expect(magLevel(2.5, 17).name).toBe('Microscossa');
+    expect(magLevel(4.4, 10).name).toBe('Abbastanza forte');
+    expect(magLevel(4.2, 25).name).toBe('Moderata');
+  });
+
+  it('le scosse profonde (oltre 70 km) hanno un grado in più e niente soglie dei danni', () => {
+    expect(magLevel(0.5, 100).name).toBe('Microscossa');
+    expect(magLevel(4.6, 100).name).toBe('Moderata');
+    expect(magLevel(5.2, 300).name).toBe('Leggera');
+    // Nessun nome deve scendere quando la magnitudo sale, a nessuna profondità.
+    for (const depth of [1, 2.6, 5, 10, 20, 40, 100, 300]) {
+      let prev = 0;
+      for (let k = 0; k <= 75; k++) {
+        const l = magLevel(k / 10, depth).level;
+        expect(l).toBeGreaterThanOrEqual(prev);
+        prev = l;
+      }
+    }
+  });
+
+  it('la legenda dice da che magnitudo parte ogni nome', () => {
+    expect(levelStartMags(10)).toEqual([0, 2.1, 3.4, 4.2, 4.5, 5]);
   });
 
   it('stima se la scossa è stata avvertita', () => {

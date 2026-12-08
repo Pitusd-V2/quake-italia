@@ -105,6 +105,17 @@ const TABLES = {
     (d) => d.eventi.flatMap((e) => e.punti.map((p) => [e.chiave, ...p])),
     (d) => d.eventi.flatMap((e) => e.mediane.map((m) => [e.chiave, m.da, m.a, m.n, m.mediana, m.sentito])),
   ],
+  'nomi-scosse': [
+    (d) =>
+      [[d.correzione.taratura.anni, d.taraturaGruppi], [d.verifica.anni, d.verifica.gruppi]].flatMap(([periodo, gruppi]) =>
+        gruppi.map((g) => [periodo, g.gruppo, g.coppie, ...['formula', 'sito', 'piena'].flatMap((f) => [g[f].giusto, g[f].alto, g[f].basso])]),
+      ),
+    (d) =>
+      [[`${d.scelte.nomiDal}–${d.scelte.annoVerifica - 1}`, d.nomi.taratura], [d.verifica.anni, d.nomi.verifica]].flatMap(([periodo, gruppi]) =>
+        gruppi.map((g) => [periodo, g.gruppo, g.scosse, ...['prima', 'ora'].flatMap((f) => [g[f].giusto, g[f].alto, g[f].basso])]),
+      ),
+    (d) => d.profonde.elenco.map((p) => [p.data, p.mag, p.profKm, p.gradoMassimo, p.stima3km]),
+  ],
   localizzazione: [
     (d, cols) => d.statistica.confronti.map((c) => cols.map((k) => c[k])),
     (d) => d.esempio.localizzazioni.map((l) => [l.tipo, l.autore, l.dopoSecondi, l.stazioni, l.profKm, l.profIncKm, l.orizIncKm, l.spostamentoKm]),

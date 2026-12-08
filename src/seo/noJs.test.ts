@@ -38,5 +38,7 @@ describe('Riassunti degli articoli', async () => {
     const point = summaries[first.slug][0];
     expect(llmsTxt(SITE, summaries)).toContain(`  - ${point}`);
     expect(noScriptHtml('/', summaries)).toContain(first.sottotitolo.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'));
-  });
+    // Legge tutti gli articoli: da solo ci mette circa 4 secondi, con gli altri test in parallelo
+    // supera i 5 secondi di base. Il limite più largo vale solo per questo test.
+  }, 30_000);
 });

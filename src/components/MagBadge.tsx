@@ -1,14 +1,17 @@
 import type { CSSProperties } from 'react';
 import { magLevel, type Level } from '../lib/describe';
 import { formatMag } from '../lib/format';
+import type { LatLon } from '../lib/types';
 
 const levelStyle = (l: Level) =>
   ({ '--lvl': `var(--lvl${l})`, '--on-lvl': `var(--on-lvl${l})` }) as CSSProperties;
 
-/** Il numero della magnitudo, grande e colorato secondo il livello. */
-/** Con `depthKm` le scosse molto superficiali salgono di un livello (vedi magLevel). */
-export function MagBadge({ mag, depthKm, size = 'md' }: { mag: number; depthKm?: number; size?: 'sm' | 'md' | 'lg' }) {
-  const lvl = magLevel(mag, depthKm);
+/**
+ * Il numero della magnitudo, grande e colorato secondo il livello. Il livello dice come si sente vicino all'epicentro:
+ * dipende anche dalla profondità (`depthKm`) e, ai vulcani, dalla posizione (`at`). Vedi magLevel.
+ */
+export function MagBadge({ mag, depthKm, at, size = 'md' }: { mag: number; depthKm?: number; at?: LatLon; size?: 'sm' | 'md' | 'lg' }) {
+  const lvl = magLevel(mag, depthKm, at);
   return (
     <span className={`mag mag--${size}`} style={levelStyle(lvl.level)}>
       <span className="mag__value tabular">{formatMag(mag)}</span>
@@ -29,8 +32,8 @@ export function LevelBars({ level }: { level: Level }) {
 }
 
 /** Etichetta a parole: "▂▃▅ Leggera" */
-export function LevelLabel({ mag, depthKm }: { mag: number; depthKm?: number }) {
-  const lvl = magLevel(mag, depthKm);
+export function LevelLabel({ mag, depthKm, at }: { mag: number; depthKm?: number; at?: LatLon }) {
+  const lvl = magLevel(mag, depthKm, at);
   return (
     <span className="level" style={levelStyle(lvl.level)}>
       <LevelBars level={lvl.level} />

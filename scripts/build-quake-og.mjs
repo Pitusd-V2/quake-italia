@@ -25,7 +25,8 @@ const vite = await createServer({
   optimizeDeps: { noDiscovery: true, include: [] },
   logLevel: 'error',
 });
-const { magLevel } = await vite.ssrLoadModule('/src/lib/describe.ts');
+const { MAG_LEVELS } = await vite.ssrLoadModule('/src/lib/describe.ts');
+const { reachableLevels } = await vite.ssrLoadModule('/src/preview/quakePreview.ts');
 const { formatMag } = await vite.ssrLoadModule('/src/lib/format.ts');
 const L = await vite.ssrLoadModule('/src/preview/ogLayout.ts');
 await vite.close();
@@ -99,6 +100,8 @@ async function slice(svg, rows, last) {
 /* ---------- Le fasce fisse ---------- */
 
 const heading = (name) => (name === 'Microscossa' ? name : `Scossa ${name.toLowerCase()}`);
+/** «Scossa abbastanza forte» è lunga: un po' più piccola, per stare dentro l'immagine. */
+const headingSize = (name) => (heading(name).length > 19 ? 54 : 64);
 
 const headSvg = (mag, lvl) => {
   const [bg, on] = OG_LEVELS[lvl.level];
@@ -109,7 +112,7 @@ const headSvg = (mag, lvl) => {
   <text x="222" y="302" text-anchor="middle" ${FONT} font-size="30" font-weight="700" letter-spacing="3" fill="${on}">MAGNITUDO</text>
   <g transform="translate(432 58) scale(0.9)">${logoInner}</g>
   <text x="502" y="100" ${FONT} font-size="38" font-weight="700" fill="#ffffff">Quake Italia</text>
-  <text x="432" y="238" ${FONT} font-size="64" font-weight="700" fill="#ffffff">${heading(lvl.name)}</text>
+  <text x="432" y="238" ${FONT} font-size="${headingSize(lvl.name)}" font-weight="700" fill="#ffffff">${heading(lvl.name)}</text>
   <text x="434" y="298" ${FONT} font-size="34" fill="${OG_SOFT}">Terremoto registrato dall’INGV</text>
 </svg>`;
 };
@@ -205,9 +208,8 @@ fs.mkdirSync(OUT, { recursive: true });
 let n = 0;
 for (let key = 0; key <= 99; key++) {
   const mag = key / 10;
-  // Lo stesso numero può avere due livelli: una scossa molto superficiale sale di uno.
-  const levels = new Map([magLevel(mag, 10), magLevel(mag, 2)].map((l) => [l.level, l]));
-  for (const lvl of levels.values()) {
+  // Lo stesso numero può avere più nomi: dipende anche dalla profondità e, ai vulcani, dal luogo (vedi magLevel).
+  for (const lvl of reachableLevels(key).map((l) => MAG_LEVELS[l])) {
     fs.writeFileSync(path.join(OUT, headFile(key, lvl.level)), await slice(headSvg(mag, lvl), BAND_TOP, false));
     n++;
   }

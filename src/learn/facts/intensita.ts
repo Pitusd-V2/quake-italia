@@ -3,7 +3,8 @@
  * Terremoto» dell'INGV (src/data/learn/intensita.json, da scripts/build-intensita-data.mjs): il testo li legge da qui.
  *
  * Nel database l'intensità 1 vuol dire «non sentito»; dal 2 in su qualcuno l'ha sentita. Distanze, mediane e confronto
- * con la formula del sito (src/lib/impact.ts) sono un nostro calcolo, fatto dallo script.
+ * con la formula pubblicata (allenWaldWorden in src/lib/intensity.ts, da cui parte la stima del sito) sono un nostro
+ * calcolo, fatto dallo script. La correzione del sito e la sua verifica sono in ./nomiScosse.ts.
  */
 import data from '../../data/learn/intensita.json';
 

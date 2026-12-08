@@ -76,12 +76,13 @@ fonti:
     url: "https://doi.org/10.1029/JB084iB05p02348"
 correlati: [perche-la-magnitudo-cambia, effetti-di-sito, terremoti-e-vulcani]
 paroleChiave: ["magnitudo", "intensità", "MCS", "Mercalli", "EMS-98", "Mercalli modificata", "Hai Sentito Il Terremoto", "HSIT", "questionario", "Ischia 2017", "Casamicciola", "terremoto profondo", "Tirreno", "effetti di sito", "vulnerabilità", "attenuazione", "ShakeMap", "Sentita forte"]
-notaDati: "I grafici usano le intensità per comune del database «Hai Sentito Il Terremoto» dell’INGV (2007-2024, versione 4, licenza CC BY 4.0), scaricate ed elaborate con lo script `scripts/build-intensita-data.mjs`; i dati delle quattro scosse sono controllati con il servizio web dell’INGV. Le distanze, le mediane e il confronto con la formula che il sito usa per stimare l’intensità (Allen, Wald e Worden, 2012) sono un nostro calcolo."
+notaDati: "I grafici usano le intensità per comune del database «Hai Sentito Il Terremoto» dell’INGV (2007-2024, versione 4, licenza CC BY 4.0), scaricate ed elaborate con lo script `scripts/build-intensita-data.mjs`; i dati delle quattro scosse sono controllati con il servizio web dell’INGV. Le distanze, le mediane e il confronto con la formula da cui parte la stima del sito (Allen, Wald e Worden, 2012) sono un nostro calcolo. La correzione del sito e la sua verifica vengono dallo script `scripts/build-correzione-intensita.mjs`, con gli stessi questionari e il catalogo dell’INGV."
 ---
 import { EnergyChart, MCSScale } from '../../src/learn/figures'
 import { IntensityDistanceChart, FormulaCheckBars, FeltPercentBars } from '../../src/learn/figures10'
 import { n } from '../../src/learn/facts/format'
 import { momentoVolte } from '../../src/learn/facts/magnitudo'
+import { taratura, anniVerifica, correzioneKm, verificaTutti, verificaVicino, verificaVulcani, verificaLontano } from '../../src/learn/facts/nomiScosse'
 import { db, quotaNonSentito, ischia, emilia, norcia, policastro, ischiaFascia30, emilia150, norcia150, policastroSud, policastroNord, policastroFormula150, confronto, profonde, scale, classe, confrontiTotali, terremotiConfronto, entro1Min, entro1Max, scartoMaxAssoluto, piccole, piccoleEntro1SenzaFacili, quotaMw, medianaFascia, romano, valI, conSegno, pct, dec1 } from '../../src/learn/facts/intensita'
 
 export const volte = Math.round(momentoVolte(6.1, ischia.mag) / 100) * 100
@@ -94,6 +95,8 @@ export const q5 = classe(5, confronto.q10)
 export const q6 = classe(6, confronto.q10)
 export const solo2 = classe(2, confronto.soloSentiti)
 export const solo5 = classe(5, confronto.soloSentiti)
+export const [taraDa, taraA] = taratura.anni.split('–')
+export const [verDa, verA] = anniVerifica.split('–')
 export const policastroTutti = [100, 150].map((da) => medianaFascia(policastro, da).mediana).sort((a, b) => a - b)
 export const ELISO = { il: "l’", nel: "nell’", al: "all’", dal: "dall’" }
 export const P = (prep, v) => (/^(8\d?|11)$/.test(String(Math.round(v))) ? ELISO[prep] : `${prep} `) + pct(v)
@@ -188,7 +191,7 @@ Riassumendo, oltre alla magnitudo, l’intensità in un luogo dipende da:
 
 Quando c’è una scossa, Quake Italia stima l’intensità nel luogo che hai scelto e la traduce in parole: «Sentita bene» vuol dire circa il IV grado, «Sentita forte» il V, «Sentita molto forte» dal VI in su. Quest’ultima frase compare solo se la magnitudo rende plausibili danni lievi: almeno 4,5, oppure 3,8 se l’ipocentro è a 5 km di profondità o meno, come a Ischia o ai Campi Flegrei. Altrimenti, anche con un VI stimato, resta «Sentita forte».
 
-La stima viene da una <dfn>legge di attenuazione</dfn> pubblicata da Allen, Wald e Worden nel 2012. A parole: l’intensità cresce con la magnitudo e cala con la distanza dall’ipocentro, sempre più piano. Lontano dalla sorgente, ogni volta che la distanza raddoppia l’intensità perde circa un grado. Vicino alla sorgente la formula aggiunge alla distanza un termine che cresce con la magnitudo: una faglia grande non è un punto, e chi le sta sopra non è «a zero chilometri» da tutta la rottura. Gli autori l’hanno ricavata da terremoti di tutto il mondo, in regioni dove la crosta è attiva, come l’Italia: magnitudo da 5,0 a 7,9, distanze fino a 300 km, intensità dal II grado in su. Il risultato ha i decimali perché è una media prevista, non un’osservazione, e ha un’incertezza di circa un grado, un po’ di più vicino all’epicentro.
+La stima parte da una <dfn>legge di attenuazione</dfn> pubblicata da Allen, Wald e Worden nel 2012. A parole: l’intensità cresce con la magnitudo e cala con la distanza dall’ipocentro, sempre più piano. Lontano dalla sorgente, ogni volta che la distanza raddoppia l’intensità perde circa un grado. Vicino alla sorgente la formula aggiunge alla distanza un termine che cresce con la magnitudo: una faglia grande non è un punto, e chi le sta sopra non è «a zero chilometri» da tutta la rottura. Gli autori l’hanno ricavata da terremoti di tutto il mondo, in regioni dove la crosta è attiva, come l’Italia: magnitudo da 5,0 a 7,9, distanze fino a 300 km, intensità dal II grado in su. Il risultato ha i decimali perché è una media prevista, non un’osservazione, e ha un’incertezza di circa un grado, un po’ di più vicino all’epicentro.
 
 I limiti, detti chiaramente:
 
@@ -220,6 +223,22 @@ Le scosse singole possono allontanarsi dalla media. Per l’Emilia 2012 la formu
 
 - **Ischia.** Sopra l’epicentro la formula prevede {dec1(ischia.formulaEpicentro)}, tra il VI e il VII grado; il rilievo QUEST ha trovato l’VIII nei quartieri alti di Casamicciola. Più lontano, invece, la formula stima troppo, perché l’intensità vera cala molto più in fretta: sui {ischia.scarto.n} comuni del grafico sbaglia al massimo di un grado solo {P("nel", ischia.scarto.entro1)}. Anche per questo il sito abbassa la soglia dei possibili danni quando la scossa è molto superficiale.
 - **Le scosse profonde.** Per il Golfo di Policastro la formula prevede circa il {romano(policastroFormula150)} grado ({dec1(policastroFormula150)}) a 150 km, in tutte le direzioni. In realtà a sud la scossa l’hanno sentita quasi ovunque, a nord in pochi comuni. Mettendo insieme i due lati, tra 100 e 200 km la mediana dei comuni è {valI(policastroTutti[0])}-{valI(policastroTutti[1])}: non lontana dalla formula, ma per caso, perché nessuno dei due lati le somiglia. Le scosse più profonde di {confronto.profMax} km le abbiamo escluse dal confronto: nel database sono {n(profonde.terremoti)}, solo {profonde.m5} di magnitudo 5 o più, e la formula non è fatta per loro.
+
+### La correzione del sito
+
+Da dicembre 2026 il sito non usa più la formula così com’è: la corregge con questi stessi questionari. Sulle scosse dal {taraDa} al {taraA}, {n(taratura.coppie)} confronti comune per comune, abbiamo calcolato quanto la formula sbaglia in media secondo la magnitudo, la distanza dall’ipocentro e la vicinanza a un vulcano, e togliamo quello scarto. «Vicino a un vulcano» vuol dire una scossa fino a {correzioneKm.vulcano} km di profondità ai Campi Flegrei, a Ischia, al Vesuvio o all’Etna: lì, come si è visto per Ischia, l’intensità cala più in fretta. Così la correzione risponde in parte a due dei limiti detti sopra: viene da scosse italiane, quasi tutte sotto magnitudo 5, e tiene conto dei vulcani.
+
+Poi l’abbiamo messa alla prova sulle scosse dal {verDa} al {verA}, che il calcolo non aveva mai visto. Abbiamo contato quante volte la stima cade nella stessa classe dei questionari (II o meno, III, IV, V, VI o più), prima con la formula da sola e poi con quella corretta.
+
+- **Su tutti i {n(verificaTutti.coppie)} confronti:** {P("dal", verificaTutti.formula.giusto)} {P("al", verificaTutti.sito.giusto)}. Poco, perché lontano dall’epicentro la formula va già bene.
+- **Entro 10 km dall’epicentro:** {P("dal", verificaVicino.formula.giusto)} {P("al", verificaVicino.sito.giusto)}.
+- **Ai vulcani, nei comuni entro 15 km:** {P("dal", verificaVulcani.formula.giusto)} {P("al", verificaVulcani.sito.giusto)}. E le stime troppo alte scendono {P("dal", verificaVulcani.formula.alto)} {P("al", verificaVulcani.sito.alto)}.
+
+La correzione vale piena fino a {correzioneKm.piena} km dall’epicentro e si spegne a {correzioneKm.fino}. Più lontano alzerebbe troppo le stime: applicata anche tra 150 e 400 km, quelle troppo alte salirebbero {P("dal", verificaLontano.formula.alto)} {P("al", verificaLontano.piena.alto)}.
+
+Anche la correzione ha i suoi limiti. È una media: per una singola scossa può sbagliare. Per questo, quando si tratta di dire «possibili danni», il sito usa la più alta tra la formula corretta e la formula da sola. E sopra magnitudo 4,5 i confronti vicino all’epicentro sono pochi: da magnitudo 5 la correzione non abbassa più la stima.
+
+Con la stessa stima il sito dà il nome alle scosse, da Microscossa a Molto forte: è il grado atteso a circa 3 km dall’epicentro. Come lo calcoliamo, con i dati e la prova, è nei [dati aperti](/dati#nomi-scosse).
 
 In sintesi: la stima di Quake Italia è un’indicazione ragionevole, non una misura. Può sbagliare di un grado, a volte di più, e non sa nulla di ciò che rende diverso il tuo luogo.
 

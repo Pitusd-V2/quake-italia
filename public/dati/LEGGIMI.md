@@ -1,8 +1,8 @@
 # Quake Italia — Analisi di dati sismici italiani
 
-Versione 1.0. A cura di Quake Italia (https://quakeitalia.it). Licenza dei file: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Versione 1.1. A cura di Quake Italia (https://quakeitalia.it). Licenza dei file: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-*In English:* 7 small datasets derived from public Italian seismological data (INGV, Civil Protection, ISTAT, ESM, HSIT, Open-Meteo/ERA5): yearly earthquake counts with and without aftershocks, seasonality and weather tests, site amplification factors, felt-intensity versus a prediction equation, early versus final locations, seismic zones and population, building stock by era and seismic classification. Each dataset has CSV tables, the full JSON file and the script that rebuilds it. Descriptions are in Italian. Please cite the original data sources listed for each dataset.
+*In English:* 8 small datasets derived from public Italian seismological data (INGV, Civil Protection, ISTAT, ESM, HSIT, Open-Meteo/ERA5): yearly earthquake counts with and without aftershocks, seasonality and weather tests, site amplification factors, felt-intensity versus a prediction equation, early versus final locations, seismic zones and population, building stock by era and seismic classification. Each dataset has CSV tables, the full JSON file and the script that rebuilds it. Descriptions are in Italian. Please cite the original data sources listed for each dataset.
 
 ## Prima di tutto: le fonti
 
@@ -14,7 +14,7 @@ Gli articoli di Quake Italia che usano questi dati spiegano cosa vogliono dire, 
 
 ## Come citare
 
-Quake Italia (2026). Quake Italia — Analisi di dati sismici italiani, versione 1.0 \[Data set\]. https://doi.org/10.5281/zenodo.24632929
+Quake Italia (2026). Quake Italia — Analisi di dati sismici italiani, versione 1.1 \[Data set\]. https://doi.org/10.5281/zenodo.24632929
 
 Insieme alle fonti originali della raccolta che usi.
 
@@ -285,7 +285,7 @@ Per ogni stazione con almeno 3 registrazioni: il fattore medio rispetto alla pre
 
 Codice: `intensita` · Articolo: https://quakeitalia.it/capire/magnitudo-e-intensita
 
-Quanto si è sentito un terremoto secondo i questionari dei cittadini («Hai Sentito Il Terremoto», INGV), confrontato con la formula che il sito usa per «Si è sentita qui?»: per classe di magnitudo e, comune per comune, per quattro scosse.
+Quanto si è sentito un terremoto secondo i questionari dei cittadini («Hai Sentito Il Terremoto», INGV), confrontato con la formula internazionale da cui parte la stima del sito per «Si è sentita qui?»: per classe di magnitudo e, comune per comune, per quattro scosse. La correzione che il sito aggiunge è nella raccolta «nomi-scosse».
 
 **Fonti dei dati grezzi (da citare):**
 
@@ -348,6 +348,83 @@ Ogni riga del calcolo è una coppia comune–terremoto. Scarti in gradi della sc
 | `comuni` | comuni nella fascia |
 | `intensitaMediana` | intensità MCS mediana |
 | `sentito` | percentuale di comuni dove la scossa si è sentita (intensità 2 o più) |
+
+### I nomi delle scosse e la correzione italiana della formula dell’intensità, 2007–2024
+
+Codice: `nomi-scosse` · Articolo: https://quakeitalia.it/capire/magnitudo-e-intensita
+
+Come il sito dà il nome a una scossa (Leggera, Moderata, Abbastanza forte…) e stima quanto si è sentita a casa tua: la formula di Allen, Wald e Worden (2012) corretta con i questionari «Hai Sentito Il Terremoto» dell’INGV, tarata sulle scosse fino al 2018 e verificata su quelle dal 2019.
+
+**Fonti dei dati grezzi (da citare):**
+
+- Tosi, P., De Rubeis, V., Sbarra, P. & Sorrentino, D. (2026). Hai Sentito Il Terremoto (HSIT) – Macroseismic intensity database 2007-2024, version 4. INGV — https://doi.org/10.13127/HSIT/I.4 (licenza: CC BY 4.0)
+- ISIDe Working Group (2007). Italian Seismological Instrumental and Parametric Database (ISIDe). INGV — servizio web FDSN degli eventi — https://doi.org/10.13127/ISIDE (licenza: CC BY 4.0)
+- Allen, T. I., Wald, D. J. & Worden, C. B. (2012). Intensity attenuation for active crustal regions. Journal of Seismology, 16(3) (la formula) — https://doi.org/10.1007/s10950-012-9278-7 (licenza: articolo scientifico: usiamo solo la formula)
+
+**Dati scaricati:** 8 dicembre 2026.
+
+**Cosa abbiamo fatto noi:**
+
+- La correzione: per ogni coppia comune–terremoto (comuni con almeno 3 questionari entro 150 km; scosse fino a 40 km di profondità, magnitudo da 2 a 6,5; solo 2007–2018) lo scarto tra intensità dei questionari e formula, stimato con i minimi quadrati come k0 + k1·M + k2·ln r + vulcano·(k3 + k4·ln r), con r la distanza dall’ipocentro in km. Risultato: k = 0,0932; −0,2273; 0,2759; −0,3642; −0,1062. «Vulcano» vale 1 per le scosse fino a 6 km di profondità ai Campi Flegrei, a Ischia, al Vesuvio e all’Etna.
+- La correzione vale piena fino a 20 km dall’epicentro e si spegne a 50 km; da magnitudo 4,5 a 5 può abbassare la stima sempre meno, da 5 non la abbassa più. Per dire «possibili danni» a casa tua il sito usa la più alta tra formula corretta e formula da sola.
+- Il nome di una scossa è il grado atteso a 3 km dall’epicentro: sotto II Microscossa, II–III Leggera, IV Moderata, V Abbastanza forte, VI Forte, VII e oltre Molto forte. Il nome non scende sotto Moderata da magnitudo 4, sotto Forte da 4,5 e sotto Molto forte da 5 (mezzo punto prima per le scosse fino a 5 km di profondità). Oltre 70 km di profondità: un grado in più, la mediana della differenza tra il grado più alto segnalato e la stima (34 scosse).
+- La verifica, sulle scosse dal 2019 mai usate per tarare: per la correzione, la classe d’intensità di ogni coppia comune–terremoto; per i nomi, le scosse in terra del catalogo INGV (almeno 3 comuni entro 10 km) contro il grado più alto segnalato entro 10 km.
+
+**Limiti da conoscere:**
+
+- Lontano dall’epicentro rispondono soprattutto le persone che la scossa l’hanno sentita: per questo la correzione si spegne a 50 km (piena, tra 150 e 400 km avrebbe dato stime troppo alte nel 22% dei comuni invece del 12% sulle scosse fino al 2018, nel 12% invece del 5% su quelle dal 2019).
+- Per i nomi, una scossa senza comuni vicini con almeno 3 questionari conta come «quasi nessuno l’ha sentita». Nelle sequenze lunghe le persone smettono di compilare il questionario: nel 2016–2017, 866 scosse di magnitudo 3–3,9 su 872 non hanno risposte vicine. Il gruppo più affidabile è quello «con risposte vicine».
+- Le scosse di magnitudo 4 o più sono poche (27 in terra dal 2019) e i questionari misurano bene come si sente una scossa, meno bene i danni: per i danni valgono le soglie scelte dai casi veri, non questa prova.
+- È una stima per il centro del comune: ai piani alti, su terreni morbidi o in case vecchie una scossa si sente di più.
+
+**Script:** https://github.com/Pitusd-V2/quake-italia/blob/main/scripts/build-correzione-intensita.mjs
+
+**File:** `nomi-scosse.json` (tutto, comprese le richieste esatte) e 3 tabelle:
+
+#### `nomi-scosse-correzione.csv` — La correzione alla prova: classi d’intensità giuste, troppo alte e troppo basse
+
+Ogni riga del calcolo è una coppia comune–terremoto (comuni con almeno 3 questionari, entro 400 km). Classi: II o meno, III, IV, V, VI o più. Percentuali.
+
+| Colonna | Significato |
+| --- | --- |
+| `periodo` | 2007–2018 (taratura) o 2019–2024 (verifica) |
+| `gruppo` | tutti, per distanza dall’epicentro, vulcani, magnitudo 4,5 o più |
+| `coppie` | coppie comune–terremoto nel gruppo |
+| `formulaGiusto` | formula di Allen, Wald e Worden da sola: classe giusta (%) |
+| `formulaAlto` | formula da sola: classe troppo alta (%) |
+| `formulaBasso` | formula da sola: classe troppo bassa (%) |
+| `sitoGiusto` | formula del sito (con la correzione che si spegne tra 20 e 50 km): classe giusta (%) |
+| `sitoAlto` | formula del sito: classe troppo alta (%) |
+| `sitoBasso` | formula del sito: classe troppo bassa (%) |
+| `pienaGiusto` | correzione piena, che non si spegne con la distanza: classe giusta (%) |
+| `pienaAlto` | correzione piena: classe troppo alta (%) |
+| `pienaBasso` | correzione piena: classe troppo bassa (%) |
+
+#### `nomi-scosse-nomi.csv` — I nomi alla prova: prima (solo magnitudo) e ora
+
+Scosse del catalogo INGV in terra, fino a 40 km di profondità, magnitudo 2 o più. Il nome è giusto se corrisponde al grado più alto segnalato nei comuni entro 10 km dall’epicentro (con almeno 3 questionari). Percentuali.
+
+| Colonna | Significato |
+| --- | --- |
+| `periodo` | 2013–2018 o 2019–2024 |
+| `gruppo` | tutte, per magnitudo, vulcani, con risposte vicine, senza la sequenza del Centro Italia 2016–2017 |
+| `scosse` | scosse nel gruppo |
+| `primaGiusto` | nomi usati fino a dicembre 2026 (solo magnitudo): giusto (%) |
+| `primaAlto` | nomi di prima: troppo alto (%) |
+| `primaBasso` | nomi di prima: troppo basso (%) |
+| `oraGiusto` | nomi di ora: giusto (%) |
+| `oraAlto` | nomi di ora: troppo alto (%) |
+| `oraBasso` | nomi di ora: troppo basso (%) |
+
+#### `nomi-scosse-profonde.csv` — Scosse profonde (oltre 70 km, magnitudo 3,5 o più): grado più alto segnalato e stima a 3 km dall’epicentro
+
+| Colonna | Significato |
+| --- | --- |
+| `data` | data della scossa (UTC) |
+| `magnitudo` | magnitudo (quella preferita dall’INGV) |
+| `profonditaKm` | profondità (km) |
+| `gradoMassimo` | grado MCS più alto tra i comuni con almeno 3 questionari |
+| `stima3km` | grado stimato dalla formula del sito a 3 km dall’epicentro |
 
 ### Prime stime e localizzazione finale dei terremoti, 2024–2025
 

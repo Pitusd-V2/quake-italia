@@ -103,6 +103,13 @@ export function InfoPage() {
             ogni minuto.
           </li>
           <li>
+            <span className="strong">Risposte ai questionari:</span> INGV,{' '}
+            <ExternalLink href="https://www.hsit.it/">Hai Sentito Il Terremoto</ExternalLink> (www.hsit.it). Nella scheda di
+            una scossa mostriamo le intensità per comune così come le pubblica l’INGV, senza modificarle, come chiedono le{' '}
+            <ExternalLink href="https://www.hsit.it/explain.html#doi">condizioni d’uso</ExternalLink>. Sono dati preliminari,
+            calcolati in automatico e aggiornati man mano che arrivano le risposte.
+          </li>
+          <li>
             <span className="strong">Mappe:</span> <ExternalLink href="https://openfreemap.org/">OpenFreeMap</ExternalLink>, ©{' '}
             <ExternalLink href="https://www.openmaptiles.org/">OpenMapTiles</ExternalLink>, dati ©{' '}
             <ExternalLink href="https://www.openstreetmap.org/copyright">i contributori di OpenStreetMap</ExternalLink>.

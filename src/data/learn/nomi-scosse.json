@@ -1,0 +1,1043 @@
+{
+ "fonti": {
+  "hsit": {
+   "citazione": "Tosi, P., De Rubeis, V., Sbarra, P. & Sorrentino, D. (2026). Hai Sentito Il Terremoto (HSIT) – Macroseismic intensity database 2007-2024, version 4. INGV.",
+   "doi": "https://doi.org/10.13127/HSIT/I.4",
+   "licenza": "CC BY 4.0"
+  },
+  "catalogo": {
+   "citazione": "ISIDe Working Group (2007). Italian Seismological Instrumental and Parametric Database (ISIDe). INGV.",
+   "doi": "https://doi.org/10.13127/ISIDE",
+   "licenza": "CC BY 4.0"
+  },
+  "formula": {
+   "citazione": "Allen, T. I., Wald, D. J. & Worden, C. B. (2012). Intensity attenuation for active crustal regions. Journal of Seismology, 16(3).",
+   "doi": "https://doi.org/10.1007/s10950-012-9278-7"
+  }
+ },
+ "scaricato": "2026-12-08",
+ "richieste": [
+  "https://www.hsit.it/DOI/MacroseismicIntensities_2007-2024_HSIT_I.4.zip",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2013-01-01T00%3A00%3A00&endtime=2013-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2013-04-01T00%3A00%3A00&endtime=2013-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2013-07-01T00%3A00%3A00&endtime=2013-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2013-10-01T00%3A00%3A00&endtime=2014-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2014-01-01T00%3A00%3A00&endtime=2014-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2014-04-01T00%3A00%3A00&endtime=2014-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2014-07-01T00%3A00%3A00&endtime=2014-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2014-10-01T00%3A00%3A00&endtime=2015-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2015-01-01T00%3A00%3A00&endtime=2015-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2015-04-01T00%3A00%3A00&endtime=2015-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2015-07-01T00%3A00%3A00&endtime=2015-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2015-10-01T00%3A00%3A00&endtime=2016-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2016-01-01T00%3A00%3A00&endtime=2016-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2016-04-01T00%3A00%3A00&endtime=2016-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2016-07-01T00%3A00%3A00&endtime=2016-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2016-10-01T00%3A00%3A00&endtime=2017-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2017-01-01T00%3A00%3A00&endtime=2017-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2017-04-01T00%3A00%3A00&endtime=2017-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2017-07-01T00%3A00%3A00&endtime=2017-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2017-10-01T00%3A00%3A00&endtime=2018-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2018-01-01T00%3A00%3A00&endtime=2018-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2018-04-01T00%3A00%3A00&endtime=2018-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2018-07-01T00%3A00%3A00&endtime=2018-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2018-10-01T00%3A00%3A00&endtime=2019-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2019-01-01T00%3A00%3A00&endtime=2019-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2019-04-01T00%3A00%3A00&endtime=2019-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2019-07-01T00%3A00%3A00&endtime=2019-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2019-10-01T00%3A00%3A00&endtime=2020-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2020-01-01T00%3A00%3A00&endtime=2020-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2020-04-01T00%3A00%3A00&endtime=2020-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2020-07-01T00%3A00%3A00&endtime=2020-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2020-10-01T00%3A00%3A00&endtime=2021-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2021-01-01T00%3A00%3A00&endtime=2021-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2021-04-01T00%3A00%3A00&endtime=2021-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2021-07-01T00%3A00%3A00&endtime=2021-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2021-10-01T00%3A00%3A00&endtime=2022-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2022-01-01T00%3A00%3A00&endtime=2022-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2022-04-01T00%3A00%3A00&endtime=2022-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2022-07-01T00%3A00%3A00&endtime=2022-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2022-10-01T00%3A00%3A00&endtime=2023-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2023-01-01T00%3A00%3A00&endtime=2023-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2023-04-01T00%3A00%3A00&endtime=2023-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2023-07-01T00%3A00%3A00&endtime=2023-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2023-10-01T00%3A00%3A00&endtime=2024-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2024-01-01T00%3A00%3A00&endtime=2024-04-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2024-04-01T00%3A00%3A00&endtime=2024-07-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2024-07-01T00%3A00%3A00&endtime=2024-10-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc",
+  "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2024-10-01T00%3A00%3A00&endtime=2025-01-01T00%3A00%3A00&minmag=2&minlat=36&maxlat=47.2&minlon=6.5&maxlon=18.6&format=text&orderby=time-asc"
+ ],
+ "script": "scripts/build-correzione-intensita.mjs",
+ "scelte": {
+  "questionariMinimi": 3,
+  "profonditaMaxKm": 40,
+  "magnitudo": [
+   2,
+   6.5
+  ],
+  "distanzaTaraturaKm": 150,
+  "distanzaVerificaKm": 400,
+  "annoVerifica": 2019,
+  "nomiDal": 2013,
+  "nomiEntroKm": 10
+ },
+ "correzione": {
+  "formula": "grado = Allen, Wald & Worden (2012, distanza ipocentrale) + peso · (k0 + k1·M + k2·ln r + vulcano·(k3 + k4·ln r)); minimo 1",
+  "k": [
+   0.0932,
+   -0.2273,
+   0.2759,
+   -0.3642,
+   -0.1062
+  ],
+  "vulcanoKm": 6,
+  "pienaKm": 20,
+  "finoKm": 50,
+  "forti": "se la correzione abbassa la stima, da magnitudo 4,5 a 5 conta sempre meno, da 5 in su non conta",
+  "danni": "per dire «possibili danni» a casa tua il sito usa la più alta tra formula corretta e formula da sola",
+  "taratura": {
+   "anni": "2007–2018",
+   "scosse": 10022,
+   "coppie": 59239
+  }
+ },
+ "verifica": {
+  "anni": "2019–2024",
+  "gruppi": [
+   {
+    "gruppo": "tutti",
+    "coppie": 29244,
+    "formula": {
+     "giusto": 64.5,
+     "alto": 5.5,
+     "basso": 30
+    },
+    "sito": {
+     "giusto": 66,
+     "alto": 5.1,
+     "basso": 28.9
+    },
+    "piena": {
+     "giusto": 66.1,
+     "alto": 7.5,
+     "basso": 26.5
+    }
+   },
+   {
+    "gruppo": "entro 10 km",
+    "coppie": 4927,
+    "formula": {
+     "giusto": 52.4,
+     "alto": 12.1,
+     "basso": 35.5
+    },
+    "sito": {
+     "giusto": 57.4,
+     "alto": 8.2,
+     "basso": 34.5
+    },
+    "piena": {
+     "giusto": 57.4,
+     "alto": 8.2,
+     "basso": 34.5
+    }
+   },
+   {
+    "gruppo": "10–30 km",
+    "coppie": 9451,
+    "formula": {
+     "giusto": 65.9,
+     "alto": 4.9,
+     "basso": 29.3
+    },
+    "sito": {
+     "giusto": 67.7,
+     "alto": 5.4,
+     "basso": 26.9
+    },
+    "piena": {
+     "giusto": 67.7,
+     "alto": 5.6,
+     "basso": 26.7
+    }
+   },
+   {
+    "gruppo": "30–80 km",
+    "coppie": 7551,
+    "formula": {
+     "giusto": 63.6,
+     "alto": 3.8,
+     "basso": 32.6
+    },
+    "sito": {
+     "giusto": 63.9,
+     "alto": 4.3,
+     "basso": 31.7
+    },
+    "piena": {
+     "giusto": 64.4,
+     "alto": 7.5,
+     "basso": 28.1
+    }
+   },
+   {
+    "gruppo": "80–150 km",
+    "coppie": 2956,
+    "formula": {
+     "giusto": 68.3,
+     "alto": 2,
+     "basso": 29.7
+    },
+    "sito": {
+     "giusto": 68.3,
+     "alto": 2,
+     "basso": 29.7
+    },
+    "piena": {
+     "giusto": 68,
+     "alto": 6.3,
+     "basso": 25.8
+    }
+   },
+   {
+    "gruppo": "150–400 km",
+    "coppie": 4359,
+    "formula": {
+     "giusto": 74.4,
+     "alto": 4.6,
+     "basso": 21
+    },
+    "sito": {
+     "giusto": 74.4,
+     "alto": 4.6,
+     "basso": 21
+    },
+    "piena": {
+     "giusto": 73.9,
+     "alto": 11.5,
+     "basso": 14.6
+    }
+   },
+   {
+    "gruppo": "vulcani, entro 15 km",
+    "coppie": 1418,
+    "formula": {
+     "giusto": 55.6,
+     "alto": 34,
+     "basso": 10.4
+    },
+    "sito": {
+     "giusto": 65.4,
+     "alto": 12,
+     "basso": 22.6
+    },
+    "piena": {
+     "giusto": 65.4,
+     "alto": 12,
+     "basso": 22.6
+    }
+   },
+   {
+    "gruppo": "magnitudo 4,5 o più, entro 30 km",
+    "coppie": 112,
+    "formula": {
+     "giusto": 61.6,
+     "alto": 25.9,
+     "basso": 12.5
+    },
+    "sito": {
+     "giusto": 65.2,
+     "alto": 22.3,
+     "basso": 12.5
+    },
+    "piena": {
+     "giusto": 65.2,
+     "alto": 22.3,
+     "basso": 12.5
+    }
+   },
+   {
+    "gruppo": "magnitudo 4,5 o più, oltre 30 km",
+    "coppie": 4508,
+    "formula": {
+     "giusto": 62.9,
+     "alto": 8.6,
+     "basso": 28.5
+    },
+    "sito": {
+     "giusto": 63,
+     "alto": 8.6,
+     "basso": 28.5
+    },
+    "piena": {
+     "giusto": 62.4,
+     "alto": 18.4,
+     "basso": 19.3
+    }
+   }
+  ]
+ },
+ "taraturaGruppi": [
+  {
+   "gruppo": "tutti",
+   "coppie": 66061,
+   "formula": {
+    "giusto": 67.6,
+    "alto": 5.1,
+    "basso": 27.3
+   },
+   "sito": {
+    "giusto": 68.2,
+    "alto": 5.7,
+    "basso": 26.1
+   },
+   "piena": {
+    "giusto": 67.9,
+    "alto": 8.2,
+    "basso": 23.9
+   }
+  },
+  {
+   "gruppo": "entro 10 km",
+   "coppie": 7255,
+   "formula": {
+    "giusto": 58.5,
+    "alto": 7,
+    "basso": 34.5
+   },
+   "sito": {
+    "giusto": 60.5,
+    "alto": 7.5,
+    "basso": 32
+   },
+   "piena": {
+    "giusto": 60.5,
+    "alto": 7.5,
+    "basso": 32
+   }
+  },
+  {
+   "gruppo": "10–30 km",
+   "coppie": 19732,
+   "formula": {
+    "giusto": 70.8,
+    "alto": 3.2,
+    "basso": 26
+   },
+   "sito": {
+    "giusto": 71.9,
+    "alto": 4.6,
+    "basso": 23.5
+   },
+   "piena": {
+    "giusto": 71.9,
+    "alto": 4.8,
+    "basso": 23.3
+   }
+  },
+  {
+   "gruppo": "30–80 km",
+   "coppie": 21869,
+   "formula": {
+    "giusto": 68.7,
+    "alto": 4,
+    "basso": 27.3
+   },
+   "sito": {
+    "giusto": 68.9,
+    "alto": 4.3,
+    "basso": 26.8
+   },
+   "piena": {
+    "giusto": 69.7,
+    "alto": 6.9,
+    "basso": 23.5
+   }
+  },
+  {
+   "gruppo": "80–150 km",
+   "coppie": 10383,
+   "formula": {
+    "giusto": 62.9,
+    "alto": 5.7,
+    "basso": 31.3
+   },
+   "sito": {
+    "giusto": 62.9,
+    "alto": 5.7,
+    "basso": 31.3
+   },
+   "piena": {
+    "giusto": 64.2,
+    "alto": 8.9,
+    "basso": 26.9
+   }
+  },
+  {
+   "gruppo": "150–400 km",
+   "coppie": 6822,
+   "formula": {
+    "giusto": 71.2,
+    "alto": 11.6,
+    "basso": 17.2
+   },
+   "sito": {
+    "giusto": 71.2,
+    "alto": 11.6,
+    "basso": 17.2
+   },
+   "piena": {
+    "giusto": 64.6,
+    "alto": 21.8,
+    "basso": 13.6
+   }
+  },
+  {
+   "gruppo": "vulcani, entro 15 km",
+   "coppie": 365,
+   "formula": {
+    "giusto": 51.2,
+    "alto": 38.1,
+    "basso": 10.7
+   },
+   "sito": {
+    "giusto": 62.2,
+    "alto": 12.9,
+    "basso": 24.9
+   },
+   "piena": {
+    "giusto": 62.2,
+    "alto": 12.9,
+    "basso": 24.9
+   }
+  },
+  {
+   "gruppo": "magnitudo 4,5 o più, entro 30 km",
+   "coppie": 745,
+   "formula": {
+    "giusto": 51.9,
+    "alto": 30.6,
+    "basso": 17.4
+   },
+   "sito": {
+    "giusto": 53.7,
+    "alto": 27.7,
+    "basso": 18.7
+   },
+   "piena": {
+    "giusto": 54.1,
+    "alto": 27.1,
+    "basso": 18.8
+   }
+  },
+  {
+   "gruppo": "magnitudo 4,5 o più, oltre 30 km",
+   "coppie": 13278,
+   "formula": {
+    "giusto": 55.7,
+    "alto": 14.8,
+    "basso": 29.4
+   },
+   "sito": {
+    "giusto": 55.8,
+    "alto": 14.8,
+    "basso": 29.4
+   },
+   "piena": {
+    "giusto": 54.1,
+    "alto": 22.7,
+    "basso": 23.2
+   }
+  }
+ ],
+ "nomi": {
+  "vicinoKm": 3,
+  "soglie": [
+   {
+    "nome": "Microscossa",
+    "mcs": "I",
+    "daGrado": null
+   },
+   {
+    "nome": "Leggera",
+    "mcs": "II–III",
+    "daGrado": 2
+   },
+   {
+    "nome": "Moderata",
+    "mcs": "IV",
+    "daGrado": 3.5
+   },
+   {
+    "nome": "Abbastanza forte",
+    "mcs": "V",
+    "daGrado": 4.5
+   },
+   {
+    "nome": "Forte",
+    "mcs": "VI",
+    "daGrado": 5.5
+   },
+   {
+    "nome": "Molto forte",
+    "mcs": "VII e oltre",
+    "daGrado": 6.5
+   }
+  ],
+  "scosseTaratura": 15470,
+  "scosseVerifica": 6040,
+  "taratura": [
+   {
+    "gruppo": "tutte",
+    "scosse": 15470,
+    "prima": {
+     "giusto": 92.7,
+     "alto": 4.3,
+     "basso": 3
+    },
+    "ora": {
+     "giusto": 92.1,
+     "alto": 5.4,
+     "basso": 2.5
+    }
+   },
+   {
+    "gruppo": "magnitudo 2–2,9",
+    "scosse": 14190,
+    "prima": {
+     "giusto": 94.1,
+     "alto": 4.2,
+     "basso": 1.7
+    },
+    "ora": {
+     "giusto": 95.7,
+     "alto": 2.4,
+     "basso": 1.9
+    }
+   },
+   {
+    "gruppo": "magnitudo 3–3,9",
+    "scosse": 1197,
+    "prima": {
+     "giusto": 81,
+     "alto": 1,
+     "basso": 18
+    },
+    "ora": {
+     "giusto": 53.5,
+     "alto": 37.3,
+     "basso": 9.2
+    }
+   },
+   {
+    "gruppo": "magnitudo 4 o più",
+    "scosse": 83,
+    "prima": {
+     "giusto": 25.3,
+     "alto": 65.1,
+     "basso": 9.6
+    },
+    "ora": {
+     "giusto": 24.1,
+     "alto": 69.9,
+     "basso": 6
+    }
+   },
+   {
+    "gruppo": "vulcani",
+    "scosse": 207,
+    "prima": {
+     "giusto": 81.6,
+     "alto": 8.7,
+     "basso": 9.7
+    },
+    "ora": {
+     "giusto": 72.5,
+     "alto": 19.3,
+     "basso": 8.2
+    }
+   },
+   {
+    "gruppo": "con risposte vicine",
+    "scosse": 1991,
+    "prima": {
+     "giusto": 46,
+     "alto": 31,
+     "basso": 23
+    },
+    "ora": {
+     "giusto": 62.5,
+     "alto": 18.2,
+     "basso": 19.3
+    }
+   },
+   {
+    "gruppo": "senza la sequenza del Centro Italia 2016–2017",
+    "scosse": 6632,
+    "prima": {
+     "giusto": 84,
+     "alto": 9.3,
+     "basso": 6.7
+    },
+    "ora": {
+     "giusto": 87.8,
+     "alto": 6.6,
+     "basso": 5.7
+    }
+   }
+  ],
+  "verifica": [
+   {
+    "gruppo": "tutte",
+    "scosse": 6040,
+    "prima": {
+     "giusto": 84.8,
+     "alto": 6.7,
+     "basso": 8.6
+    },
+    "ora": {
+     "giusto": 88,
+     "alto": 4.3,
+     "basso": 7.7
+    }
+   },
+   {
+    "gruppo": "magnitudo 2–2,9",
+    "scosse": 5562,
+    "prima": {
+     "giusto": 88,
+     "alto": 7,
+     "basso": 5
+    },
+    "ora": {
+     "giusto": 90.7,
+     "alto": 3.5,
+     "basso": 5.8
+    }
+   },
+   {
+    "gruppo": "magnitudo 3–3,9",
+    "scosse": 451,
+    "prima": {
+     "giusto": 46.8,
+     "alto": 1.6,
+     "basso": 51.7
+    },
+    "ora": {
+     "giusto": 57.9,
+     "alto": 12.2,
+     "basso": 29.9
+    }
+   },
+   {
+    "gruppo": "magnitudo 4 o più",
+    "scosse": 27,
+    "prima": {
+     "giusto": 51.9,
+     "alto": 18.5,
+     "basso": 29.6
+    },
+    "ora": {
+     "giusto": 44.4,
+     "alto": 33.3,
+     "basso": 22.2
+    }
+   },
+   {
+    "gruppo": "vulcani",
+    "scosse": 371,
+    "prima": {
+     "giusto": 73.3,
+     "alto": 6.2,
+     "basso": 20.5
+    },
+    "ora": {
+     "giusto": 74.7,
+     "alto": 13.5,
+     "basso": 11.9
+    }
+   },
+   {
+    "gruppo": "con risposte vicine",
+    "scosse": 1814,
+    "prima": {
+     "giusto": 49.3,
+     "alto": 22.1,
+     "basso": 28.6
+    },
+    "ora": {
+     "giusto": 62.5,
+     "alto": 11.9,
+     "basso": 25.6
+    }
+   },
+   {
+    "gruppo": "senza la sequenza del Centro Italia 2016–2017",
+    "scosse": 6040,
+    "prima": {
+     "giusto": 84.8,
+     "alto": 6.7,
+     "basso": 8.6
+    },
+    "ora": {
+     "giusto": 88,
+     "alto": 4.3,
+     "basso": 7.7
+    }
+   }
+  ]
+ },
+ "profonde": {
+  "oltreKm": 70,
+  "magnitudoMinima": 3.5,
+  "scosse": 34,
+  "medianaDifferenza": 0.96,
+  "gradoInPiu": 1,
+  "elenco": [
+   {
+    "data": "2007-07-04",
+    "mag": 5.2,
+    "profKm": 279,
+    "gradoMassimo": 4,
+    "stima3km": 2.21
+   },
+   {
+    "data": "2008-01-06",
+    "mag": 6.1,
+    "profKm": 72,
+    "gradoMassimo": 4,
+    "stima3km": 4.82
+   },
+   {
+    "data": "2008-03-26",
+    "mag": 4,
+    "profKm": 72,
+    "gradoMassimo": 4,
+    "stima3km": 2.19
+   },
+   {
+    "data": "2008-12-17",
+    "mag": 5.1,
+    "profKm": 269,
+    "gradoMassimo": 3.5,
+    "stima3km": 2.13
+   },
+   {
+    "data": "2010-11-03",
+    "mag": 5.4,
+    "profKm": 506,
+    "gradoMassimo": 2.8,
+    "stima3km": 1.83
+   },
+   {
+    "data": "2012-01-27",
+    "mag": 4.9,
+    "profKm": 72,
+    "gradoMassimo": 5,
+    "stima3km": 3.27
+   },
+   {
+    "data": "2012-07-04",
+    "mag": 4.1,
+    "profKm": 175,
+    "gradoMassimo": 4,
+    "stima3km": 1.38
+   },
+   {
+    "data": "2012-10-16",
+    "mag": 4.6,
+    "profKm": 276,
+    "gradoMassimo": 4,
+    "stima3km": 1.51
+   },
+   {
+    "data": "2012-11-13",
+    "mag": 4.4,
+    "profKm": 78,
+    "gradoMassimo": 3.7,
+    "stima3km": 2.59
+   },
+   {
+    "data": "2014-04-04",
+    "mag": 5.6,
+    "profKm": 142.9,
+    "gradoMassimo": 4,
+    "stima3km": 3.4
+   },
+   {
+    "data": "2014-04-05",
+    "mag": 4.7,
+    "profKm": 75,
+    "gradoMassimo": 4,
+    "stima3km": 2.99
+   },
+   {
+    "data": "2014-08-29",
+    "mag": 5.8,
+    "profKm": 80,
+    "gradoMassimo": 3.8,
+    "stima3km": 4.26
+   },
+   {
+    "data": "2014-11-13",
+    "mag": 3.7,
+    "profKm": 298,
+    "gradoMassimo": 1,
+    "stima3km": 1
+   },
+   {
+    "data": "2015-02-06",
+    "mag": 4.7,
+    "profKm": 256,
+    "gradoMassimo": 2.8,
+    "stima3km": 1.7
+   },
+   {
+    "data": "2015-05-09",
+    "mag": 4.5,
+    "profKm": 215,
+    "gradoMassimo": 2.5,
+    "stima3km": 1.65
+   },
+   {
+    "data": "2016-10-28",
+    "mag": 5.8,
+    "profKm": 481,
+    "gradoMassimo": 3,
+    "stima3km": 2.36
+   },
+   {
+    "data": "2018-01-27",
+    "mag": 3.7,
+    "profKm": 78,
+    "gradoMassimo": 3,
+    "stima3km": 1.75
+   },
+   {
+    "data": "2018-07-29",
+    "mag": 3.7,
+    "profKm": 88,
+    "gradoMassimo": 4,
+    "stima3km": 1.62
+   },
+   {
+    "data": "2019-07-31",
+    "mag": 5.2,
+    "profKm": 71,
+    "gradoMassimo": 1,
+    "stima3km": 3.65
+   },
+   {
+    "data": "2019-09-09",
+    "mag": 4.2,
+    "profKm": 266,
+    "gradoMassimo": 1,
+    "stima3km": 1.06
+   },
+   {
+    "data": "2019-09-21",
+    "mag": 4.3,
+    "profKm": 328,
+    "gradoMassimo": 1,
+    "stima3km": 1
+   },
+   {
+    "data": "2020-01-03",
+    "mag": 3.9,
+    "profKm": 144,
+    "gradoMassimo": 2.5,
+    "stima3km": 1.35
+   },
+   {
+    "data": "2020-08-17",
+    "mag": 5.1,
+    "profKm": 96,
+    "gradoMassimo": 2.6,
+    "stima3km": 3.21
+   },
+   {
+    "data": "2020-10-01",
+    "mag": 5.2,
+    "profKm": 155,
+    "gradoMassimo": 2.5,
+    "stima3km": 2.83
+   },
+   {
+    "data": "2021-08-19",
+    "mag": 4.5,
+    "profKm": 207,
+    "gradoMassimo": 4,
+    "stima3km": 1.69
+   },
+   {
+    "data": "2022-03-04",
+    "mag": 4.1,
+    "profKm": 171,
+    "gradoMassimo": 4,
+    "stima3km": 1.41
+   },
+   {
+    "data": "2022-10-31",
+    "mag": 5.4,
+    "profKm": 287,
+    "gradoMassimo": 4,
+    "stima3km": 2.43
+   },
+   {
+    "data": "2022-11-03",
+    "mag": 5.3,
+    "profKm": 147,
+    "gradoMassimo": 1,
+    "stima3km": 3.01
+   },
+   {
+    "data": "2022-11-20",
+    "mag": 5.4,
+    "profKm": 83,
+    "gradoMassimo": 2.7,
+    "stima3km": 3.72
+   },
+   {
+    "data": "2023-03-11",
+    "mag": 3.8,
+    "profKm": 82,
+    "gradoMassimo": 2.3,
+    "stima3km": 1.82
+   },
+   {
+    "data": "2023-04-26",
+    "mag": 5.2,
+    "profKm": 113,
+    "gradoMassimo": 1,
+    "stima3km": 3.16
+   },
+   {
+    "data": "2023-05-01",
+    "mag": 5.2,
+    "profKm": 269,
+    "gradoMassimo": 3.2,
+    "stima3km": 2.25
+   },
+   {
+    "data": "2024-03-12",
+    "mag": 4.4,
+    "profKm": 234,
+    "gradoMassimo": 3.4,
+    "stima3km": 1.44
+   },
+   {
+    "data": "2024-09-16",
+    "mag": 5.4,
+    "profKm": 131,
+    "gradoMassimo": 2.2,
+    "stima3km": 3.25
+   }
+  ]
+ },
+ "esempi": [
+  {
+   "mag": 2,
+   "profKm": 10,
+   "area": null,
+   "gradoVicino": 1.94,
+   "nome": "Microscossa",
+   "mcs": "I"
+  },
+  {
+   "mag": 3,
+   "profKm": 10,
+   "area": null,
+   "gradoVicino": 3.14,
+   "nome": "Leggera",
+   "mcs": "II–III"
+  },
+  {
+   "mag": 3.5,
+   "profKm": 10,
+   "area": null,
+   "gradoVicino": 3.74,
+   "nome": "Moderata",
+   "mcs": "IV"
+  },
+  {
+   "mag": 4.3,
+   "profKm": 10,
+   "area": null,
+   "gradoVicino": 4.7,
+   "nome": "Abbastanza forte",
+   "mcs": "V"
+  },
+  {
+   "mag": 4.5,
+   "profKm": 10,
+   "area": null,
+   "gradoVicino": 4.93,
+   "nome": "Forte",
+   "mcs": "VI"
+  },
+  {
+   "mag": 5,
+   "profKm": 10,
+   "area": null,
+   "gradoVicino": 5.92,
+   "nome": "Molto forte",
+   "mcs": "VII e oltre"
+  },
+  {
+   "mag": 2.5,
+   "profKm": 17,
+   "area": null,
+   "gradoVicino": 1.97,
+   "nome": "Microscossa",
+   "mcs": "I"
+  },
+  {
+   "mag": 4.2,
+   "profKm": 25,
+   "area": null,
+   "gradoVicino": 3.59,
+   "nome": "Moderata",
+   "mcs": "IV"
+  },
+  {
+   "mag": 3.5,
+   "profKm": 2.6,
+   "area": "Campi Flegrei",
+   "gradoVicino": 4.31,
+   "nome": "Moderata",
+   "mcs": "IV"
+  },
+  {
+   "mag": 3.9,
+   "profKm": 2.6,
+   "area": "Campi Flegrei",
+   "gradoVicino": 4.79,
+   "nome": "Abbastanza forte",
+   "mcs": "V"
+  },
+  {
+   "mag": 4.4,
+   "profKm": 3,
+   "area": "Campi Flegrei",
+   "gradoVicino": 5.28,
+   "nome": "Forte",
+   "mcs": "VI"
+  },
+  {
+   "mag": 4.6,
+   "profKm": 100,
+   "area": null,
+   "gradoVicino": 3.57,
+   "nome": "Moderata",
+   "mcs": "IV"
+  },
+  {
+   "mag": 5.2,
+   "profKm": 300,
+   "area": null,
+   "gradoVicino": 3.14,
+   "nome": "Leggera",
+   "mcs": "II–III"
+  }
+ ]
+}

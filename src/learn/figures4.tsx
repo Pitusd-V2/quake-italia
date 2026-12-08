@@ -2,14 +2,15 @@
  * Figure dell'articolo «Il mal da terremoto».
  * - Fattori di rischio: Miwa e altri (2021), PLOS ONE, tabella 2 (regressione logistica multivariata).
  * - Equilibrio a occhi chiusi: Honma e altri (2012), Scientific Reports, tabella 1.
- * - Scosse sentite a Norcia: catalogo INGV (src/data/learn/seq-centro-italia.json) e la stessa formula
- *   dell'intensità usata nel resto del sito (src/lib/impact.ts, Allen, Wald e Worden 2012).
+ * - Scosse sentite a Norcia: catalogo INGV (src/data/learn/seq-centro-italia.json) e la formula dell'intensità di
+ *   Allen, Wald e Worden (2012), quella pubblicata, senza la correzione italiana che il sito aggiunge
+ *   (src/lib/intensity.ts): così i numeri dell'articolo restano quelli di uno studio che chiunque può rifare.
  */
 import { useEffect, useState } from 'react';
 import { useWidth } from '../components/charts/ChartFrame';
 import { linear } from '../components/charts/scales';
-import { intensityAt } from '../lib/impact';
-import type { Quake } from '../lib/types';
+import { distanceKm } from '../lib/geo';
+import { allenWaldWorden } from '../lib/intensity';
 import { Figure } from './figures';
 
 const dec = (v: number, d = 1) => v.toFixed(d).replace('.', ',');
@@ -144,8 +145,7 @@ function feltPerWeek(d: SeqData) {
     const t = start + min * 60_000;
     const w = Math.floor((t - FIRST_DAY) / (7 * 86_400_000));
     if (w < 0 || w >= WEEKS) continue;
-    const q = { lat: lat / 1000, lon: lon / 1000, depthKm: depth / 10, mag: mag / 10 } as unknown as Quake;
-    if (intensityAt(q, NORCIA) >= 3) weeks[w]++;
+    if (allenWaldWorden(mag / 10, depth / 10, distanceKm(NORCIA, { lat: lat / 1000, lon: lon / 1000 })) >= 3) weeks[w]++;
   }
   return weeks;
 }

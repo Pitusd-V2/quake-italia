@@ -26,7 +26,7 @@ export function isRelevant(q: Quake, s: Settings, now = Date.now()): boolean {
 }
 
 export function alertText(q: Quake, s: Settings): { title: string; body: string } {
-  const lvl = magLevel(q.mag, q.depthKm);
+  const lvl = magLevel(q.mag, q.depthKm, q);
   const where = placeText(q.place).full;
   const dist = s.home ? ` — ${distanceFrom(q, s.home)}` : '';
   return {

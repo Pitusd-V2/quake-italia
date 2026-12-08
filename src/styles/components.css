@@ -717,6 +717,9 @@
 .tech-details > summary h2 { font-size: var(--fs-lg); }
 .tech-details:not([open]) { gap: 0; }
 .legend .legend__note { display: block; max-width: 34ch; }
+/* Risposte ai questionari: il pallino sta all'altezza del nome del comune, non a metà delle due righe. */
+.hsit-list li { align-items: flex-start; }
+.hsit-list .legend__dot { margin-top: 0.3em; }
 
 /* ---------- Testata ---------- */
 /* «Impostazioni» con la scritta, leggero: il pulsante forte resta solo «Ho sentito». Solo su computer. */

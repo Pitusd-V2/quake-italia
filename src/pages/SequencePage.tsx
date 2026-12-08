@@ -103,7 +103,7 @@ export function SequencePage() {
   }
 
   const p = placeText(main.place);
-  const lvl = magLevel(main.mag, main.depthKm);
+  const lvl = magLevel(main.mag, main.depthKm, main);
   // Da «Forte» in su (o una scossa molto superficiale che sale di livello) sono possibili danni: consigli da scossa forte.
   const strong = lvl.level >= 4;
   const summary = data
@@ -132,7 +132,7 @@ export function SequencePage() {
 
       <section className="card stack" aria-labelledby="seq-summary">
         <div className="best-match__head">
-          <MagBadge mag={main.mag} depthKm={main.depthKm} size="lg" />
+          <MagBadge mag={main.mag} depthKm={main.depthKm} at={main} size="lg" />
           <div>
             <h2 id="seq-summary">Scossa principale</h2>
             <p>{p.full}</p>

@@ -10,6 +10,7 @@
 /** Gli unici domini esterni con cui il sito può parlare. */
 export const ALLOWED_CONNECT = [
   'https://webservices.ingv.it', // dati sui terremoti
+  'https://e.hsit.it', // risposte ai questionari «Hai Sentito Il Terremoto?» dell'INGV (scheda della scossa)
   'https://photon.komoot.io', // ricerca dei comuni
   'https://tiles.openfreemap.org', // mappe (stile, tasselli, caratteri, icone)
 ];

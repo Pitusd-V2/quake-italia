@@ -87,7 +87,7 @@ function toGeoJson(quakes: Quake[]): FeatureCollection {
     features: quakes.map((q) => ({
       type: 'Feature',
       geometry: { type: 'Point', coordinates: [q.lon, q.lat] },
-      properties: { id: q.id, mag: q.mag, depth: q.depthKm, lvl: magLevel(q.mag, q.depthKm).level, recent: q.time.getTime() >= hourAgo },
+      properties: { id: q.id, mag: q.mag, depth: q.depthKm, lvl: magLevel(q.mag, q.depthKm, q).level, recent: q.time.getTime() >= hourAgo },
     })),
   };
 }
@@ -98,7 +98,7 @@ function popupContent(q: Quake, go: (path: string) => void): HTMLElement {
   root.className = 'map-popup';
   const title = document.createElement('p');
   title.className = 'strong';
-  title.textContent = `${magLevel(q.mag, q.depthKm).name} · magnitudo ${formatMag(q.mag)}`;
+  title.textContent = `${magLevel(q.mag, q.depthKm, q).name} · magnitudo ${formatMag(q.mag)}`;
   const place = document.createElement('p');
   place.textContent = placeText(q.place).full;
   const when = document.createElement('p');

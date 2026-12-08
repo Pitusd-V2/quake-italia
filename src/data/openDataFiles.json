@@ -85,7 +85,7 @@
       "file": [
         {
           "nome": "intensita.json",
-          "byte": 35774
+          "byte": 35781
         },
         {
           "nome": "intensita-confronto.csv",
@@ -101,6 +101,30 @@
           "nome": "intensita-mediane.csv",
           "byte": 864,
           "righe": 32
+        }
+      ]
+    },
+    "nomi-scosse": {
+      "scaricato": "2026-12-08",
+      "file": [
+        {
+          "nome": "nomi-scosse.json",
+          "byte": 26292
+        },
+        {
+          "nome": "nomi-scosse-correzione.csv",
+          "byte": 1498,
+          "righe": 18
+        },
+        {
+          "nome": "nomi-scosse-nomi.csv",
+          "byte": 956,
+          "righe": 14
+        },
+        {
+          "nome": "nomi-scosse-profonde.csv",
+          "byte": 942,
+          "righe": 34
         }
       ]
     },

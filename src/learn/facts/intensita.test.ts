@@ -2,8 +2,9 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it, vi } from 'vitest';
 import { FeltPercentBars, FormulaCheckBars, IntensityDistanceChart } from '../figures10';
-import { intensityAt } from '../../lib/impact';
-import type { Quake } from '../../lib/types';
+import { distanceKm } from '../../lib/geo';
+import { allenWaldWorden } from '../../lib/intensity';
+import type { LatLon } from '../../lib/types';
 import {
   classe,
   classi,
@@ -34,26 +35,14 @@ vi.mock('../../components/charts/ChartFrame', async (orig) => ({
   useWidth: () => ({ ref: { current: null }, width: larghezza.w }),
 }));
 
-const quake = (e: Evento): Quake => ({
-  id: e.id,
-  time: new Date(`${e.tempo.replace(' ', 'T')}Z`),
-  lat: e.lat,
-  lon: e.lon,
-  depthKm: e.prof,
-  mag: e.mag,
-  magType: e.magTipo,
-  place: e.ingv.luogo,
-  author: 'test',
-  version: null,
-  type: 'earthquake',
-});
 /** Un punto a `km` chilometri a nord dell'epicentro (lungo il meridiano l'haversine è esatta). */
 const aNord = (e: Evento, km: number) => ({ lat: e.lat + (km / 6371) * (180 / Math.PI), lon: e.lon });
+const formula = (e: Evento, at: LatLon) => allenWaldWorden(e.mag, e.prof, distanceKm(at, e));
 
-describe('la formula dello script è quella del sito (impact.intensityAt)', () => {
+describe('la formula dello script è Allen, Wald & Worden come nel sito (intensity.allenWaldWorden)', () => {
   it.each(eventi.map((e) => [e.chiave, e] as const))('%s: curva e valore sopra l’epicentro', (_, e) => {
-    for (const [d, v] of e.curva) expect(intensityAt(quake(e), aNord(e, d))).toBeCloseTo(v, 1);
-    expect(intensityAt(quake(e), { lat: e.lat, lon: e.lon })).toBeCloseTo(e.formulaEpicentro, 2);
+    for (const [d, v] of e.curva) expect(formula(e, aNord(e, d))).toBeCloseTo(v, 1);
+    expect(formula(e, { lat: e.lat, lon: e.lon })).toBeCloseTo(e.formulaEpicentro, 2);
   });
 });
 

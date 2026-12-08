@@ -14,7 +14,7 @@ export interface Settings {
   textSize: TextSize;
   theme: ThemePref;
   highContrast: boolean;
-  /** Nell'elenco: mostrare anche le microscosse (sotto magnitudo 2). */
+  /** Nell'elenco: mostrare anche le microscosse (il livello «Microscossa» di magLevel: di solito sotto magnitudo 2). */
   showMicro: boolean;
   alerts: {
     enabled: boolean;

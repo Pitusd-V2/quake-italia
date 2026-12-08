@@ -8,7 +8,7 @@ import { magLevel } from '../lib/describe';
 import type { Quake } from '../lib/types';
 import { composeOgPng, fitLine } from './ogImage';
 import { BAND_BOTTOM, BAND_TOP, headFile, magKey, OG_H, OG_PALETTE, OG_W, quakeShareUrl, TEXT_MAX } from './ogLayout';
-import { isPreviewClient, isQuakeId, previewOf, quakeUrl, withPreviewMeta } from './quakePreview';
+import { isPreviewClient, isQuakeId, previewOf, quakeUrl, reachableLevels, withPreviewMeta } from './quakePreview';
 
 const DATA = join(process.cwd(), 'public', 'og-data');
 const read = (name: string) => new Uint8Array(readFileSync(join(DATA, name)));
@@ -78,9 +78,11 @@ describe('anteprima di una scossa: i testi', () => {
     ]);
   });
 
-  it('usa il livello del sito, anche per le scosse molto superficiali', () => {
+  it('usa il livello del sito, anche per le scosse molto superficiali e ai vulcani', () => {
     expect(previewOf(quake({ mag: 4.4, depthKm: 2.6 }))!.level).toBe(magLevel(4.4, 2.6).level);
-    expect(previewOf(quake({ mag: 4.4, depthKm: 20 }))!.level).toBe(3);
+    expect(previewOf(quake({ mag: 4.2, depthKm: 20 }))!.level).toBe(magLevel(4.2, 20).level);
+    const cf = quake({ mag: 3.5, depthKm: 2.6, lat: 40.82, lon: 14.12 });
+    expect(previewOf(cf)!.level).toBe(magLevel(3.5, 2.6, cf).level);
   });
 
   it('per le scosse in mare non inventa una riga con il luogo', () => {
@@ -123,10 +125,12 @@ describe('anteprima di una scossa: i testi', () => {
 describe('anteprima di una scossa: l’immagine', () => {
   it('ha un pezzo pronto per ogni magnitudo e ogni livello possibile', () => {
     for (let k = 0; k <= 99; k++) {
-      for (const depth of [10, 2]) {
-        const level = magLevel(k / 10, depth).level;
-        expect(existsSync(join(DATA, headFile(k, level))), `manca ${headFile(k, level)}`).toBe(true);
-      }
+      for (const level of reachableLevels(k)) expect(existsSync(join(DATA, headFile(k, level))), `manca ${headFile(k, level)}`).toBe(true);
+    }
+    // La prova copre anche le scosse vere: superficiali ai vulcani, normali, profonde.
+    for (const [mag, depth, at] of [[3.5, 2.6, { lat: 40.82, lon: 14.12 }], [4.4, 20, undefined], [5.2, 300, undefined], [2.1, -1.2, { lat: 37.75, lon: 15 }]] as const) {
+      const k = Math.round(mag * 10);
+      expect(reachableLevels(k)).toContain(magLevel(mag, depth, at).level);
     }
     expect(magKey(4.3)).toBe(43);
     expect(magKey(9.95)).toBeNull();

@@ -28,8 +28,9 @@ export function PrivacyPage() {
               <strong>solo sul tuo dispositivo</strong>: noi non li riceviamo e non li vediamo.
             </li>
             <li>
-              Per funzionare, il tuo browser scarica i dati direttamente da servizi pubblici (INGV per i terremoti, OpenFreeMap
-              per le mappe, Photon per la ricerca dei comuni e delle vie). Come ogni sito web, questi servizi e il nostro hosting vedono
+              Per funzionare, il tuo browser scarica i dati direttamente da servizi pubblici (INGV per i terremoti e per le
+              risposte ai questionari «Hai Sentito Il Terremoto?», OpenFreeMap per le mappe, Photon per la ricerca dei comuni
+              e delle vie). Come ogni sito web, questi servizi e il nostro hosting vedono
               l’indirizzo IP del tuo dispositivo.
             </li>
             <li>
@@ -169,10 +170,14 @@ export function PrivacyPage() {
                 <br />
                 <ExternalLink href="https://www.ingv.it/privacy">informativa</ExternalLink>
               </span>
-              <span role="cell">Dati ufficiali sui terremoti</span>
+              <span role="cell">
+                Dati ufficiali sui terremoti e, nella scheda di una scossa, le risposte ai questionari «Hai Sentito Il
+                Terremoto?» (e.hsit.it)
+              </span>
               <span role="cell">
                 IP, tipo di ricerca (periodo, area). Per le ricerche vicino a te, anche le coordinate di casa arrotondate a
-                circa 1 km: mai il punto esatto.
+                circa 1 km: mai il punto esatto. Per le risposte ai questionari, solo il numero della scossa che apri: il tuo
+                comune lo cerchiamo nel tuo browser.
               </span>
             </div>
             <div role="row">

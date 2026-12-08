@@ -1,13 +1,13 @@
 /**
  * Figure dell'articolo «La profondità conta».
- * Nessun dato scaricato: le curve sono calcolate con la stessa formula che Quake Italia usa per dire «Sentita forte» nel
- * tuo comune (Allen, Wald & Worden 2012, distanza ipocentrale; src/lib/impact.ts). È un modello, con un'incertezza di
- * circa un grado, e non conta gli effetti di sito.
+ * Nessun dato scaricato: le curve sono calcolate con la formula di Allen, Wald & Worden (2012), distanza ipocentrale,
+ * quella pubblicata: è la base della stima del sito, che in più la corregge con le risposte HSIT (src/lib/intensity.ts).
+ * È un modello, con un'incertezza di circa un grado, e non conta gli effetti di sito.
  */
 import { useWidth, LegendItem } from '../components/charts/ChartFrame';
 import { linear } from '../components/charts/scales';
 import { Figure } from './figures';
-import { intensityAtDistance } from '../lib/impact';
+import { allenWaldWorden } from '../lib/intensity';
 import { romano } from './facts/intensita';
 
 /** La scossa del grafico: una magnitudo che in Italia capita più volte l'anno. */
@@ -27,17 +27,17 @@ const mag = dec1(MAG_ESEMPIO);
 export function raggioFino(depthKm: number, soglia: number, mg = MAG_ESEMPIO): number {
   let last = 0;
   for (let x = 0; x <= 400; x += 1) {
-    if (intensityAtDistance(mg, depthKm, x) >= soglia) last = x;
+    if (allenWaldWorden(mg, depthKm, x) >= soglia) last = x;
     else break;
   }
-  return intensityAtDistance(mg, depthKm, 0) >= soglia ? last : 0;
+  return allenWaldWorden(mg, depthKm, 0) >= soglia ? last : 0;
 }
 
 export function DepthIntensityChart() {
   const { ref, width } = useWidth<HTMLDivElement>();
   const H = 250;
   const M = { top: 12, right: 12, bottom: 34, left: 40 };
-  const sopra = PROFONDITA.map((p) => ({ ...p, i0: intensityAtDistance(MAG_ESEMPIO, p.km, 0), i50: intensityAtDistance(MAG_ESEMPIO, p.km, 50), r4: raggioFino(p.km, 3.5) }));
+  const sopra = PROFONDITA.map((p) => ({ ...p, i0: allenWaldWorden(MAG_ESEMPIO, p.km, 0), i50: allenWaldWorden(MAG_ESEMPIO, p.km, 50), r4: raggioFino(p.km, 3.5) }));
   const [a, b, c] = sopra;
   return (
     <Figure
@@ -78,7 +78,7 @@ export function DepthIntensityChart() {
                 <tr key={x}>
                   <th scope="row">{x === 0 ? 'Sopra l’epicentro' : `${x} km`}</th>
                   {PROFONDITA.map((p) => {
-                    const i = intensityAtDistance(MAG_ESEMPIO, p.km, x);
+                    const i = allenWaldWorden(MAG_ESEMPIO, p.km, x);
                     return (
                       <td key={p.km} className="num">
                         {dec1(i)} ({romano(i)})
@@ -100,7 +100,7 @@ export function DepthIntensityChart() {
             const xt = width < 420 ? [0, 25, 50, 75, 100] : [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
             const curva = (km: number) => {
               const pts: string[] = [];
-              for (let d = 0; d <= X1; d += 0.5) pts.push(`${pts.length ? 'L' : 'M'}${x(d).toFixed(1)},${y(intensityAtDistance(MAG_ESEMPIO, km, d)).toFixed(1)}`);
+              for (let d = 0; d <= X1; d += 0.5) pts.push(`${pts.length ? 'L' : 'M'}${x(d).toFixed(1)},${y(allenWaldWorden(MAG_ESEMPIO, km, d)).toFixed(1)}`);
               return pts.join('');
             };
             return (

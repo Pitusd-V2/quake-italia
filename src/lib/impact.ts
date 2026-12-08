@@ -7,26 +7,12 @@
  */
 import { capitalize, depthText, feltEstimate, fromPlace, magLevel, placeText, SHALLOW_KM, SHALLOW_STRONG_MAG } from './describe';
 import { formatMag, formatWhen } from './format';
-import { distanceKm, formatKm, hypocentralKm } from './geo';
+import { distanceKm, formatKm } from './geo';
+import { allenWaldWorden, intensityAt } from './intensity';
 import type { LatLon, Place, Quake } from './types';
 
-/**
- * Intensità stimata (scala Mercalli modificata, MMI) in un punto, senza effetti di sito.
- * Allen, Wald & Worden (2012), «Intensity attenuation for active crustal regions», J. Seismology 16:409–433,
- * versione con distanza ipocentrale (coefficienti come in OpenQuake, AllenEtAl2012Rhypo). Incertezza tipica ±1 grado.
- */
-export function intensityAt(q: Quake, at: LatLon): number {
-  return intensityAtDistance(q.mag, q.depthKm, distanceKm(at, q));
-}
-
-/** La stessa formula, dati magnitudo, profondità e distanza dall'epicentro (km): la usa anche il grafico di «La profondità conta». */
-export function intensityAtDistance(mag: number, depthKm: number, epicentralKm: number): number {
-  const r = hypocentralKm(epicentralKm, depthKm);
-  const rm = -0.209 + 2.042 * Math.exp(mag - 5);
-  let i = 2.085 + 1.428 * mag - 1.402 * Math.log(Math.sqrt(r * r + rm * rm));
-  if (r > 50) i += 0.078 * Math.log(r / 50);
-  return Math.max(1, i);
-}
+/** La formula dell'intensità sta in intensity.ts: la riesportiamo per chi la cercava qui. */
+export { intensityAt, intensityAtDistance } from './intensity';
 
 /** Dal più tranquillo al più serio. */
 export const IMPACTS = ['none', 'weak', 'felt', 'strong', 'damage'] as const;
@@ -41,14 +27,19 @@ export const impactRank = (i: Impact) => IMPACTS.indexOf(i);
  * - molto superficiali (5 km o meno, come ai vulcani): da 3,8. Ischia 2017, Mw 3,9 a circa 2 km: crolli e vittime;
  *   Campi Flegrei, 20 maggio 2024, Md 4,4 a circa 2,6 km: crepe e tre palazzi sgomberati; 13 marzo 2025, Md 4,6:
  *   danni e un ferito; 31 luglio 2026, Md 4,7: 26 feriti e crolli di edifici disabitati.
- * Stesse soglie dei livelli in describe.ts (SHALLOW_KM, SHALLOW_STRONG_MAG).
+ * I nomi delle scosse (describe.ts, DAMAGE_MAG) usano soglie simili ma un po' più alte per le superficiali (4 invece
+ * di 3,8): il nome dice com'è di solito una scossa vicino all'epicentro, qui si parla di casa tua e restiamo prudenti.
  */
 const damageMinMag = (depthKm: number) => (depthKm <= SHALLOW_KM ? SHALLOW_STRONG_MAG : 4.5);
 
 export function impactAt(q: Quake, at: LatLon): Impact {
   const i = intensityAt(q, at);
-  if (i >= 5.5) return q.mag >= damageMinMag(q.depthKm) ? 'damage' : 'strong'; // VI: possibili danni lievi
-  if (i >= 4.5) return 'strong'; // V: la sentono tutti in casa, cadono oggetti
+  // Per i danni restiamo prudenti: la correzione HSIT dice bene quanto si sente una scossa, meno bene i danni. A
+  // Pozzuoli, il 20 maggio 2024 (Md 4,4, a 2,6 km), le persone hanno segnalato il grado VI–VII: la formula corretta
+  // dava 5,4, quella internazionale 6,4. Così la correzione non toglie mai un «possibili danni».
+  const iDanni = Math.max(i, allenWaldWorden(q.mag, q.depthKm, distanceKm(at, q)));
+  if (iDanni >= 5.5 && q.mag >= damageMinMag(q.depthKm)) return 'damage'; // VI: possibili danni lievi
+  if (i >= 4.5) return 'strong'; // V (o VI sotto la soglia dei danni): la sentono tutti in casa, cadono oggetti
   if (i >= 3.5) return 'felt'; // IV: la sentono molti, vibrano vetri e porte
   // Il grado II («solo poche persone a riposo, ai piani alti») a casa quasi nessuno lo nota: per dire «potresti averla
   // sentita» vogliamo almeno il cuore del II (i ≥ 2, con ±1 grado il III è plausibile) e che anche la stima di
@@ -106,7 +97,7 @@ export function feltHere(q: Quake, at: LatLon): FeltHere {
 
 /** Testo pensato per essere letto ad alta voce (niente sigle). */
 export function speechText(q: Quake, now: Date, home?: Place | null): string {
-  const lvl = magLevel(q.mag, q.depthKm);
+  const lvl = magLevel(q.mag, q.depthKm, q);
   const p = placeText(q.place);
   const parts = [
     `${lvl.name}: terremoto di magnitudo ${formatMag(q.mag)}.`,

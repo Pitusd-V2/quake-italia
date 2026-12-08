@@ -4,6 +4,7 @@
  * e non sostituiscono le valutazioni ufficiali.
  */
 import { distanceKm, formatKm, hypocentralKm } from './geo';
+import { intensityRaw, isVolcanic } from './intensity';
 import { formatMag, formatWhen } from './format';
 import { PROVINCES } from './provinces';
 import type { LatLon, Place, Quake } from './types';
@@ -12,53 +13,104 @@ export type Level = 0 | 1 | 2 | 3 | 4 | 5;
 
 export interface MagLevel {
   level: Level;
-  min: number;
+  /** Il grado Mercalli atteso vicino all'epicentro da cui parte il nome. */
+  minI: number;
   name: string;
+  /** Il grado (o i gradi) della scala Mercalli che il nome rappresenta. */
+  mcs: string;
   feel: string;
 }
 
+/**
+ * I sei nomi delle scosse. Il nome dice come si sente la scossa vicino all'epicentro (a circa 3 km): il grado della
+ * scala Mercalli atteso lì, con il nome che gli dà l'INGV (Geopagina 4/2004: II «molto leggero», III «leggero»,
+ * IV «moderato», V «abbastanza forte», VI «forte», VII «molto forte»). `minI` è il grado da cui parte il nome.
+ * I colori restano sei (--lvl0…--lvl5).
+ */
 export const MAG_LEVELS: MagLevel[] = [
-  { level: 0, min: -Infinity, name: 'Microscossa', feel: 'La registrano solo gli strumenti: le persone non la sentono.' },
-  { level: 1, min: 2, name: 'Molto leggera', feel: 'Può sentirla qualche persona vicina, soprattutto se ferma o ai piani alti.' },
-  { level: 2, min: 3, name: 'Leggera', feel: 'La sentono molte persone nella zona. Vetri e oggetti possono tremare. Di solito non fa danni.' },
-  { level: 3, min: 4, name: 'Moderata', feel: 'La sente quasi tutta la zona, anche a decine di km. Vicino all’epicentro possono cadere oggetti; i danni sono rari.' },
-  // Soglie pensate per l'Italia: terremoti poco profondi, vicini ai paesi, tanti edifici vecchi. Da 4,5 sono possibili
-  // danni lievi (è la stessa soglia dei «possibili danni» in impact.ts); da 5 il sito mostra anche il 112.
-  { level: 4, min: 4.5, name: 'Forte', feel: 'In Italia si sente su un’area ampia e, se è poco profonda, può causare danni lievi vicino all’epicentro, soprattutto agli edifici vecchi.' },
-  { level: 5, min: 5, name: 'Molto forte', feel: 'Può causare danni anche gravi vicino all’epicentro, soprattutto agli edifici vecchi o fragili, e si sente su gran parte della regione.' },
+  { level: 0, minI: -Infinity, name: 'Microscossa', mcs: 'I', feel: 'La registrano gli strumenti: di solito non la sente nessuno, o quasi.' },
+  { level: 1, minI: 2, name: 'Leggera', mcs: 'II–III', feel: 'Vicino all’epicentro la sentono poche persone, soprattutto in casa, ferme o ai piani alti. Spesso non si capisce subito che è un terremoto.' },
+  { level: 2, minI: 3.5, name: 'Moderata', mcs: 'IV', feel: 'Vicino all’epicentro la sentono molte persone in casa: vetri e oggetti tintinnano, porte e mobili scricchiolano. Di solito non fa danni.' },
+  { level: 3, minI: 4.5, name: 'Abbastanza forte', mcs: 'V', feel: 'Vicino all’epicentro la sentono quasi tutti, anche all’aperto, e sveglia chi dorme. Possono cadere piccoli oggetti; i danni sono rari.' },
+  { level: 4, minI: 5.5, name: 'Forte', mcs: 'VI', feel: 'In Italia si sente su un’area ampia e, se è poco profonda, può causare danni lievi vicino all’epicentro, soprattutto agli edifici vecchi.' },
+  { level: 5, minI: 6.5, name: 'Molto forte', mcs: 'VII e oltre', feel: 'Può causare danni anche gravi vicino all’epicentro, soprattutto agli edifici vecchi o fragili, e si sente su gran parte della regione.' },
 ];
 
+/** «Vicino all'epicentro»: il nome guarda il grado atteso a questa distanza dall'epicentro. */
+export const NEAR_KM = 3;
 /** Fino a questa profondità un terremoto è «molto superficiale», come quasi sempre nelle aree vulcaniche. */
 export const SHALLOW_KM = 5;
 /**
- * Da questa magnitudo una scossa molto superficiale conta un livello in più: vicino all'epicentro fa molto più
- * di quanto dica il numero. Casi veri: Ischia 2017, Mw 3,9 a circa 2 km, crolli e vittime; Campi Flegrei,
- * 20 maggio 2024, Md 4,4 a circa 2,6 km, crepe e tre palazzi sgomberati; 13 marzo 2025, Md 4,6, danni e un ferito;
- * 31 luglio 2026, Md 4,7, 26 feriti e crolli di edifici disabitati.
+ * Soglie dei danni (dai casi veri), sotto le quali il nome non scende mai: «Forte» da 4,5 e «Molto forte» da 5; per le
+ * scosse molto superficiali mezzo punto prima. Casi veri: Ischia 2017, Mw 3,9 a circa 2 km, crolli e vittime; Campi
+ * Flegrei, 20 maggio 2024, Md 4,4 a circa 2,6 km, crepe e tre palazzi sgomberati; 13 marzo 2025, Md 4,6, danni e un
+ * ferito; 31 luglio 2026, Md 4,7, 26 feriti e crolli di edifici disabitati.
  */
+export const DAMAGE_MAG = { forte: 4.5, moltoForte: 5, shallowStep: 0.5 };
+/**
+ * Da magnitudo 4 (fino a 70 km di profondità) il nome è almeno «Moderata». Le scosse di magnitudo 4–4,4 tra 20 e 40 km
+ * la formula le chiamerebbe «Leggera», ma vicino all'epicentro le persone segnalano il IV grado: dal 2019, tutte le 12
+ * scosse di magnitudo 4–4,4 oltre 15 km con risposte vicine sono arrivate almeno al IV (HSIT; per esempio Cartoceto
+ * 2021 e Caraffa di Catanzaro 2019). Scelta controllata anche sulle scosse fino al 2018
+ * (scripts/build-correzione-intensita.mjs).
+ */
+export const MODERATA_MAG = 4;
+/** Da questa magnitudo una scossa molto superficiale può già fare danni (Ischia 2017): lo usa impact.ts per casa tua. */
 export const SHALLOW_STRONG_MAG = 3.8;
+/**
+ * Scosse profonde (più di 70 km, come sotto il Tirreno): la formula non è tarata per loro e sottostima di circa un grado
+ * il grado più alto che le persone segnalano (mediana 0,96 su 34 scosse HSIT 2007–2024). Al nome aggiungiamo un grado,
+ * e le soglie dei danni non valgono: a quella profondità le scosse italiane non hanno fatto danni.
+ */
+export const DEEP_KM = 70;
+export const DEEP_BONUS = 1;
 
-export const isShallowStrong = (mag: number, depthKm: number) => depthKm <= SHALLOW_KM && mag >= SHALLOW_STRONG_MAG;
+/** Il nome che corrisponde a un grado Mercalli (anche con i decimali di una stima), senza le soglie dei danni. */
+export function levelOfIntensity(intensity: number): Level {
+  for (let i = MAG_LEVELS.length - 1; i > 0; i--) if (intensity >= MAG_LEVELS[i].minI) return MAG_LEVELS[i].level;
+  return 0;
+}
 
 /**
- * Il livello di una scossa. Con la profondità, una scossa molto superficiale da 3,8 in su sale di un livello
- * e la spiegazione dice perché.
+ * Il livello di una scossa: il grado Mercalli atteso a 3 km dall'epicentro, da magnitudo, profondità e (ai vulcani)
+ * posizione. Senza profondità si usa 10 km, la più comune in Italia.
  */
-export function magLevel(mag: number, depthKm?: number): MagLevel & { shallow?: boolean } {
-  let base = MAG_LEVELS[0];
-  for (let i = MAG_LEVELS.length - 1; i >= 0; i--) {
-    if (mag >= MAG_LEVELS[i].min) {
-      base = MAG_LEVELS[i];
-      break;
-    }
+export function magLevel(mag: number, depthKm = 10, at?: LatLon): MagLevel & { shallow?: boolean; intensity: number } {
+  const volcanic = at ? isVolcanic({ ...at, depthKm }) : false;
+  const deep = depthKm > DEEP_KM;
+  const intensity = Math.max(1, intensityRaw(mag, depthKm, NEAR_KM, volcanic) + (deep ? DEEP_BONUS : 0));
+  let idx: number = levelOfIntensity(intensity);
+  const shallow = depthKm <= SHALLOW_KM;
+  if (!deep) {
+    const step = shallow ? DAMAGE_MAG.shallowStep : 0;
+    if (mag >= DAMAGE_MAG.moltoForte - step) idx = 5;
+    else if (mag >= DAMAGE_MAG.forte - step) idx = Math.max(idx, 4);
+    else if (mag >= MODERATA_MAG) idx = Math.max(idx, 2);
   }
-  if (depthKm == null || !isShallowStrong(mag, depthKm)) return base;
-  const up = MAG_LEVELS[Math.min(MAG_LEVELS.length - 1, base.level + 1)];
-  return {
-    ...up,
-    shallow: true,
-    feel: `È un terremoto molto superficiale (${depthText(depthKm)}): vicino all’epicentro si sente molto più forte di quanto dica la magnitudo e può causare danni, soprattutto agli edifici vecchi, come è successo a Ischia nel 2017 e ai Campi Flegrei.`,
-  };
+  const base = MAG_LEVELS[idx];
+  if (!shallow) return { ...base, intensity };
+  // Molto superficiale: vicino all'epicentro si sente forte, ma in un'area piccola. Ai Campi Flegrei, per le scosse tra
+  // 3,3 e 3,9, il IV grado arriva di solito a circa 5 km e la scossa si sente fino a circa 11 km (HSIT 2007–2024).
+  const feel =
+    idx >= 4
+      ? `È un terremoto molto superficiale (${depthText(depthKm)}): vicino all’epicentro si sente molto più forte di quanto dica la magnitudo e può causare danni, soprattutto agli edifici vecchi, come è successo a Ischia nel 2017 e ai Campi Flegrei.`
+      : idx >= 1
+        ? `${base.feel} È molto superficiale: si sente bene solo in un’area piccola, di pochi chilometri attorno all’epicentro.`
+        : base.feel;
+  return { ...base, shallow: true, feel, intensity };
+}
+
+/**
+ * Da che magnitudo parte ogni nome, per una scossa a una certa profondità (fuori dai vulcani): la legenda della mappa
+ * lo mostra per 10 km, la profondità più comune in Italia. Calcolato con magLevel, così resta sempre uguale al sito.
+ */
+export function levelStartMags(depthKm = 10): (number | null)[] {
+  const start: (number | null)[] = MAG_LEVELS.map(() => null);
+  for (let k = 0; k <= 80; k++) {
+    const l = magLevel(k / 10, depthKm).level;
+    if (start[l] == null) start[l] = k / 10;
+  }
+  return start;
 }
 
 /* ---------- Località ---------- */
@@ -174,7 +226,7 @@ export function distanceFrom(q: Quake, place: Place): string {
 }
 
 export function shareText(q: Quake, now: Date): string {
-  const lvl = magLevel(q.mag, q.depthKm);
+  const lvl = magLevel(q.mag, q.depthKm, q);
   return `Terremoto di magnitudo ${formatMag(q.mag)} (${lvl.name.toLowerCase()}) ${formatWhen(q.time, now)} — ${placeText(q.place).full}. Fonte: INGV.`;
 }
 

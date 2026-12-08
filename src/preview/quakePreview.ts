@@ -28,12 +28,28 @@ export interface QuakePreview {
   lines: OgLine[];
 }
 
+/** Profondità da provare per sapere quali nomi può avere una magnitudo: fitte dove i nomi cambiano, poi ogni km. */
+const PROVA_KM = [
+  ...Array.from({ length: 1701 }, (_, i) => Math.round((i * 0.05 - 5) * 100) / 100),
+  ...Array.from({ length: 620 }, (_, i) => 81 + i),
+];
+
+/**
+ * I livelli che una magnitudo (in decimi) può avere a qualunque profondità, dentro e fuori dai vulcani: lo script
+ * delle immagini prepara un pezzo per ognuno, e un test controlla che non ne manchi nessuno.
+ */
+export function reachableLevels(key: number): number[] {
+  const levels = new Set<number>();
+  for (const at of [{ lat: 40.82, lon: 14.12 }, { lat: 42, lon: 13 }]) for (const d of PROVA_KM) levels.add(magLevel(key / 10, d, at).level);
+  return [...levels].sort((a, b) => a - b);
+}
+
 /** I dati dell'anteprima; null se non è un terremoto o se la magnitudo non ha un'immagine pronta. */
 export function previewOf(q: Quake): QuakePreview | null {
   const key = magKey(q.mag);
   if (key === null || q.type !== 'earthquake') return null;
   const mag = key / 10;
-  const level = magLevel(mag, q.depthKm);
+  const level = magLevel(mag, q.depthKm, q);
   const place = placeText(q.place);
   const province = /\(([A-Za-z]{2})\)\s*$/.exec(q.place)?.[1]?.toUpperCase();
   const name = province ? `${place.main} (${province})` : place.main;

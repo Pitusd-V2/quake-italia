@@ -168,6 +168,7 @@ describe('Privacy allineata al codice', () => {
   // Ogni servizio esterno con cui il sito può collegarsi DEVE essere descritto nella Privacy Policy.
   const DESCRITTI: Record<string, string> = {
     'https://webservices.ingv.it': 'INGV',
+    'https://e.hsit.it': 'Hai Sentito Il Terremoto',
     'https://photon.komoot.io': 'Photon',
     'https://tiles.openfreemap.org': 'OpenFreeMap',
   };

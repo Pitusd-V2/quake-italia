@@ -5,7 +5,7 @@ import { useSettings } from '../state/settings';
 import { useQuakeFeed } from '../state/quakes';
 import { useNow } from '../hooks/useNow';
 import { distanceKm } from '../lib/geo';
-import { MAG_LEVELS, placeText, SHALLOW_KM, SHALLOW_STRONG_MAG } from '../lib/describe';
+import { levelStartMags, MAG_LEVELS, magLevel, placeText, SHALLOW_KM } from '../lib/describe';
 import { formatInt, formatMag, hoursAgo } from '../lib/format';
 import type { LatLon } from '../lib/types';
 import { isLat, isLon } from '../lib/sanitize';
@@ -39,7 +39,10 @@ function parseCenter(s: string | null): LatLon | null {
   return m && m.length === 2 && isLat(m[0]) && isLon(m[1]) ? { lat: m[0], lon: m[1] } : null;
 }
 
+/** I nomi delle scosse: il grado Mercalli vicino all'epicentro e, per orientarsi, la magnitudo da cui parte a 10 km. */
 export function MapLegend() {
+  const from = levelStartMags(10);
+  const mag = (m: number | null | undefined) => (m == null ? '' : formatMag(m));
   return (
     <ul className="legend" aria-label="Legenda dei colori">
       {MAG_LEVELS.map((l) => (
@@ -48,13 +51,18 @@ export function MapLegend() {
           <LevelBars level={l.level} />
           <span>
             {l.name}
-            <span className="muted"> {l.min === -Infinity ? 'sotto 2' : `da ${String(l.min).replace('.', ',')}`}</span>
+            <span className="muted">
+              {' '}
+              · grado {l.mcs} · {l.level === 0 ? `sotto ${mag(from[1])}` : `da ${mag(from[l.level])}`}
+            </span>
           </span>
         </li>
       ))}
       <li className="legend__note small muted">
-        Le scosse molto superficiali (fino a {SHALLOW_KM} km, come ai vulcani) salgono di un livello da magnitudo{' '}
-        {String(SHALLOW_STRONG_MAG).replace('.', ',')}: vicino all’epicentro fanno più di quanto dica il numero.
+        Il nome dice come si sente la scossa vicino all’epicentro (il grado della scala Mercalli). Le magnitudo valgono per
+        una scossa a 10 km di profondità, la più comune in Italia. Più vicina alla superficie (fino a {SHALLOW_KM} km), la
+        stessa scossa si sente più forte vicino all’epicentro, ma in un’area più piccola. Ai vulcani (Campi Flegrei,
+        Ischia, Vesuvio, Etna) le scosse superficiali si smorzano prima. <Link to="/dati#nomi-scosse">Come lo calcoliamo</Link>
       </li>
     </ul>
   );
@@ -89,7 +97,8 @@ export function QuakesPage() {
     return feed.data.filter(
       (q) =>
         q.time.getTime() >= since &&
-        (settings.showMicro || q.mag >= 2) &&
+        // «Microscosse» come il nome sulle schede: dipende anche dalla profondità (e dai vulcani), non solo dal 2.
+        (settings.showMicro || magLevel(q.mag, q.depthKm, q).level > 0) &&
         (!onlyNear || distanceKm(settings.home!, q) <= settings.radiusKm),
     );
   }, [feed.data, period, now, settings.showMicro, settings.home, settings.radiusKm, onlyNear]);
@@ -175,7 +184,7 @@ export function QuakesPage() {
           )}
           <Switch
             label="Mostra anche le microscosse"
-            description="Scosse sotto magnitudo 2, che le persone non sentono"
+            description="Scosse che di solito le persone non sentono: in genere sotto magnitudo 2, un po’ di più se profonde"
             checked={settings.showMicro}
             onChange={(v) => update({ showMicro: v })}
           />

@@ -5,6 +5,8 @@
  * (USGS: il grado III è «come il passaggio di un camion», e molti non capiscono che è un terremoto) e della scala
  * europea EMS-98 (Grünthal 1998: vetri e piatti che tintinnano, oggetti appesi che oscillano, chi si sveglia,
  * oggetti che cadono). Un pizzico di ironia solo dove la scossa non fa niente; dal grado V in su, solo chiarezza.
+ * Dal IV in su i titoli usano gli stessi nomi dei gradi dei nomi delle scosse (describe.ts, scala MCS dell'INGV): V
+ * «Abbastanza forte», VI «Forte». Così il confronto tra epicentro e casa tua non cambia parole a metà.
  */
 import { impactAt, intensityAt } from './impact';
 import type { LatLon, Quake } from './types';
@@ -46,13 +48,13 @@ const LEVELS: Record<FeltLike['degree'], Omit<FeltLike, 'degree'>> = {
   },
   5: {
     roman: 'V',
-    title: 'Forte',
+    title: 'Abbastanza forte',
     text: 'La sentono quasi tutti e molti si svegliano. I lampadari oscillano parecchio, i bicchieri sbattono tra loro e qualche oggetto in alto può cadere. È normale spaventarsi.',
     swingDeg: 14,
   },
   6: {
     roman: 'VI o più',
-    title: 'Molto forte',
+    title: 'Forte',
     text: 'Molte persone si spaventano ed escono di casa. Cadono piccoli oggetti e negli edifici possono comparire crepe sottili nell’intonaco.',
     swingDeg: 22,
   },
@@ -60,7 +62,8 @@ const LEVELS: Record<FeltLike['degree'], Omit<FeltLike, 'degree'>> = {
 
 /**
  * Il grado segue l'intensità stimata, ma non contraddice mai il livello d'effetto usato nel resto del sito:
- * una scossa «non avvertibile» resta al massimo II, e senza possibili danni non si arriva al VI.
+ * una scossa «non avvertibile» resta al massimo II, senza possibili danni non si arriva al VI, e con possibili danni
+ * si parte dal VI (per i danni il sito resta prudente: vedi impactAt).
  */
 export function feltLike(q: Quake, at: LatLon): FeltLike {
   const i = intensityAt(q, at);
@@ -68,5 +71,6 @@ export function feltLike(q: Quake, at: LatLon): FeltLike {
   let degree = Math.min(6, Math.max(1, Math.round(i))) as FeltLike['degree'];
   if (impact === 'none') degree = Math.min(degree, 2) as FeltLike['degree'];
   else if (impact !== 'damage') degree = Math.min(degree, 5) as FeltLike['degree'];
+  else degree = 6;
   return { degree, ...LEVELS[degree] };
 }
