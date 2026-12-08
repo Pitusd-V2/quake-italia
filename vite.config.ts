@@ -36,6 +36,8 @@ export default defineConfig({
     },
     VitePWA({
       registerType: 'autoUpdate',
+      // La registrazione la facciamo noi in src/pwa.ts, per decidere quando passare alla versione nuova.
+      injectRegister: false,
       includeAssets: ['favicon.ico', 'logo.svg', 'apple-touch-icon-180x180.png'],
       manifest: {
         name: 'Quake Italia — Capire i terremoti',
@@ -54,6 +56,9 @@ export default defineConfig({
         ],
       },
       workbox: {
+        // La versione nuova prende subito il posto della vecchia (con injectRegister: false non è più automatico).
+        skipWaiting: true,
+        clientsClaim: true,
         globPatterns: ['**/*.{js,mjs,css,html,svg,png,ico,woff2}'],
         // La mappa (~1 MB) non viene scaricata in anticipo: la salviamo solo quando serve
         // (vedi runtimeCaching), così la prima visita resta leggera anche col telefono.

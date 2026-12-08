@@ -12,6 +12,10 @@ import './styles/features.css';
 import { SettingsProvider } from './state/settings';
 import { App } from './App';
 import { preloadForPath } from './learn/catalog';
+import { AppErrorBoundary } from './components/AppErrorBoundary';
+import { startPwa } from './pwa';
+
+startPwa();
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -30,7 +34,9 @@ void preloadForPath(window.location.pathname).then(() =>
     <QueryClientProvider client={queryClient}>
       <SettingsProvider>
         <BrowserRouter>
-          <App />
+          <AppErrorBoundary>
+            <App />
+          </AppErrorBoundary>
         </BrowserRouter>
       </SettingsProvider>
     </QueryClientProvider>

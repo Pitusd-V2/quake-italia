@@ -8,6 +8,8 @@ import { Logo } from './Logo';
 import { DataStatus } from './DataStatus';
 import { LoadingCards } from './ui';
 import { TAGLINE } from '../lib/brand';
+import { applyPendingUpdate } from '../lib/appUpdate';
+import { AppErrorBoundary } from './AppErrorBoundary';
 import { metaFor } from '../seo/pages';
 
 // Pannello simulazioni: esiste solo in sviluppo, in produzione viene eliminato.
@@ -147,6 +149,16 @@ function NewQuakeBanner() {
 
 export function Layout() {
   useRouteFocus();
+  const { pathname } = useLocation();
+  const first = useRef(true);
+  // Se è pronta una versione nuova del sito, la usiamo al cambio di pagina: la nuova pagina si carica da zero.
+  useEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    applyPendingUpdate();
+  }, [pathname]);
 
   return (
     <div className="app">
@@ -177,7 +189,10 @@ export function Layout() {
 
       <main id="main" className="app-main">
         <Suspense fallback={<div className="container"><LoadingCards label="Sto aprendo la pagina…" /></div>}>
-          <Outlet />
+          {/* La chiave azzera il messaggio d’errore quando si cambia pagina. */}
+          <AppErrorBoundary key={pathname}>
+            <Outlet />
+          </AppErrorBoundary>
         </Suspense>
       </main>
 
