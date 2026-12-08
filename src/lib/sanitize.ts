@@ -149,6 +149,11 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'istituto.ingv.it',
   // Fonte di «Tante piccole, poche grandi»: l'archivio dell'Università di Hokkaido (Utsu 1972)
   'hdl.handle.net',
+  // Fonti di «Frane e terremoti»: riassunto EGU, rivista della Sapienza, CNR-IRPI, IdroGEO dell'ISPRA
+  'meetingorganizer.copernicus.org',
+  'rosa.uniroma1.it',
+  'www.irpi.cnr.it',
+  'idrogeo.isprambiente.it',
   // Il codice aperto del sito
   'github.com',
   'www.gnu.org',

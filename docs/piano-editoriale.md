@@ -34,7 +34,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 12 | Foreshock: avvisano prima? | Una scossa può annunciarne una più forte? | Scritto: `foreshock` (28/11/2026) | ✅ ★ |
 | 13 | Gli sciami sismici | Tante scosse simili: cosa vuol dire? | Scritto: `gli-sciami-sismici` (6/12/2026) | ✅ |
 | 14 | Quando il terreno diventa liquido | Cos’è la liquefazione, e perché è successa in Emilia? | Scritto: `quando-il-terreno-diventa-liquido` (5/12/2026) | ✅ ★ |
-| 15 | Frane e terremoti | Una scossa può far franare una montagna? | ISPRA; CFTI5Med (casi storici) | 🆕 |
+| 15 | Frane e terremoti | Una scossa può far franare una montagna? | Scritto: `frane-e-terremoti` (8/12/2026) | ✅ |
 | 16 | Tsunami nel Mediterraneo | Anche da noi possono arrivare onde anomale? | INGV, Centro Allerta Tsunami; CFTI5Med (1908) | 🆕 ★ |
 | 17 | Previsione operativa: probabilità che cambiano ogni giorno | Se non si può prevedere, cosa si può dire? | Marzocchi et al. (2014); INGV | 🆕 |
 

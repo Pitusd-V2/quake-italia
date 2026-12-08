@@ -227,6 +227,11 @@
       "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2010-10-01T00%3A00%3A00&endtime=2013-10-01T00%3A00%3A00&minlat=39.8&maxlat=40.02&minlon=15.85&maxlon=16.2&minmag=2&orderby=time-asc&format=text&limit=20000",
       "byte": 14236
     },
+    "frane": {
+      "scaricato": "2026-12-08",
+      "richiesta": null,
+      "byte": 7257
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

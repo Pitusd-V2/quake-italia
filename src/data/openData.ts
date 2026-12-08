@@ -754,6 +754,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'frane',
+    titolo: 'I terremoti italiani dal 1117 al 2012 che hanno fatto franare (catalogo CEDIT)',
+    articolo: 'frane-e-terremoti',
+    fonte: {
+      nome: 'Martino, Prestininzi e Romeo (2014), Natural Hazards and Earth System Sciences 14, tabella 1 (catalogo CEDIT, Sapienza Università di Roma); epicentri e magnitudo dal catalogo CPTI15 v4.0 dell’INGV',
+      url: 'https://doi.org/10.5194/nhess-14-799-2014',
+      licenza: 'CC BY 3.0 (articolo); CC BY 4.0 (CPTI15)',
+    },
+    calcolo:
+      'Dalla tabella 1 dell’articolo, estratta dal PDF, i terremoti con almeno una frana, con le località colpite e il numero di frane. Epicentro, area e magnitudo momento li prendiamo dal CPTI15, cercando il terremoto dello stesso giorno entro 80 km (in alcune righe della tabella stampata nome e coordinate non corrispondono). Per 5 terremoti antichi che nel CPTI15 non hanno la stessa data restano i valori della tabella.',
+    script: 'scripts/build-frane-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

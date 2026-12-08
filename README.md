@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 475 fonti in 30 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 491 fonti in 31 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -474,6 +474,29 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Quigley, M. C., Bastin, S. e Bradley, B. A. (2013). Recurrent liquefaction in Christchurch, New Zealand, during the Canterbury earthquake sequence. Geology, 41(4), 419–422 — [link](https://doi.org/10.1130/G33944.1)
 - Fasano, G., De Sarno, D., Bilotta, E. e Flora, A. (2019). Design of horizontal drains for the mitigation of liquefaction risk. Soils and Foundations, 59(5), 1537–1551 — [link](https://doi.org/10.1016/j.sandf.2019.07.004)
 
+#### Frane e terremoti
+
+*Le basi* · [leggi l’articolo](contenuti/articoli/frane-e-terremoti.mdx)
+
+- INGV — Terremoto Mw 6,5 del 30 ottobre 2016, ore 07:40 italiane, 4 km a nord-est di Norcia (PG), catalogo dei terremoti (altre scosse della sequenza dal servizio web FDSN, consultato l’8 dicembre 2026) — [link](https://terremoti.ingv.it/event/8863681)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Epicentri e magnitudo della mappa — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- ISPRA — Annuario dei dati ambientali 2017, capitolo 15 «Pericolosità geologiche», indicatore «Effetti ambientali dei terremoti» — [link](https://www.isprambiente.gov.it/files2018/pubblicazioni/stato-ambiente/annuario/15_Pericolositgeologiche_2017_finale.pdf)
+- ISPRA — IFFI, Inventario dei Fenomeni Franosi in Italia (pagina del progetto) — [link](https://www.isprambiente.gov.it/it/progetti/cartella-progetti-in-corso/suolo-e-territorio-1/iffi-inventario-dei-fenomeni-franosi-in-italia)
+- ISPRA — IdroGEO, piattaforma sul dissesto idrogeologico in Italia (frane dell’IFFI e mappe di pericolosità dei PAI) — [link](https://idrogeo.isprambiente.it/app/)
+- CNR-IRPI — Il terremoto di magnitudo Mw 6,0 del 24 agosto 2016 e la sequenza sismica in atto (pagina web, 2016) — [link](https://www.irpi.cnr.it/en/terremoto-centro-italia-magnitudo-6-del-24-agosto-2016/)
+- Dipartimento della Protezione Civile — In caso di terremoto — [link](https://www.protezionecivile.gov.it/it/approfondimento/in-caso-di-terremoto/)
+- Dipartimento della Protezione Civile, Io non rischio — Terremoto: cosa fare — [link](https://iononrischio.protezionecivile.it/it/preparati/terremoto/cosa-fare/)
+- Dipartimento della Protezione Civile — Rischio meteo-idro: sei preparato? (sezione «In caso di frana») — [link](https://rischi.protezionecivile.it/it/meteo-idro/sei-preparato/)
+- Martino, S., Prestininzi, A. e Romeo, R. W. (2014). Earthquake-induced ground failures in Italy from a reviewed database. Natural Hazards and Earth System Sciences, 14, 799–814 (catalogo CEDIT; dati della mappa) — [link](https://doi.org/10.5194/nhess-14-799-2014)
+- Martino, S. (2017). Earthquake-induced landslides in Italy: from the distribution of effects to the hazard mapping. Italian Journal of Engineering Geology and Environment, Special Issue 1, 53–67, doi 10.4408/IJEGE.2017-01.O-04 — [link](https://rosa.uniroma1.it/engineering_geology_environment/article/view/908)
+- Romeo, S., Di Matteo, L., Melelli, L., Cencetti, C., Dragoni, W., Fredduzzi, A. e De Rosa, P. (2017). The Sasso Pizzuto landslide dam and seismically induced rockfalls along the Nera River gorge (Central Italy). Geophysical Research Abstracts, 19, EGU2017-18831 — [link](https://meetingorganizer.copernicus.org/EGU2017/EGU2017-18831.pdf)
+- Song, C., Yu, C., Li, Z., Utili, S., Frattini, P., Crosta, G. e Peng, J. (2022). Triggering and recovery of earthquake accelerated landslides in Central Italy revealed by satellite radar observations. Nature Communications, 13, 7278 — [link](https://doi.org/10.1038/s41467-022-35035-5)
+- Famiglietti, N. A. e altri (2024). Landslide Mapping in Calitri (Southern Italy) Using New Multi-Temporal InSAR Algorithms Based on Permanent and Distributed Scatterers. Remote Sensing, 16(9), 1610 — [link](https://doi.org/10.3390/rs16091610)
+- Keefer, D. K. (1984). Landslides caused by earthquakes. Geological Society of America Bulletin, 95(4), 406–421 — [link](https://doi.org/10.1130/0016-7606%281984%2995%3C406:LCBE%3E2.0.CO;2)
+- Jibson, R. W. (1994). Using landslides for paleoseismic analysis. In Obermeier, S. F. e Jibson, R. W. (a cura di), Using ground-failure features for paleoseismic analysis. USGS Open-File Report 94-663 — [link](https://doi.org/10.3133/ofr94663)
+- Jibson, R. W., Harp, E. L. e Michael, J. A. (1998). A method for producing digital probabilistic seismic landslide hazard maps: an example from the Los Angeles, California, area. USGS Open-File Report 98-113 — [link](https://doi.org/10.3133/ofr98113)
+- Jibson, R. W. (1987). Summary of research on the effects of topographic amplification of earthquake shaking on slope stability. USGS Open-File Report 87-268 — [link](https://doi.org/10.3133/ofr87268)
+
 #### Perché l’Italia trema
 
 *L’Italia che trema* · [leggi l’articolo](contenuti/articoli/perche-l-italia-trema.mdx)
@@ -801,7 +824,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 49 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 50 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -868,6 +891,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Vallée, M. & Douet, V. (2016). A new database of source time functions (STFs) extracted from the SCARDEC method. Physics of the Earth and Planetary Interiors, 257, 149–157. Database SCARDEC, IPGP — [link](https://doi.org/10.1016/j.pepi.2016.05.012)
 - INGV — servizio web FDSN delle stazioni, rete IV (Rete Sismica Nazionale) — [link](https://webservices.ingv.it/fdsnws/station/1/)
 - INGV — servizio web FDSN degli eventi (catalogo dei terremoti) — [link](https://webservices.ingv.it/fdsnws/event/1/)
+- Martino, Prestininzi e Romeo (2014), Natural Hazards and Earth System Sciences 14, tabella 1 (catalogo CEDIT, Sapienza Università di Roma); epicentri e magnitudo dal catalogo CPTI15 v4.0 dell’INGV — [link](https://doi.org/10.5194/nhess-14-799-2014)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 
