@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 493 fonti in 31 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 494 fonti in 31 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -604,6 +604,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/campi-flegrei.mdx)
 
+- INGV – Osservatorio Vesuviano, Bollettino di sorveglianza Campi Flegrei, novembre 2026 (pubblicato il 7 dicembre 2026) — [link](https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-cf/anno-2026-3/2100-bollettino-mensile-campi-flegrei-2026-11/file)
 - INGV – Osservatorio Vesuviano, Bollettino di sorveglianza Campi Flegrei, ottobre 2026 (pubblicato il 9 novembre 2026) — [link](https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-cf/anno-2026-3/2027-bollettino-mensile-campi-flegrei-2026-10/file)
 - INGV – Osservatorio Vesuviano — I Campi Flegrei: inquadramento — [link](https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico/campi-flegrei/flegrei-inquadramento)
 - INGV – Osservatorio Vesuviano — Il bradisismo (Serapeo e crisi del 1969–72 e 1982–84) — [link](https://www.ov.ingv.it/index.php/il-bradisismo)
