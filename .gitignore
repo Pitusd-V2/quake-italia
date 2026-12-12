@@ -24,8 +24,9 @@ sources-check.md
 *.log
 npm-debug.log*
 
-# File locali di Claude Code (servono solo sul computer di chi sviluppa)
-.claude/
+# File locali di Claude Code (servono solo sul computer di chi sviluppa), tranne il modello degli articoli
+.claude/*
+!.claude/workflows/
 
 # Rapporti dei controlli di sicurezza (restano sul computer)
 CLAUDE-SECURITY-*/

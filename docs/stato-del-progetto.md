@@ -55,6 +55,8 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 | Cosa | Dove |
 |---|---|
+| Regole per Claude (lette in ogni chat) | `CLAUDE.md` |
+| Modello per scrivere un articolo | `.claude/workflows/articolo.js` (workflow `articolo`) |
 | Articoli pubblicati | `contenuti/articoli/*.mdx` |
 | Bozze non ancora approvate | `contenuti/bozze/`: un push le metterebbe online, quindi restano lì finché non sono approvate |
 | Regole di scrittura | `contenuti/COME-SCRIVERE.md`, pubbliche su `/come-scriviamo` |
