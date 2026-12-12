@@ -154,6 +154,8 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'rosa.uniroma1.it',
   'www.irpi.cnr.it',
   'idrogeo.isprambiente.it',
+  // Fonte di «Tsunami nel Mediterraneo»: il programma tsunami dell'IOC-UNESCO
+  'tsunami.ioc.unesco.org',
   // Il codice aperto del sito
   'github.com',
   'www.gnu.org',

@@ -14,6 +14,20 @@ export interface Correzione {
 
 export const CORREZIONI: Correzione[] = [
   {
+    data: '2026-12-12',
+    pagina: 'Frane e terremoti',
+    link: '/capire/frane-e-terremoti',
+    prima: 'Diceva che a Scilla, il 6 febbraio 1783, l’onda di tsunami uccise «quasi 1.500 persone».',
+    ora: 'Più di 1.500 persone, come scrivono Graziani, Maramai e Tinti (2006) nella revisione dei maremoti calabresi del 1783–1784.',
+  },
+  {
+    data: '2026-12-12',
+    pagina: 'Terremoti e vulcani',
+    link: '/capire/terremoti-e-vulcani',
+    prima: 'Diceva che a Stromboli l’ultimo maremoto è stato quello del 2002.',
+    ora: 'Quello del 2002 è l’ultimo grande. Il 4 dicembre 2022 un flusso piroclastico entrato in mare ne ha generato uno piccolo, senza danni (Centro Allerta Tsunami dell’INGV).',
+  },
+  {
     data: '2026-12-08',
     pagina: 'Quando il terreno diventa liquido',
     link: '/capire/quando-il-terreno-diventa-liquido',

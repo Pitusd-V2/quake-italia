@@ -35,7 +35,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 13 | Gli sciami sismici | Tante scosse simili: cosa vuol dire? | Scritto: `gli-sciami-sismici` (6/12/2026) | ✅ |
 | 14 | Quando il terreno diventa liquido | Cos’è la liquefazione, e perché è successa in Emilia? | Scritto: `quando-il-terreno-diventa-liquido` (5/12/2026) | ✅ ★ |
 | 15 | Frane e terremoti | Una scossa può far franare una montagna? | Scritto: `frane-e-terremoti` (8/12/2026) | ✅ |
-| 16 | Tsunami nel Mediterraneo | Anche da noi possono arrivare onde anomale? | INGV, Centro Allerta Tsunami; CFTI5Med (1908) | 🆕 ★ |
+| 16 | Tsunami nel Mediterraneo | Anche da noi possono arrivare onde anomale? | Scritto: `tsunami-nel-mediterraneo` (12/12/2026) | ✅ ★ |
 | 17 | Previsione operativa: probabilità che cambiano ogni giorno | Se non si può prevedere, cosa si può dire? | Marzocchi et al. (2014); INGV | 🆕 |
 
 ## 2. L’Italia che trema — `italia`
@@ -151,8 +151,8 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 
 - **82 temi** in 8 percorsi: 5 già «a strati», 9 da riscrivere, 68 nuovi (al 5 novembre 2026).
 - **Base: 50 articoli** (★): gli 11 esistenti più 39 nuovi. Al 5 novembre 2026: 5 al livello «a strati» (2 vecchi e 3 nuovi), 9 vecchi da riscrivere, 36 nuovi da scrivere.
-- **Al 12 dicembre 2026:** 83 temi (aggiunto «Quanto dura un terremoto?», n. 1.5), di cui 31 scritti «a strati» e 52
-  da scrivere. Nessuno resta da riscrivere: le riscritture sono finite il 5 dicembre. Base: 28 scritti, 23 da scrivere.
+- **Al 12 dicembre 2026:** 83 temi (aggiunto «Quanto dura un terremoto?», n. 1.5), di cui 32 scritti «a strati» e 51
+  da scrivere. Nessuno resta da riscrivere: le riscritture sono finite il 5 dicembre. Base: 29 scritti, 22 da scrivere (ultimo: «Tsunami nel Mediterraneo»).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

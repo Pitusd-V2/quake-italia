@@ -849,6 +849,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'tsunami',
+    titolo: 'I luoghi della costa italiana dove è stato osservato un maremoto (ITED, maremoti certi o probabili)',
+    articolo: 'tsunami-nel-mediterraneo',
+    fonte: {
+      nome: 'Maramai, A., Graziani, L. e Brizuela, B. (2019). Italian Tsunami Effects Database (ITED), versione 1.0. INGV; dati dei maremoti dal catalogo EMTC 2.0 (Maramai, Brizuela e Graziani 2014)',
+      url: 'https://doi.org/10.13127/tsunami/ited.1.0',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Dal servizio OGC WFS dell’INGV (strato ited_v1), i punti di osservazione dei maremoti con affidabilità 3 («probabile») o 4 («certo») nel catalogo EMTC; esclusi quelli con affidabilità da 0 a 2. Per ogni maremoto: intensità più alta e run-up più alto tra i punti, numero di punti. Le cause EMTC sono raccolte in quattro gruppi (terremoto, frana, vulcano, non nota) e i nomi di zone e luoghi scritti in inglese sono tradotti.',
+    script: 'scripts/build-tsunami-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

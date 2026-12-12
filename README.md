@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 494 fonti in 31 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 536 fonti in 32 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -500,6 +500,54 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Jibson, R. W. (1994). Using landslides for paleoseismic analysis. In Obermeier, S. F. e Jibson, R. W. (a cura di), Using ground-failure features for paleoseismic analysis. USGS Open-File Report 94-663 — [link](https://doi.org/10.3133/ofr94663)
 - Jibson, R. W., Harp, E. L. e Michael, J. A. (1998). A method for producing digital probabilistic seismic landslide hazard maps: an example from the Los Angeles, California, area. USGS Open-File Report 98-113 — [link](https://doi.org/10.3133/ofr98113)
 - Jibson, R. W. (1987). Summary of research on the effects of topographic amplification of earthquake shaking on slope stability. USGS Open-File Report 87-268 — [link](https://doi.org/10.3133/ofr87268)
+- Graziani, L., Maramai, A. e Tinti, S. (2006). A revision of the 1783–1784 Calabrian (southern Italy) tsunamis. Natural Hazards and Earth System Sciences, 6, 1053–1060 — [link](https://doi.org/10.5194/nhess-6-1053-2006)
+
+#### Tsunami nel Mediterraneo
+
+*Le basi* · [leggi l’articolo](contenuti/articoli/tsunami-nel-mediterraneo.mdx)
+
+- INGV — ASMI, Archivio Storico Macrosismico Italiano: terremoto del 28 dicembre 1908, Stretto di Messina (parametri dal CPTI15, effetti dal CFTI5Med e da altri studi) — [link](https://emidius.mi.ingv.it/ASMI/event/19081228_0420_000)
+- Maramai, A., Graziani, L. e Brizuela, B. (2019). Italian Tsunami Effects Database (ITED), versione 1.0. INGV (dati della mappa) — [link](https://doi.org/10.13127/tsunami/ited.1.0)
+- Maramai, A., Graziani, L. e Brizuela, B. (2021). Italian Tsunami Effects Database (ITED): The First Database of Tsunami Effects Observed Along the Italian Coasts. Frontiers in Earth Science, 9, 596044 — [link](https://doi.org/10.3389/feart.2021.596044)
+- Maramai, A., Graziani, L. e Brizuela, B. (2019). Euro-Mediterranean Tsunami Catalogue (EMTC), versione 2.0. INGV — [link](https://doi.org/10.13127/tsunami/emtc.2.0)
+- CAT-INGV, Centro Allerta Tsunami — Tsunamis in Italy — [link](https://cat.ingv.it/en/tsunami-hazard/tsunamis-in-italy)
+- INGVterremoti — Il maremoto del 28 dicembre 1908 in Calabria e Sicilia (28 dicembre 2020) — [link](https://ingvterremoti.com/2020/12/28/il-maremoto-del-28-dicembre-1908-in-calabria-e-sicilia/)
+- INGV (2020). Terremoti e Maremoti. Come conoscerli e ridurre i rischi, 3ª edizione, pp. 29–43 — [link](https://ingvterremoti.com/wp-content/uploads/2021/06/LibroTerremotiMaremoti-INGV-1.pdf)
+- CAT-INGV — Che cos’è lo tsunami? — [link](https://cat.ingv.it/it/capire-e-difendersi/capire-gli-tsunami/che-cos-e-lo-tsunami)
+- CAT-INGV — La dinamica degli tsunami — [link](https://cat.ingv.it/it/capire-e-difendersi/capire-gli-tsunami/la-dinamica-degli-tsunami)
+- USGS, Pacific Coastal and Marine Science Center — Life of a Tsunami — [link](https://www.usgs.gov/centers/pcmsc/life-tsunami)
+- Direttiva del Presidente del Consiglio dei Ministri 17 febbraio 2017, Istituzione del Sistema d’Allertamento nazionale per i Maremoti generati da sisma (SiAM), Gazzetta Ufficiale n. 128 del 5 giugno 2017 — [link](https://www.gazzettaufficiale.it/eli/id/2017/06/05/17A03755/sg)
+- Dipartimento della Protezione Civile — Indicazioni per l’aggiornamento delle pianificazioni di protezione civile per il rischio maremoto (decreto del Capo Dipartimento del 2 ottobre 2018), §§ 1–3 — [link](https://www.protezionecivile.gov.it/static/0d78a388122669d46d9a7df0a09cc562/Indicazioni_per_l_aggiornamento_pianificazione.pdf)
+- Dipartimento della Protezione Civile — Indicazioni per il rischio maremoto, Allegato 1: metodo per le zone di allertamento — [link](https://www.protezionecivile.gov.it/static/ad979b18c9e104b6d3aea330a6cf1b4f/Allegato_1_alle_Indicazioni_operative.pdf)
+- Dipartimento della Protezione Civile — Indicazioni per il rischio maremoto, Allegato 4: segnaletica di emergenza — [link](https://www.protezionecivile.gov.it/static/e775a3f0fb570b8b2bf4a73a61d8de60/Allegato_4___Segnaletica_di_emergenza_per_il_rischio_Maremoto.pdf)
+- Dipartimento della Protezione Civile, Io non rischio — Maremoto, cosa fare — [link](https://iononrischio.protezionecivile.gov.it/it/preparati/maremoto/cosa-fare/)
+- CAT-INGV — Cosa fare in caso di tsunami: durante l’evento — [link](https://cat.ingv.it/it/capire-e-difendersi/cosa-fare-in-caso-di-tsunami/durante-l-evento)
+- CAT-INGV — I livelli d’allerta — [link](https://cat.ingv.it/it/l-allerta-tsunami/messaggi-d-allerta/livelli-di-allerta)
+- CAT-INGV — Advisory (allerta arancione) — [link](https://cat.ingv.it/it/l-allerta-tsunami/messaggi-d-allerta/advisory-allerta-arancione)
+- CAT-INGV — 06.02.2023 - Turchia e Siria (in aggiornamento), allerta tsunami WATCH per terremoto M 7.9 — [link](https://cat.ingv.it/it/media-e-documenti/news-it/379-06-02-2023-turchia-allerta-tsunami-watch-per-terremoto-m-7-9)
+- INGVterremoti — Nuovi sviluppi del Centro Allerta Tsunami a tre anni dal terremoto in Turchia del 6 febbraio 2023 (6 febbraio 2026) — [link](https://ingvterremoti.com/2026/02/06/nuovi-sviluppi-del-centro-allerta-tsunami-a-tre-anni-dal-terremoto-in-turchia-del-6-febbraio-2023/)
+- INGVterremoti — Premiato il sistema INGV per la previsione probabilistica degli tsunami (25 novembre 2026) — [link](https://ingvterremoti.com/2026/11/25/premiato-il-sistema-ingv-per-la-previsione-probabilistica-degli-tsunami/)
+- CAT-INGV — Tsunami alert: Watch level (red) in Greece and Turkey, no alert for Italy (30 ottobre 2020) — [link](https://cat.ingv.it/en/media-and-documents/news-en/218-tsunami-alert-watch-level-red-in-greece-and-turkey-no-alert-for-italy)
+- Dogan, G. G. e altri (2021). The 30 October 2020 Aegean Sea Tsunami: Post-Event Field Survey Along Turkish Coast. Pure and Applied Geophysics, 178, 785–812 — [link](https://doi.org/10.1007/s00024-021-02693-3)
+- CAT-INGV — Stromboli, 4 dicembre 2022: tsunami sì o tsunami no? — [link](https://cat.ingv.it/it/media-e-documenti/news-it/371-stromboli-4-dicembre-2022-tsunami-si-o-tsunami-no)
+- Direttiva del Ministro per la Protezione civile e le Politiche del mare del 12 febbraio 2026 (proroga della sperimentazione di IT-alert per maremoto e Stromboli al 31 dicembre 2026) — [link](https://www.protezionecivile.gov.it/en/normativa/direttiva-ministro-pcpm-12-febbraio-2026-0/)
+- ISPRA — Sistema nazionale di allerta maremoti - SiAM — [link](https://www.isprambiente.gov.it/it/servizi/sistema-nazionale-di-allerta-maremoti-1)
+- INGV — TSUNAMI \| Installate le prime boe in grado di monitorare i maremoti nel Mediterraneo (nota stampa, settembre 2025) — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/note-stampa/tsunami-installate-prime-boe)
+- ISPRA — Consegnato al Comune di Minturno il riconoscimento Tsunami Ready (25 ottobre 2024) — [link](https://www.isprambiente.gov.it/it/archivio/notizie-e-novita-normative/notizie-ispra/2024/10/consegnato-al-comune-di-minturno-il-riconoscimento-tsunami-ready)
+- CAT-INGV — Palmi è Tsunami Ready! (settembre 2026) — [link](https://cat.ingv.it/it/media-e-documenti/news-it/529-palmi-e-tsunami-ready)
+- IOC-UNESCO, Tsunami Programme — North-Eastern Atlantic and Mediterranean (NEAM) — [link](https://tsunami.ioc.unesco.org/en/neam?Itemid=497&id=246&option=com_content&view=article)
+- Basili, R., Brizuela, B., Herrero, A. e altri (2021). The Making of the NEAM Tsunami Hazard Model 2018 (NEAMTHM18). Frontiers in Earth Science, 8, 616594 — [link](https://doi.org/10.3389/feart.2020.616594)
+- Tonini, R., Di Manna, P., Lorito, S. e altri (2021). Testing Tsunami Inundation Maps for Evacuation Planning in Italy. Frontiers in Earth Science, 9, 628061 — [link](https://doi.org/10.3389/feart.2021.628061)
+- Tinti, S., Graziani, L., Brizuela, B., Maramai, A. e Gallazzi, S. (2012). Applicability of the Decision Matrix of North Eastern Atlantic, Mediterranean and connected seas Tsunami Warning System to the Italian tsunamis. Natural Hazards and Earth System Sciences, 12, 843–857 — [link](https://doi.org/10.5194/nhess-12-843-2012)
+- Behrens, J., Løvholt, F., Jalayer, F. e altri (2021). Probabilistic Tsunami Hazard and Risk Analysis: A Review of Research Gaps. Frontiers in Earth Science, 9, 628772 — [link](https://doi.org/10.3389/feart.2021.628772)
+- George, J., Ketcheson, D. I. e LeVeque, R. J. (2020). Shoaling on Steep Continental Slopes: Relating Transmission and Reflection Coefficients to Green’s Law. Pure and Applied Geophysics, 177, 1659–1674 — [link](https://doi.org/10.1007/s00024-019-02316-y)
+- Graziani, L., Maramai, A. e Tinti, S. (2006). A revision of the 1783–1784 Calabrian (southern Italy) tsunamis. Natural Hazards and Earth System Sciences, 6, 1053–1060 — [link](https://doi.org/10.5194/nhess-6-1053-2006)
+- Tinti, S., Manucci, A., Pagnoni, G., Armigliato, A. e Zaniboni, F. (2005). The 30 December 2002 landslide-induced tsunamis in Stromboli: sequence of the events reconstructed from the eyewitness accounts. Natural Hazards and Earth System Sciences, 5, 763–775 — [link](https://doi.org/10.5194/nhess-5-763-2005)
+- Billi, A., Funiciello, R., Minelli, L. e altri (2008). On the cause of the 1908 Messina tsunami, southern Italy. Geophysical Research Letters, 35, L06301 — [link](https://doi.org/10.1029/2008GL033251)
+- Favalli, M., Boschi, E., Mazzarini, F. e Pareschi, M. T. (2009). Seismic and landslide source of the 1908 Straits of Messina tsunami (Sicily, Italy). Geophysical Research Letters, 36, L16304 — [link](https://doi.org/10.1029/2009GL039135)
+- Schambach, L., Grilli, S. T., Tappin, D. R., Gangemi, M. D. e Barbaro, G. (2020). New simulations and understanding of the 1908 Messina tsunami for a dual seismic and deep submarine mass failure source. Marine Geology, 421, 106093 — [link](https://doi.org/10.1016/j.margeo.2019.106093)
+- Argnani, A. e Pino, N. A. (2023). The 1908 Messina Straits Earthquake: Cornerstones and the Need to Step Forward. Seismological Research Letters, 94, 557–561 — [link](https://doi.org/10.1785/0220220355)
+- Pino, N. A. (2022). Brief communication: The crucial assessment of possible significant vertical movements preceding the 28 December 1908, Mw = 7.1, Messina Straits earthquake. Natural Hazards and Earth System Sciences, 22, 3787–3792 — [link](https://doi.org/10.5194/nhess-22-3787-2022)
 
 #### Perché l’Italia trema
 
@@ -599,6 +647,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Scarfì, L., Barreca, G., Cassisi, C. e Langer, H. (2025). Earthquake clustering and structural modelling unravel volcano-tectonic complexity beneath Mount Etna. Scientific Reports, 15, 18607 — [link](https://doi.org/10.1038/s41598-025-03321-z)
 - Biggs, J., Ebmeier, S. K., Aspinall, W. P., Lu, Z., Pritchard, M. E., Sparks, R. S. J. e Mather, T. A. (2014). Global link between deformation and volcanic eruption quantified by satellite imagery. Nature Communications, 5, 3471 — [link](https://doi.org/10.1038/ncomms4471)
 - Giordano, G. e De Astis, G. (2021). The summer 2019 basaltic Vulcanian eruptions (paroxysms) of Stromboli. Bulletin of Volcanology, 83 — [link](https://doi.org/10.1007/s00445-020-01423-2)
+- CAT-INGV — Stromboli, 4 dicembre 2022: tsunami sì o tsunami no? — [link](https://cat.ingv.it/it/media-e-documenti/news-it/371-stromboli-4-dicembre-2022-tsunami-si-o-tsunami-no)
 
 #### Campi Flegrei: la caldera che respira
 
@@ -829,7 +878,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 50 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 51 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -897,6 +946,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - INGV — servizio web FDSN delle stazioni, rete IV (Rete Sismica Nazionale) — [link](https://webservices.ingv.it/fdsnws/station/1/)
 - INGV — servizio web FDSN degli eventi (catalogo dei terremoti) — [link](https://webservices.ingv.it/fdsnws/event/1/)
 - Martino, Prestininzi e Romeo (2014), Natural Hazards and Earth System Sciences 14, tabella 1 (catalogo CEDIT, Sapienza Università di Roma); epicentri e magnitudo dal catalogo CPTI15 v4.0 dell’INGV — [link](https://doi.org/10.5194/nhess-14-799-2014)
+- Maramai, A., Graziani, L. e Brizuela, B. (2019). Italian Tsunami Effects Database (ITED), versione 1.0. INGV; dati dei maremoti dal catalogo EMTC 2.0 (Maramai, Brizuela e Graziani 2014) — [link](https://doi.org/10.13127/tsunami/ited.1.0)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

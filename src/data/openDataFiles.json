@@ -256,6 +256,11 @@
       "richiesta": null,
       "byte": 7257
     },
+    "tsunami": {
+      "scaricato": "2026-12-12",
+      "richiesta": "https://services.tsunamidata.org/ITED-EMTC/ows?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=ITED-EMTC%3Aited_v1",
+      "byte": 14336
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,
