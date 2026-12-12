@@ -261,6 +261,11 @@
       "richiesta": "https://services.tsunamidata.org/ITED-EMTC/ows?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=ITED-EMTC%3Aited_v1",
       "byte": 14336
     },
+    "appennino": {
+      "scaricato": "2026-12-12",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2005-01-01&endtime=2026-01-01&minmag=3&minlat=41.4&maxlat=43.6&minlon=11.3&maxlon=14.899999999999999",
+      "byte": 25939
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

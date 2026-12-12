@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 536 fonti in 32 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 554 fonti in 33 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -578,6 +578,31 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Cheloni, D., D’Agostino, N. e Selvaggi, G. (2014). Interseismic coupling, seismic potential, and earthquake recurrence on the southern front of the Eastern Alps (NE Italy). Journal of Geophysical Research: Solid Earth, 119, 4448–4468 — [link](https://doi.org/10.1002/2014JB010954)
 - Nappi, R., Gaudiosi, G., Alessio, G., De Lucia, M. e Porfido, S. (2017). The environmental effects of the 1743 Salento earthquake (Apulia, southern Italy): a contribution to seismic hazard assessment of the Salento Peninsula. Natural Hazards, 86, 295–324 — [link](https://doi.org/10.1007/s11069-016-2548-x)
 
+#### L’Appennino che si allarga
+
+*L’Italia che trema* · [leggi l’articolo](contenuti/articoli/appennino-che-si-allarga.mdx)
+
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Magnitudo dei terremoti del 1703, del 1915, del 1997 e del 2009 — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV. Scheda della sequenza 1702-1703 — [link](https://doi.org/10.6092/ingv.it-cfti5)
+- INGV — Terremoto Mw 6,5 del 30 ottobre 2016, 4 km a nord-est di Norcia (PG), catalogo dei terremoti (altre scosse della sequenza dal servizio web FDSN, consultato il 12 dicembre 2026) — [link](https://terremoti.ingv.it/event/8863681)
+- Dipartimento della Protezione Civile — Terremoto Abruzzo 2009 — [link](https://emergenze.protezionecivile.gov.it/it/sismiche/terremoto-abruzzo-2009/)
+- Dipartimento della Protezione Civile — Terremoto Centro Italia 2016 — [link](https://emergenze.protezionecivile.gov.it/it/sismiche/terremoto-centro-italia-2016/)
+- INGV, DISS — Estimating Earthquake Magnitude of Seismogenic Sources (come il DISS stima la magnitudo massima di una sorgente) — [link](https://diss.ingv.it/behind-the-scenes/magnitude-estimation)
+- Serpelloni, E., Cavaliere, A., Martelli, L. e altri (2022). Surface Velocities and Strain-Rates in the Euro-Mediterranean Region From Massive GPS Data Processing. Frontiers in Earth Science, 10, 907897 (velocità GPS della figura, licenza CC BY 4.0) — [link](https://doi.org/10.3389/feart.2022.907897)
+- Devoti, R., D’Agostino, N., Serpelloni, E. e altri (2017). A combined velocity field of the Mediterranean region. Annals of Geophysics, 60(2), S0215 — [link](https://doi.org/10.4401/ag-7059)
+- D’Agostino, N., Giuliani, R., Mattone, M. e Bonci, L. (2001). Active crustal extension in the central Apennines (Italy) inferred from GPS measurements in the interval 1994–1999. Geophysical Research Letters, 28(10), 2121–2124 — [link](https://doi.org/10.1029/2000GL012462)
+- D’Agostino, N., Mantenuto, S., D’Anastasio, E. e altri (2011). Evidence for localized active extension in the central Apennines (Italy) from global positioning system observations. Geology, 39(4), 291–294 — [link](https://doi.org/10.1130/G31796.1)
+- D’Agostino, N. (2014). Complete seismic release of tectonic strain and earthquake recurrence in the Apennines (Italy). Geophysical Research Letters, 41, 1155–1162 — [link](https://doi.org/10.1002/2014GL059230)
+- Roberts, G. P. e Michetti, A. M. (2004). Spatial and temporal variations in growth rates along active normal fault systems: an example from The Lazio–Abruzzo Apennines, central Italy. Journal of Structural Geology, 26, 339–376 — [link](https://doi.org/10.1016/S0191-8141%2803%2900103-2)
+- Carafa, M. M. C., Galvani, A., Di Naccio, D. e altri (2020). Partitioning the Ongoing Extension of the Central Apennines (Italy): Fault Slip Rates and Bulk Deformation Rates From Geodetic and Stress Data. Journal of Geophysical Research: Solid Earth, 125, e2019JB018956 — [link](https://doi.org/10.1029/2019JB018956)
+- Cinti, F. R., Pantosti, D., De Martini, P. M. e altri (2011). Evidence for surface faulting events along the Paganica fault prior to the 6 April 2009 L’Aquila earthquake (central Italy). Journal of Geophysical Research, 116, B07308 — [link](https://doi.org/10.1029/2010JB007988)
+- Galli, P., Messina, P., Peronace, E. e altri (2023). Paleoseismic evidence of five magnitude 7 earthquakes on the Norcia fault system in the past 8,000 years (Central Italy). Frontiers in Earth Science, 11, 1188602 — [link](https://doi.org/10.3389/feart.2023.1188602)
+- Silvani, F., Di Rita, F., Magri, D., Uda, L. e altri (2026). Late Pleistocene sedimentary, paleoenvironmental and tectonic evolution of the Colfiorito basin (central Italy). Quaternary Science Reviews, 392, 110276 — [link](https://doi.org/10.1016/j.quascirev.2026.110276)
+- Cucci, L. e Tertulliani, A. (2015). The hydrological signature of a seismogenic source: coseismic hydrological changes in response to the 1915 Fucino (Central Italy) earthquake. Geophysical Journal International, 200, 1374–1388 — [link](https://doi.org/10.1093/gji/ggu448)
+- Chiarabba, C. e Chiodini, G. (2013). Continental delamination and mantle dynamics drive topography, extension and fluid discharge in the Apennines. Geology, 41(6), 715–718 — [link](https://doi.org/10.1130/G33992.1)
+- Chiaraluce, L., Di Stefano, R., Tinti, E. e altri (2017). The 2016 Central Italy Seismic Sequence: A First Look at the Mainshocks, Aftershocks, and Source Models. Seismological Research Letters, 88(3), 757–771 — [link](https://doi.org/10.1785/0220160221)
+- Chiodini, G., Cardellini, C., Di Luccio, F. e altri (2020). Correlation between tectonic CO2 Earth degassing and seismicity is revealed by a 10-year record in the Apennines, Italy. Science Advances, 6, eabc2938 — [link](https://doi.org/10.1126/sciadv.abc2938)
+
 #### Le zone sismiche, spiegate
 
 *L’Italia che trema* · [leggi l’articolo](contenuti/articoli/le-zone-sismiche.mdx)
@@ -878,7 +903,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 51 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 52 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -947,6 +972,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - INGV — servizio web FDSN degli eventi (catalogo dei terremoti) — [link](https://webservices.ingv.it/fdsnws/event/1/)
 - Martino, Prestininzi e Romeo (2014), Natural Hazards and Earth System Sciences 14, tabella 1 (catalogo CEDIT, Sapienza Università di Roma); epicentri e magnitudo dal catalogo CPTI15 v4.0 dell’INGV — [link](https://doi.org/10.5194/nhess-14-799-2014)
 - Maramai, A., Graziani, L. e Brizuela, B. (2019). Italian Tsunami Effects Database (ITED), versione 1.0. INGV; dati dei maremoti dal catalogo EMTC 2.0 (Maramai, Brizuela e Graziani 2014) — [link](https://doi.org/10.13127/tsunami/ited.1.0)
+- Serpelloni, E., Cavaliere, A., Martelli, L., Pintori, F., Anderlini, L., Borghi, A. e altri (2022). Surface Velocities and Strain-Rates in the Euro-Mediterranean Region From Massive GPS Data Processing. Frontiers in Earth Science 10:907897, velocità delle stazioni (dati supplementari, DataSheet4 su FigShare); terremoti dal catalogo INGV (servizio web FDSN) — [link](https://doi.org/10.3389/feart.2022.907897.s004)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

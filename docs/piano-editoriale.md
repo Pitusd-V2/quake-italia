@@ -43,7 +43,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | # | Titolo provvisorio | La domanda | Fonti principali previste | |
 |---|---|---|---|---|
 | 18 | Perché l’Italia trema | Perché proprio noi? | Riscritto: `perche-l-italia-trema` (4/12/2026) | ✅ ★ |
-| 19 | L’Appennino che si allarga | Perché L’Aquila e Norcia? | INGV; studi GPS sull’estensione appenninica | 🆕 ★ |
+| 19 | L’Appennino che si allarga | Perché L’Aquila e Norcia? | Scritto: `appennino-che-si-allarga` (12/12/2026) | ✅ ★ |
 | 20 | Calabria e Sicilia: la placca che sprofonda | Perché lì ci sono terremoti a 500 km di profondità? | Catalogo INGV; studi sulla subduzione ionica | 🆕 |
 | 21 | Friuli e Alpi orientali | Perché trema anche il Nord-Est? | INGV; DISS; CFTI5Med | 🆕 |
 | 22 | Le faglie nascoste sotto la Pianura Padana | Come può tremare una pianura? | INGV (sequenza Emilia 2012); DISS | 🆕 ★ |
@@ -151,8 +151,8 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 
 - **82 temi** in 8 percorsi: 5 già «a strati», 9 da riscrivere, 68 nuovi (al 5 novembre 2026).
 - **Base: 50 articoli** (★): gli 11 esistenti più 39 nuovi. Al 5 novembre 2026: 5 al livello «a strati» (2 vecchi e 3 nuovi), 9 vecchi da riscrivere, 36 nuovi da scrivere.
-- **Al 12 dicembre 2026:** 83 temi (aggiunto «Quanto dura un terremoto?», n. 1.5), di cui 32 scritti «a strati» e 51
-  da scrivere. Nessuno resta da riscrivere: le riscritture sono finite il 5 dicembre. Base: 29 scritti, 22 da scrivere (ultimo: «Tsunami nel Mediterraneo»).
+- **Al 12 dicembre 2026:** 83 temi (aggiunto «Quanto dura un terremoto?», n. 1.5), di cui 33 scritti «a strati» e 50
+  da scrivere. Nessuno resta da riscrivere: le riscritture sono finite il 5 dicembre. Base: 30 scritti, 21 da scrivere (ultimo: «L’Appennino che si allarga»).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

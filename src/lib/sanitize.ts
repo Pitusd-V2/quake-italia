@@ -156,6 +156,8 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'idrogeo.isprambiente.it',
   // Fonte di «Tsunami nel Mediterraneo»: il programma tsunami dell'IOC-UNESCO
   'tsunami.ioc.unesco.org',
+  // Fonte di «L’Appennino che si allarga»: il DISS dell'INGV (come stima la magnitudo massima)
+  'diss.ingv.it',
   // Il codice aperto del sito
   'github.com',
   'www.gnu.org',

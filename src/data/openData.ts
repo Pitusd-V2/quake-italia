@@ -863,6 +863,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'appennino',
+    titolo: 'Velocità GPS e terremoti lungo un profilo dal Tirreno all’Adriatico, tra L’Aquila e Norcia',
+    articolo: 'appennino-che-si-allarga',
+    fonte: {
+      nome: 'Serpelloni, E., Cavaliere, A., Martelli, L., Pintori, F., Anderlini, L., Borghi, A. e altri (2022). Surface Velocities and Strain-Rates in the Euro-Mediterranean Region From Massive GPS Data Processing. Frontiers in Earth Science 10:907897, velocità delle stazioni (dati supplementari, DataSheet4 su FigShare); terremoti dal catalogo INGV (servizio web FDSN)',
+      url: 'https://doi.org/10.3389/feart.2022.907897.s004',
+      licenza: 'CC BY 4.0 (velocità GPS e catalogo INGV)',
+    },
+    calcolo:
+      'Le velocità del file degli autori sono nel sistema globale ITRF: le portiamo «con l’Europa ferma» con il polo di rotazione della placca euroasiatica di ITRF2014 (Altamimi e altri 2017), lo stesso usato dagli autori per le loro mappe. Teniamo le stazioni con almeno 6 anni di misure dentro una striscia larga 100 km attorno a un profilo di 207 km, dalla costa laziale all’Adriatico, di traverso alla catena; per ognuna, la distanza lungo il profilo e la parte della velocità verso nord-est, con la sua incertezza. Nella stessa striscia, i terremoti INGV di magnitudo 3 o più dal 2005 al 2025, con la loro profondità. Le mediane dei due lati (0–100 km e da 140 km in poi) usano confini scelti guardando i dati.',
+    script: 'scripts/build-appennino-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

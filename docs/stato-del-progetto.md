@@ -16,11 +16,11 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **32**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre; l’ultimo nuovo è «Tsunami nel Mediterraneo» (12 dicembre). |
-| Base dei primi 50 (★) | **29 scritti, 22 da scrivere.** |
-| Temi del piano editoriale | 83 in 8 percorsi: 32 scritti, 51 da scrivere. |
+| Articoli di «Capire» | **33**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre; l’ultimo nuovo è «L’Appennino che si allarga» (12 dicembre). |
+| Base dei primi 50 (★) | **30 scritti, 21 da scrivere.** |
+| Temi del piano editoriale | 83 in 8 percorsi: 33 scritti, 50 da scrivere. |
 | Test | **315** in 36 file, tutti verdi (12 dicembre). |
-| Dati aperti | 8 raccolte e 18 estratti su `/dati`. Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
+| Dati aperti | 8 raccolte e 20 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
 | Storia | 74 commit, dal primo del 21 ottobre 2026 all'ultimo dell'8 dicembre 2026. |
 
 ### Gli articoli scritti e da scrivere, percorso per percorso
@@ -28,7 +28,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 | Percorso | ★ scritti | ★ da scrivere | Quelli più scoperti |
 |---|---|---|---|
 | Le basi | 14 | 0 | Completo per la base |
-| L'Italia che trema | 2 | 5 | Appennino, Pianura Padana, faglie attive, pericolosità, sismologia storica |
+| L'Italia che trema | 3 | 4 | Pianura Padana, faglie attive, pericolosità, sismologia storica |
 | Terremoti nella storia | 1 | 10 | Il più scoperto: i grandi terremoti uno per uno |
 | Vulcani d'Italia | 2 | 2 | |
 | Case e sicurezza | 5 | 1 | |
@@ -50,6 +50,10 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 - **Le risposte vere dei questionari** sulla scheda di ogni scossa: il riquadro «Cosa hanno risposto le persone»
   legge i dati di e.hsit.it così come li pubblica l'INGV, solo per i comuni con almeno 3 risposte.
 - **Dati aperti 1.1 su Zenodo** (8 dicembre), con la nuova raccolta «nomi-scosse».
+- **«L’Appennino che si allarga»** (12 dicembre), n. 19 della base: la prima figura del sito con dati GPS. Le velocità delle
+  stazioni sono di Serpelloni e altri (2022, INGV), dal file supplementare su FigShare (CC BY 4.0, DOI
+  10.3389/feart.2022.907897.s004), portate «con l’Europa ferma» con il polo ITRF2014; lo script controlla il codice md5
+  del file e la stazione di Monaco come prova. Il profilo è nostro, il risultato è già noto dagli studi: il testo lo dice.
 
 ## Dove sono le cose
 
@@ -100,7 +104,8 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Prossimi passi
 
-1. **Il prossimo articolo della base:** «Le basi» sono complete. Il prossimo ★ in ordine è il n. 19, «L’Appennino che si allarga»; il n. 17, «Previsione operativa», viene prima nel piano ma non è nella base.
+1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 22, «Le faglie nascoste sotto la Pianura Padana»
+   (i n. 20 e 21 non sono nella base; il n. 17, «Previsione operativa», nemmeno).
 2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (10 articoli), l'Italia che trema (5) e
    la scienza di oggi (2).
 3. **Lavori ricorrenti:**
