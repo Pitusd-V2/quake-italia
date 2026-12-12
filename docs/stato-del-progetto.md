@@ -16,9 +16,9 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **31**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
-| Base dei primi 50 (★) | **28 scritti, 23 da scrivere.** |
-| Temi del piano editoriale | 83 in 8 percorsi: 31 scritti, 52 da scrivere. |
+| Articoli di «Capire» | **32**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre; l’ultimo nuovo è «Tsunami nel Mediterraneo» (12 dicembre). |
+| Base dei primi 50 (★) | **29 scritti, 22 da scrivere.** |
+| Temi del piano editoriale | 83 in 8 percorsi: 32 scritti, 51 da scrivere. |
 | Test | **315** in 36 file, tutti verdi (12 dicembre). |
 | Dati aperti | 8 raccolte e 18 estratti su `/dati`. Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
 | Storia | 74 commit, dal primo del 21 ottobre 2026 all'ultimo dell'8 dicembre 2026. |
@@ -27,7 +27,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 | Percorso | ★ scritti | ★ da scrivere | Quelli più scoperti |
 |---|---|---|---|
-| Le basi | 13 | 1 | Tsunami nel Mediterraneo (n. 16) |
+| Le basi | 14 | 0 | Completo per la base |
 | L'Italia che trema | 2 | 5 | Appennino, Pianura Padana, faglie attive, pericolosità, sismologia storica |
 | Terremoti nella storia | 1 | 10 | Il più scoperto: i grandi terremoti uno per uno |
 | Vulcani d'Italia | 2 | 2 | |
@@ -100,7 +100,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Prossimi passi
 
-1. **Articolo n. 16, «Tsunami nel Mediterraneo»**: è il prossimo del piano e fa parte della base.
+1. **Il prossimo articolo della base:** «Le basi» sono complete. Il prossimo ★ in ordine è il n. 19, «L’Appennino che si allarga»; il n. 17, «Previsione operativa», viene prima nel piano ma non è nella base.
 2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (10 articoli), l'Italia che trema (5) e
    la scienza di oggi (2).
 3. **Lavori ricorrenti:**
