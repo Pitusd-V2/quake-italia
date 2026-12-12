@@ -1,0 +1,122 @@
+# Stato del progetto — 12 dicembre 2026
+
+Una fotografia di Quake Italia, da leggere prima di riprendere il lavoro. Va aggiornata a ogni tappa importante:
+un nuovo lotto di articoli, una nuova versione dei dati aperti, una decisione che cambia il modo di lavorare.
+I dettagli restano dove sono già: la storia delle modifiche in `git log`, lo stato degli articoli nel
+[piano editoriale](piano-editoriale.md), la descrizione completa del sito nel [README](../README.md).
+
+## In breve
+
+Quake Italia è un sito gratuito e a codice aperto che mostra i terremoti in Italia con i dati ufficiali dell'INGV e li
+spiega a chi non li studia di mestiere. Non è un sito ufficiale, non prevede i terremoti e non è un sistema di allerta.
+Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
+
+## I numeri al 12 dicembre 2026
+
+| Cosa | Stato |
+|---|---|
+| Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
+| Articoli di «Capire» | **31**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
+| Base dei primi 50 (★) | **28 scritti, 23 da scrivere.** |
+| Temi del piano editoriale | 83 in 8 percorsi: 31 scritti, 52 da scrivere. |
+| Test | **315** in 36 file, tutti verdi (12 dicembre). |
+| Dati aperti | 8 raccolte e 18 estratti su `/dati`. Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
+| Storia | 74 commit, dal primo del 21 ottobre 2026 all'ultimo dell'8 dicembre 2026. |
+
+### Gli articoli scritti e da scrivere, percorso per percorso
+
+| Percorso | ★ scritti | ★ da scrivere | Quelli più scoperti |
+|---|---|---|---|
+| Le basi | 13 | 1 | Tsunami nel Mediterraneo (n. 16) |
+| L'Italia che trema | 2 | 5 | Appennino, Pianura Padana, faglie attive, pericolosità, sismologia storica |
+| Terremoti nella storia | 1 | 10 | Il più scoperto: i grandi terremoti uno per uno |
+| Vulcani d'Italia | 2 | 2 | |
+| Case e sicurezza | 5 | 1 | |
+| La scienza di oggi | 0 | 2 | |
+| Miti e verità | 4 | 0 | Completo per la base |
+| Vivere un terremoto | 1 | 2 | |
+
+## Cosa è stato fatto da ultimo (dicembre 2026)
+
+- **Riscritture finite** (2–5 dicembre): i sette vecchi articoli sono tutti al livello «a strati», Campi Flegrei
+  compreso, con il riquadro «La situazione» e il diario.
+- **Sei articoli nuovi** (5–8 dicembre): «Quanto dura un terremoto?», «Quando il terreno diventa liquido», «Onde e
+  sismografi», «La profondità conta», «Gli sciami sismici», «Frane e terremoti». Ognuno ha una figura costruita
+  con dati veri.
+- **I nomi delle scosse** («leggera», «forte», …) ora vengono dal grado atteso vicino all'epicentro. La formula di
+  Allen, Wald e Worden (2012) è corretta con i questionari «Hai Sentito Il Terremoto?» dell'INGV: tarata sul
+  2007–2018 e verificata sul 2019–2024. Il metodo è spiegato in «Magnitudo e intensità», nella sezione «La correzione
+  del sito».
+- **Le risposte vere dei questionari** sulla scheda di ogni scossa: il riquadro «Cosa hanno risposto le persone»
+  legge i dati di e.hsit.it così come li pubblica l'INGV, solo per i comuni con almeno 3 risposte.
+- **Dati aperti 1.1 su Zenodo** (8 dicembre), con la nuova raccolta «nomi-scosse».
+
+## Dove sono le cose
+
+| Cosa | Dove |
+|---|---|
+| Articoli pubblicati | `contenuti/articoli/*.mdx` |
+| Bozze non ancora approvate | `contenuti/bozze/`: un push le metterebbe online, quindi restano lì finché non sono approvate |
+| Regole di scrittura | `contenuti/COME-SCRIVERE.md`, pubbliche su `/come-scriviamo` |
+| Stato di ogni articolo | `docs/piano-editoriale.md` (✅ scritto, 🆕 da scrivere, ★ nella base) |
+| Numeri usati negli articoli | `src/data/learn/*.json`, letti da `src/learn/facts/*.ts` |
+| Figure degli articoli | `src/learn/figures*.tsx` |
+| Script che preparano i dati | `scripts/build-*.mjs` (CPTI15 in `scripts/lib/cpti15.mjs`) |
+| Stima dell'intensità e nomi delle scosse | `src/lib/intensity.ts`, `src/lib/describe.ts` |
+| Risposte ai questionari | `src/lib/hsit.ts`, `src/state/hsit.ts`, `src/components/HsitAnswers.tsx` |
+| Dati aperti | `src/data/openData.ts`; come pubblicare su Zenodo: `docs/zenodo.md` |
+| Servizi esterni ammessi (CSP) | `security/headers.ts`: un test obbliga a descrivere ogni servizio nella Privacy |
+| Privacy e note legali | `src/legal/` |
+| Campi Flegrei, «La situazione» | Come aggiornarla: `docs/aggiornare-la-situazione.md` |
+| Fonti delle pagine e crediti | `src/data/pageSources.ts`; il README si aggiorna con `npm run crediti` |
+| Controlli automatici | `.github/workflows/`: ci, fonti (lunedì), bollettini (mercoledì), zone sismiche |
+| Idee messe da parte | `docs/proposte/` (notifiche push: in sospeso) |
+
+## Comandi
+
+| Comando | A cosa serve |
+|---|---|
+| `npm run dev` | Il sito in locale |
+| `npm test` | I test |
+| `npm run build` | Typecheck, test e build, come fa GitHub |
+| `npm run check:fonti` | Controlla che link e DOI degli articoli rispondano |
+| `npm run crediti` | Rigenera i crediti nel README: la build si ferma se manca una fonte |
+| `npm run dati` | Rigenera `public/dati` |
+| `npm run dati:pubblicato` | Dopo una pubblicazione su Zenodo: registra i file pubblicati |
+
+## Come lavoriamo
+
+- **Regola n. 1.** Scientifico ma capibile, senza sostituire nessuno e senza disinformazione. Si distingue il
+  consenso dal dibattito, e un singolo studio non diventa una verità.
+- **Un articolo alla volta.** Ogni articolo passa per ricerca, stesura, verifica delle fonti e controllo nel browser,
+  e costa circa 0,6–0,9 milioni di token. La ricerca usa Sonnet per storia, miti e basi, Opus per sicurezza, dati e
+  temi delicati. Stesura e verifica delle fonti usano sempre Opus.
+- **Nessun articolo online senza una lettura e un'approvazione.**
+- **Commit e push li fa il titolare del progetto.** Claude prepara i comandi con l'elenco dei file.
+- **Prima un parere onesto, poi il lavoro.** Per i cambi grandi si mostra prima un'anteprima.
+- **Escluse dal progetto:** le funzioni per mandare messaggi. Le notifiche push sono in sospeso.
+
+## Prossimi passi
+
+1. **Articolo n. 16, «Tsunami nel Mediterraneo»**: è il prossimo del piano e fa parte della base.
+2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (10 articoli), l'Italia che trema (5) e
+   la scienza di oggi (2).
+3. **Lavori ricorrenti:**
+   - il bollettino mensile dei Campi Flegrei (avviso il mercoledì);
+   - le fonti che non rispondono più (controllo il lunedì);
+   - un nuovo elenco delle zone sismiche;
+   - una nuova versione dei dati aperti quando cambiano i file (`docs/zenodo.md`).
+4. **Domande ancora aperte nel piano:** i temi delicati (il processo «Grandi Rischi», le vittime dei grandi
+   terremoti) vanno nella base o dopo?
+
+## Cose da sapere prima di toccare il codice
+
+- **Il push su `main` è una pubblicazione.** Prima della lettura e dell'approvazione, il lavoro resta nelle bozze.
+- **Dati aperti e versioni.** Se i file dei dati aperti cambiano e la versione resta la stessa, un test blocca la
+  build. Prima si pubblica una nuova versione su Zenodo, poi si lancia `npm run dati:pubblicato`.
+- **Le risposte di e.hsit.it sono dati preliminari.** Le condizioni d'uso chiedono uso non commerciale, valori non
+  modificati e la citazione di «INGV, Hai Sentito Il Terremoto». Dal grado VI in su servono controlli sul posto.
+- **Il README è lungo** (circa 150 KB) perché contiene i crediti generati. Si cambia a mano solo la parte prima dei
+  crediti.
+- In `package.json` c'è un override di `glob` per `workbox-build`, messo per gli avvisi di Dependabot. Va tolto quando
+  workbox si aggiorna.
