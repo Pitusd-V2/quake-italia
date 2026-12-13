@@ -46,7 +46,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 19 | L’Appennino che si allarga | Perché L’Aquila e Norcia? | Scritto: `appennino-che-si-allarga` (12/12/2026) | ✅ ★ |
 | 20 | Calabria e Sicilia: la placca che sprofonda | Perché lì ci sono terremoti a 500 km di profondità? | Catalogo INGV; studi sulla subduzione ionica | 🆕 |
 | 21 | Friuli e Alpi orientali | Perché trema anche il Nord-Est? | INGV; DISS; CFTI5Med | 🆕 |
-| 22 | Le faglie nascoste sotto la Pianura Padana | Come può tremare una pianura? | INGV (sequenza Emilia 2012); DISS | 🆕 ★ |
+| 22 | Le faglie nascoste sotto la Pianura Padana | Come può tremare una pianura? | Scritto: `faglie-nascoste-pianura-padana` (13/12/2026) | ✅ ★ |
 | 23 | Lo Stretto di Messina e la Sicilia orientale | Perché qui i terremoti più forti della storia? | CFTI5Med; CPTI15; INGV | 🆕 |
 | 24 | Le faglie attive d’Italia | Esiste un elenco delle faglie pericolose? | DISS (INGV); ITHACA (ISPRA) | 🆕 ★ |
 | 25 | La mappa di pericolosità | Cosa dice davvero la mappa colorata dell’Italia? | MPS04 (Stucchi et al. 2011); MPS19 (Meletti et al. 2021) | 🆕 ★ |
@@ -151,8 +151,8 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 
 - **82 temi** in 8 percorsi: 5 già «a strati», 9 da riscrivere, 68 nuovi (al 5 novembre 2026).
 - **Base: 50 articoli** (★): gli 11 esistenti più 39 nuovi. Al 5 novembre 2026: 5 al livello «a strati» (2 vecchi e 3 nuovi), 9 vecchi da riscrivere, 36 nuovi da scrivere.
-- **Al 12 dicembre 2026:** 83 temi (aggiunto «Quanto dura un terremoto?», n. 1.5), di cui 33 scritti «a strati» e 50
-  da scrivere. Nessuno resta da riscrivere: le riscritture sono finite il 5 dicembre. Base: 30 scritti, 21 da scrivere (ultimo: «L’Appennino che si allarga»).
+- **Al 13 dicembre 2026:** 83 temi (aggiunto «Quanto dura un terremoto?», n. 1.5), di cui 34 scritti «a strati» e 49
+  da scrivere. Nessuno resta da riscrivere: le riscritture sono finite il 5 dicembre. Base: 31 scritti, 20 da scrivere (ultimo: «Le faglie nascoste sotto la Pianura Padana»).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

@@ -1,4 +1,4 @@
-# Stato del progetto — 12 dicembre 2026
+# Stato del progetto — 13 dicembre 2026
 
 Una fotografia di Quake Italia, da leggere prima di riprendere il lavoro. Va aggiornata a ogni tappa importante:
 un nuovo lotto di articoli, una nuova versione dei dati aperti, una decisione che cambia il modo di lavorare.
@@ -11,24 +11,24 @@ Quake Italia è un sito gratuito e a codice aperto che mostra i terremoti in Ita
 spiega a chi non li studia di mestiere. Non è un sito ufficiale, non prevede i terremoti e non è un sistema di allerta.
 Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
-## I numeri al 12 dicembre 2026
+## I numeri al 13 dicembre 2026
 
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **33**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre; l’ultimo nuovo è «L’Appennino che si allarga» (12 dicembre). |
-| Base dei primi 50 (★) | **30 scritti, 21 da scrivere.** |
-| Temi del piano editoriale | 83 in 8 percorsi: 33 scritti, 50 da scrivere. |
-| Test | **315** in 36 file, tutti verdi (12 dicembre). |
-| Dati aperti | 8 raccolte e 20 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
-| Storia | 74 commit, dal primo del 21 ottobre 2026 all'ultimo dell'8 dicembre 2026. |
+| Articoli di «Capire» | **34**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre; l’ultimo nuovo è «Le faglie nascoste sotto la Pianura Padana» (13 dicembre). |
+| Base dei primi 50 (★) | **31 scritti, 20 da scrivere.** |
+| Temi del piano editoriale | 83 in 8 percorsi: 34 scritti, 49 da scrivere. |
+| Test | **315** in 36 file, tutti verdi (13 dicembre). |
+| Dati aperti | 8 raccolte e 21 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
+| Storia | 80 commit al 12 dicembre 2026, dal primo del 21 ottobre 2026. |
 
 ### Gli articoli scritti e da scrivere, percorso per percorso
 
 | Percorso | ★ scritti | ★ da scrivere | Quelli più scoperti |
 |---|---|---|---|
 | Le basi | 14 | 0 | Completo per la base |
-| L'Italia che trema | 3 | 4 | Pianura Padana, faglie attive, pericolosità, sismologia storica |
+| L'Italia che trema | 4 | 3 | Faglie attive, pericolosità, sismologia storica |
 | Terremoti nella storia | 1 | 10 | Il più scoperto: i grandi terremoti uno per uno |
 | Vulcani d'Italia | 2 | 2 | |
 | Case e sicurezza | 5 | 1 | |
@@ -50,6 +50,9 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 - **Le risposte vere dei questionari** sulla scheda di ogni scossa: il riquadro «Cosa hanno risposto le persone»
   legge i dati di e.hsit.it così come li pubblica l'INGV, solo per i comuni con almeno 3 risposte.
 - **Dati aperti 1.1 su Zenodo** (8 dicembre), con la nuova raccolta «nomi-scosse».
+- **«Le faglie nascoste sotto la Pianura Padana»** (13 dicembre), n. 22 della base: la figura taglia la pianura da sud a
+  nord con le sorgenti del DISS 3.3.1 e le scosse del 2012 (`scripts/build-padana-data.mjs`). Le linee sono un modello
+  e le due scosse più forti non ci cadono sopra: didascalia e testo lo spiegano.
 - **«L’Appennino che si allarga»** (12 dicembre), n. 19 della base: la prima figura del sito con dati GPS. Le velocità delle
   stazioni sono di Serpelloni e altri (2022, INGV), dal file supplementare su FigShare (CC BY 4.0, DOI
   10.3389/feart.2022.907897.s004), portate «con l’Europa ferma» con il polo ITRF2014; lo script controlla il codice md5
@@ -104,9 +107,9 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Prossimi passi
 
-1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 22, «Le faglie nascoste sotto la Pianura Padana»
-   (i n. 20 e 21 non sono nella base; il n. 17, «Previsione operativa», nemmeno).
-2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (10 articoli), l'Italia che trema (5) e
+1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 24, «Le faglie attive d’Italia»
+   (i n. 20, 21 e 23 non sono nella base; il n. 17, «Previsione operativa», nemmeno).
+2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (10 articoli), l'Italia che trema (3) e
    la scienza di oggi (2).
 3. **Lavori ricorrenti:**
    - il bollettino mensile dei Campi Flegrei (avviso il mercoledì);

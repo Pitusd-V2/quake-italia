@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 554 fonti in 33 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 569 fonti in 34 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -603,6 +603,28 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Chiaraluce, L., Di Stefano, R., Tinti, E. e altri (2017). The 2016 Central Italy Seismic Sequence: A First Look at the Mainshocks, Aftershocks, and Source Models. Seismological Research Letters, 88(3), 757–771 — [link](https://doi.org/10.1785/0220160221)
 - Chiodini, G., Cardellini, C., Di Luccio, F. e altri (2020). Correlation between tectonic CO2 Earth degassing and seismicity is revealed by a 10-year record in the Apennines, Italy. Science Advances, 6, eabc2938 — [link](https://doi.org/10.1126/sciadv.abc2938)
 
+#### Le faglie nascoste sotto la Pianura Padana
+
+*L’Italia che trema* · [leggi l’articolo](contenuti/articoli/faglie-nascoste-pianura-padana.mdx)
+
+- DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1. INGV. Sorgenti della figura e date di inserimento delle voci (dati letti dal servizio web ufficiale il 13 dicembre 2026) — [link](https://doi.org/10.13127/diss3.3.1)
+- INGV, DISS — Composite Seismogenic Sources (definizione di sorgente composita) — [link](https://diss.ingv.it/basic-definitions/composite-seismogenic-sources)
+- INGV, DISS — Estimating Earthquake Magnitude of Seismogenic Sources (come il DISS stima la magnitudo massima di una sorgente) — [link](https://diss.ingv.it/behind-the-scenes/magnitude-estimation)
+- INGV — Terremoto Mw 5,8 del 20 maggio 2012, 7 km a nord-ovest di Finale Emilia (MO), catalogo dei terremoti (scossa del 29 maggio dal servizio web FDSN, consultato il 13 dicembre 2026) — [link](https://terremoti.ingv.it/event/772691)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Magnitudo dei terremoti storici della pianura — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Cinti, F. R. e De Martini, P. M. (INGV) — I terremoti dell’Emilia 2012, l’effetto della liquefazione e le conoscenze sismiche pregresse, blog INGVterremoti, 6 giugno 2014 — [link](https://ingvterremoti.com/2014/06/06/i-terremoti-dellemilia-2012-leffetto-della-liquefazione-e-le-conoscenze-sismiche-pregresse/)
+- Martelli, L. e Marziali, G. (2012). Terremoto 2012: geologia, rilievi agibilità, analisi dei danni. Regione Emilia-Romagna, Servizio Geologico, Sismico e dei Suoli (capitolo «Perché la pianura ha tremato») — [link](https://ambiente.regione.emilia-romagna.it/it/geologia/divulgazione/pubblicazioni/pdf/terremoto2012_WEB.pdf)
+- ICHESE, Commissione internazionale sulla ricerca di idrocarburi e sismicità in Emilia (2014). Report on the Hydrocarbon Exploration and Seismicity in Emilia Region (copia della Regione Emilia-Romagna; conclusioni anche in italiano) — [link](https://mappegis.regione.emilia-romagna.it/gstatico/documenti/ICHESE/ICHESE_Report.pdf)
+- Zaccarelli, L., Anselmi, M. e altri (INGV, 2021). Sperimentazione degli ILG nella concessione di «Mirandola»: relazione finale, anni di esercizio 2018-2019 (con la storia del Laboratorio Cavone) — [link](https://cms.ingv.it/images/Report_Cavone_finale_corretto.pdf)
+- Burrato, P., Ciucci, F. e Valensise, G. (2003). An inventory of river anomalies in the Po Plain, Northern Italy: evidence for active blind thrust faulting. Annals of Geophysics, 46(5), 865–882 — [link](https://doi.org/10.4401/ag-3459)
+- Burrato, P., Vannoli, P., Fracassi, U., Basili, R. e Valensise, G. (2012). Is blind faulting truly invisible? Tectonic-controlled drainage evolution in the epicentral area of the May 2012, Emilia-Romagna earthquake sequence (northern Italy). Annals of Geophysics, 55(4) — [link](https://doi.org/10.4401/ag-6182)
+- Bignami, C., Burrato, P., Cannelli, V. e altri (2012). Coseismic deformation pattern of the Emilia 2012 seismic sequence imaged by Radarsat-1 interferometry. Annals of Geophysics, 55(4), 789–795 — [link](https://doi.org/10.4401/ag-6157)
+- Govoni, A., Marchetti, A., De Gori, P. e altri (2014). The 2012 Emilia seismic sequence (Northern Italy): Imaging the thrust fault system by accurate aftershock location. Tectonophysics, 622, 44–55 — [link](https://doi.org/10.1016/j.tecto.2014.02.013)
+- Lavecchia, G., de Nardis, R., Costa, G. e altri (2015). Was the Mirandola thrust really involved in the Emilia 2012 seismic sequence (northern Italy)? Implications on the likelihood of triggered seismicity effects. Bollettino di Geofisica Teorica ed Applicata, 56(4), 461–488 — [link](https://bgo.ogs.it/sites/default/files/pdf/bgta0162_LAVECCHIA.pdf)
+- Vannoli, P., Burrato, P. e Valensise, G. (2015). The Seismotectonics of the Po Plain (Northern Italy): Tectonic Diversity in a Blind Faulting Domain. Pure and Applied Geophysics, 172, 1105–1142 — [link](https://doi.org/10.1007/s00024-014-0873-0)
+- Juanes, R., Jha, B., Hager, B. H. e altri (2016). Were the May 2012 Emilia-Romagna earthquakes induced? A coupled flow-geomechanics modeling assessment. Geophysical Research Letters, 43, 6891–6897 — [link](https://doi.org/10.1002/2016GL069284)
+- Improta, L., Cirella, A., Pezzo, G., Molinari, I. e Piatanesi, A. (2023). Joint Inversion of Geodetic and Strong Motion Data for the 2012, Mw 6.1–6.0, May 20th and May 29th, Northern Italy Earthquakes: Source Models and Seismotectonic Interpretation. Journal of Geophysical Research: Solid Earth, 128, e2022JB026278 — [link](https://doi.org/10.1029/2022JB026278)
+
 #### Le zone sismiche, spiegate
 
 *L’Italia che trema* · [leggi l’articolo](contenuti/articoli/le-zone-sismiche.mdx)
@@ -903,7 +925,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 52 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 53 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -973,6 +995,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Martino, Prestininzi e Romeo (2014), Natural Hazards and Earth System Sciences 14, tabella 1 (catalogo CEDIT, Sapienza Università di Roma); epicentri e magnitudo dal catalogo CPTI15 v4.0 dell’INGV — [link](https://doi.org/10.5194/nhess-14-799-2014)
 - Maramai, A., Graziani, L. e Brizuela, B. (2019). Italian Tsunami Effects Database (ITED), versione 1.0. INGV; dati dei maremoti dal catalogo EMTC 2.0 (Maramai, Brizuela e Graziani 2014) — [link](https://doi.org/10.13127/tsunami/ited.1.0)
 - Serpelloni, E., Cavaliere, A., Martelli, L., Pintori, F., Anderlini, L., Borghi, A. e altri (2022). Surface Velocities and Strain-Rates in the Euro-Mediterranean Region From Massive GPS Data Processing. Frontiers in Earth Science 10:907897, velocità delle stazioni (dati supplementari, DataSheet4 su FigShare); terremoti dal catalogo INGV (servizio web FDSN) — [link](https://doi.org/10.3389/feart.2022.907897.s004)
+- DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1, INGV, https://doi.org/10.13127/diss3.3.1 (sorgenti composite, servizio WFS); terremoti dal catalogo INGV (servizio web FDSN) — [link](https://doi.org/10.13127/diss3.3.1)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

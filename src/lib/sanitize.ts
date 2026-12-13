@@ -158,6 +158,9 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'tsunami.ioc.unesco.org',
   // Fonte di «L’Appennino che si allarga»: il DISS dell'INGV (come stima la magnitudo massima)
   'diss.ingv.it',
+  // Fonti di «Le faglie nascoste sotto la Pianura Padana»: il rapporto ICHESE (copia della Regione) e la relazione INGV su Cavone
+  'mappegis.regione.emilia-romagna.it',
+  'cms.ingv.it',
   // Il codice aperto del sito
   'github.com',
   'www.gnu.org',

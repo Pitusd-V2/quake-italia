@@ -877,6 +877,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'padana',
+    titolo: 'Sorgenti sismiche sepolte sotto la Pianura Padana e scosse del 2012 lungo un taglio da sud a nord',
+    articolo: 'faglie-nascoste-pianura-padana',
+    fonte: {
+      nome: 'DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1, INGV, https://doi.org/10.13127/diss3.3.1 (sorgenti composite, servizio WFS); terremoti dal catalogo INGV (servizio web FDSN)',
+      url: 'https://doi.org/10.13127/diss3.3.1',
+      licenza: 'CC BY 4.0 (DISS e catalogo INGV)',
+    },
+    calcolo:
+      'Tagliamo la pianura lungo il meridiano 11,2° E, da 44,35° a 45,25° di latitudine. Per ogni sorgente composita attraversata, il bordo alto del piano va alla profondità minima e quello basso alla massima indicate dal DISS. Sullo stesso taglio mettiamo le scosse INGV di magnitudo 2,5 o più, da maggio a dicembre 2012, entro 15 km dal meridiano. Per la mappa teniamo il contorno e il bordo alto delle sorgenti che toccano il riquadro, semplificati per il disegno.',
+    script: 'scripts/build-padana-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',
