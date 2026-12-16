@@ -48,7 +48,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 21 | Friuli e Alpi orientali | Perché trema anche il Nord-Est? | INGV; DISS; CFTI5Med | 🆕 |
 | 22 | Le faglie nascoste sotto la Pianura Padana | Come può tremare una pianura? | Scritto: `faglie-nascoste-pianura-padana` (13/12/2026) | ✅ ★ |
 | 23 | Lo Stretto di Messina e la Sicilia orientale | Perché qui i terremoti più forti della storia? | CFTI5Med; CPTI15; INGV | 🆕 |
-| 24 | Le faglie attive d’Italia | Esiste un elenco delle faglie pericolose? | DISS (INGV); ITHACA (ISPRA) | 🆕 ★ |
+| 24 | Le faglie attive d’Italia | Esiste un elenco delle faglie pericolose? | Scritto: `faglie-attive-d-italia` (16/12/2026) | ✅ ★ |
 | 25 | La mappa di pericolosità | Cosa dice davvero la mappa colorata dell’Italia? | MPS04 (Stucchi et al. 2011); MPS19 (Meletti et al. 2021) | 🆕 ★ |
 | 26 | Le zone sismiche, spiegate | Cosa vuol dire «zona 2» per casa mia? | Scritto: `le-zone-sismiche` (8/11/2026) | ✅ ★ |
 | 27 | Come si ricostruisce un terremoto di 500 anni fa | Come sappiamo dei terremoti senza strumenti? | CPTI15; DBMI15; CFTI5Med | 🆕 ★ |
@@ -151,8 +151,8 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 
 - **82 temi** in 8 percorsi: 5 già «a strati», 9 da riscrivere, 68 nuovi (al 5 novembre 2026).
 - **Base: 50 articoli** (★): gli 11 esistenti più 39 nuovi. Al 5 novembre 2026: 5 al livello «a strati» (2 vecchi e 3 nuovi), 9 vecchi da riscrivere, 36 nuovi da scrivere.
-- **Al 13 dicembre 2026:** 83 temi (aggiunto «Quanto dura un terremoto?», n. 1.5), di cui 34 scritti «a strati» e 49
-  da scrivere. Nessuno resta da riscrivere: le riscritture sono finite il 5 dicembre. Base: 31 scritti, 20 da scrivere (ultimo: «Le faglie nascoste sotto la Pianura Padana»).
+- **Al 16 dicembre 2026:** 83 temi (aggiunto «Quanto dura un terremoto?», n. 1.5), di cui 35 scritti «a strati» e 48
+  da scrivere. Nessuno resta da riscrivere: le riscritture sono finite il 5 dicembre. Base: 32 scritti, 19 da scrivere (ultimo: «Le faglie attive d’Italia», approvato il 16 dicembre).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

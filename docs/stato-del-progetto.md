@@ -1,4 +1,4 @@
-# Stato del progetto — 13 dicembre 2026
+# Stato del progetto — 16 dicembre 2026
 
 Una fotografia di Quake Italia, da leggere prima di riprendere il lavoro. Va aggiornata a ogni tappa importante:
 un nuovo lotto di articoli, una nuova versione dei dati aperti, una decisione che cambia il modo di lavorare.
@@ -11,15 +11,15 @@ Quake Italia è un sito gratuito e a codice aperto che mostra i terremoti in Ita
 spiega a chi non li studia di mestiere. Non è un sito ufficiale, non prevede i terremoti e non è un sistema di allerta.
 Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
-## I numeri al 13 dicembre 2026
+## I numeri al 16 dicembre 2026
 
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **34**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre; l’ultimo nuovo è «Le faglie nascoste sotto la Pianura Padana» (13 dicembre). |
-| Base dei primi 50 (★) | **31 scritti, 20 da scrivere.** |
-| Temi del piano editoriale | 83 in 8 percorsi: 34 scritti, 49 da scrivere. |
-| Test | **315** in 36 file, tutti verdi (13 dicembre). |
+| Articoli di «Capire» | **35**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
+| Base dei primi 50 (★) | **32 scritti, 19 da scrivere.** |
+| Temi del piano editoriale | 83 in 8 percorsi: 35 scritti, 48 da scrivere. |
+| Test | **315** in 36 file, tutti verdi (16 dicembre). |
 | Dati aperti | 8 raccolte e 21 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
 | Storia | 80 commit al 12 dicembre 2026, dal primo del 21 ottobre 2026. |
 
@@ -28,7 +28,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 | Percorso | ★ scritti | ★ da scrivere | Quelli più scoperti |
 |---|---|---|---|
 | Le basi | 14 | 0 | Completo per la base |
-| L'Italia che trema | 4 | 3 | Faglie attive, pericolosità, sismologia storica |
+| L'Italia che trema | 5 | 2 | Pericolosità, sismologia storica |
 | Terremoti nella storia | 1 | 10 | Il più scoperto: i grandi terremoti uno per uno |
 | Vulcani d'Italia | 2 | 2 | |
 | Case e sicurezza | 5 | 1 | |
@@ -37,6 +37,8 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 | Vivere un terremoto | 1 | 2 | |
 
 ## Cosa è stato fatto da ultimo (dicembre 2026)
+
+- **«Le faglie attive d’Italia»** (16 dicembre), n. 24 della base, approvato: spiega che non esiste un elenco unico e che DISS (sorgenti sismogenetiche) e ITHACA (faglie capaci) rispondono a domande diverse. La figura (`scripts/build-faglie-attive-data.mjs`) mette le sorgenti DISS 3.3.1 e i 201 terremoti CPTI15 di Mw 5,5 o più (1600–2020) con la distanza dalla sorgente più vicina: è un'analisi nostra, il testo dice che non è una prova (circolarità, nessun confronto con il caso, epicentri incerti). ITHACA è solo nel testo: i suoi dati non sono nella figura perché le condizioni d'uso sono contraddittorie (CC BY 4.0 nell'avviso iniziale, diritto d'autore nel disclaimer).
 
 - **Riscritture finite** (2–5 dicembre): i sette vecchi articoli sono tutti al livello «a strati», Campi Flegrei
   compreso, con il riquadro «La situazione» e il diario.
@@ -107,9 +109,9 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Prossimi passi
 
-1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 24, «Le faglie attive d’Italia»
-   (i n. 20, 21 e 23 non sono nella base; il n. 17, «Previsione operativa», nemmeno).
-2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (10 articoli), l'Italia che trema (3) e
+1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 25, «La mappa di pericolosità»
+   (i n. 20, 21 e 23 non sono nella base; il n. 17, «Previsione operativa», nemmeno). 
+2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (10 articoli), l'Italia che trema (2) e
    la scienza di oggi (2).
 3. **Lavori ricorrenti:**
    - il bollettino mensile dei Campi Flegrei (avviso il mercoledì);

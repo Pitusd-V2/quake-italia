@@ -271,6 +271,11 @@
       "richiesta": "https://services.seismofaults.eu/DISS331/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=DISS331%3Acsspln331&outputFormat=application%2Fjson",
       "byte": 29629
     },
+    "faglie-attive": {
+      "scaricato": "2026-12-16",
+      "richiesta": "https://services.seismofaults.eu/DISS331/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=DISS331%3Acsspln331&outputFormat=application%2Fjson",
+      "byte": 189662
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

@@ -891,6 +891,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'faglie-attive',
+    titolo: 'Le sorgenti sismogenetiche del DISS e i terremoti di magnitudo 5,5 o più dal 1600 al 2020, con la distanza dalla sorgente più vicina',
+    articolo: 'faglie-attive-d-italia',
+    fonte: {
+      nome: 'DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1, INGV, https://doi.org/10.13127/diss3.3.1 (sorgenti composite, individuali e dibattute, servizio WFS); Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV',
+      url: 'https://doi.org/10.13127/diss3.3.1',
+      licenza: 'CC BY 4.0 (DISS e CPTI15)',
+    },
+    calcolo:
+      'Dal DISS teniamo le sorgenti che toccano il riquadro dell’Italia (6,5°–19° E, 36,3°–47,2° N), con il contorno semplificato per il disegno. Dal CPTI15 i terremoti di magnitudo momento 5,5 o più dal 1600 al 2020 con l’epicentro nel riquadro. Per ognuno misuriamo la distanza dell’epicentro dal contorno della sorgente DISS più vicina (zero se cade dentro), in chilometri su una proiezione piana locale. È un’analisi nostra: gli epicentri storici hanno un margine di errore di decine di chilometri e molte sorgenti sono state disegnate a partire da questi stessi terremoti, quindi la coincidenza non è una prova indipendente.',
+    script: 'scripts/build-faglie-attive-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

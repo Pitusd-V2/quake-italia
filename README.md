@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 569 fonti in 34 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 585 fonti in 35 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -625,6 +625,28 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Juanes, R., Jha, B., Hager, B. H. e altri (2016). Were the May 2012 Emilia-Romagna earthquakes induced? A coupled flow-geomechanics modeling assessment. Geophysical Research Letters, 43, 6891–6897 — [link](https://doi.org/10.1002/2016GL069284)
 - Improta, L., Cirella, A., Pezzo, G., Molinari, I. e Piatanesi, A. (2023). Joint Inversion of Geodetic and Strong Motion Data for the 2012, Mw 6.1–6.0, May 20th and May 29th, Northern Italy Earthquakes: Source Models and Seismotectonic Interpretation. Journal of Geophysical Research: Solid Earth, 128, e2022JB026278 — [link](https://doi.org/10.1029/2022JB026278)
 
+#### Le faglie attive d’Italia
+
+*L’Italia che trema* · [leggi l’articolo](contenuti/articoli/faglie-attive-d-italia.mdx)
+
+- DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1. INGV. Sorgenti della figura (dati letti dal servizio web ufficiale il 16 dicembre 2026) — [link](https://doi.org/10.13127/diss3.3.1)
+- INGV, DISS — What is DISS? (che cos’è il DISS e le sue categorie di sorgenti) — [link](https://diss.ingv.it/about/what-is-diss)
+- INGV, DISS — Individual Seismogenic Sources (definizione di sorgente individuale) — [link](https://diss.ingv.it/basic-definitions/individual-seismogenic-sources)
+- INGV, DISS — Composite Seismogenic Sources (definizione di sorgente composita) — [link](https://diss.ingv.it/basic-definitions/composite-seismogenic-sources)
+- INGV, DISS — Debated Seismogenic Sources (definizione di sorgente dibattuta) — [link](https://diss.ingv.it/basic-definitions/debated-seismogenic-sources)
+- INGV, DISS — Estimating Earthquake Magnitude of Seismogenic Sources (da dove vengono le magnitudo delle sorgenti) — [link](https://diss.ingv.it/behind-the-scenes/magnitude-estimation)
+- INGV, DISS — FAQ (la soglia di magnitudo 5,5, le forme sulla mappa, gli aggiornamenti) — [link](https://diss.ingv.it/help/faq)
+- INGV, DISS — Documentation (storia delle versioni) — [link](https://diss.ingv.it/about/documentation)
+- INGV, DISS — What’s new in DISS 3.3.1 (sorgenti aggiunte, tolte e riviste) — [link](https://diss.ingv.it/new-in-diss-3-3-1)
+- ISPRA, Servizio Geologico d’Italia — ITHACA 2.0, Catalogo delle faglie capaci (pagina del progetto) — [link](https://www.isprambiente.gov.it/it/progetti/cartella-progetti-in-corso/suolo-e-territorio-1/ithaca-catalogo-delle-faglie-capaci)
+- ITHACA Working Group (2024). ITHACA 2.0 – ITaly HAzard from CApable faults: a database of capable faults in Italy. Version 2.0, December 2026. Geological Survey of Italy, ISPRA (pagina «Descrizione e Disclaimer») — [link](https://ithaca.isprambiente.it/about.html)
+- ISPRA, Servizio Geologico d’Italia (2022). ITHACA, Inventario delle faglie capaci in Italia. Guida alla consultazione e all’utilizzo — [link](https://sgi.isprambiente.it/ithacaweb/download/LLGG-ITHACA.pdf)
+- Dipartimento della Protezione Civile e Conferenza delle Regioni e delle Province autonome (2015). Microzonazione sismica. Linee guida per la gestione del territorio in aree interessate da faglie attive e capaci (FAC), versione 1.0 — [link](https://www.protezionecivile.gov.it/it/pubblicazione/microzonazione-sismica--linee-guida-per-la-gestione-del-territorio-in-aree-interessate-da-faglie-attive-e-capaci--fac-/)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Terremoti della figura, magnitudo ed errori degli epicentri — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B. e Gasperini, P. (2020). The Italian earthquake catalogue CPTI15. Bulletin of Earthquake Engineering, 18(7), 2953–2984 — [link](https://doi.org/10.1007/s10518-020-00818-y)
+- Maceroni, D., Falcucci, E., Gori, S., Galadini, F., Moro, M. e Saroli, M. (2021). Capable faults and seismogenic sources: assessing activity and seismogenic behavior for engineering practices. Cases from central Italy. Italian Journal of Engineering Geology and Environment, 1 (special issue), 127–137 — [link](https://rosa.uniroma1.it/engineering_geology_environment/article/view/1081)
+- Valensise, G., Pantosti, D. e Basili, R. (2004). Seismology and tectonic setting of the 2002 Molise, Italy, earthquake. Earthquake Spectra, 20(S1), S23–S37 — [link](https://doi.org/10.1193/1.1756136)
+
 #### Le zone sismiche, spiegate
 
 *L’Italia che trema* · [leggi l’articolo](contenuti/articoli/le-zone-sismiche.mdx)
@@ -925,7 +947,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 53 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 54 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -996,6 +1018,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Maramai, A., Graziani, L. e Brizuela, B. (2019). Italian Tsunami Effects Database (ITED), versione 1.0. INGV; dati dei maremoti dal catalogo EMTC 2.0 (Maramai, Brizuela e Graziani 2014) — [link](https://doi.org/10.13127/tsunami/ited.1.0)
 - Serpelloni, E., Cavaliere, A., Martelli, L., Pintori, F., Anderlini, L., Borghi, A. e altri (2022). Surface Velocities and Strain-Rates in the Euro-Mediterranean Region From Massive GPS Data Processing. Frontiers in Earth Science 10:907897, velocità delle stazioni (dati supplementari, DataSheet4 su FigShare); terremoti dal catalogo INGV (servizio web FDSN) — [link](https://doi.org/10.3389/feart.2022.907897.s004)
 - DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1, INGV, https://doi.org/10.13127/diss3.3.1 (sorgenti composite, servizio WFS); terremoti dal catalogo INGV (servizio web FDSN) — [link](https://doi.org/10.13127/diss3.3.1)
+- DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1, INGV, https://doi.org/10.13127/diss3.3.1 (sorgenti composite, individuali e dibattute, servizio WFS); Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/diss3.3.1)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 
