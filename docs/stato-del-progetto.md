@@ -16,9 +16,9 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **35**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
-| Base dei primi 50 (★) | **32 scritti, 19 da scrivere.** |
-| Temi del piano editoriale | 83 in 8 percorsi: 35 scritti, 48 da scrivere. |
+| Articoli di «Capire» | **36**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
+| Base dei primi 50 (★) | **33 scritti, 18 da scrivere.** |
+| Temi del piano editoriale | 83 in 8 percorsi: 36 scritti, 47 da scrivere. |
 | Test | **315** in 36 file, tutti verdi (16 dicembre). |
 | Dati aperti | 8 raccolte e 21 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
 | Storia | 80 commit al 12 dicembre 2026, dal primo del 21 ottobre 2026. |
@@ -28,7 +28,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 | Percorso | ★ scritti | ★ da scrivere | Quelli più scoperti |
 |---|---|---|---|
 | Le basi | 14 | 0 | Completo per la base |
-| L'Italia che trema | 5 | 2 | Pericolosità, sismologia storica |
+| L'Italia che trema | 6 | 1 | Sismologia storica |
 | Terremoti nella storia | 1 | 10 | Il più scoperto: i grandi terremoti uno per uno |
 | Vulcani d'Italia | 2 | 2 | |
 | Case e sicurezza | 5 | 1 | |
@@ -38,6 +38,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Cosa è stato fatto da ultimo (dicembre 2026)
 
+- **«La mappa di pericolosità, spiegata»** (16 dicembre), n. 25 della base, approvato: come si legge la mappa colorata (quanto forte può scuotere, su roccia, con probabilità 1 su 10 in 50 anni; non dove né quando né la tua casa) e cosa cambia tra la mappa del 2004 (MPS04, ancora quella delle norme) e quella del 2019 (MPS19, rifatta da capo). La figura (`scripts/build-pericolosita-data.mjs`, `src/learn/figures23.tsx`) porta le due griglie su celle di 0,1° e le confronta in tre classi: è un’analisi nostra e **non alla pari** (MPS04 dà il valore centrale, MPS19 la media; componente orizzontale massima contro media geometrica; il file MPS04 non ha dati in Sardegna e in 28 celle di confine alpine). Dati MPS19 su Zenodo (CC BY 4.0), MPS04 dal sito INGV; solo in `copie/` (dato aperto `pericolosita`). Da ricontrollare: la nuova mappa INGV annunciata per l’inizio del 2027 (solo fonte di stampa) e, in «Le zone sismiche», la sezione «Una mappa che invecchia» e la voce di glossario su ag. Aggiornato anche Vite alla 8.3.8 (falla critica del server di sviluppo che fermava la CI).
 - **«Le faglie attive d’Italia»** (16 dicembre), n. 24 della base, approvato: spiega che non esiste un elenco unico e che DISS (sorgenti sismogenetiche) e ITHACA (faglie capaci) rispondono a domande diverse. La figura (`scripts/build-faglie-attive-data.mjs`) mette le sorgenti DISS 3.3.1 e i 201 terremoti CPTI15 di Mw 5,5 o più (1600–2020) con la distanza dalla sorgente più vicina: è un'analisi nostra, il testo dice che non è una prova (circolarità, nessun confronto con il caso, epicentri incerti). ITHACA è solo nel testo: i suoi dati non sono nella figura perché le condizioni d'uso sono contraddittorie (CC BY 4.0 nell'avviso iniziale, diritto d'autore nel disclaimer).
 
 - **Riscritture finite** (2–5 dicembre): i sette vecchi articoli sono tutti al livello «a strati», Campi Flegrei
@@ -109,8 +110,9 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Prossimi passi
 
-1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 25, «La mappa di pericolosità»
-   (i n. 20, 21 e 23 non sono nella base; il n. 17, «Previsione operativa», nemmeno). 
+1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 27, «Come si ricostruisce un terremoto di
+   500 anni fa» (i n. 20, 21 e 23 non sono nella base; il n. 17, «Previsione operativa», nemmeno).
+   Prima, se vuoi, una proposta per aggiornare «Le zone sismiche» (sezione «Una mappa che invecchia», glossario ag).
 2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (10 articoli), l'Italia che trema (2) e
    la scienza di oggi (2).
 3. **Lavori ricorrenti:**

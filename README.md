@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 585 fonti in 35 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 600 fonti in 36 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -647,6 +647,26 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Maceroni, D., Falcucci, E., Gori, S., Galadini, F., Moro, M. e Saroli, M. (2021). Capable faults and seismogenic sources: assessing activity and seismogenic behavior for engineering practices. Cases from central Italy. Italian Journal of Engineering Geology and Environment, 1 (special issue), 127–137 — [link](https://rosa.uniroma1.it/engineering_geology_environment/article/view/1081)
 - Valensise, G., Pantosti, D. e Basili, R. (2004). Seismology and tectonic setting of the 2002 Molise, Italy, earthquake. Earthquake Spectra, 20(S1), S23–S37 — [link](https://doi.org/10.1193/1.1756136)
 
+#### La mappa di pericolosità, spiegata
+
+*L’Italia che trema* · [leggi l’articolo](contenuti/articoli/la-mappa-di-pericolosita.mdx)
+
+- INGV, Centro di Pericolosità Sismica — Pericolosità sismica di riferimento per il territorio nazionale (MPS04): mappe del valore centrale e dei percentili, descrizione dei dati — [link](https://zonesismiche.mi.ingv.it/)
+- Stucchi, M., Meletti, C., Montaldo, V., Akinci, A., Faccioli, E., Gasperini, P., Malagnini, L. e Valensise, G. (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 \[dati\]. INGV. Dati della figura — [link](https://doi.org/10.13127/sh/mps04/ag)
+- Gruppo di Lavoro MPS (2004). Redazione della mappa di pericolosità sismica prevista dall’Ordinanza PCM 3274 del 20 marzo 2003. Rapporto conclusivo per il Dipartimento della Protezione Civile, INGV, Milano-Roma, aprile 2004 — [link](https://zonesismiche.mi.ingv.it/documenti/rapporto_conclusivo.pdf)
+- Meletti, C., Marzocchi, W., D’Amico, V., Lanzano, G., Luzi, L., Martinelli, F., Pace, B., Rovida, A., Taroni, M., Visini, F. e MPS19 Working Group (2022). MPS19 seismic hazard model of Italy results \[dati\]. Zenodo. Dati della figura — [link](https://doi.org/10.5281/zenodo.7032251)
+- Meletti, C., Marzocchi, W., D’Amico, V., Lanzano, G., Luzi, L., Martinelli, F., Pace, B., Rovida, A., Taroni, M., Visini, F. e MPS19 Working Group (2021). The new Italian seismic hazard model (MPS19). Annals of Geophysics, 64(1), SE112 — [link](https://doi.org/10.4401/ag-8579)
+- Decreto del Ministero delle Infrastrutture e dei Trasporti 17 gennaio 2018, Aggiornamento delle Norme tecniche per le costruzioni (GU n. 42 del 20 febbraio 2018, S.O. 8), paragrafi 3.2 e 3.2.2 — [link](https://www.gazzettaufficiale.it/eli/id/2018/02/20/18A00716/sg)
+- Dipartimento della Protezione Civile — Decreto del Capo Dipartimento n. 1149 del 3 aprile 2026, criteri per i contributi alla prevenzione del rischio sismico (articolo 5, microzonazione sismica) — [link](https://www.protezionecivile.gov.it/static/a79ddb70fa521d1e8b3f72944391dd97/decreto-cd-n-1149-del-3-aprile-2026.pdf)
+- Visini, F., Pace, B., Meletti, C., Marzocchi, W., Akinci, A., Azzaro, R. e altri (2021). Earthquake Rupture Forecasts for the MPS19 Seismic Hazard Model of Italy. Annals of Geophysics, 64(2), SE220 — [link](https://doi.org/10.4401/ag-8608)
+- Lanzano, G., Luzi, L., D’Amico, V., Pacor, F., Meletti, C., Marzocchi, W., Rotondi, R. e Varini, E. (2020). Ground motion models for the new seismic hazard model of Italy (MPS19): selection for active shallow crustal regions and subduction zones. Bulletin of Earthquake Engineering, 18(8), 3487–3516 — [link](https://doi.org/10.1007/s10518-020-00850-y)
+- Cito, P., Vitale, A. e Iervolino, I. (2024). Territorial exceedance of probabilistic seismic hazard from ShakeMap data. Scientific Reports, 14, 4840 — [link](https://doi.org/10.1038/s41598-024-55415-9)
+- Mulargia, F., Stark, P. B. e Geller, R. J. (2017). Why is Probabilistic Seismic Hazard Analysis (PSHA) still used? Physics of the Earth and Planetary Interiors, 264, 63–75 — [link](https://doi.org/10.1016/j.pepi.2016.12.002)
+- Sabelli, C. (2022). Il percorso a ostacoli della nuova mappa sismica italiana. Nature Italy, 30 giugno 2022 — [link](https://www.nature.com/articles/d43978-022-00082-5)
+- Sabelli, C. (2023). La nuova mappa sismica dell’Italia torna al punto di partenza. Nature Italy, 19 maggio 2023 — [link](https://www.nature.com/articles/d43978-023-00073-0)
+- Akinci, A., D’Amico, V., Taroni, M., Lanzano, G. e altri (2026). The Italian Seismic Hazard Model (ISHM): Objectives, Methodology, and Governance. Riassunto al convegno GNGTS 2026, sessione 2.1 — [link](https://gngts.ogs.it/wp-content/uploads/2026/Abstract/2.1_Abstracts_0102.pdf)
+- Pasqualini, L. (2026). Terremoti, nel 2027 arriverà la nuova mappa di pericolosità sismica dell’Italia: aggiornerà quella del 2004. IlMeteo.net, 13 novembre 2026 — [link](https://www.ilmeteo.net/notizie/attualita/terremoti-nel-2027-arrivera-la-nuova-mappa-di-pericolosita-sismica-dell-italia-aggiornera-quella-del.html)
+
 #### Le zone sismiche, spiegate
 
 *L’Italia che trema* · [leggi l’articolo](contenuti/articoli/le-zone-sismiche.mdx)
@@ -947,7 +967,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 54 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 55 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1019,6 +1039,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Serpelloni, E., Cavaliere, A., Martelli, L., Pintori, F., Anderlini, L., Borghi, A. e altri (2022). Surface Velocities and Strain-Rates in the Euro-Mediterranean Region From Massive GPS Data Processing. Frontiers in Earth Science 10:907897, velocità delle stazioni (dati supplementari, DataSheet4 su FigShare); terremoti dal catalogo INGV (servizio web FDSN) — [link](https://doi.org/10.3389/feart.2022.907897.s004)
 - DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1, INGV, https://doi.org/10.13127/diss3.3.1 (sorgenti composite, servizio WFS); terremoti dal catalogo INGV (servizio web FDSN) — [link](https://doi.org/10.13127/diss3.3.1)
 - DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1, INGV, https://doi.org/10.13127/diss3.3.1 (sorgenti composite, individuali e dibattute, servizio WFS); Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/diss3.3.1)
+- Meletti, C., Marzocchi, W., D’Amico, V., Lanzano, G., Luzi, L., Martinelli, F., Pace, B., Rovida, A., Taroni, M., Visini, F. e il Gruppo di Lavoro MPS19 (2022). MPS19 seismic hazard model of Italy results. INGV, Zenodo, https://doi.org/10.5281/zenodo.7032251; Gruppo di Lavoro MPS (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 \[dati\]. INGV, https://doi.org/10.13127/sh/mps04/ag — [link](https://doi.org/10.5281/zenodo.7032251)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

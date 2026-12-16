@@ -905,6 +905,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'pericolosita',
+    titolo: 'La mappa di pericolosità sismica del 2004 (MPS04) e quella del 2019 (MPS19), a confronto su celle di 0,1°',
+    articolo: 'la-mappa-di-pericolosita',
+    fonte: {
+      nome: 'Meletti, C., Marzocchi, W., D’Amico, V., Lanzano, G., Luzi, L., Martinelli, F., Pace, B., Rovida, A., Taroni, M., Visini, F. e il Gruppo di Lavoro MPS19 (2022). MPS19 seismic hazard model of Italy results. INGV, Zenodo, https://doi.org/10.5281/zenodo.7032251; Gruppo di Lavoro MPS (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 [dati]. INGV, https://doi.org/10.13127/sh/mps04/ag',
+      url: 'https://doi.org/10.5281/zenodo.7032251',
+      licenza: 'CC BY 4.0 (MPS19 e MPS04; per MPS04 l’INGV chiede di non usarla a fini commerciali)',
+    },
+    calcolo:
+      'Dalle due mappe prendiamo l’accelerazione di picco su roccia con il 10% di probabilità di superamento in 50 anni: per MPS19 il foglio «mean» (la media) del file map_PGA.xlsx e, per le tabelle, i fogli del 16° e 84° percentile; per MPS04 il valore centrale (50° percentile) con il 16° e l’84° percentile. Le griglie non coincidono (MPS04 ha passo di circa 5,5 km, MPS19 di 0,05°): portiamo entrambe su celle di 0,1° facendo la media dei punti di ogni cella, e teniamo le celle su terra o a meno di 15 km dalla costa (terre di Natural Earth, pubblico dominio). Per ogni cella la differenza MPS19 meno MPS04 va in tre classi: più alta o più bassa di 0,03 g, o quasi uguale. Per sei luoghi di esempio diamo i valori del nodo più vicino di ciascuna mappa. Il file MPS04 dell’INGV non ha punti in Sardegna né in alcune celle di confine sulle Alpi. È un’analisi nostra: metodi e statistiche delle due mappe sono diversi (valore centrale contro media), quindi il confronto è solo un’indicazione.',
+    script: 'scripts/build-pericolosita-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

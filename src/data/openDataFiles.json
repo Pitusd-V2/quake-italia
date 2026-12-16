@@ -276,6 +276,11 @@
       "richiesta": "https://services.seismofaults.eu/DISS331/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=DISS331%3Acsspln331&outputFormat=application%2Fjson",
       "byte": 189662
     },
+    "pericolosita": {
+      "scaricato": "2026-12-16",
+      "richiesta": null,
+      "byte": 70773
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

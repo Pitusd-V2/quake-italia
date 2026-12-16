@@ -103,6 +103,10 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'ithaca.isprambiente.it',
   'sgi.isprambiente.it',
   'services.seismofaults.eu',
+  // Fonti di «La mappa di pericolosità»: Nature Italy (cronaca scientifica), abstract del convegno GNGTS, notizia sulla nuova mappa
+  'www.nature.com',
+  'gngts.ogs.it',
+  'www.ilmeteo.net',
   // Fonti di «Effetti di sito», «Le zone sismiche» e «Magnitudo e intensità»: norme, atti ufficiali, rivista, dati
   'www.gazzettaufficiale.it',
   'www.normattiva.it',
