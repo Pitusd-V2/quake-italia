@@ -61,7 +61,10 @@ async function doiTitle(doi) {
   if (cr.status === 200) return { title: cr.body?.message?.title?.[0] ?? '', registry: 'Crossref' };
   const dc = await get(`https://api.datacite.org/dois/${encodeURIComponent(doi)}`, { json: true });
   if (dc.status === 200) return { title: dc.body?.data?.attributes?.titles?.[0]?.title ?? '', registry: 'DataCite' };
-  return { title: null, status: cr.status || dc.status, error: cr.error ?? dc.error };
+  // «Non esiste» solo se entrambi i registri rispondono 404: se DataCite non risponde (errore di rete, limite di richieste),
+  // il DOI può essere uno dei suoi e il risultato è «non verificabile ora», non un errore.
+  const status = cr.status === 404 && dc.status === 404 ? 404 : dc.status === 404 ? cr.status : dc.status || cr.status;
+  return { title: null, status, error: dc.error ?? cr.error };
 }
 
 const { articles, warnings } = readArticles();
