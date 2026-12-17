@@ -113,8 +113,8 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 30, «1693, il Val di Noto» (i n. 29, 31 e
    33 non sono nella base). La mappa nuova dell'INGV, annunciata per il 2027, non ha ancora un comunicato ufficiale.
-2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (10 articoli), l'Italia che trema (2) e
-   la scienza di oggi (2).
+2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (10 articoli) e la scienza di oggi (2);
+   «L'Italia che trema» è completa per la base.
 3. **Lavori ricorrenti:**
    - il bollettino mensile dei Campi Flegrei (avviso il mercoledì);
    - le fonti che non rispondono più (controllo il lunedì);
