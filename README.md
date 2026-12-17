@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 600 fonti in 36 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 601 fonti in 36 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -686,6 +686,8 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Gruppo di Lavoro MPS: Stucchi, M., Meletti, C., Montaldo, V., Akinci, A., Faccioli, E., Gasperini, P., Malagnini, L. & Valensise, G. (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 \[dati\]. INGV — [link](https://doi.org/10.13127/sh/mps04/ag)
 - Stucchi, M., Meletti, C., Montaldo, V., Crowley, H., Calvi, G. M. & Boschi, E. (2011). Seismic Hazard Assessment (2003–2009) for the Italian Building Code. Bulletin of the Seismological Society of America, 101(4), 1885–1911 — [link](https://doi.org/10.1785/0120100130)
 - Meletti, C. e altri (2021). The new Italian seismic hazard model (MPS19). Annals of Geophysics, 64(1), SE112 — [link](https://doi.org/10.4401/ag-8579)
+- Sabelli, C. (2022). Il percorso a ostacoli della nuova mappa sismica italiana. Nature Italy, 30 giugno 2022 — [link](https://www.nature.com/articles/d43978-022-00082-5)
+- Dipartimento della Protezione Civile — Decreto del Capo Dipartimento n. 1149 del 3 aprile 2026, criteri per i contributi alla prevenzione del rischio sismico (articolo 5) — [link](https://www.protezionecivile.gov.it/static/a79ddb70fa521d1e8b3f72944391dd97/decreto-cd-n-1149-del-3-aprile-2026.pdf)
 - Peruzza, L. & Pessina, V. (2016). Zone sismiche e pericolosità in Italia: dalle norme regionali alla comunicazione del rischio. Geologia tecnica & ambientale, 1/2016, 15–31 — [link](https://www.earth-prints.org/handle/2122/10366)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - ISTAT — Popolazione residente per comune al 1° gennaio 2025 (CC BY 4.0) — [link](https://demo.istat.it/app/?i=POS&l=it)
