@@ -51,7 +51,6 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 24 | Le faglie attive d’Italia | Esiste un elenco delle faglie pericolose? | Scritto: `faglie-attive-d-italia` (16/12/2026) | ✅ ★ |
 | 25 | La mappa di pericolosità | Cosa dice davvero la mappa colorata dell’Italia? | Scritto: `la-mappa-di-pericolosita` (16/12/2026); analisi propria (MPS04 e MPS19 a confronto); da ricontrollare la nuova mappa INGV annunciata per il 2027 | ✅ ★ |
 | 26 | Le zone sismiche, spiegate | Cosa vuol dire «zona 2» per casa mia? | Scritto: `le-zone-sismiche` (8/11/2026) | ✅ ★ |
-| 27 | Come si ricostruisce un terremoto di 500 anni fa | Come sappiamo dei terremoti senza strumenti? | CPTI15; DBMI15; CFTI5Med | 🆕 ★ |
 
 ## 3. Terremoti nella storia — `storia`
 
@@ -60,6 +59,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 
 | # | Titolo provvisorio | La domanda | Fonti principali previste | |
 |---|---|---|---|---|
+| 27 | Come si ricostruisce un terremoto di 500 anni fa | Come sappiamo dei terremoti senza strumenti? | Scritto: `come-si-ricostruisce-un-terremoto-di-500-anni-fa` (17/12/2026); ordine 2 del percorso; segue l’Asolano del 1695 da DBMI15 e CPTI15 (dati propri: figura con 2 viste) | ✅ ★ |
 | 28 | I grandi terremoti della storia d’Italia | Quali sono stati i più forti? | Riscritto: `grandi-terremoti-della-storia` (4/12/2026) | ✅ ★ |
 | 29 | 1456, l’Italia centro-meridionale | Il più grande terremoto dell’Appennino? | CFTI5Med | 🆕 |
 | 30 | 1693, il Val di Noto | Come un terremoto ha creato il barocco siciliano? | CFTI5Med | 🆕 ★ |

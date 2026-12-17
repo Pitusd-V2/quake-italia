@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 601 fonti in 36 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 611 fonti in 37 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -715,6 +715,23 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Rovida, A., Locati, M., Camassi, R., Lolli, B. e Gasperini, P. (2020). The Italian earthquake catalogue CPTI15. Bulletin of Earthquake Engineering, 18(7) — [link](https://doi.org/10.1007/s10518-020-00818-y)
 - Camassi, R. (2004). Catalogues of historical earthquakes in Italy. Annals of Geophysics, 47(2/3), 645–657 — [link](https://doi.org/10.4401/ag-3329)
 
+#### Come si ricostruisce un terremoto di 500 anni fa
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/come-si-ricostruisce-un-terremoto-di-500-anni-fa.mdx)
+
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV). Osservazioni del terremoto del 25 febbraio 1695 e dei terremoti del 1456 e del 1461; dati della figura — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- INGV — DBMI15 versione 4.0, descrizione del database: come si scelgono gli studi, scrittura dei gradi e codici descrittivi, numero di osservazioni per terremoto — [link](https://emidius.mi.ingv.it/CPTI15-DBMI15/description_DBMI15.htm)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Epicentri, magnitudo e incertezze dei terremoti del 1695, del 1461 e del 1456; dati della figura — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- INGV — CPTI15 versione 4.0, descrizione del catalogo: localizzazione con il «metodo 0», magnitudo dagli effetti, incertezze minime e fisse — [link](https://emidius.mi.ingv.it/CPTI15-DBMI15/description_CPTI15.htm)
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV. Scheda del terremoto del 25 febbraio 1695: fonti, effetti, località — [link](https://doi.org/10.6092/ingv.it-cfti5)
+- INGV — ASMI, Archivio Storico Macrosismico Italiano: il terremoto del 25 febbraio 1695, cataloghi e studi a confronto — [link](https://emidius.mi.ingv.it/ASMI/event/16950225_0530_000)
+- INGV — Database Fotografico Macrosismico, la scala Mercalli-Cancani-Sieberg (MCS) — [link](https://dfm.ingv.it/?page=scale.mcs)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B. e Gasperini, P. (2020). The Italian earthquake catalogue CPTI15. Bulletin of Earthquake Engineering, 18(7), 2953–2984 — [link](https://doi.org/10.1007/s10518-020-00818-y)
+- Guidoboni, E., Ferrari, G., Tarabusi, G., Sgattoni, G., Comastri, A., Mariotti, D., Ciuccarelli, C., Bianchi, M. G. e Valensise, G. (2019). CFTI5Med, the new release of the catalogue of strong earthquakes in Italy and in the Mediterranean area. Scientific Data, 6, 80 — [link](https://doi.org/10.1038/s41597-019-0091-9)
+- Camassi, R., Caracciolo, C. H., Castelli, V., Ercolani, E., Bernardini, F., Albini, P. e Rovida, A. (2012). Contributo INGV al WP2 del progetto HAREIA - Historical and Recent Earthquakes in Italy and Austria: Studio della sismicità storica del Friuli Venezia-Giulia, Veneto e Alto Adige. Rapporto finale, INGV, Bologna (lo studio da cui vengono i gradi del 1695 nel DBMI15)
+- Camassi, R., Castelli, V., Serpelloni, E. e Pondrelli, S. (2023). Reappraising the 25 February 1695 Asolano Earthquake. Seismological Research Letters, 95(1), 526–538 (letto il riassunto) — [link](https://doi.org/10.1785/0220230238)
+- Camassi, R. e Castelli, V. (2013). The curious case of the 1346 earthquake recorded only by very young chroniclers. Seismological Research Letters, 84(6), 1089–1097 (letto il riassunto) — [link](https://doi.org/10.1785/0220130063)
+
 #### Terremoti e vulcani
 
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/terremoti-e-vulcani.mdx)
@@ -969,7 +986,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 55 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 56 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1042,6 +1059,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1, INGV, https://doi.org/10.13127/diss3.3.1 (sorgenti composite, servizio WFS); terremoti dal catalogo INGV (servizio web FDSN) — [link](https://doi.org/10.13127/diss3.3.1)
 - DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1, INGV, https://doi.org/10.13127/diss3.3.1 (sorgenti composite, individuali e dibattute, servizio WFS); Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/diss3.3.1)
 - Meletti, C., Marzocchi, W., D’Amico, V., Lanzano, G., Luzi, L., Martinelli, F., Pace, B., Rovida, A., Taroni, M., Visini, F. e il Gruppo di Lavoro MPS19 (2022). MPS19 seismic hazard model of Italy results. INGV, Zenodo, https://doi.org/10.5281/zenodo.7032251; Gruppo di Lavoro MPS (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 \[dati\]. INGV, https://doi.org/10.13127/sh/mps04/ag — [link](https://doi.org/10.5281/zenodo.7032251)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

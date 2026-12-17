@@ -919,6 +919,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'ricostruzione',
+    titolo: 'Un terremoto del 1695 punto per punto (Asolano) e le osservazioni dei terremoti di magnitudo 5,5 o più prima del 1900 con l’incertezza sulla magnitudo',
+    articolo: 'come-si-ricostruisce-un-terremoto-di-500-anni-fa',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15 e CPTI15)',
+    },
+    calcolo:
+      'Dal DBMI15 teniamo le 107 osservazioni del terremoto dell’Asolano del 25 febbraio 1695 (località, coordinate, grado sulla scala Mercalli-Cancani-Sieberg) e le dividiamo in quattro classi di grado; 106 hanno le coordinate. Epicentro, magnitudo momento (6,4 ± 0,1, ricavata dagli effetti) e grado massimo sono quelli del CPTI15: non rifacciamo il calcolo del catalogo. Dal CPTI15 prendiamo anche tutti i terremoti di magnitudo momento 5,5 o più prima del 1900 la cui magnitudo è ricavata dagli effetti (tipo «Mdm»): per ognuno il numero di osservazioni e l’incertezza dichiarata sulla magnitudo. Le fasce di osservazioni (meno di 10, da 10 a 29, da 30 a 99, 100 o più) e la mediana dell’incertezza in ogni fascia sono un raggruppamento nostro. Le due inquadrature della mappa e i colori sono nostri.',
+    script: 'scripts/build-ricostruzione-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',
