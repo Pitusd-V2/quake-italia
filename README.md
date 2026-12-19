@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 611 fonti in 37 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 625 fonti in 38 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -732,6 +732,26 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Camassi, R., Castelli, V., Serpelloni, E. e Pondrelli, S. (2023). Reappraising the 25 February 1695 Asolano Earthquake. Seismological Research Letters, 95(1), 526–538 (letto il riassunto) — [link](https://doi.org/10.1785/0220230238)
 - Camassi, R. e Castelli, V. (2013). The curious case of the 1346 earthquake recorded only by very young chroniclers. Seismological Research Letters, 84(6), 1089–1097 (letto il riassunto) — [link](https://doi.org/10.1785/0220130063)
 
+#### 1693, il Val di Noto: dal terremoto alle città barocche
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1693-il-val-di-noto.mdx)
+
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV. Schede dei terremoti del 9 e dell’11 gennaio 1693 (ore, effetti, vittime, governo dei soccorsi, modi della ricostruzione, maremoto) e del 13 dicembre 1990 — [link](https://doi.org/10.6092/ingv.it-cfti5)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Magnitudo e incertezze dei terremoti del 9 e dell’11 gennaio 1693 e del 13 dicembre 1990 — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni dei terremoti del 9 e dell’11 gennaio 1693; dati della figura — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- UNESCO World Heritage Centre — Late Baroque Towns of the Val di Noto (South-Eastern Sicily), n. 1024rev, iscritto nel 2002: descrizione, criteri, integrità e autenticità; elenco delle città della figura — [link](https://whc.unesco.org/en/list/1024/)
+- INGV, Centro Allerta Tsunami (CAT-INGV) — Tsu-Memo: 11 gennaio 1693, lo tsunami del Val di Noto in Sicilia Orientale — [link](https://cat.ingv.it/it/media-e-documenti/news-it/455-tsu-memo-11-gennaio-1693-lo-tsunami-della-val-di-noto-in-sicilia-orientale)
+- Maramai, A., Graziani, L. e Brizuela, B. (2021). Italian Tsunami Effects Database (ITED): The First Database of Tsunami Effects Observed Along the Italian Coasts. Frontiers in Earth Science, 9, 596044 — [link](https://doi.org/10.3389/feart.2021.596044)
+- Mattia, M. (2025). Il terremoto del 1693 nella Sicilia orientale e il barocco siciliano. INGVterremoti, 11 gennaio 2025 — [link](https://ingvterremoti.com/2025/01/11/il-terremoto-del-1693-nella-sicilia-orientale-e-il-barocco-siciliano/)
+- Regione Siciliana, Soprintendenza per i Beni Culturali e Ambientali di Siracusa (2008). Le città tardobarocche del Val di Noto nella World Heritage List dell’UNESCO. Saggi di M. Muti, G. Susan, C. Cresti e M. Giuffrè; testi di S. Piazza. Edibook Giada, Palermo (pubblicato dal Catalogo generale dei beni culturali) — [link](https://catalogo.beniculturali.it/xDamsCMS/2021/07/02/IT-ICCD-CMS-0001-000511/Le_citta_tardobarocche_del_Val_di_Noto.pdf)
+- Tuzi, S. (1998). Gagliardi, Rosario. Dizionario Biografico degli Italiani, vol. 51. Istituto della Enciclopedia Italiana — [link](https://www.treccani.it/enciclopedia/rosario-gagliardi_%28Dizionario-Biografico%29/)
+- Pirrotta, C. e Barbano, M. S. (2020). New Macroseismic and Morphotectonic Constraints to Infer a Fault Model for the 9 (Mw6.1) and 11 January (Mw7.3) 1693 Earthquakes (Southeastern Sicily). Frontiers in Earth Science, 8, 550851 — [link](https://doi.org/10.3389/feart.2020.550851)
+- Bianca, M., Monaco, C., Tortorici, L. e Cernobori, L. (1999). Quaternary normal faulting in southeastern Sicily (Italy): a seismic source for the 1693 large earthquake. Geophysical Journal International, 139, 370–394 (letto il riassunto) — [link](https://doi.org/10.1046/j.1365-246x.1999.00942.x)
+- Gutscher, M.-A., Roger, J., Baptista, M.-A., Miranda, J. M. e Tinti, S. (2006). Source of the 1693 Catania earthquake and tsunami (southern Italy): New evidence from tsunami modeling of a locked subduction fault plane. Geophysical Research Letters, 33, L08309 (letto il riassunto) — [link](https://doi.org/10.1029/2005GL025442)
+- Argnani, A., Armigliato, A., Pagnoni, G., Zaniboni, F., Tinti, S. e Bonazzi, C. (2012). Active tectonics along the submarine slope of south-eastern Sicily and the source of the 11 January 1693 earthquake and tsunami. Natural Hazards and Earth System Sciences, 12, 1311–1319 — [link](https://doi.org/10.5194/nhess-12-1311-2012)
+- Dipartimento della Protezione Civile (2011). La cattedrale adornata. Il restauro e le nuove opere d’arte della Chiesa Madre di San Nicolò a Noto, a cura di R. Tamburrino. De Luca Editori d’Arte — [link](https://www.protezionecivile.gov.it/static/7238a3392e69026aa11848e0a2247db8/Cattedrale_adornata.pdf)
+- Binda, L., Anzani, A. e Saisi, A. (2003). Failures due to long-term behaviour of heavy structures: the Pavia Civic Tower and the Noto Cathedral. WIT Transactions on The Built Environment, 66. WIT Press — [link](https://www.witpress.com/Secure/elibrary/papers/STR03/STR03010FU.pdf)
+
 #### Terremoti e vulcani
 
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/terremoti-e-vulcani.mdx)
@@ -986,7 +1006,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 56 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 57 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1060,6 +1080,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1, INGV, https://doi.org/10.13127/diss3.3.1 (sorgenti composite, individuali e dibattute, servizio WFS); Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/diss3.3.1)
 - Meletti, C., Marzocchi, W., D’Amico, V., Lanzano, G., Luzi, L., Martinelli, F., Pace, B., Rovida, A., Taroni, M., Visini, F. e il Gruppo di Lavoro MPS19 (2022). MPS19 seismic hazard model of Italy results. INGV, Zenodo, https://doi.org/10.5281/zenodo.7032251; Gruppo di Lavoro MPS (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 \[dati\]. INGV, https://doi.org/10.13127/sh/mps04/ag — [link](https://doi.org/10.5281/zenodo.7032251)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; elenco delle città: UNESCO World Heritage Centre, Late Baroque Towns of the Val di Noto (South-Eastern Sicily), https://whc.unesco.org/en/list/1024/ — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

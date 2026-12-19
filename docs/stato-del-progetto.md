@@ -1,4 +1,4 @@
-# Stato del progetto — 17 dicembre 2026
+# Stato del progetto — 19 dicembre 2026
 
 Una fotografia di Quake Italia, da leggere prima di riprendere il lavoro. Va aggiornata a ogni tappa importante:
 un nuovo lotto di articoli, una nuova versione dei dati aperti, una decisione che cambia il modo di lavorare.
@@ -11,16 +11,16 @@ Quake Italia è un sito gratuito e a codice aperto che mostra i terremoti in Ita
 spiega a chi non li studia di mestiere. Non è un sito ufficiale, non prevede i terremoti e non è un sistema di allerta.
 Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
-## I numeri al 17 dicembre 2026
+## I numeri al 19 dicembre 2026
 
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **37**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
-| Base dei primi 50 (★) | **34 scritti, 17 da scrivere.** |
-| Temi del piano editoriale | 83 in 8 percorsi: 37 scritti, 46 da scrivere. |
-| Test | **315** in 36 file, tutti verdi (16 dicembre). |
-| Dati aperti | 8 raccolte e 22 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
+| Articoli di «Capire» | **38**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
+| Base dei primi 50 (★) | **35 scritti, 16 da scrivere.** |
+| Temi del piano editoriale | 83 in 8 percorsi: 38 scritti, 45 da scrivere. |
+| Test | **315** in 36 file, tutti verdi (19 dicembre). |
+| Dati aperti | 8 raccolte e 23 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
 | Storia | 80 commit al 12 dicembre 2026, dal primo del 21 ottobre 2026. |
 
 ### Gli articoli scritti e da scrivere, percorso per percorso
@@ -29,7 +29,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 |---|---|---|---|
 | Le basi | 14 | 0 | Completo per la base |
 | L'Italia che trema | 6 | 0 | Completo per la base |
-| Terremoti nella storia | 2 | 10 | Il più scoperto: i grandi terremoti uno per uno |
+| Terremoti nella storia | 3 | 9 | Il più scoperto: i grandi terremoti uno per uno |
 | Vulcani d'Italia | 2 | 2 | |
 | Case e sicurezza | 5 | 1 | |
 | La scienza di oggi | 0 | 2 | |
@@ -38,6 +38,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Cosa è stato fatto da ultimo (dicembre 2026)
 
+- **«1693, il Val di Noto: dal terremoto alle città barocche»** (19 dicembre), n. 30 della base, approvato (percorso storia, ordine 3): il barocco c’era già, il terremoto aprì un enorme cantiere; le due scosse del 9 e dell’11 gennaio, chi guidò la ricostruzione, le città spostate, il maremoto, la faglia ancora discussa. La figura (`scripts/build-valdinoto-data.mjs`, `src/learn/figures25.tsx`, dato aperto «valdinoto» in `copie/`) ha tre viste: i luoghi dell’11 e del 9 gennaio (DBMI15) e le città ricostruite; lo script vuole il file `.ods` del DBMI15 come argomento.
 - **«Come si ricostruisce un terremoto di 500 anni fa»** (17 dicembre), n. 27 della base, approvato (percorso storia, ordine 2): segue un solo terremoto vero, l'Asolano del 25 febbraio 1695, dalle carte d'archivio al grado di ogni luogo, alla mappa, al numero del catalogo (Mw 6,4 ± 0,1), poi quanto fidarsi (più osservazioni, incertezza dichiarata più stretta; ±0,46 è un valore fisso della formula; le carte sbagliano, mancano, si copiano; stime diverse nei cataloghi). Non rispiega Boxer, già in «I grandi terremoti della storia». La figura (`scripts/build-ricostruzione-data.mjs`, `src/learn/figures24.tsx`, dato aperto «ricostruzione» in `copie/`) ha due viste: le 107 osservazioni DBMI15 dell'Asolano con l'epicentro CPTI15, e i 173 terremoti di Mw 5,5 o più prima del 1900 con magnitudo dagli effetti, con osservazioni contro incertezza. Per leggere il file `.ods` del DBMI15 c'è `scripts/lib/ods-righe.mjs`; il file (10,7 MB) va scaricato a parte e passato come argomento. Il titolo dice «500 anni» ma il caso è del 1695 (330 anni): l'articolo lo dichiara.
 - **«La mappa di pericolosità, spiegata»** (16 dicembre), n. 25 della base, approvato: come si legge la mappa colorata (quanto forte può scuotere, su roccia, con probabilità 1 su 10 in 50 anni; non dove né quando né la tua casa) e cosa cambia tra la mappa del 2004 (MPS04, ancora quella delle norme) e quella del 2019 (MPS19, rifatta da capo). La figura (`scripts/build-pericolosita-data.mjs`, `src/learn/figures23.tsx`) porta le due griglie su celle di 0,1° e le confronta in tre classi: è un’analisi nostra e **non alla pari** (MPS04 dà il valore centrale, MPS19 la media; componente orizzontale massima contro media geometrica; il file MPS04 non ha dati in Sardegna e in 28 celle di confine alpine). Dati MPS19 su Zenodo (CC BY 4.0), MPS04 dal sito INGV; solo in `copie/` (dato aperto `pericolosita`). Da ricontrollare: la nuova mappa INGV annunciata per l’inizio del 2027 (solo fonte di stampa) e, in «Le zone sismiche», la sezione «Una mappa che invecchia» e la voce di glossario su ag. Aggiornato anche Vite alla 8.3.8 (falla critica del server di sviluppo che fermava la CI).
 - **«Le faglie attive d’Italia»** (16 dicembre), n. 24 della base, approvato: spiega che non esiste un elenco unico e che DISS (sorgenti sismogenetiche) e ITHACA (faglie capaci) rispondono a domande diverse. La figura (`scripts/build-faglie-attive-data.mjs`) mette le sorgenti DISS 3.3.1 e i 201 terremoti CPTI15 di Mw 5,5 o più (1600–2020) con la distanza dalla sorgente più vicina: è un'analisi nostra, il testo dice che non è una prova (circolarità, nessun confronto con il caso, epicentri incerti). ITHACA è solo nel testo: i suoi dati non sono nella figura perché le condizioni d'uso sono contraddittorie (CC BY 4.0 nell'avviso iniziale, diritto d'autore nel disclaimer).
@@ -111,9 +112,9 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Prossimi passi
 
-1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 30, «1693, il Val di Noto» (i n. 29, 31 e
+1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 32, «1857, la Basilicata e Robert Mallet» (i n. 31 e
    33 non sono nella base). La mappa nuova dell'INGV, annunciata per il 2027, non ha ancora un comunicato ufficiale.
-2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (10 articoli) e la scienza di oggi (2);
+2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (9 articoli) e la scienza di oggi (2);
    «L'Italia che trema» è completa per la base.
 3. **Lavori ricorrenti:**
    - il bollettino mensile dei Campi Flegrei (avviso il mercoledì);

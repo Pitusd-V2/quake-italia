@@ -62,7 +62,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 27 | Come si ricostruisce un terremoto di 500 anni fa | Come sappiamo dei terremoti senza strumenti? | Scritto: `come-si-ricostruisce-un-terremoto-di-500-anni-fa` (17/12/2026); ordine 2 del percorso; segue l’Asolano del 1695 da DBMI15 e CPTI15 (dati propri: figura con 2 viste) | ✅ ★ |
 | 28 | I grandi terremoti della storia d’Italia | Quali sono stati i più forti? | Riscritto: `grandi-terremoti-della-storia` (4/12/2026) | ✅ ★ |
 | 29 | 1456, l’Italia centro-meridionale | Il più grande terremoto dell’Appennino? | CFTI5Med | 🆕 |
-| 30 | 1693, il Val di Noto | Come un terremoto ha creato il barocco siciliano? | CFTI5Med | 🆕 ★ |
+| 30 | 1693, il Val di Noto | Perché tante città della Sicilia sud-orientale sono state ricostruite in stile barocco? | Scritto: `1693-il-val-di-noto` (19/12/2026), approvato; ordine 3 del percorso; figura da DBMI15 con 3 viste | ✅ ★ |
 | 31 | 1783, la Calabria | Una sequenza che cambiò il paesaggio | CFTI5Med | 🆕 |
 | 32 | 1857, la Basilicata e Robert Mallet | Come è nata la sismologia moderna? | Mallet (1862); CFTI5Med | 🆕 ★ |
 | 33 | 1883, Casamicciola | Perché a Ischia una scossa «piccola» fu un disastro? | ASMI (INGV); CFTI5Med | 🆕 |
@@ -153,6 +153,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Base: 50 articoli** (★): gli 11 esistenti più 39 nuovi. Al 5 novembre 2026: 5 al livello «a strati» (2 vecchi e 3 nuovi), 9 vecchi da riscrivere, 36 nuovi da scrivere.
 - **Al 16 dicembre 2026:** 83 temi (aggiunto «Quanto dura un terremoto?», n. 1.5), di cui 36 scritti «a strati» e 47
   da scrivere. Nessuno resta da riscrivere: le riscritture sono finite il 5 dicembre. Base: 33 scritti, 18 da scrivere (ultimo: «La mappa di pericolosità», approvato il 16 dicembre).
+- **Al 19 dicembre 2026:** 38 scritti «a strati» e 45 da scrivere. Base: 35 scritti, 16 da scrivere (ultimo: «1693, il Val di Noto»).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

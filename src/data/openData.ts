@@ -933,6 +933,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'valdinoto',
+    titolo: 'Le scosse del 9 e dell’11 gennaio 1693 luogo per luogo e le città ricostruite nel Val di Noto',
+    articolo: '1693-il-val-di-noto',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; elenco delle città: UNESCO World Heritage Centre, Late Baroque Towns of the Val di Noto (South-Eastern Sicily), https://whc.unesco.org/en/list/1024/',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15); dell’UNESCO riportiamo solo i nomi delle città',
+    },
+    calcolo:
+      'Dal DBMI15 teniamo tutte le osservazioni delle scosse dell’11 gennaio 1693 (179 località) e del 9 gennaio (30), con coordinate e grado sulla scala Mercalli-Cancani-Sieberg, e le contiamo in quattro classi di grado scelte da noi. I gradi dell’11 gennaio comprendono anche l’effetto della scossa di due giorni prima. Per le otto città dell’elenco UNESCO e per tre di quelle rifondate in un altro posto (Noto, Avola, Grammichele) riportiamo il grado nelle due scosse; la posizione del 1693 è quella della località delle osservazioni, quella di oggi è la località con il nome attuale nelle osservazioni di terremoti successivi.',
+    script: 'scripts/build-valdinoto-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',
