@@ -64,7 +64,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 29 | 1456, l’Italia centro-meridionale | Il più grande terremoto dell’Appennino? | CFTI5Med | 🆕 |
 | 30 | 1693, il Val di Noto | Perché tante città della Sicilia sud-orientale sono state ricostruite in stile barocco? | Scritto: `1693-il-val-di-noto` (19/12/2026), approvato; ordine 3 del percorso; figura da DBMI15 con 3 viste | ✅ ★ |
 | 31 | 1783, la Calabria | Una sequenza che cambiò il paesaggio | CFTI5Med | 🆕 |
-| 32 | 1857, la Basilicata e Robert Mallet | Come è nata la sismologia moderna? | Mallet (1862); CFTI5Med | 🆕 ★ |
+| 32 | 1857, la Basilicata e Robert Mallet | Come si studia un terremoto senza strumenti, e cosa capì Mallet nel 1857? | Scritto: `1857-la-basilicata-e-mallet` (19/12/2026), approvato; ordine 4 del percorso; figura da DBMI15 e CPTI15 con 3 viste | ✅ ★ |
 | 33 | 1883, Casamicciola | Perché a Ischia una scossa «piccola» fu un disastro? | ASMI (INGV); CFTI5Med | 🆕 |
 | 34 | 1908, Messina e Reggio Calabria | Il disastro più grave dell’Italia moderna | CFTI5Med; INGV | 🆕 ★ |
 | 35 | 1915, Avezzano | La Marsica rasa al suolo | CFTI5Med | 🆕 |
@@ -154,6 +154,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 16 dicembre 2026:** 83 temi (aggiunto «Quanto dura un terremoto?», n. 1.5), di cui 36 scritti «a strati» e 47
   da scrivere. Nessuno resta da riscrivere: le riscritture sono finite il 5 dicembre. Base: 33 scritti, 18 da scrivere (ultimo: «La mappa di pericolosità», approvato il 16 dicembre).
 - **Al 19 dicembre 2026:** 38 scritti «a strati» e 45 da scrivere. Base: 35 scritti, 16 da scrivere (ultimo: «1693, il Val di Noto»).
+- **Al 20 dicembre 2026:** 39 scritti «a strati» e 44 da scrivere. Base: 36 scritti, 15 da scrivere (ultimo: «1857, la Basilicata e Robert Mallet»).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

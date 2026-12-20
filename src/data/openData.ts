@@ -947,6 +947,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'basilicata1857',
+    titolo: 'Il terremoto del 16 dicembre 1857 luogo per luogo e il centro secondo Mallet e secondo il catalogo',
+    articolo: '1857-la-basilicata-e-mallet',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4; il centro secondo Mallet: Burrato, P. & Valensise, G. (2008). Rise and fall of a hypothesized seismic gap: source complexity in the Mw 7.0 16 December 1857 southern Italy earthquake. Bulletin of the Seismological Society of America 98(1), 139-148',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15 e CPTI15); dello studio riportiamo solo il nome del luogo',
+    },
+    calcolo:
+      'Dal DBMI15 teniamo tutte le 340 osservazioni del terremoto del 16 dicembre 1857, con coordinate e grado sulla scala Mercalli-Cancani-Sieberg, e le contiamo in classi scelte da noi; 26 luoghi non hanno un numero (solo «danni», «sentito» o «non sentito») e stanno in una classe a parte. Come centro secondo Mallet usiamo la località di Caggiano nel DBMI15: Mallet scrisse che il punto sopra l’origine passava quasi per Caggiano. L’epicentro è quello del CPTI15. La distanza tra i due punti (circa 38 km) è un calcolo nostro.',
+    script: 'scripts/build-basilicata1857-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

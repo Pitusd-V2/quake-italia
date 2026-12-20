@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 625 fonti in 38 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 636 fonti in 39 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -752,6 +752,22 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Dipartimento della Protezione Civile (2011). La cattedrale adornata. Il restauro e le nuove opere d’arte della Chiesa Madre di San Nicolò a Noto, a cura di R. Tamburrino. De Luca Editori d’Arte — [link](https://www.protezionecivile.gov.it/static/7238a3392e69026aa11848e0a2247db8/Cattedrale_adornata.pdf)
 - Binda, L., Anzani, A. e Saisi, A. (2003). Failures due to long-term behaviour of heavy structures: the Pavia Civic Tower and the Noto Cathedral. WIT Transactions on The Built Environment, 66. WIT Press — [link](https://www.witpress.com/Secure/elibrary/papers/STR03/STR03010FU.pdf)
 
+#### 1857, la Basilicata e Robert Mallet
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1857-la-basilicata-e-mallet.mdx)
+
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Ora, epicentro, intensità e magnitudo del terremoto del 16 dicembre 1857 — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni del terremoto del 16 dicembre 1857; dati della figura — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV. Scheda del terremoto del 16 dicembre 1857 (scosse, effetti, vittime, comunicazioni e soccorsi, fonti) — [link](https://doi.org/10.6092/ingv.it-cfti5)
+- Ferrari, G. (2014). I terremoti nella storia: il terremoto del 16 dicembre 1857 in Basilicata, uno dei più distruttivi della storia sismica italiana. INGVterremoti, 16 dicembre 2014 — [link](https://ingvterremoti.com/2014/12/16/i-terremoti-nella-storia-il-terremoto-del-16-dicembre-1857-in-basilicata-uno-dei-piu-distruttivi-della-storia-sismica-italiana/)
+- Valensise, G., Burrato, P. e Vannoli, P. (2015). Il terremoto della Val d’Agri del 16 dicembre 1857: storia e geologia si interrogano per comprendere un grande terremoto di epoca pre-strumentale. INGVterremoti, 12 marzo 2015 — [link](https://ingvterremoti.com/2015/03/12/la-geologia-dei-terremoti-il-terremoto-della-val-dagri-del-16-dicembre-1857-storia-e-geologia-si-interrogano-per-comprendere-un-grande-terremoto-di-epoca-pre-strumentale/)
+- Burrato, P. e Valensise, G. (2008). Rise and fall of a hypothesized seismic gap: source complexity in the 16 December 1857, Southern Italy earthquake (Mw 7.0). Bulletin of the Seismological Society of America, 98(1), 139-148 (letta la versione degli autori su Earth-prints) — [link](https://doi.org/10.1785/0120070094)
+- Ferrari, G. (2012). The Mallet Project: from an earthquake laboratory to laboratories on the territory. Annals of Geophysics, 55(3), 461-468 — [link](https://doi.org/10.4401/ag-5654)
+- Ferrari, G. e McConnell, A. (2005). Robert Mallet and the ‘Great Neapolitan earthquake’ of 1857. Notes and Records of the Royal Society, 59(1), 45-64 (letto il riassunto) — [link](https://doi.org/10.1098/rsnr.2004.0076)
+- Davison, C. (1921). Founders of Seismology. II. Robert Mallet. Geological Magazine, 58(6), 241-250 — [link](https://doi.org/10.1017/S0016756800090890)
+- Mallet, R. (1862). Great Neapolitan Earthquake of 1857. The First Principles of Observational Seismology, vol. 1. Chapman and Hall, Londra (prefazione, lettera del 28 dicembre 1857) — [link](https://archive.org/details/bub_gb_4LcQAAAAIAAJ)
+- Mallet, R. (1862). Great Neapolitan Earthquake of 1857. The First Principles of Observational Seismology, vol. 2. Chapman and Hall, Londra (direzioni, centro, profondità, causa dei terremoti) — [link](https://archive.org/details/greatneapolitan00britgoog)
+
 #### Terremoti e vulcani
 
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/terremoti-e-vulcani.mdx)
@@ -1006,7 +1022,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 57 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 58 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1081,6 +1097,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Meletti, C., Marzocchi, W., D’Amico, V., Lanzano, G., Luzi, L., Martinelli, F., Pace, B., Rovida, A., Taroni, M., Visini, F. e il Gruppo di Lavoro MPS19 (2022). MPS19 seismic hazard model of Italy results. INGV, Zenodo, https://doi.org/10.5281/zenodo.7032251; Gruppo di Lavoro MPS (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 \[dati\]. INGV, https://doi.org/10.13127/sh/mps04/ag — [link](https://doi.org/10.5281/zenodo.7032251)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; elenco delle città: UNESCO World Heritage Centre, Late Baroque Towns of the Val di Noto (South-Eastern Sicily), https://whc.unesco.org/en/list/1024/ — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4; il centro secondo Mallet: Burrato, P. & Valensise, G. (2008). Rise and fall of a hypothesized seismic gap: source complexity in the Mw 7.0 16 December 1857 southern Italy earthquake. Bulletin of the Seismological Society of America 98(1), 139-148 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 
