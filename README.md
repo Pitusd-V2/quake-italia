@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 636 fonti in 39 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 651 fonti in 40 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -768,6 +768,27 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Mallet, R. (1862). Great Neapolitan Earthquake of 1857. The First Principles of Observational Seismology, vol. 1. Chapman and Hall, Londra (prefazione, lettera del 28 dicembre 1857) — [link](https://archive.org/details/bub_gb_4LcQAAAAIAAJ)
 - Mallet, R. (1862). Great Neapolitan Earthquake of 1857. The First Principles of Observational Seismology, vol. 2. Chapman and Hall, Londra (direzioni, centro, profondità, causa dei terremoti) — [link](https://archive.org/details/greatneapolitan00britgoog)
 
+#### 1908, Messina e Reggio Calabria
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1908-messina-e-reggio-calabria.mdx)
+
+- INGV — I terremoti del ’900: la «catastrofe sismica» del 28 dicembre 1908, blog INGVterremoti, 28 dicembre 2015 — [link](https://ingvterremoti.com/2015/12/28/i-terremoti-del-900-la-catastrofe-sismica-del-28-dicembre-1908/)
+- Protezione Civile — Il terremoto e il maremoto del 1908, dal magazine n. 2 (soccorsi, stato d’assedio, villaggi baraccati, ricostruzione) — [link](https://servizio-nazionale.protezionecivile.gov.it/static/041316488bb4a7fdccb230dfdee0d544/terrem-calabro-messinese.pdf)
+- Gazzetta Ufficiale del Regno d’Italia, 4 gennaio 1909, n. 2: regio decreto sullo stato d’assedio nel comune di Messina e nel circondario di Reggio Calabria — [link](https://www.gazzettaufficiale.it/eli/gu/1909/01/04/2/sg/pdf)
+- Regio decreto 18 aprile 1909, n. 193, norme tecniche e igieniche per le costruzioni nei Comuni colpiti dal terremoto del 28 dicembre 1908 (Normattiva; norme allegate lette nella Gazzetta Ufficiale del 22 aprile 1909, n. 95) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1909-04-18;193)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Magnitudo del terremoto del 28 dicembre 1908 — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni del terremoto del 28 dicembre 1908; dati della figura — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1. INGV. Parametri della sorgente ITIS013, «Messina Straits» — [link](https://doi.org/10.13127/diss3.3.1)
+- Pino, N. A., Piatanesi, A., Valensise, G. e Boschi, E. (2009). The 28 December 1908 Messina Straits Earthquake (Mw 7.1): A Great Earthquake throughout a Century of Seismology. Seismological Research Letters, 80(2), 243-259 (anche per gli studi di Riuscetti e Schick, 1974, e Boschi e altri, 1989, non letti direttamente) — [link](https://doi.org/10.1785/gssrl.80.2.243)
+- Pino, N. A. (2022). Brief communication: The crucial assessment of possible significant vertical movements preceding the 28 December 1908, Mw = 7.1, Messina Straits earthquake. Natural Hazards and Earth System Sciences, 22, 3787-3792 — [link](https://doi.org/10.5194/nhess-22-3787-2022)
+- Argnani, A. e Pino, N. A. (2023). The 1908 Messina Straits Earthquake: Cornerstones and the Need to Step Forward. Seismological Research Letters, 94, 557-561 (letto il manoscritto accettato) — [link](https://doi.org/10.1785/0220220355)
+- Meschis, M. e altri (2019). Slip on a mapped normal fault for the 28th December 1908 Messina earthquake (Mw 7.1) in Italy. Scientific Reports, 9, 6481. Misure di Loperfido (1909) usate nella figura — [link](https://doi.org/10.1038/s41598-019-42915-2)
+- Aloisi, M. e altri (2013). Are the source models of the M 7.1 1908 Messina Straits earthquake reliable? Insights from a novel inversion and a sensitivity analysis of levelling data. Geophysical Journal International, 192, 1025-1041 — [link](https://doi.org/10.1093/gji/ggs062)
+- Barreca, G. e altri (2021). The Strait of Messina: Seismotectonics and the source of the 1908 earthquake. Earth-Science Reviews, 218, 103685 (letto il manoscritto degli autori) — [link](https://doi.org/10.1016/j.earscirev.2021.103685)
+- Pino, N. A., Palano, M. e Ventura, G. (2021). Comment on the paper by Barreca et al.: «The Strait of Messina: Seismotectonics and the source of the 1908 earthquake». Earth-Science Reviews, 223, 103865 (letto il manoscritto degli autori) — [link](https://doi.org/10.1016/j.earscirev.2021.103865)
+- Pino, N. A., Giardini, D. e Boschi, E. (2000). The December 28, 1908, Messina Straits, southern Italy, earthquake: Waveform modeling of regional seismograms. Journal of Geophysical Research: Solid Earth, 105, 25473-25492 (letto il riassunto) — [link](https://doi.org/10.1029/2000jb900259)
+- Scolaro, S. e altri (2025). Re-Evaluating the Instrumental Magnitude of the Destructive 28 December 1908 Messina Earthquake (Southern Italy). Seismological Research Letters, 96(4), 2167-2186 (letto il riassunto) — [link](https://doi.org/10.1785/0220240447)
+
 #### Terremoti e vulcani
 
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/terremoti-e-vulcani.mdx)
@@ -1022,7 +1043,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 58 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 59 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1098,6 +1119,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; elenco delle città: UNESCO World Heritage Centre, Late Baroque Towns of the Val di Noto (South-Eastern Sicily), https://whc.unesco.org/en/list/1024/ — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4; il centro secondo Mallet: Burrato, P. & Valensise, G. (2008). Rise and fall of a hypothesized seismic gap: source complexity in the Mw 7.0 16 December 1857 southern Italy earthquake. Bulletin of the Seismological Society of America 98(1), 139-148 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Meschis, M., Roberts, G.P., Mildon, Z.K., Robertson, J., Michetti, A.M. & Faure Walker, J.P. (2019). Slip on a mapped normal fault for the 28th December 1908 Messina earthquake (Mw 7.1) in Italy. Scientific Reports 9, 6481, file ESM1 (misure di Loperfido, 1909), https://doi.org/10.1038/s41598-019-42915-2 — [link](https://doi.org/10.1038/s41598-019-42915-2)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

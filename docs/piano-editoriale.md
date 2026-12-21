@@ -66,7 +66,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 31 | 1783, la Calabria | Una sequenza che cambiò il paesaggio | CFTI5Med | 🆕 |
 | 32 | 1857, la Basilicata e Robert Mallet | Come si studia un terremoto senza strumenti, e cosa capì Mallet nel 1857? | Scritto: `1857-la-basilicata-e-mallet` (19/12/2026), approvato; ordine 4 del percorso; figura da DBMI15 e CPTI15 con 3 viste | ✅ ★ |
 | 33 | 1883, Casamicciola | Perché a Ischia una scossa «piccola» fu un disastro? | ASMI (INGV); CFTI5Med | 🆕 |
-| 34 | 1908, Messina e Reggio Calabria | Il disastro più grave dell’Italia moderna | CFTI5Med; INGV | 🆕 ★ |
+| 34 | 1908, Messina e Reggio Calabria | Cosa sappiamo della faglia del 1908, e perché si discute ancora? | Scritto: `1908-messina-e-reggio-calabria` (21/12/2026), approvato; ordine 5 del percorso; figura da DBMI15 e misure di Loperfido (1909) con 2 viste | ✅ ★ |
 | 35 | 1915, Avezzano | La Marsica rasa al suolo | CFTI5Med | 🆕 |
 | 36 | 1930, Irpinia e Vulture | *(da valutare)* | CFTI5Med | 🆕 |
 | 37 | 1968, il Belice | Una ricostruzione durata decenni | CFTI5Med; Protezione Civile | 🆕 ★ |
@@ -155,6 +155,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
   da scrivere. Nessuno resta da riscrivere: le riscritture sono finite il 5 dicembre. Base: 33 scritti, 18 da scrivere (ultimo: «La mappa di pericolosità», approvato il 16 dicembre).
 - **Al 19 dicembre 2026:** 38 scritti «a strati» e 45 da scrivere. Base: 35 scritti, 16 da scrivere (ultimo: «1693, il Val di Noto»).
 - **Al 20 dicembre 2026:** 39 scritti «a strati» e 44 da scrivere. Base: 36 scritti, 15 da scrivere (ultimo: «1857, la Basilicata e Robert Mallet»).
+- **Al 21 dicembre 2026:** 40 scritti «a strati» e 43 da scrivere. Base: 37 scritti, 14 da scrivere (ultimo: «1908, Messina e Reggio Calabria»).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

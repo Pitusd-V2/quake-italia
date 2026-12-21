@@ -65,7 +65,7 @@ fonti:
     url: "https://doi.org/10.1007/s10518-019-00652-x"
   - testo: "Zhu, C., Cotton, F., Kawase, H., Haendel, A., Pilz, M. & Nakano, K. (2022). How well can we predict earthquake site response so far? Site-specific approaches. Earthquake Spectra, 38(2)"
     url: "https://doi.org/10.1177/87552930211060859"
-correlati: [magnitudo-e-intensita, le-zone-sismiche, perche-la-magnitudo-cambia, la-mappa-di-pericolosita]
+correlati: [magnitudo-e-intensita, le-zone-sismiche, perche-la-magnitudo-cambia, la-mappa-di-pericolosita, 1908-messina-e-reggio-calabria]
 paroleChiave: ["effetti di sito", "amplificazione", "terreno", "terreni soffici", "roccia", "risonanza", "frequenza propria", "Onna", "Monticchio", "L’Aquila 2009", "microzonazione sismica", "categoria di sottosuolo", "NTC 2018", "accelerometro", "ESM", "Vs30", "Castelnuovo", "Cesi"]
 notaDati: "Dati: flatfile del database accelerometrico ESM (INGV e ORFEUS, CC BY 4.0), scaricato con `scripts/build-sito-data.mjs`: terremoti in Italia dal 2008 con magnitudo 5 o più in almeno una stima ESM, poi con magnitudo momento (o locale) di almeno 4,5. Scelta delle registrazioni, regressione e fattori per categoria di sottosuolo sono un nostro calcolo, non un risultato pubblicato. In quasi due righe su tre la categoria non è misurata ma dedotta (geologia, pendenza) o assente. Nostro anche il conto sulle formule della norma a 1 secondo. La tabella su Onna riporta numeri pubblicati."
 ---
@@ -201,7 +201,7 @@ A ogni categoria corrispondono due coefficienti. Il primo, SS, moltiplica lo scu
 
 Sull’accelerazione di picco, per i terreni C, la norma moltiplica al massimo per {dec(NTC_SS_MAX.C)}, contro il nostro {f1(fattoriPga.C.f)}. A 1 secondo, con i due coefficienti insieme, arriva da circa {f1(ntcLungoC[0])} a {f1(ntcLungoC[1])} volte la roccia, contro il nostro {f1(fattoriSa1.C.f)}. È un nostro conto sulle sue formule, per valori del parametro TC* del luogo tra {dec(NTC_TC_ESEMPI[0])} e {dec(NTC_TC_ESEMPI[2])} secondi. Restano cose diverse: la norma descrive uno scuotimento di progetto e lo riduce proprio per le scosse forti, quelle per cui si progetta; le nostre medie vengono soprattutto da scosse moderate.
 
-L’idea, invece, è vecchia: già nel 1909, dopo il terremoto di Messina e Reggio Calabria, un regio decreto valido nei Comuni colpiti vietava di costruire su terreni che potessero trasmettere agli edifici vibrazioni «tumultuarie».
+L’idea, invece, è vecchia: già nel 1909, dopo il [terremoto di Messina e Reggio Calabria](/capire/1908-messina-e-reggio-calabria), un regio decreto valido nei Comuni colpiti vietava di costruire su terreni che potessero trasmettere agli edifici vibrazioni «tumultuarie».
 
 ### I limiti della nostra analisi
 

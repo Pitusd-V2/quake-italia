@@ -1,4 +1,4 @@
-# Stato del progetto — 20 dicembre 2026
+# Stato del progetto — 21 dicembre 2026
 
 Una fotografia di Quake Italia, da leggere prima di riprendere il lavoro. Va aggiornata a ogni tappa importante:
 un nuovo lotto di articoli, una nuova versione dei dati aperti, una decisione che cambia il modo di lavorare.
@@ -11,16 +11,16 @@ Quake Italia è un sito gratuito e a codice aperto che mostra i terremoti in Ita
 spiega a chi non li studia di mestiere. Non è un sito ufficiale, non prevede i terremoti e non è un sistema di allerta.
 Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
-## I numeri al 20 dicembre 2026
+## I numeri al 21 dicembre 2026
 
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **39**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
-| Base dei primi 50 (★) | **36 scritti, 15 da scrivere.** |
-| Temi del piano editoriale | 83 in 8 percorsi: 39 scritti, 44 da scrivere. |
-| Test | **315** in 36 file, tutti verdi (20 dicembre). |
-| Dati aperti | 8 raccolte e 24 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
+| Articoli di «Capire» | **40**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
+| Base dei primi 50 (★) | **37 scritti, 14 da scrivere.** |
+| Temi del piano editoriale | 83 in 8 percorsi: 40 scritti, 43 da scrivere. |
+| Test | **315** in 36 file, tutti verdi (21 dicembre). |
+| Dati aperti | 8 raccolte e 25 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
 | Storia | 80 commit al 12 dicembre 2026, dal primo del 21 ottobre 2026. |
 
 ### Gli articoli scritti e da scrivere, percorso per percorso
@@ -29,7 +29,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 |---|---|---|---|
 | Le basi | 14 | 0 | Completo per la base |
 | L'Italia che trema | 6 | 0 | Completo per la base |
-| Terremoti nella storia | 4 | 8 | Il più scoperto: i grandi terremoti uno per uno |
+| Terremoti nella storia | 5 | 7 | Il più scoperto: i grandi terremoti uno per uno |
 | Vulcani d'Italia | 2 | 2 | |
 | Case e sicurezza | 5 | 1 | |
 | La scienza di oggi | 0 | 2 | |
@@ -38,6 +38,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Cosa è stato fatto da ultimo (dicembre 2026)
 
+- **«1908, Messina e Reggio Calabria»** (approvato il 21 dicembre), n. 34 della base (percorso storia, ordine 5): la mattina del 28 dicembre, come si misurò il terreno abbassato, e perché sulla faglia ci sono ancora più proposte. La figura (`scripts/build-messina1908-data.mjs`, `src/learn/figures27.tsx`, dato aperto «messina1908» in `copie/`) ha due viste: i 772 luoghi del DBMI15 e i 114 punti di livellazione di Loperfido (1909), dal file supplementare di Meschis e altri (2019, CC BY 4.0). Lo script vuole tre file come argomenti: il `.ods` del DBMI15, il `.xlsx` ESM1 (dalla pagina dello studio su Nature: PubMed Central lo blocca con un controllo antibot) e `ne_10m_coastline.geojson` di Natural Earth, più dettagliato della costa usata altrove.
 - **«1857, la Basilicata e Robert Mallet»** (approvato il 20 dicembre), n. 32 della base (percorso storia, ordine 4): come Mallet lesse crepe e colonne cadute come misure, cosa non reggeva del metodo, l’ipotesi di Burrato e Valensise su due faglie. La figura (`scripts/build-basilicata1857-data.mjs`, `src/learn/figures26.tsx`, dato aperto «basilicata1857» in `copie/`) ha tre viste: i 340 luoghi del DBMI15, il centro secondo Mallet e secondo il CPTI15 (38 km, misura nostra) e uno schema del metodo; lo script vuole il file `.ods` del DBMI15 come argomento. Corretta anche una frase di «I grandi terremoti della storia»: le 156 foto attribuite a Bernoud (le fonti INGV non concordano).
 - **«1693, il Val di Noto: dal terremoto alle città barocche»** (19 dicembre), n. 30 della base, approvato (percorso storia, ordine 3): il barocco c’era già, il terremoto aprì un enorme cantiere; le due scosse del 9 e dell’11 gennaio, chi guidò la ricostruzione, le città spostate, il maremoto, la faglia ancora discussa. La figura (`scripts/build-valdinoto-data.mjs`, `src/learn/figures25.tsx`, dato aperto «valdinoto» in `copie/`) ha tre viste: i luoghi dell’11 e del 9 gennaio (DBMI15) e le città ricostruite; lo script vuole il file `.ods` del DBMI15 come argomento.
 - **«Come si ricostruisce un terremoto di 500 anni fa»** (17 dicembre), n. 27 della base, approvato (percorso storia, ordine 2): segue un solo terremoto vero, l'Asolano del 25 febbraio 1695, dalle carte d'archivio al grado di ogni luogo, alla mappa, al numero del catalogo (Mw 6,4 ± 0,1), poi quanto fidarsi (più osservazioni, incertezza dichiarata più stretta; ±0,46 è un valore fisso della formula; le carte sbagliano, mancano, si copiano; stime diverse nei cataloghi). Non rispiega Boxer, già in «I grandi terremoti della storia». La figura (`scripts/build-ricostruzione-data.mjs`, `src/learn/figures24.tsx`, dato aperto «ricostruzione» in `copie/`) ha due viste: le 107 osservazioni DBMI15 dell'Asolano con l'epicentro CPTI15, e i 173 terremoti di Mw 5,5 o più prima del 1900 con magnitudo dagli effetti, con osservazioni contro incertezza. Per leggere il file `.ods` del DBMI15 c'è `scripts/lib/ods-righe.mjs`; il file (10,7 MB) va scaricato a parte e passato come argomento. Il titolo dice «500 anni» ma il caso è del 1695 (330 anni): l'articolo lo dichiara.
@@ -113,10 +114,10 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Prossimi passi
 
-1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 34, «1908, Messina e Reggio Calabria» (il n. 33
-   non è nella base). La mappa nuova dell'INGV, annunciata per il 2027, non ha ancora un comunicato ufficiale.
-2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (8 articoli) e la scienza di oggi (2);
-   «L'Italia che trema» è completa per la base.
+1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 37, «1968, il Belice» (i n. 35 e 36 non sono
+   nella base). La mappa nuova dell’INGV, annunciata per il 2027, non ha ancora un comunicato ufficiale.
+2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (7 articoli), poi Vulcani d’Italia, la
+   scienza di oggi e vivere un terremoto (2 ciascuno); «L’Italia che trema» è completa per la base.
 3. **Lavori ricorrenti:**
    - il bollettino mensile dei Campi Flegrei (avviso il mercoledì);
    - le fonti che non rispondono più (controllo il lunedì);

@@ -961,6 +961,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'messina1908',
+    titolo: 'Il terremoto del 28 dicembre 1908 luogo per luogo e le quote cambiate sulle sponde dello Stretto',
+    articolo: '1908-messina-e-reggio-calabria',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Meschis, M., Roberts, G.P., Mildon, Z.K., Robertson, J., Michetti, A.M. & Faure Walker, J.P. (2019). Slip on a mapped normal fault for the 28th December 1908 Messina earthquake (Mw 7.1) in Italy. Scientific Reports 9, 6481, file ESM1 (misure di Loperfido, 1909), https://doi.org/10.1038/s41598-019-42915-2',
+      url: 'https://doi.org/10.1038/s41598-019-42915-2',
+      licenza: 'CC BY 4.0 (DBMI15 e materiale supplementare di Meschis e altri); coste Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Dal DBMI15 teniamo tutte le 772 osservazioni del terremoto del 28 dicembre 1908, con coordinate e grado sulla scala Mercalli-Cancani-Sieberg, e le contiamo in classi scelte da noi; 6 luoghi non hanno un numero e stanno in una classe a parte. Dal file ESM1 prendiamo i 114 punti di livellazione con la variazione di quota misurata (Loperfido, 1909) e segniamo, senza scartarli, i 39 che gli autori dello studio tolgono dal loro modello. Convertiamo le coordinate da UTM 33N a latitudine e longitudine (ellissoide WGS84: il file non dichiara il sistema, lo scarto possibile è di qualche centinaio di metri) e arrotondiamo la variazione al centimetro. Le coste sono di Natural Earth 5.1.2 (scala 1:10 milioni, pubblico dominio), ritagliate sull’area delle mappe. Non usiamo nessun modello di faglia.',
+    script: 'scripts/build-messina1908-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',
