@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 700 fonti in 43 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 720 fonti in 44 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -855,6 +855,34 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Camera dei deputati — X legislatura, seduta n. 636 del 28 maggio 1991: discussione sulle conclusioni della commissione d’inchiesta sulla ricostruzione — [link](https://legislature.camera.it/_dati/leg10/lavori/stenografici/sed0636/sed0636.pdf)
 - de Bruycker, M., Greco, D., Annino, I. e altri (1983). The 1980 earthquake in southern Italy: rescue of trapped victims and mortality. Bulletin of the World Health Organization, 61(6), 1021–1025 — [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC2536241/)
 - Masi, A. e Nicodemo, G. (2022). Reconstruction, recovery and socio-economic development of the Basilicata region, southern Italy: lessons and experience after the 1980 earthquake. Bulletin of Geophysics and Oceanography, 63(4), 619-638 — [link](https://bgo.ogs.it/sites/default/files/pdf/bgo00405_Masi.pdf)
+
+#### 2002, Molise: la scuola di San Giuliano
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/2002-molise.mdx)
+
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni del 31 ottobre 2002; dati della mappa — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- INGV — La scala MCS (Database Fotografico Macrosismico) — [link](https://dfm.ingv.it/?page=scale.mcs)
+- INGV — Terremoto del 31 ottobre 2002, 1 km a sud-ovest di Bonefro (servizio eventi) — [link](https://terremoti.ingv.it/event/1375969)
+- Dipartimento della Protezione Civile — «I bambini di San Giuliano» — [link](https://servizio-nazionale.protezionecivile.gov.it/static/c3af747c828efe603dd059eaf7d5a8aa/i-bambini-di-san-giuliano.pdf)
+- Corte di Appello di Campobasso, sentenza n. 50/2009 del 25 febbraio 2009, nel dossier della Regione Emilia-Romagna sul crollo della scuola — [link](https://territorio.regione.emilia-romagna.it/codice-territorio/sismica/dossier-sentenze-della-causa-penale-conseguente-al-crollo-delledificio-scolastico-jovine-di-san-giuliano-di-puglia)
+- Corte di Cassazione, sezione IV penale, sentenza n. 24732, decisa il 28 gennaio 2010 e depositata il 1° luglio 2010 (copia con i nomi abbreviati su un sito privato: non l’abbiamo trovata su un sito istituzionale) — [link](https://www.certifico.com/news/22-news/news-generali/3181-il-31-ottobre-2002-crollo-edificio-scolastico-s-giuliano)
+- Presidenza del Consiglio dei ministri — Ordinanza n. 3274 del 20 marzo 2003, articolo 2. Gazzetta Ufficiale n. 105 dell’8 maggio 2003, S.O. n. 72 — [link](https://zonesismiche.mi.ingv.it/documenti/gazzetta.pdf)
+- Decreto-legge 31 dicembre 2007, n. 248, articolo 20, comma 5: termine delle verifiche (Normattiva, testo in vigore letto il 22 dicembre 2026) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2007-12-31;248~art20)
+- Decreto-legge 9 febbraio 2017, n. 8, articolo 20-bis: verifiche sismiche delle scuole (Normattiva, testo in vigore letto il 22 dicembre 2026) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2017-02-09;8~art20bis)
+- Dipartimento della Protezione Civile — Programma nazionale di prevenzione sismica (gli edifici pubblici rilevanti) — [link](https://www.protezionecivile.gov.it/static/f7c472dd7f12ba1e30d7b02ccb325da5/programma-nazionale-di-prevenzione-sismica.pdf)
+- Ministero dell’istruzione e del merito — Verifiche di vulnerabilità sismica (avviso n. 79378 del 6 ottobre 2026) — [link](https://www.istruzione.it/edilizia_scolastica/verifiche-vuln-antisism.shtml)
+- Corte dei conti (2018). Il piano straordinario di messa in sicurezza degli edifici scolastici nelle zone a rischio sismico, delibera n. 18/2018/G (copia sul sito dell’ANCE di Reggio Calabria) — [link](https://reggiocalabria.ance.it/wp-content/uploads/sites/39/2018/09/relazione.pdf)
+- Camera dei deputati, Servizio studi (2022). Edilizia scolastica e sicurezza nelle scuole — [link](https://www.camera.it/temiap/documentazione/temi/pdf/1105567.pdf)
+- Goretti, A. (2006). Spatial cluster analysis and site effects in San Giuliano based on building typology and damage data collected after the 2002 Molise earthquake. Bollettino di Geofisica Teorica ed Applicata, 47, 39-52 — [link](https://bgo.ogs.it/node/428)
+- Cara, F. e altri (2005). The role of site effects on the intensity anomaly of San Giuliano di Puglia inferred from aftershocks of the Molise, central southern Italy, sequence, November 2002. Bulletin of the Seismological Society of America, 95(4), 1457-1468 (letto il riassunto) — [link](https://doi.org/10.1785/0120040031)
+- Strollo, A. e altri (2007). Site effects of the 2002 Molise earthquake, Italy: analysis of strong motion, ambient noise, and synthetic data from 2D modelling in San Giuliano di Puglia. Bulletin of Earthquake Engineering, 5(3), 347-362 — [link](https://doi.org/10.1007/s10518-007-9033-6)
+- Puglia, R., Lanzo, G., Pagliaroli, A., Sica, S. e Silvestri, F. (2007). Ground motion amplification in San Giuliano di Puglia (southern Italy) during the 2002 Molise earthquake. Atti di convegno, Salonicco (letto il riassunto; schema della figura) — [link](https://ricerca.unich.it/handle/11564/641195)
+- Lanzo, G. e Pagliaroli, A. (2009). Numerical modeling of site effects at San Giuliano di Puglia (southern Italy) during the 2002 Molise seismic sequence. Journal of Geotechnical and Geoenvironmental Engineering, 135(9), 1295-1313 (letto il riassunto) — [link](https://doi.org/10.1061/%28ASCE%29GT.1943-5606.0000055)
+- Fierro, T. e altri (2022). Effects of local soil conditions on the seismic response of the historical area in San Giuliano di Puglia (Italy). In: Geotechnical Engineering for the Preservation of Monuments and Historic Sites III, 847-858 — [link](https://doi.org/10.1201/9781003308867-65)
+- Augliera, P. e altri (2004). Site amplification in the epicentral area of the 31/10/2002 earthquake (Molise, Italy): comparison between damage data, microtremors, weak- and strong-motions. 13th World Conference on Earthquake Engineering, Vancouver, n. 725 — [link](https://doi.org/10.71846/13-wcee-1962)
+- Indirli, M., Clemente, P. e Spadoni, B. (2004). The reconstruction of San Giuliano di Puglia after the October 31st 2002 earthquake. 13th World Conference on Earthquake Engineering, Vancouver, n. 1805 — [link](https://doi.org/10.71846/13-wcee-2209)
+- Vallée, M. e Di Luccio, F. (2005). Source analysis of the 2002 Molise, southern Italy, twin earthquakes (10/31 and 11/01). Geophysical Research Letters, 32(12) (letto il riassunto) — [link](https://doi.org/10.1029/2005GL022687)
 
 #### Terremoti e vulcani
 

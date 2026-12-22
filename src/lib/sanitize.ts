@@ -190,6 +190,13 @@ export const ALLOWED_LINK_HOSTS = new Set([
   // Fonti di «1980, l’Irpinia»: Vigili del Fuoco e resoconti della Camera
   'www.vigilfuoco.it',
   'legislature.camera.it',
+  // Fonti di «2002, Molise»
+  'territorio.regione.emilia-romagna.it',
+  'www.certifico.com',
+  'www.istruzione.it',
+  'reggiocalabria.ance.it',
+  'www.camera.it',
+  'ricerca.unich.it',
 ]);
 
 export function isAllowedLink(href: string): boolean {

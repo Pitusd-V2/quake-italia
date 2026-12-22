@@ -6,7 +6,7 @@ percorso: italia
 ordine: 9
 minuti: 19
 scritto: 2026-11-08
-verificato: 2026-11-08
+verificato: 2026-12-22
 riassuntoTitolo: "In 30 secondi"
 riassunto:
   - "Ogni comune italiano è in una delle quattro zone sismiche. In zona 1 la probabilità di un terremoto forte è più alta, in zona 4 è molto bassa, ma non è zero. Dal 2003 nessun comune è più «non classificato»: tutta Italia è considerata sismica."
@@ -76,7 +76,7 @@ fonti:
     url: "https://doi.org/10.13127/CPTI/CPTI15.4"
   - testo: "ISTAT — Popolazione residente per comune al 1° gennaio 2025 (CC BY 4.0)"
     url: "https://demo.istat.it/app/?i=POS&l=it"
-correlati: [effetti-di-sito, perche-l-italia-trema, le-faglie, faglie-attive-d-italia, la-mappa-di-pericolosita, 1968-il-belice, 1976-il-friuli]
+correlati: [effetti-di-sito, perche-l-italia-trema, le-faglie, faglie-attive-d-italia, la-mappa-di-pericolosita, 1968-il-belice, 1976-il-friuli, 2002-molise]
 paroleChiave: ["zone sismiche", "zona sismica", "classificazione sismica", "zona 1", "zona 2", "zona 3", "zona 4", "San Giuliano di Puglia", "OPCM 3274", "pericolosità sismica", "MPS04", "Norme Tecniche per le Costruzioni", "NTC", "sismabonus", "il mio comune"]
 notaDati: "Zone dei comuni: elenco della Protezione Civile di maggio 2025 (CC BY 4.0, «Fonte: Dipartimento della Protezione Civile-Presidenza del Consiglio dei Ministri»). Abitanti: ISTAT, 1° gennaio 2025 (CC BY 4.0). Storia: Allegato A dell’OPCM 3274 (copia INGV). Punti del disegno e distanza tra i punti: mappa MPS04 dell’INGV (CC BY 4.0; l’INGV chiede di non usarla a fini commerciali). Conteggi, unione sul codice ISTAT, percentuali e distanze sono nostri calcoli, rifacibili con `scripts/build-zone-data.mjs`."
 ---
@@ -90,7 +90,7 @@ export const pm = bloccoGriglia[magliaIndici[0]]
 
 <Part n={1} kicker="La storia">La scuola di San Giuliano</Part>
 
-Giovedì 31 ottobre 2002, alle 11.32, una scossa colpisce il basso Molise. Il catalogo storico dell’INGV le assegna una [magnitudo momento](/capire/perche-la-magnitudo-cambia) di 5,7. A San Giuliano di Puglia, un paese che allora aveva poco più di 1.200 abitanti, crolla un solo edificio: la scuola «Francesco Jovine». Muoiono 27 bambini e una maestra: della prima elementare, la classe dei nati nel 1996, non sopravvive nessuno. In tutto, il terremoto fa 30 vittime.
+Giovedì 31 ottobre 2002, alle 11.32, una scossa colpisce il basso Molise. Il catalogo storico dell’INGV le assegna una [magnitudo momento](/capire/perche-la-magnitudo-cambia) di 5,7. A San Giuliano di Puglia, un paese che allora aveva poco più di 1.200 abitanti, crolla l’edificio delle elementari e delle medie della scuola «Francesco Jovine». Muoiono 27 bambini e una maestra: della prima elementare, la classe dei nati nel 1996, non sopravvive nessuno. In tutto, il terremoto fa 30 vittime.
 
 Per le regole di allora, San Giuliano non era un comune sismico. In Italia c’erano due tipi di comuni: quelli «classificati», dove chi costruiva doveva seguire le norme antisismiche, e quelli «non classificati», dove non era obbligatorio. I non classificati erano {n(cat1984.NC)} su {n(comuni2003)}, quasi due su tre, e San Giuliano era uno di questi. Nel linguaggio di tutti, «non classificato» voleva dire «non sismico»: lo scrisse anche il gruppo di esperti che, nel gennaio 2003, preparava le nuove regole.
 

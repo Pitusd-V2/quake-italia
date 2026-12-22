@@ -14,6 +14,13 @@ export interface Correzione {
 
 export const CORREZIONI: Correzione[] = [
   {
+    data: '2026-12-22',
+    pagina: 'Le zone sismiche, spiegate',
+    link: '/capire/le-zone-sismiche',
+    prima: 'Diceva che a San Giuliano di Puglia, il 31 ottobre 2002, crollò un solo edificio, la scuola.',
+    ora: 'Crollò l’edificio delle elementari e delle medie, e i giudici accertarono in paese altri due crolli totali, di edifici già in cattive condizioni.',
+  },
+  {
     data: '2026-12-12',
     pagina: 'Frane e terremoti',
     link: '/capire/frane-e-terremoti',

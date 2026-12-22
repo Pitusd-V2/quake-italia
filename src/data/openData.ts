@@ -1017,6 +1017,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'molise2002',
+    titolo: 'Il Molise nel 2002: i gradi d’intensità del 31 ottobre, luogo per luogo',
+    articolo: '2002-molise',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15 ed epicentro INGV); coste Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Prendiamo tutti i 51 luoghi del DBMI15 per la scossa del 31 ottobre 2002, li raggruppiamo in classi di grado e calcoliamo la distanza in linea d’aria di ognuno da San Giuliano di Puglia e dall’epicentro strumentale dell’INGV. La costa è ritagliata dalla linea di Natural Earth 1:10 milioni e serve solo per orientarsi. Colori, classi e inquadrature sono nostri. Lo schema del paese nella stessa figura è un disegno nostro su due studi e non fa parte di questo file.',
+    script: 'scripts/build-molise2002-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',
