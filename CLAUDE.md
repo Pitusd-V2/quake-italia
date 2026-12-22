@@ -33,7 +33,7 @@ Un articolo alla volta. Costa circa 0,6–0,9 milioni di token.
    - il componente in `src/learn/figures*.tsx`;
    - la voce in `src/data/openData.ts`;
    - `npm run dati`.
-3. **Il workflow `articolo`** (`.claude/workflows/articolo.js`; gli args sono descritti in cima al file):
+3. **Il workflow `articolo`** (`.claude/workflows/articolo.js`, solo sul computer del titolare, non è nella repo; gli args sono descritti in cima al file):
    - **ricerca**, con un dossier che riporta la frase esatta di ogni fonte;
    - **scrittura**, sempre con Opus;
    - **verifica delle fonti ed esperto**, sempre con Opus;
