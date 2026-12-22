@@ -1065,7 +1065,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 60 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 61 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1105,6 +1105,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Dipartimento della Protezione Civile — Classificazione sismica dei comuni (maggio 2025) — [link](https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/)
 - Dipartimento della Protezione Civile — Piani nazionali per il Vesuvio e per i Campi Flegrei (zone rossa e gialla) — [link](https://www.protezionecivile.gov.it/it/approfondimento/aggiornamento-del-piano-nazionale-di-protezione-civile-il-vesuvio/)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV). — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- Guidoboni, E. e altri (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV — [link](https://doi.org/10.6092/ingv.it-cfti5)
 - INGV, Database Fotografico Macrosismico — Scala MCS (descrizioni dei gradi) — [link](https://dfm.ingv.it/?page=scale.mcs)
 
 #### Stime di quanto si è sentita una scossa

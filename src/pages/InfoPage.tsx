@@ -127,7 +127,7 @@ export function InfoPage() {
           <li>
             <span className="strong">Storia sismica dei comuni</span> (in «Il mio comune»): {DBMI_CITATION}{' '}
             <ExternalLink href={DBMI_DOI}>{DBMI_DOI}</ExternalLink>. Licenza{' '}
-            <ExternalLink href={DBMI_LICENSE.url}>{DBMI_LICENSE.name}</ExternalLink>. Ne mostriamo una scelta, riassunta da noi.
+            <ExternalLink href={DBMI_LICENSE.url}>{DBMI_LICENSE.name}</ExternalLink>. Ne mostriamo una scelta, riassunta da noi; dove un paese si è spostato uniamo le schede del vecchio abitato e di quello di oggi.
           </li>
           <li>
             <span className="strong">Consigli di sicurezza:</span> campagna{' '}

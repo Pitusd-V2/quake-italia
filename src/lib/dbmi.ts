@@ -6,12 +6,16 @@
  * la storia completa di una località rimandiamo alla pagina dell'INGV. Un file per iniziale del comune, scaricato
  * solo quando serve.
  *
+ * I PAESI SPOSTATI. Dove il DBMI15 ha una scheda per il vecchio abitato e una per il paese di oggi, lo script le unisce
+ * e ogni terremoto dice a quale delle due si riferisce: un grado descrive un posto preciso.
+ *
  * LA CITAZIONE. L'INGV chiede che la fonte sia sempre citata, «anche per un uso parziale», con le parole qui sotto.
  * Sono copiate dalla pagina ufficiale di download e coincidono con il registro dati dell'INGV e con il registro del
  * DOI (controllati il 12/11/2026). Non vanno riformulate né accorciate. Devono comparire accanto ai dati.
  */
 import { norm } from './seismicZones';
 import { MCS } from './mcs';
+import { CFTI_SOURCE, type Source } from '../data/pageSources';
 
 // La citazione e il DOI stanno in src/data/pageSources.ts, insieme alle altre fonti del sito (e ai crediti del README).
 export { DBMI_CITATION, DBMI_DOI } from '../data/pageSources';
@@ -24,6 +28,8 @@ export const DBMI_UNTIL = 2020;
 export const dbmiPlaceUrl = (placeId: string) => `https://emidius.mi.ingv.it/CPTI15-DBMI15/place/${placeId}`;
 
 export interface HistoricQuake {
+  /** La località in cui è stato registrato il grado: nei paesi spostati può essere il vecchio abitato. */
+  place: string;
   year: number;
   /** 0 se il mese o il giorno non sono noti. */
   month: number;
@@ -49,9 +55,34 @@ export interface TownHistory {
   otherPlaces: number;
   /** I più sentiti, dal più forte. Vuoto se nessuno è arrivato almeno a «sentito». */
   quakes: HistoricQuake[];
+  /** Solo per i paesi spostati: il vecchio abitato, i cui terremoti sono contati insieme a quelli di `place`. */
+  oldSite: (OldSiteNote & { place: string; placeId: string }) | null;
 }
 
-type Row = [string, string, string, number, number, number, [number, number, number, string, string, string][]];
+interface OldSiteNote {
+  /** Una frase propria di quel paese, al posto di quella generica. */
+  note?: string;
+  source?: Source;
+}
+
+/** Per identificativo del vecchio abitato. */
+const OLD_SITE_NOTES: Record<string, OldSiteNote> = {
+  // Poggioreale e Salaparuta: nel database alcune scosse del 1968 hanno il nome senza «vecchio».
+  IT_71333: { note: 'Anche le righe del gennaio 1968 con il solo nome «Poggioreale» riguardano il paese di allora: quello nuovo fu costruito dopo.' },
+  IT_71334: { note: 'Anche le righe del gennaio 1968 con il solo nome «Salaparuta» riguardano il paese di allora: quello nuovo fu costruito dopo.' },
+  IT_71458: { note: 'Dopo il terremoto del 1693 Occhiolà rinacque come Grammichele.', source: CFTI_SOURCE },
+};
+
+type Row = [
+  string,
+  string,
+  string,
+  number,
+  number,
+  number,
+  [number, number, number, string, string, string, 1?][],
+  [string, string]?,
+];
 
 const files = import.meta.glob<{ default: Record<string, Row> }>('../data/dbmi/dbmi-*.json');
 
@@ -62,7 +93,16 @@ const toHistory = (r: Row): TownHistory => ({
   observations: r[3],
   since: r[4],
   otherPlaces: r[5],
-  quakes: r[6].map(([year, month, day, intensity, area, maxIntensity]) => ({ year, month, day, intensity, area, maxIntensity: maxIntensity ?? '' })),
+  quakes: r[6].map(([year, month, day, intensity, area, maxIntensity, old]) => ({
+    place: old && r[7] ? r[7][0] : r[1],
+    year,
+    month,
+    day,
+    intensity,
+    area,
+    maxIntensity: maxIntensity ?? '',
+  })),
+  oldSite: r[7] ? { place: r[7][0], placeId: r[7][1], ...OLD_SITE_NOTES[r[7][1]] } : null,
 });
 
 /** Dentro un file già letto: prima comune e provincia; se la provincia è cambiata dal 2015, il nome se è uno solo. */

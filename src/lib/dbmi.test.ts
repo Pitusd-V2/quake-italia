@@ -29,6 +29,29 @@ describe('Storia sismica dei comuni (DBMI15, INGV)', () => {
     expect(h?.quakes.filter((q) => q.year === 2016).map((q) => q.intensity).sort()).toEqual(['10', '11']);
   });
 
+  it('nei paesi del Belice spostati compaiono le scosse del 1968, con il luogo di ogni grado', async () => {
+    const gibellina = await loadTownHistory('Gibellina', 'TP');
+    expect(gibellina?.oldSite).toMatchObject({ place: 'Gibellina Vecchia', placeId: 'IT_71327' });
+    expect(gibellina?.observations).toBe(21);
+    expect(gibellina?.quakes[0]).toMatchObject({ year: 1968, day: 15, intensity: '10', place: 'Gibellina Vecchia' });
+    for (const [comune, grade] of [['Poggioreale', '9'], ['Salaparuta', '10']]) {
+      const h = await loadTownHistory(comune, 'TP');
+      expect(h?.quakes[0]).toMatchObject({ year: 1968, day: 15, intensity: grade, place: `${comune} (vecchio abitato)` });
+      // Le altre scosse di gennaio restano con il nome che usa il database: la pagina lo spiega.
+      expect(h?.quakes.some((q) => q.year === 1968 && q.place === comune)).toBe(true);
+    }
+  });
+
+  it('nei paesi spostati dopo il 1693 compare il terremoto, gli altri comuni restano com’erano', async () => {
+    const noto = await loadTownHistory('Noto', 'SR');
+    expect(noto?.quakes[0]).toMatchObject({ year: 1693, intensity: '10-11', place: 'Noto Antica' });
+    const grammichele = await loadTownHistory('Grammichele', 'CT');
+    expect(grammichele?.quakes[0]).toMatchObject({ year: 1693, place: 'Occhiolà' });
+    expect(grammichele?.oldSite?.source?.url).toContain('cfti5');
+    expect((await loadTownHistory('Napoli', 'NA'))?.oldSite).toBeNull();
+    expect(Object.values(all).filter((r) => r.length === 8)).toHaveLength(25);
+  });
+
   it('trova il comune anche se la provincia è cambiata, ma non sceglie a caso tra comuni con lo stesso nome', () => {
     const row = ['Prova', 'Prova', 'IT_1', 3, 1500, 0, []] as never;
     expect(pickTown({ 'prova|CI': row }, 'Prova', 'SU')?.comune).toBe('Prova');

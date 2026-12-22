@@ -12,6 +12,7 @@ import {
   intensityWords,
   loadTownHistory,
   type IntensityWords,
+  type TownHistory as TownHistoryData,
 } from '../lib/dbmi';
 import { MCS_SOURCE } from '../lib/mcs';
 import { ExternalLink, LoadingCards } from './ui';
@@ -21,18 +22,42 @@ const degreeText = (w: IntensityWords) =>
   w.name ? `${w.label.toLowerCase()} su 12, ${w.name.toLowerCase()}` : `${w.label.toLowerCase()} (senza un grado preciso)`;
 
 /** La citazione che l'INGV chiede, parola per parola, con la licenza e la nota su cosa abbiamo fatto noi ai dati. */
-function Citation() {
+function Citation({ merged }: { merged: boolean }) {
   return (
     <p className="small muted">
       <span className="strong">Fonte dei dati:</span> {DBMI_CITATION} <ExternalLink href={DBMI_DOI}>{DBMI_DOI}</ExternalLink>. Licenza{' '}
-      <ExternalLink href={DBMI_LICENSE.url}>{DBMI_LICENSE.name}</ExternalLink>. Qui mostriamo solo una scelta dei dati, riassunta da noi: se
-      c’è un errore nel riassunto è nostro, non dell’INGV.
+      <ExternalLink href={DBMI_LICENSE.url}>{DBMI_LICENSE.name}</ExternalLink>. Qui mostriamo solo una scelta dei dati, riassunta da noi
+      {merged ? '; per questo paese, che si è spostato, abbiamo unito le schede del vecchio abitato e di quello di oggi' : ''}: se c’è un
+      errore nel riassunto è nostro, non dell’INGV.
     </p>
   );
 }
 
+/** Il paese spostato: che cosa abbiamo unito e perché i gradi di allora non si trasferiscono a oggi. */
+function Moved({ place, oldSite }: { place: string; oldSite: NonNullable<TownHistoryData['oldSite']> }) {
+  return (
+    <div className="history-limits" role="note" aria-label="Il paese si è spostato">
+      <p className="strong">Il paese si è spostato</p>
+      <p>
+        Il database ha due schede, {oldSite.place} e {place}: la prima è del vecchio abitato. Qui le mettiamo insieme, e accanto a ogni
+        terremoto scriviamo in quale scheda è registrato.
+      </p>
+      <p>
+        {oldSite.note ?? 'Per le scosse di prima dello spostamento, anche il nome di oggi può indicare il paese di allora.'}
+        {oldSite.source?.url && (
+          <>
+            {' '}
+            <ExternalLink href={oldSite.source.url}>Fonte: CFTI5Med, INGV</ExternalLink>
+          </>
+        )}
+      </p>
+      <p>I gradi del vecchio abitato non dicono cosa succederebbe dove si vive oggi: il posto e le case erano altri.</p>
+    </div>
+  );
+}
+
 /** Come leggere la storia sismica: i limiti, detti prima che qualcuno tragga conclusioni sbagliate. */
-function Limits({ place }: { place: string }) {
+function Limits({ places }: { places: string[] }) {
   return (
     <div className="history-limits" role="note" aria-label="Come leggere questi dati">
       <p className="strong">Come leggere questi dati</p>
@@ -50,8 +75,8 @@ function Limits({ place }: { place: string }) {
           effetti diversi secondo come sono costruiti gli edifici.
         </li>
         <li>
-          <span className="strong">I dati riguardano {place}</span> come centro abitato, non ogni via o frazione, e si fermano al{' '}
-          {DBMI_UNTIL}.
+          <span className="strong">I dati riguardano {places.join(' e ')}</span> come {places.length > 1 ? 'centri abitati' : 'centro abitato'},
+          non ogni via o frazione, e si fermano al {DBMI_UNTIL}.
         </li>
       </ul>
     </div>
@@ -98,14 +123,24 @@ export function TownHistory({ comune, sigla }: { comune: string; sigla: string }
         <>
           <p>
             Gli studiosi dell’INGV hanno ricostruito gli effetti di <span className="strong">{h.observations}</span>{' '}
-            {h.observations === 1 ? 'terremoto' : 'terremoti'} a <span className="strong">{h.place}</span>, dal {h.since} al {DBMI_UNTIL}, da
-            documenti d’epoca e rilievi sul posto.
+            {h.observations === 1 ? 'terremoto' : 'terremoti'} a <span className="strong">{h.place}</span>
+            {h.oldSite && (
+              <>
+                {' '}
+                e a <span className="strong">{h.oldSite.place}</span>
+              </>
+            )}
+            , dal {h.since} al {DBMI_UNTIL}, da documenti d’epoca e rilievi sul posto.
             {h.quakes.length > 0 ? ' Questi sono quelli che qui si sono sentiti di più.' : ''}
           </p>
-          {h.place !== h.comune && (
-            <p className="muted">
-              I dati sono della località {h.place}, nel comune di {h.comune}.
-            </p>
+          {h.oldSite ? (
+            <Moved place={h.place} oldSite={h.oldSite} />
+          ) : (
+            h.place !== h.comune && (
+              <p className="muted">
+                I dati sono della località {h.place}, nel comune di {h.comune}.
+              </p>
+            )
           )}
 
           {h.quakes.length === 0 ? (
@@ -115,16 +150,17 @@ export function TownHistory({ comune, sigla }: { comune: string; sigla: string }
             </p>
           ) : (
             <ol className="history-list">
-              {h.quakes.map((q) => {
+              {h.quakes.map((q, i) => {
                 const here = intensityWords(q.intensity);
                 const worst = q.maxIntensity && q.maxIntensity !== q.intensity ? intensityWords(q.maxIntensity) : null;
                 return (
-                  <li key={`${q.year}-${q.month}-${q.day}-${q.area}`}>
+                  // Due scosse dello stesso giorno hanno stessa data e zona: l’elenco è fisso, la posizione basta.
+                  <li key={i}>
                     <span className="history-list__when">{historicDate(q)}</span>
                     <span className="history-list__what">
                       <span className="strong">Epicentro: {q.area}</span>
                       <span>
-                        A {h.place}: <span className="strong">{degreeText(here)}</span>
+                        A {q.place}: <span className="strong">{degreeText(here)}</span>
                       </span>
                       {worst ? (
                         <span className="muted">Dove ha colpito di più: {degreeText(worst)}</span>
@@ -163,12 +199,17 @@ export function TownHistory({ comune, sigla }: { comune: string; sigla: string }
             </div>
           )}
 
-          <Limits place={h.place} />
+          <Limits places={h.oldSite ? [h.place, h.oldSite.place] : [h.place]} />
 
-          <div>
+          <div className="row">
             <ExternalLink href={dbmiPlaceUrl(h.placeId)} className="btn btn--secondary">
               Tutta la storia sismica di {h.place} (INGV)
             </ExternalLink>
+            {h.oldSite && (
+              <ExternalLink href={dbmiPlaceUrl(h.oldSite.placeId)} className="btn btn--secondary">
+                Tutta la storia sismica di {h.oldSite.place} (INGV)
+              </ExternalLink>
+            )}
           </div>
           {h.otherPlaces > 0 && (
             <p className="small muted">
@@ -179,7 +220,7 @@ export function TownHistory({ comune, sigla }: { comune: string; sigla: string }
         </>
       )}
 
-      <Citation />
+      <Citation merged={Boolean(h?.oldSite)} />
     </section>
   );
 }

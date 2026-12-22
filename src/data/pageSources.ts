@@ -80,6 +80,12 @@ export const DBMI_CITATION =
   'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV).';
 export const DBMI_DOI = 'https://doi.org/10.13127/dbmi/dbmi15.4';
 
+/** Il catalogo che dice che Occhiolà rinacque come Grammichele (nota nella storia sismica di quel comune). */
+export const CFTI_SOURCE: Source = {
+  label: 'Guidoboni, E. e altri (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV',
+  url: 'https://doi.org/10.6092/ingv.it-cfti5',
+};
+
 /** Le altre fonti delle funzioni del sito (stime, scale, dati dal vivo, zone): quelle elencate nella pagina «Informazioni». */
 export const SITE_SOURCES: { title: string; sources: Source[] }[] = [
   {
@@ -89,6 +95,7 @@ export const SITE_SOURCES: { title: string; sources: Source[] }[] = [
       { label: 'Dipartimento della Protezione Civile — Classificazione sismica dei comuni (maggio 2025)', url: 'https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/' },
       { label: 'Dipartimento della Protezione Civile — Piani nazionali per il Vesuvio e per i Campi Flegrei (zone rossa e gialla)', url: 'https://www.protezionecivile.gov.it/it/approfondimento/aggiornamento-del-piano-nazionale-di-protezione-civile-il-vesuvio/' },
       { label: DBMI_CITATION, url: DBMI_DOI },
+      CFTI_SOURCE,
       { label: 'INGV, Database Fotografico Macrosismico — Scala MCS (descrizioni dei gradi)', url: 'https://dfm.ingv.it/?page=scale.mcs' },
     ],
   },
