@@ -975,6 +975,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'belice1968',
+    titolo: 'Il Belice nel gennaio 1968: sei scosse paese per paese e i paesi ricostruiti altrove',
+    articolo: '1968-il-belice',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Prendiamo le sei scosse tra il 14 e il 25 gennaio 1968 che nel DBMI15 hanno un quadro degli effetti e scriviamo l’ora italiana. Mostriamo i paesi con grado 8 o più in almeno una di esse, unendo i nomi che il database scrive in due modi (per esempio «Poggioreale» e «Poggioreale [vecchio]»). Le due scosse del 15 vengono da uno studio con la scala Mercalli-Cancani-Sieberg, le altre da uno studio con la scala MSK-64: non convertiamo i gradi. Per la scossa più forte contiamo i 162 luoghi per grado. Le posizioni dei paesi prima e dopo sono quelle del database e le distanze in linea d’aria sono calcolate da noi; l’epicentro è del catalogo CPTI15.',
+    script: 'scripts/build-belice1968-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

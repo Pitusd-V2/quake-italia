@@ -176,6 +176,11 @@ export const ALLOWED_LINK_HOSTS = new Set([
   // Il codice aperto del sito
   'github.com',
   'www.gnu.org',
+  // Fonti di «1968, il Belice»: atti di Camera e Senato, Regione Siciliana, Fondazione Burri
+  'www.parlamento.it',
+  'leg13.camera.it',
+  'www.regione.sicilia.it',
+  'fondazioneburri.org',
 ]);
 
 export function isAllowedLink(href: string): boolean {

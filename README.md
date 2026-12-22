@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 651 fonti in 40 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 668 fonti in 41 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -789,6 +789,28 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Pino, N. A., Giardini, D. e Boschi, E. (2000). The December 28, 1908, Messina Straits, southern Italy, earthquake: Waveform modeling of regional seismograms. Journal of Geophysical Research: Solid Earth, 105, 25473-25492 (letto il riassunto) — [link](https://doi.org/10.1029/2000jb900259)
 - Scolaro, S. e altri (2025). Re-Evaluating the Instrumental Magnitude of the Destructive 28 December 1908 Messina Earthquake (Southern Italy). Seismological Research Letters, 96(4), 2167-2186 (letto il riassunto) — [link](https://doi.org/10.1785/0220240447)
 
+#### 1968, il Belice
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1968-il-belice.mdx)
+
+- INGV — I terremoti del ’900: il terremoto del 15 gennaio 1968 nella Valle del Belice (Parte 1), a cura di E. Guidoboni e G. Valensise, blog INGVterremoti, 29 marzo 2018 — [link](https://ingvterremoti.com/2018/03/29/i-terremoti-del-900-il-terremoto-del-15-gennaio-1968-nella-valle-del-belice-parte-1/)
+- INGV — I terremoti del ’900: il terremoto del 15 gennaio 1968 nella Valle del Belice (Parte 2), a cura di E. Guidoboni e G. Valensise, blog INGVterremoti, 15 ottobre 2018 (soccorsi, partenze, ricostruzione) — [link](https://ingvterremoti.com/2018/10/15/i-terremoti-del-900-il-terremoto-del-15-gennaio-1968-nella-valle-del-belice-parte-2/)
+- Protezione Civile — Il terremoto del Belice — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-del-belice/)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Scosse dal 14 al 26 gennaio 1968 — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni delle scosse del gennaio 1968; dati della figura — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- Protezione Civile — Classificazione sismica, elenco dei comuni aggiornato a maggio 2025 — [link](https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/)
+- Legge 18 marzo 1968, n. 241, sulle zone colpite dai terremoti del gennaio 1968 (conversione del decreto-legge 27 febbraio 1968, n. 79; Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1968-03-18;241)
+- Camera dei deputati — Proposta di legge n. 610, XIII legislatura, 9 maggio 1996 — [link](https://leg13.camera.it/_dati/leg13/lavori/stampati/pdf/0610.pdf)
+- Senato della Repubblica — Risoluzione della 13ª Commissione permanente sulla valle del Belice, Doc. XXIV n. 67, 2 novembre 2016 — [link](https://www.parlamento.it/service/PDF/PDFServer/BGT/993822.pdf)
+- Regione Siciliana — Ambiente, da giunta Schifani 5,2 milioni per la bonifica ambientale nel Belìce, 12 febbraio 2026 — [link](https://www.regione.sicilia.it/la-regione-informa/ambiente-giunta-schifani-52-milioni-bonifica-ambientale-nel-belice)
+- Fondazione Burri — Grande Cretto Gibellina — [link](https://fondazioneburri.org/en/external-works/grande-cretto-gibellina/)
+- De Panfilis, M. e Marcelli, L. (1968). Il periodo sismico della Sicilia occidentale iniziato il 14 Gennaio 1968. Annali di Geofisica, 21(4) — [link](https://doi.org/10.4401/ag-5072)
+- Azzaro, R., Barbano, M. S., Tertulliani, A. e Pirrotta, C. (2020). A reappraisal of the 1968 Valle del Belìce seismic sequence (western Sicily): a case study of intensity assessment with cumulated damage effects. Annals of Geophysics, 63(1), SE105 — [link](https://doi.org/10.4401/ag-8308)
+- Monaco, C., Mazzoli, S. e Tortorici, L. (1996). Active thrust tectonics in western Sicily (southern Italy): the 1968 Belice earthquake sequence. Terra Nova, 8, 372-381 (letto il riassunto) — [link](https://doi.org/10.1111/j.1365-3121.1996.tb00570.x)
+- Orecchio, B. e altri (2021). New Results for the 1968 Belice, South Italy, Seismic Sequence: Solving the Long-Lasting Ambiguity on Causative Source. Seismological Research Letters, 92, 2364-2381 (letto il riassunto; magnitudo e profondità come riportate dai due studi seguenti) — [link](https://doi.org/10.1785/0220200277)
+- Scarfì, L., Barberi, G., Barreca, G., Musumeci, C. e Tusa, G. (2025). Insights into Western Sicily’s seismotectonics from recent seismicity and 1968 Belice mainshock ground motion simulations. Natural Hazards, 121, 5757-5780 (anche per lo studio di Di Stefano e altri, 2015, non letto direttamente) — [link](https://doi.org/10.1007/s11069-024-07009-x)
+- Di Giacomo, D. e Bondár, I. (2026). Revisiting the 1968 Belice valley (western Sicily) earthquake sequence. Annals of Geophysics, 69(1), S108 — [link](https://doi.org/10.4401/ag-9504)
+
 #### Terremoti e vulcani
 
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/terremoti-e-vulcani.mdx)
@@ -1043,7 +1065,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 59 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 60 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1120,6 +1142,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; elenco delle città: UNESCO World Heritage Centre, Late Baroque Towns of the Val di Noto (South-Eastern Sicily), https://whc.unesco.org/en/list/1024/ — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4; il centro secondo Mallet: Burrato, P. & Valensise, G. (2008). Rise and fall of a hypothesized seismic gap: source complexity in the Mw 7.0 16 December 1857 southern Italy earthquake. Bulletin of the Seismological Society of America 98(1), 139-148 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Meschis, M., Roberts, G.P., Mildon, Z.K., Robertson, J., Michetti, A.M. & Faure Walker, J.P. (2019). Slip on a mapped normal fault for the 28th December 1908 Messina earthquake (Mw 7.1) in Italy. Scientific Reports 9, 6481, file ESM1 (misure di Loperfido, 1909), https://doi.org/10.1038/s41598-019-42915-2 — [link](https://doi.org/10.1038/s41598-019-42915-2)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 
