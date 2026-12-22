@@ -187,6 +187,9 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'www.consiglio.regione.fvg.it',
   'www.ogs.it',
   'lexview-int.regione.fvg.it',
+  // Fonti di «1980, l’Irpinia»: Vigili del Fuoco e resoconti della Camera
+  'www.vigilfuoco.it',
+  'legislature.camera.it',
 ]);
 
 export function isAllowedLink(href: string): boolean {

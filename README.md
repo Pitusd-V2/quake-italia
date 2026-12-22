@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 685 fonti in 42 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 700 fonti in 43 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -833,6 +833,28 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Chiavola, E. (interventi del 1985 e 1986, ripubblicati nel 2010). Sulle strategie messe in atto dopo il terremoto del Friuli 1976. Sul sito della Regione Emilia-Romagna (testimonianza del segretario generale della ricostruzione) — [link](https://ambiente.regione.emilia-romagna.it/it/geologia/sismica/forum/EmanueleChiavola.pdf/@@download/file/Emanuele%20Chiavola.pdf)
 - Mashiko, T. (2022). Factors influencing post-earthquake reconstruction spatial transformations: an examination of the reconstruction of the historical centre in Venzone, Friuli region, Italy (1976-2006). International Planning History Society Proceedings, 19, TU Delft Open — [link](https://doi.org/10.7480/iphs.2022.1.6752)
 - Doglioni, F. (2018). ICOMOS Global Case Study Project on Reconstruction: il duomo di Venzone (letta la scheda) — [link](https://openarchive.icomos.org/id/eprint/1889)
+
+#### 1980, l’Irpinia
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1980-l-irpinia.mdx)
+
+- Protezione Civile — Il terremoto dell’Irpinia — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-dellirpinia/)
+- Protezione Civile — Il terremoto in Irpinia, estratto dal magazine «Protezione Civile» n. 3, pp. 20-25 (feriti e sfollati) — [link](https://servizio-nazionale.protezionecivile.gov.it/static/c57af9abaa09c32cb7625ae83bd1c021/irpinia.pdf)
+- Protezione Civile (2020). Fate presto. Le emergenze nelle prime pagine, volume I (1980-1996). Contiene il messaggio del presidente Pertini e la relazione del ministro dell’Interno alla Camera del 4 dicembre 1980 (PDF di 44 MB) — [link](https://www.protezionecivile.gov.it/static/2d9870aa9d31f154966e3d97de19244e/Fate_presto_-_volume_I.pdf)
+- Protezione Civile — L’istituzione del Dipartimento della Protezione Civile — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/listituzione-del-dipartimento-della-protezione-civile/)
+- Protezione Civile — La tragedia di Vermicino — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/la-tragedia-di-vermicino/)
+- Vigili del Fuoco — Il terremoto dell’Irpinia del 1980 — [link](https://www.vigilfuoco.it/chi-siamo/memoria-storica/notizie-storiche/il-terremoto-dellirpinia-del-1980)
+- Guidoboni, E. e altri (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia. INGV. Scheda del terremoto del 23 novembre 1980 (soccorsi, vittime, ricostruzione) — [link](https://storing.ingv.it/cfti/cfti5/quake.php?41752IT)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni del 23 novembre 1980; dati della mappa — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- Legge 8 dicembre 1970, n. 996, sul soccorso e l’assistenza alle popolazioni colpite da calamità (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-12-08;996)
+- Decreto del Presidente della Repubblica 6 febbraio 1981, n. 66, regolamento della legge 996 del 1970 (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1981-02-06;66)
+- Decreto-legge 27 febbraio 1982, n. 57, sul ministro per il coordinamento della protezione civile (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1982-02-27;57)
+- Legge 24 febbraio 1992, n. 225, istituzione del Servizio nazionale della protezione civile (Normattiva; oggi sostituita dal Codice del 2018) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-24;225)
+- Decreto legislativo 2 gennaio 2018, n. 1, Codice della protezione civile (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2018-01-02;1)
+- Camera dei deputati — X legislatura, seduta n. 636 del 28 maggio 1991: discussione sulle conclusioni della commissione d’inchiesta sulla ricostruzione — [link](https://legislature.camera.it/_dati/leg10/lavori/stenografici/sed0636/sed0636.pdf)
+- de Bruycker, M., Greco, D., Annino, I. e altri (1983). The 1980 earthquake in southern Italy: rescue of trapped victims and mortality. Bulletin of the World Health Organization, 61(6), 1021–1025 — [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC2536241/)
+- Masi, A. e Nicodemo, G. (2022). Reconstruction, recovery and socio-economic development of the Basilicata region, southern Italy: lessons and experience after the 1980 earthquake. Bulletin of Geophysics and Oceanography, 63(4), 619-638 — [link](https://bgo.ogs.it/sites/default/files/pdf/bgo00405_Masi.pdf)
 
 #### Terremoti e vulcani
 

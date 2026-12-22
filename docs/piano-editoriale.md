@@ -71,7 +71,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 36 | 1930, Irpinia e Vulture | *(da valutare)* | CFTI5Med | 🆕 |
 | 37 | 1968, il Belice | Cosa successe in una zona che si credeva tranquilla, e perché ricostruire durò così tanto? | Scritto: `1968-il-belice` (22/12/2026), approvato; ordine 6 del percorso; figura da DBMI15 con 2 viste (le sei scosse, i paesi spostati) | ✅ ★ |
 | 38 | 1976, il Friuli | Il «modello Friuli» della ricostruzione | Scritto: `1976-il-friuli` (22/12/2026), approvato; ordine 7 del percorso; figura da DBMI15 con 2 viste (6 maggio, 15 settembre) | ✅ ★ |
-| 39 | 1980, l’Irpinia | Come è nata la Protezione Civile | Protezione Civile; CFTI5Med | 🆕 ★ |
+| 39 | 1980, l’Irpinia | Come è nata la Protezione Civile | Scritto: `1980-l-irpinia` (22/12/2026), approvato; ordine 8 del percorso; figura con 2 viste (tempi dei soccorsi da de Bruycker e altri, 1983; mappa da DBMI15) | ✅ ★ |
 | 40 | 1997, Umbria e Marche | La basilica di Assisi e la sequenza lunga | INGV; Protezione Civile | 🆕 |
 | 41 | 2002, Molise: la scuola di San Giuliano | Perché da lì è cambiata la classificazione sismica | Protezione Civile (OPCM 3274/2003) | 🆕 ★ |
 | 42 | 2009, L’Aquila | Cosa sappiamo, scientificamente, di quella sequenza | INGV; Protezione Civile | 🆕 ★ |
@@ -156,7 +156,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 19 dicembre 2026:** 38 scritti «a strati» e 45 da scrivere. Base: 35 scritti, 16 da scrivere (ultimo: «1693, il Val di Noto»).
 - **Al 20 dicembre 2026:** 39 scritti «a strati» e 44 da scrivere. Base: 36 scritti, 15 da scrivere (ultimo: «1857, la Basilicata e Robert Mallet»).
 - **Al 21 dicembre 2026:** 40 scritti «a strati» e 43 da scrivere. Base: 37 scritti, 14 da scrivere (ultimo: «1908, Messina e Reggio Calabria»).
-- **Al 22 dicembre 2026:** 42 scritti «a strati» e 41 da scrivere. Base: 39 scritti, 12 da scrivere (ultimo: «1976, il Friuli»).
+- **Al 22 dicembre 2026:** 43 scritti «a strati» e 40 da scrivere. Base: 40 scritti, 11 da scrivere (ultimo: «1980, l’Irpinia»).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

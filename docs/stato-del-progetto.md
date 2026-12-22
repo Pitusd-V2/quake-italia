@@ -16,11 +16,11 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **42**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
-| Base dei primi 50 (★) | **39 scritti, 12 da scrivere.** |
-| Temi del piano editoriale | 83 in 8 percorsi: 42 scritti, 41 da scrivere. |
+| Articoli di «Capire» | **43**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
+| Base dei primi 50 (★) | **40 scritti, 11 da scrivere.** |
+| Temi del piano editoriale | 83 in 8 percorsi: 43 scritti, 40 da scrivere. |
 | Test | **317** in 36 file, tutti verdi (22 dicembre). |
-| Dati aperti | 8 raccolte e 27 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
+| Dati aperti | 8 raccolte e 28 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
 | Storia | 80 commit al 12 dicembre 2026, dal primo del 21 ottobre 2026. |
 
 ### Gli articoli scritti e da scrivere, percorso per percorso
@@ -29,7 +29,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 |---|---|---|---|
 | Le basi | 14 | 0 | Completo per la base |
 | L'Italia che trema | 6 | 0 | Completo per la base |
-| Terremoti nella storia | 7 | 5 | Il più scoperto: i grandi terremoti uno per uno |
+| Terremoti nella storia | 8 | 4 | Il più scoperto: i grandi terremoti uno per uno |
 | Vulcani d'Italia | 2 | 2 | |
 | Case e sicurezza | 5 | 1 | |
 | La scienza di oggi | 0 | 2 | |
@@ -38,6 +38,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Cosa è stato fatto da ultimo (dicembre 2026)
 
+- **«1980, l’Irpinia»** (approvato il 22 dicembre), n. 39 della base (percorso storia, ordine 8): perché i soccorsi furono in difficoltà, chi tirò fuori le persone nei sette paesi studiati e come nacque, a tappe, la Protezione Civile. La figura (`scripts/build-irpinia1980-data.mjs`, `src/learn/figures30.tsx`, dato aperto «irpinia1980» in `copie/`) ha due viste: i tempi dei soccorsi dallo studio di de Bruycker e altri (1983, © OMS: i numeri stanno nel componente, non nei dati aperti) e i 1.394 luoghi del DBMI15; lo script vuole il file `.ods` del DBMI15 e `ne_10m_coastline.geojson` di Natural Earth. Non è stata letta la relazione della commissione d’inchiesta del 1991: l’articolo lo dice.
 - **«1976, il Friuli»** (approvato il 22 dicembre), n. 38 della base (percorso storia, ordine 7): le due fasi di maggio e settembre, l’inverno sulla costa, le faglie proposte e il «modello Friuli» della ricostruzione. La figura (`scripts/build-friuli1976-data.mjs`, `src/learn/figures29.tsx`, dato aperto «friuli1976» in `copie/`) confronta i gradi del 6 maggio e del 15 settembre con la stessa inquadratura.
 - **Paesi spostati in «Il mio comune»** (22 dicembre): in 25 comuni la storia sismica univa solo il paese di oggi e perdeva il vecchio abitato (Gibellina senza il 1968, Noto senza il 1693). Ora `scripts/build-dbmi-data.mjs` (elenco `SPOSTATI`) unisce le due schede del DBMI15 e la pagina dice dove è stato registrato ogni grado.
 
@@ -118,10 +119,9 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Prossimi passi
 
-1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 39, «1980, l’Irpinia» (proposta preparata il
-   22 dicembre in una sessione a parte). La mappa nuova dell’INGV, annunciata per il 2027, non ha ancora un comunicato
+1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 41, «2002, Molise: la scuola di San Giuliano». La mappa nuova dell’INGV, annunciata per il 2027, non ha ancora un comunicato
    ufficiale.
-2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (5 articoli), poi Vulcani d’Italia, la
+2. **Il resto della base, in ordine.** I percorsi più scoperti sono la storia (4 articoli), poi Vulcani d’Italia, la
    scienza di oggi e vivere un terremoto (2 ciascuno); «L’Italia che trema» è completa per la base.
 3. **Lavori ricorrenti:**
    - il bollettino mensile dei Campi Flegrei (avviso il mercoledì);
