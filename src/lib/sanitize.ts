@@ -181,6 +181,12 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'leg13.camera.it',
   'www.regione.sicilia.it',
   'fondazioneburri.org',
+  // Fonti di «1976, il Friuli»
+  'documenti.camera.it',
+  'openarchive.icomos.org',
+  'www.consiglio.regione.fvg.it',
+  'www.ogs.it',
+  'lexview-int.regione.fvg.it',
 ]);
 
 export function isAllowedLink(href: string): boolean {

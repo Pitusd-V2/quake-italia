@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 668 fonti in 41 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 685 fonti in 42 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -810,6 +810,29 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Orecchio, B. e altri (2021). New Results for the 1968 Belice, South Italy, Seismic Sequence: Solving the Long-Lasting Ambiguity on Causative Source. Seismological Research Letters, 92, 2364-2381 (letto il riassunto; magnitudo e profondità come riportate dai due studi seguenti) — [link](https://doi.org/10.1785/0220200277)
 - Scarfì, L., Barberi, G., Barreca, G., Musumeci, C. e Tusa, G. (2025). Insights into Western Sicily’s seismotectonics from recent seismicity and 1968 Belice mainshock ground motion simulations. Natural Hazards, 121, 5757-5780 (anche per lo studio di Di Stefano e altri, 2015, non letto direttamente) — [link](https://doi.org/10.1007/s11069-024-07009-x)
 - Di Giacomo, D. e Bondár, I. (2026). Revisiting the 1968 Belice valley (western Sicily) earthquake sequence. Annals of Geophysics, 69(1), S108 — [link](https://doi.org/10.4401/ag-9504)
+
+#### 1976, il Friuli
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1976-il-friuli.mdx)
+
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia. INGV. Schede del 6 maggio, 11 e 15 settembre 1976 — [link](https://storing.ingv.it/cfti/cfti5/quake.php?38902IT)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Scosse del 1976 in Friuli — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni del 6 maggio e del 15 settembre 1976; dati della figura — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- Protezione Civile — Il terremoto del Friuli — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-del-friuli/)
+- INGV — I terremoti del Friuli del 1976 e le sequenze multiple di terremoti, di A. Amato, M. Pignone e C. Nostro, blog INGVterremoti, 6 maggio 2016 — [link](https://ingvterremoti.com/2016/05/06/i-terremoti-del-friuli-del-1976-e-le-sequenze-multiple-di-terremoti/)
+- INGV — La scala MCS (Database Fotografico Macrosismico) — [link](https://dfm.ingv.it/?page=scale.mcs)
+- Camera dei deputati, Servizio Studi (2009). Dossier n. 67 sulla normativa antisismica e i finanziamenti statali, scheda «Friuli Venezia Giulia - 1976» — [link](https://documenti.camera.it/leg16/dossier/testi/am0065.htm)
+- Consiglio regionale del Friuli Venezia Giulia (2016). Friuli 1976-2016. Dalla ricostruzione a un nuovo modello di sviluppo, a cura di G. Baiutti, testi di F. Micelli e T. Mazzoli. Forum, Udine (lette le parti citate) — [link](https://www.consiglio.regione.fvg.it/export/sites/consiglio/pagine/4/pubblicazioni/Pubblicazioni-allegati/Friuli-1976-2016-dalla-ricostruzione-a-un-nuovo-modello-di-sviluppo.pdf)
+- Slejko, D. (2018). What science remains of the 1976 Friuli earthquake? Bollettino di Geofisica Teorica ed Applicata, 59(4), 327-350 (anche per gli studi precedenti sulle faglie, non letti direttamente) — [link](https://bgo.ogs.it/sites/default/files/pdf/bgta0224_Slejko.pdf)
+- Slejko, D., Riuscetti, M. e Cecić, I. (2018). The 1976 Friuli earthquake: lessons learned. Bollettino di Geofisica Teorica ed Applicata, 59(4), 319-326 (anche per lo studio di Rebez e altri, 2018) — [link](https://bgo.ogs.it/sites/default/files/pdf/bgta0261_Slejko.pdf)
+- Cheloni, D., D’Agostino, N., D’Anastasio, E. e Selvaggi, G. (2012). Reassessment of the source of the 1976 Friuli, NE Italy, earthquake sequence from the joint inversion of high-precision levelling and triangulation data. Geophysical Journal International, 190, 1279-1294 (letto il riassunto) — [link](https://doi.org/10.1111/j.1365-246X.2012.05561.x)
+- Patricelli, G., Poli, M. E. e Cheloni, D. (2022). Structural Complexity and Seismogenesis: The Role of the Transpressive Structures in the 1976 Friuli Earthquakes (Eastern Southern Alps, NE Italy). Geosciences, 12, 227 — [link](https://doi.org/10.3390/geosciences12060227)
+- Zamberletti, G. (2019). Friuli 1976: la gestione dell’emergenza tra i terremoti di maggio e di settembre. Bollettino di Geofisica Teorica ed Applicata, 60, supplemento 1, s9-s16 (testimonianza del commissario) — [link](https://bgo.ogs.it/sites/default/files/pdf/bgta0284_Zamberletti.pdf)
+- Carpenedo, D. (2019). Il ruolo dell’amministrazione regionale nella ricostruzione. Bollettino di Geofisica Teorica ed Applicata, 60, supplemento 1, s17-s22 — [link](https://bgo.ogs.it/sites/default/files/pdf/bgta0283_Carpenedo.pdf)
+- Riuscetti, M. (2019). Alcune considerazioni sullo stato della difesa dai terremoti in Italia dopo il terremoto del Friuli (1976). Bollettino di Geofisica Teorica ed Applicata, 60, supplemento 1, s91-s96 — [link](https://bgo.ogs.it/sites/default/files/pdf/bgta0299_Riuscetti.pdf)
+- Chiavola, E. (interventi del 1985 e 1986, ripubblicati nel 2010). Sulle strategie messe in atto dopo il terremoto del Friuli 1976. Sul sito della Regione Emilia-Romagna (testimonianza del segretario generale della ricostruzione) — [link](https://ambiente.regione.emilia-romagna.it/it/geologia/sismica/forum/EmanueleChiavola.pdf/@@download/file/Emanuele%20Chiavola.pdf)
+- Mashiko, T. (2022). Factors influencing post-earthquake reconstruction spatial transformations: an examination of the reconstruction of the historical centre in Venzone, Friuli region, Italy (1976-2006). International Planning History Society Proceedings, 19, TU Delft Open — [link](https://doi.org/10.7480/iphs.2022.1.6752)
+- Doglioni, F. (2018). ICOMOS Global Case Study Project on Reconstruction: il duomo di Venzone (letta la scheda) — [link](https://openarchive.icomos.org/id/eprint/1889)
 
 #### Terremoti e vulcani
 

@@ -989,6 +989,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'friuli1976',
+    titolo: 'Il Friuli nel 1976: i gradi d’intensità del 6 maggio e del 15 settembre, luogo per luogo',
+    articolo: '1976-il-friuli',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15 e CPTI15); coste Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Prendiamo tutti i luoghi del DBMI15 per la scossa del 6 maggio 1976 (770) e per quella delle 9:21 (ora di Greenwich) del 15 settembre (54) e li raggruppiamo in classi di grado; chi non ha un numero sta in una classe a parte. Gli epicentri delle quattro scosse più forti sono del catalogo CPTI15. La costa è ritagliata dalla linea di Natural Earth 1:10 milioni e serve solo per orientarsi. Colori, classi e inquadrature sono nostri.',
+    script: 'scripts/build-friuli1976-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',
