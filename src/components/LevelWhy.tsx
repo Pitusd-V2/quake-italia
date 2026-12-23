@@ -17,6 +17,7 @@ export function LevelWhy({ quake }: { quake: Quake }) {
   const area = volcanicArea(quake);
   const deep = quake.depthKm > DEEP_KM;
   const shallow = quake.depthKm <= SHALLOW_KM;
+  const depth = depthText(quake.depthKm, quake);
   // Il nome è salito per le soglie dei danni (o per quella del IV grado), non per la formula.
   const raised = lvl.level > levelOfIntensity(lvl.intensity);
   const step = shallow ? DAMAGE_MAG.shallowStep : 0;
@@ -26,7 +27,7 @@ export function LevelWhy({ quake }: { quake: Quake }) {
       <div className="stack-sm">
         <p>
           Il nome dice come si sente la scossa vicino all’epicentro, a circa {NEAR_KM} km: è il grado della scala Mercalli
-          che ci aspettiamo lì. Per questa scossa, di magnitudo {formatMag(quake.mag)} e a {depthText(quake.depthKm)}, la
+          che ci aspettiamo lì. Per questa scossa, di magnitudo {formatMag(quake.mag)} e {depth.startsWith('quasi') ? depth : `a ${depth}`}, la
           stima è {lvl.level === 0 ? 'sotto il II grado: quasi nessuno la sente' : `circa il grado ${roman(lvl.intensity)}`}.
           {area && (
             <>

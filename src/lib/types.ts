@@ -23,6 +23,8 @@ export interface Quake {
   lat: number;
   lon: number;
   depthKm: number;
+  /** La profondità è arrotondata al km intero e non siamo riusciti ad avere il decimale (vedi refineDepth in ingv.ts). */
+  depthRounded?: true;
   mag: number;
   magType: string;
   /** Descrizione originale INGV, es. "4 km E Bolognola (MC)". */

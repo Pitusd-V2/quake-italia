@@ -85,6 +85,13 @@ describe('anteprima di una scossa: i testi', () => {
     expect(previewOf(cf)!.level).toBe(magLevel(3.5, 2.6, cf).level);
   });
 
+  it('ai Campi Flegrei la profondità in metri entra intera nell’immagine', () => {
+    const p = previewOf(quake({ lat: 40.8257, lon: 14.1353, depthKm: 0.8, place: 'Campi Flegrei' }))!;
+    const line = p.lines.at(-1)!;
+    expect(line.text).toBe('21 novembre 2026, ore 22:58 · circa 800 metri di profondità');
+    expect(fitLine(line).chars.join('')).toBe(line.text);
+  });
+
   it('per le scosse in mare non inventa una riga con il luogo', () => {
     const p = previewOf(quake({ place: 'Tirreno Meridionale (MARE)' }))!;
     expect(p.title).toBe('Magnitudo 4,3 · Tirreno Meridionale (MARE)');

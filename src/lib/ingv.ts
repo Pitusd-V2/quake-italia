@@ -1,4 +1,5 @@
 import type { Bounds, Quake } from './types';
+import { hasFineDepth } from './describe';
 import { coarse, distanceKm } from './geo';
 import { cleanText, inRange, isLat, isLon, isSafeId } from './sanitize';
 
@@ -159,6 +160,25 @@ export async function fetchQuakes(q: QuakeQuery, signal?: AbortSignal): Promise<
   return real;
 }
 
+/**
+ * Chiedendo una sola scossa per numero (eventid), l'INGV dà la profondità arrotondata al km intero: 0,36 km diventa 0.
+ * Negli elenchi invece c'è il decimale. Dove il decimale si mostra (Campi Flegrei e Vesuvio) lo prendiamo dall'elenco
+ * dei secondi attorno alla scossa. Se non si riesce, la scossa resta segnata come arrotondata e il testo non promette
+ * una misura fine. `getJson` fa la richiesta: il sito e le anteprime dei link usano impostazioni diverse.
+ */
+export async function refineDepth(q: Quake, getJson: (url: string) => Promise<unknown>): Promise<Quake> {
+  if (!Number.isInteger(q.depthKm) || !hasFineDepth(q)) return q;
+  const t = q.time.getTime();
+  const url = buildQueryUrl({ start: new Date(t - 1000), end: new Date(t + 2000), bounds: ITALY_BOUNDS });
+  try {
+    const same = parseCollection(await getJson(url)).find((x) => x.id === q.id);
+    if (same) return { ...q, depthKm: same.depthKm };
+  } catch (err) {
+    if ((err as Error).name === 'AbortError') throw err;
+  }
+  return { ...q, depthRounded: true };
+}
+
 async function fetchFromIngv(q: QuakeQuery, signal?: AbortSignal): Promise<Quake[]> {
   let res: Response;
   try {
@@ -176,5 +196,14 @@ async function fetchFromIngv(q: QuakeQuery, signal?: AbortSignal): Promise<Quake
         : 'Il servizio INGV in questo momento non risponde. Riprova tra qualche minuto.';
     throw new IngvError(res.status, msg);
   }
-  return parseCollection(await res.json());
+  const quakes = parseCollection(await res.json());
+  if (!q.eventId) return quakes;
+  return Promise.all(
+    quakes.map((x) =>
+      refineDepth(x, async (url) => {
+        const r = await fetch(url, { signal });
+        return r.ok && r.status !== 204 ? r.json() : null;
+      }),
+    ),
+  );
 }

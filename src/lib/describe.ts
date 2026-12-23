@@ -4,7 +4,7 @@
  * e non sostituiscono le valutazioni ufficiali.
  */
 import { distanceKm, formatKm, hypocentralKm } from './geo';
-import { intensityRaw, isVolcanic } from './intensity';
+import { intensityRaw, isVolcanic, volcanicArea } from './intensity';
 import { formatMag, formatWhen } from './format';
 import { PROVINCES } from './provinces';
 import type { LatLon, Place, Quake } from './types';
@@ -75,7 +75,7 @@ export function levelOfIntensity(intensity: number): Level {
  * Il livello di una scossa: il grado Mercalli atteso a 3 km dall'epicentro, da magnitudo, profondità e (ai vulcani)
  * posizione. Senza profondità si usa 10 km, la più comune in Italia.
  */
-export function magLevel(mag: number, depthKm = 10, at?: LatLon): MagLevel & { shallow?: boolean; intensity: number } {
+export function magLevel(mag: number, depthKm = 10, at?: LatLon & { depthRounded?: true }): MagLevel & { shallow?: boolean; intensity: number } {
   const volcanic = at ? isVolcanic({ ...at, depthKm }) : false;
   const deep = depthKm > DEEP_KM;
   const intensity = Math.max(1, intensityRaw(mag, depthKm, NEAR_KM, volcanic) + (deep ? DEEP_BONUS : 0));
@@ -93,7 +93,7 @@ export function magLevel(mag: number, depthKm = 10, at?: LatLon): MagLevel & { s
   // 3,3 e 3,9, il IV grado arriva di solito a circa 5 km e la scossa si sente fino a circa 11 km (HSIT 2007–2024).
   const feel =
     idx >= 4
-      ? `È un terremoto molto superficiale (${depthText(depthKm)}): vicino all’epicentro si sente molto più forte di quanto dica la magnitudo e può causare danni, soprattutto agli edifici vecchi, come è successo a Ischia nel 2017 e ai Campi Flegrei.`
+      ? `È un terremoto molto superficiale (${depthText(depthKm, at)}): vicino all’epicentro si sente molto più forte di quanto dica la magnitudo e può causare danni, soprattutto agli edifici vecchi, come è successo a Ischia nel 2017 e ai Campi Flegrei.`
       : idx >= 1
         ? `${base.feel} È molto superficiale: si sente bene solo in un’area piccola, di pochi chilometri attorno all’epicentro.`
         : base.feel;
@@ -200,7 +200,25 @@ export function feltEstimate(q: Quake, at: LatLon): FeltEstimate {
 
 /* ---------- Profondità ---------- */
 
-export function depthText(km: number): string {
+/**
+ * Dove la profondità si scrive con un decimale. L'INGV la calcola con le reti fitte dell'Osservatorio Vesuviano e ne
+ * dichiara il margine: di solito 100–200 metri ai Campi Flegrei e circa 300 al Vesuvio (dicembre 2026). Altrove il
+ * margine è di circa 1 km, o manca (Etna): un decimale farebbe credere a una precisione che non c'è.
+ */
+const FINE_DEPTH_AREAS = ['Campi Flegrei', 'Vesuvio'];
+
+/** La scossa è dove la profondità merita il decimale. Il limite è compreso: 5 km può essere un 4,6 arrotondato. */
+export const hasFineDepth = (q: LatLon & { depthKm: number }): boolean =>
+  q.depthKm <= SHALLOW_KM && FINE_DEPTH_AREAS.includes(volcanicArea(q) ?? '');
+
+/** Es. «8 km di profondità»; ai Campi Flegrei e al Vesuvio, fino a 5 km, «circa 800 metri di profondità». */
+export function depthText(km: number, at?: LatLon & { depthRounded?: true }): string {
+  if (at && !at.depthRounded && km < SHALLOW_KM && hasFineDepth({ lat: at.lat, lon: at.lon, depthKm: km })) {
+    const tenths = Math.round(km * 10);
+    if (tenths <= 0) return 'quasi in superficie';
+    if (tenths < 10) return `circa ${tenths * 100} metri di profondità`;
+    return `circa ${String(tenths / 10).replace('.', ',')} km di profondità`;
+  }
   if (km < 1) return 'meno di 1 km di profondità';
   return `${Math.round(km)} km di profondità`;
 }

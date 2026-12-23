@@ -138,7 +138,7 @@ export function QuakeDetailPage() {
               <Layers aria-hidden="true" /> Profondità
             </dt>
             <dd>
-              {capitalize(depthText(quake.depthKm))}
+              {capitalize(depthText(quake.depthKm, quake))}
               {note && <span className="block muted">{note}</span>}
               {quake.depthKm >= 70 && (
                 <Link to="/capire/perche-l-italia-trema" className="block small">

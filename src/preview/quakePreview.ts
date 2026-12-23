@@ -4,7 +4,7 @@
  */
 import { depthText, magLevel, placeText } from '../lib/describe';
 import { formatMag, formatTime, TZ } from '../lib/format';
-import { INGV_EVENT_API, parseCollection } from '../lib/ingv';
+import { INGV_EVENT_API, parseCollection, refineDepth } from '../lib/ingv';
 import type { Quake } from '../lib/types';
 import type { OgLine } from './ogImage';
 import { magKey } from './ogLayout';
@@ -54,7 +54,7 @@ export function previewOf(q: Quake): QuakePreview | null {
   const province = /\(([A-Za-z]{2})\)\s*$/.exec(q.place)?.[1]?.toUpperCase();
   const name = province ? `${place.main} (${province})` : place.main;
   const when = `${dayFmt.format(q.time)}, ore ${formatTime(q.time)}`;
-  const depth = depthText(q.depthKm);
+  const depth = depthText(q.depthKm, q);
   const m = formatMag(mag);
   // Le scosse in mare o all'estero non hanno distanza e provincia: quella riga semplicemente non c'è.
   const details: OgLine[] = place.sub
@@ -79,13 +79,16 @@ export const quakeUrl = (id: string) => `${INGV_EVENT_API}?eventid=${id}&format=
 /** La scossa dall'INGV, o null se non c'è. La risposta è tenuta un minuto: un link condiviso da tanti pesa una volta sola. */
 export async function loadQuake(id: string): Promise<Quake | null> {
   if (!isQuakeId(id)) return null;
-  const res = await fetch(quakeUrl(id), {
-    headers: { Accept: 'application/json', 'User-Agent': 'QuakeItalia-preview/1.0 (+https://quakeitalia.it)' },
-    signal: AbortSignal.timeout(2500),
-    cf: { cacheTtl: 60, cacheEverything: true },
-  } as RequestInit);
-  if (!res.ok || res.status === 204) return null;
-  return parseCollection(await res.json()).find((q) => q.id === id) ?? null;
+  const getJson = async (url: string, timeoutMs: number): Promise<unknown> => {
+    const res = await fetch(url, {
+      headers: { Accept: 'application/json', 'User-Agent': 'QuakeItalia-preview/1.0 (+https://quakeitalia.it)' },
+      signal: AbortSignal.timeout(timeoutMs),
+      cf: { cacheTtl: 60, cacheEverything: true },
+    } as RequestInit);
+    return res.ok && res.status !== 204 ? res.json() : null;
+  };
+  const quake = parseCollection(await getJson(quakeUrl(id), 2500)).find((q) => q.id === id);
+  return quake ? refineDepth(quake, (url) => getJson(url, 1500)) : null;
 }
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

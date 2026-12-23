@@ -102,7 +102,7 @@ export function speechText(q: Quake, now: Date, home?: Place | null): string {
   const parts = [
     `${lvl.name}: terremoto di magnitudo ${formatMag(q.mag)}.`,
     `${capitalize(formatWhen(q.time, now))}, ${p.full.replace(/\bkm\b/g, 'chilometri')}.`,
-    `Profondità: ${depthText(q.depthKm).replace(/\bkm\b/g, 'chilometri')}.`,
+    `Profondità: ${depthText(q.depthKm, q).replace(/\bkm\b/g, 'chilometri')}.`,
   ];
   if (home) {
     const d = formatKm(distanceKm(home, q)).replace(/\bkm\b/g, 'chilometri');

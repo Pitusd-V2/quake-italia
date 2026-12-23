@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { buildQueryUrl, ITALY_BOUNDS, onlyWithin, parseCollection, parseIngvTime } from './ingv';
-import { distanceFrom, feltEstimate, fromPlace, levelStartMags, magLevel, placeText } from './describe';
+import { buildQueryUrl, ITALY_BOUNDS, onlyWithin, parseCollection, parseIngvTime, refineDepth } from './ingv';
+import { depthText, distanceFrom, feltEstimate, fromPlace, levelStartMags, magLevel, placeText } from './describe';
 import { coarse, distanceKm } from './geo';
 import { groupStreets } from './geocode';
 import { formatWhen, timeAgo } from './format';
@@ -106,6 +106,50 @@ describe('Da dove partono le distanze', () => {
     expect(fromPlace({ ...napoli, point: 'map' })).toBe('da casa tua');
     expect(fromPlace({ ...napoli, point: 'gps' })).toBe('da casa tua');
     expect(distanceFrom(quake({ lat: 40.84, lon: 14.14 }), { ...napoli, point: 'map' })).toBe('a 9 km da casa tua');
+  });
+});
+
+describe('Profondità a parole', () => {
+  const cf = { lat: 40.8257, lon: 14.1353 };
+  const vesuvio = { lat: 40.82, lon: 14.43 };
+  it('ai Campi Flegrei e al Vesuvio dà la misura dell’INGV, arrotondata a 100 metri', () => {
+    expect(depthText(0.82, cf)).toBe('circa 800 metri di profondità');
+    expect(depthText(0.13, vesuvio)).toBe('circa 100 metri di profondità');
+    expect(depthText(0.97, cf)).toBe('circa 1 km di profondità');
+    expect(depthText(2.12, cf)).toBe('circa 2,1 km di profondità');
+    expect(depthText(0, cf)).toBe('quasi in superficie');
+  });
+  it('altrove, o più in profondità, resta il chilometro intero', () => {
+    expect(depthText(0.8, { lat: 37.75, lon: 15 })).toBe('meno di 1 km di profondità'); // Etna
+    expect(depthText(0.8, { lat: 40.73, lon: 13.9 })).toBe('meno di 1 km di profondità'); // Ischia
+    expect(depthText(2.1, { lat: 42.8, lon: 13.1 })).toBe('2 km di profondità'); // Norcia
+    expect(depthText(5.4, cf)).toBe('5 km di profondità');
+    expect(depthText(0.8)).toBe('meno di 1 km di profondità');
+  });
+  it('per una scossa sola l’INGV arrotonda al km: il decimale si prende dall’elenco', async () => {
+    const one = quake({ id: '48315622', lat: 40.822833, lon: 14.428833, depthKm: 0 });
+    const list = {
+      features: [
+        { properties: { eventId: 48315622, time: '2026-10-20T12:00:00.950000', mag: 1 }, geometry: { coordinates: [14.428833, 40.822833, 0.4] } },
+      ],
+    };
+    const urls: string[] = [];
+    const fine = await refineDepth(one, async (url) => (urls.push(url), list));
+    expect(fine.depthKm).toBe(0.4);
+    expect(depthText(fine.depthKm, fine)).toBe('circa 400 metri di profondità');
+    expect(urls[0]).toContain('starttime=2026-10-20T11%3A59%3A59&endtime=2026-10-20T12%3A00%3A02');
+  });
+  it('se il decimale non si trova, non promette una misura fine', async () => {
+    const one = quake({ lat: 40.8257, lon: 14.1353, depthKm: 0 });
+    for (const get of [async () => null, async () => Promise.reject(new Error('rete'))]) {
+      const q = await refineDepth(one, get);
+      expect(depthText(q.depthKm, q)).toBe('meno di 1 km di profondità');
+      expect(magLevel(4.6, q.depthKm, q).feel).not.toContain('quasi in superficie');
+    }
+  });
+  it('fuori da Campi Flegrei e Vesuvio non fa richieste in più', async () => {
+    const etna = quake({ lat: 37.761, lon: 15.019, depthKm: 0 });
+    expect(await refineDepth(etna, () => Promise.reject(new Error('non deve chiamare')))).toBe(etna);
   });
 });
 
