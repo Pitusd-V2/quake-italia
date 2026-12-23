@@ -64,6 +64,13 @@ async function doiTitle(doi) {
   // «Non esiste» solo se entrambi i registri rispondono 404: se DataCite non risponde (errore di rete, limite di richieste),
   // il DOI può essere uno dei suoi e il risultato è «non verificabile ora», non un errore.
   const status = cr.status === 404 && dc.status === 404 ? 404 : dc.status === 404 ? cr.status : dc.status || cr.status;
+  if (status === 404) {
+    // Ci sono altri registri (per esempio mEDRA, usato da riviste italiane): lo dice il sistema DOI.
+    const h = await get(`https://doi.org/api/handles/${encodeURI(doi)}`, { json: true });
+    if (h.status !== 404) {
+      return { title: null, status: h.status, error: h.status === 200 ? 'esiste, in un altro registro: titolo da controllare a mano' : (h.error ?? h.status) };
+    }
+  }
   return { title: null, status, error: dc.error ?? cr.error };
 }
 

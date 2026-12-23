@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 913 fonti in 55 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 983 fonti in 59 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -752,6 +752,25 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Dipartimento della Protezione Civile (2011). La cattedrale adornata. Il restauro e le nuove opere d’arte della Chiesa Madre di San Nicolò a Noto, a cura di R. Tamburrino. De Luca Editori d’Arte — [link](https://www.protezionecivile.gov.it/static/7238a3392e69026aa11848e0a2247db8/Cattedrale_adornata.pdf)
 - Binda, L., Anzani, A. e Saisi, A. (2003). Failures due to long-term behaviour of heavy structures: the Pavia Civic Tower and the Noto Cathedral. WIT Transactions on The Built Environment, 66. WIT Press — [link](https://www.witpress.com/Secure/elibrary/papers/STR03/STR03010FU.pdf)
 
+#### 1783, la Calabria: le scosse che cambiarono il paesaggio
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1783-la-calabria.mdx)
+
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV. Scheda del terremoto del 5 febbraio 1783 (le cinque scosse, vittime, effetti sull’ambiente, ricostruzione) — [link](https://storing.ingv.it/cfti/cfti5/quake.php?02700IT)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Magnitudo ed epicentri delle scosse del 1783 — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni delle cinque scosse del 1783; dati della figura — [link](https://doi.org/10.13127/DBMI/DBMI15.4)
+- INGV — Bernardini, F. e Meletti, C., Speciale I terremoti nella storia: i Borboni di Napoli e il grande terremoto delle Calabrie del 1783, blog INGVterremoti, 19 febbraio 2014 — [link](https://ingvterremoti.com/2014/02/19/speciale-i-terremoti-nella-storia-i-borboni-di-napoli-e-il-grande-terremoto-delle-calabrie-del-1783/)
+- Hamilton, W. (1783). An account of the earthquakes which happened in Italy, from February to May 1783. Philosophical Transactions of the Royal Society of London, 73, 169–208 — [link](https://doi.org/10.1098/rstl.1783.0011)
+- Lyell, C. (1830). Principles of Geology, volume 1, prima edizione (il brano sui laghi del 1783) — [link](https://collections.lib.utah.edu/details?id=286433)
+- Jacques, E., Monaco, C., Tapponnier, P., Tortorici, L. e Winter, T. (2001). Faulting and earthquake triggering during the 1783 Calabria seismic sequence. Geophysical Journal International, 147, 499–516 — [link](https://doi.org/10.1046/j.0956-540x.2001.01518.x)
+- Cucci, L. (2022). NW-dipping versus SE-dipping causative faults of the 1783 M7.1 Southern Calabria (Italy) earthquake: The contribution from the analysis of the coseismic hydrological changes. Frontiers in Earth Science, 10, 987731 — [link](https://doi.org/10.3389/feart.2022.987731)
+- Andrenacci, C., Bello, S., Barbano, M. S., de Nardis, R., Pirrotta, C., Pietrolungo, F. e Lavecchia, G. (2023). Reappraisal and Analysis of Macroseismic Data for Seismotectonic Purposes: The Strong Earthquakes of Southern Calabria, Italy. Geosciences, 13(7), 212 — [link](https://doi.org/10.3390/geosciences13070212)
+- Barbano, M. S. e Pirrotta, C. (2014). A reappraisal of the 1783 seismic sequence and related seismogenic faults in the Calabrian Arc (southern Italy). Atti del convegno GNGTS 2014 — [link](https://gngts.ogs.it/atti/GNGTS2014/46/)
+- Tacconi Stefanelli, C., Catani, F. e Casagli, N. (2015). Geomorphological investigations on landslide dams. Geoenvironmental Disasters, 2, 21 — [link](https://doi.org/10.1186/s40677-015-0030-9)
+- Mussari, B. (2020). Tra abbandono e ricostruzione: note dai carteggi degli ufficiali impegnati in Calabria dopo il terremoto del 1783. ArcHistoR Extra, 7 — [link](https://doi.org/10.14633/AHR219)
+- Ruggieri, N. (2016). An Italian anti-seismic system of the 18th century: decay, failure modes and conservation principles. International Journal of Conservation Science, 7(SI2), 827–838 — [link](https://ijcs.ro/public/IJCS-16-SI2_05_Ruggieri.pdf)
+- Pennazzi Catalani, S. e Percoco, M. (2017). Persistence in Wealth Distribution: The Case of Calabria’s Cassa Sacra. Rivista economica del Mezzogiorno, 4, 1069–1092 (letto il riassunto) — [link](https://ideas.repec.org/a/mul/jqyfkm/doi10.1432-90207y2017i4p1069-1092.html)
+
 #### 1857, la Basilicata e Robert Mallet
 
 *Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1857-la-basilicata-e-mallet.mdx)
@@ -879,6 +898,31 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - de Bruycker, M., Greco, D., Annino, I. e altri (1983). The 1980 earthquake in southern Italy: rescue of trapped victims and mortality. Bulletin of the World Health Organization, 61(6), 1021–1025 — [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC2536241/)
 - Masi, A. e Nicodemo, G. (2022). Reconstruction, recovery and socio-economic development of the Basilicata region, southern Italy: lessons and experience after the 1980 earthquake. Bulletin of Geophysics and Oceanography, 63(4), 619-638 — [link](https://bgo.ogs.it/sites/default/files/pdf/bgo00405_Masi.pdf)
 
+#### 1997, Umbria e Marche: Assisi e la sequenza lunga
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1997-umbria-e-marche.mdx)
+
+- INGVterremoti (26 settembre 2017). I terremoti del ’900: la sequenza sismica in Umbria-Marche del 1997 — [link](https://ingvterremoti.com/2017/09/26/i-terremoti-del-900-la-sequenza-sismica-in-umbria-marche-del-1997/)
+- INGVterremoti (26 settembre 2026). L’eredità della sequenza sismica dell’Appennino umbro-marchigiano del 1997-1998: una nuova lettura per comprendere la sismicità dell’Italia centrale — [link](https://ingvterremoti.com/2026/09/26/leredita-della-sequenza-sismica-dellappennino-umbro-marchigiano-del-1997-1998-una-nuova-lettura-per-comprendere-la-sismicita-dellitalia-centrale/)
+- Dipartimento della Protezione Civile — Umbria-Marche: il terremoto infinito (PDF) — [link](https://servizio-nazionale.protezionecivile.gov.it/static/bad913a188b9bbee4f32737632b88aa0/umbria-marche.pdf)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni di cinque scosse di settembre e ottobre 1997 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- INGV, ASMI (Archivio Storico Macrosismico Italiano) — Scheda del terremoto del 26 settembre 1997, ore 9.40 UTC (vittime e feriti) — [link](https://emidius.mi.ingv.it/ASMI/event/19970926_0940_000)
+- GNDT, SSN e ING (1997). Rilievo macrosismico degli effetti dei terremoti del 26 settembre 1997 e seguenti, aggiornamento del 20 ottobre 1997 — [link](https://emidius.mi.ingv.it/GNDT/T19970926/rilievo1020.html)
+- Decreto-legge 30 gennaio 1998, n. 6, convertito dalla legge 30 marzo 1998, n. 61 (letti gli articoli 1 e 2, nel testo in vigore dal 2008) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1998-01-30;6)
+- Regione Umbria, Moretti, A. (2017). Ricostruzione post sisma 1997 (diapositive) — [link](https://consiglio.regione.umbria.it/sites/default/files/pdf_eventi/Ricostruzione%20post%20sisma%201997.pdf)
+- Cattaneo, M. e altri. Analisi della sismicità recente dell’Appennino umbro-marchigiano. Parte I. GNDT — [link](https://emidius.mi.ingv.it/GNDT2/Pubblicazioni/Cattaneo_Marcellini/Parte_I_Cattaneo.pdf)
+- Chiaraluce, L. e altri (2004). Complex Normal Faulting in the Apennines Thrust-and-Fold Belt: The 1997 Seismic Sequence in Central Italy. Bulletin of the Seismological Society of America, 94(1), 99-116 (letto il riassunto) — [link](https://doi.org/10.1785/0120020052)
+- Miller, S. A. e altri (2004). Aftershocks driven by a high-pressure CO2 source at depth. Nature, 427, 724-727 (letto il riassunto) — [link](https://doi.org/10.1038/nature02251)
+- Antonioli, A., Piccinini, D., Chiaraluce, L. e Cocco, M. (2005). Fluid flow and seismicity pattern: Evidence from the 1997 Umbria-Marche (central Italy) seismic sequence. Geophysical Research Letters, 32(10) (letto il riassunto) — [link](https://doi.org/10.1029/2004GL022256)
+- Croci, G. e Viskovic, A. (1999). The use of aramid fibres in the restoration of the Basilica of St. Francis of Assisi. WIT Transactions on the Built Environment, 39 — [link](https://www.witpress.com/Secure/elibrary/papers/STR99/STR99050FU.pdf)
+- Arcidiacono, V., Cimellaro, G. P., Piermarini, E. e Ochsendorf, J. (2016). The Dynamic Behavior of the Basilica of San Francesco in Assisi Using Simplified Analytical Models. International Journal of Architectural Heritage, 10(7), 938-953 — [link](https://doi.org/10.1080/15583058.2016.1158333)
+- Basile, G. (2009). Il digitale nel restauro. DigItalia, 1, 24-43 — [link](https://digitalia.cultura.gov.it/article/download/265/2044)
+- Basile, G. (2012). Giotto com’era. DigItalia, VII(1), da p. 129 — [link](https://digitalia.cultura.gov.it/article/download/543/382)
+- INGVterremoti (26 settembre 2025). Colfiorito 1997. Quel terremoto che cambiò la macrosismologia e il nostro modo di lavorare — [link](https://ingvterremoti.com/2025/09/26/colfiorito-1997-quel-terremoto-che-cambio-la-macrosismologia-e-il-nostro-modo-di-lavorare/)
+- ACI Prensa (10 aprile 2006). Restauran frescos de la Basílica de Asís destruidos en terremoto — [link](https://www.ewtnnews.com/es/mundo/espana/restauran-frescos-de-la-basilica-de-asis-destruidos-en-terremoto)
+- The Art Newspaper (26 dicembre 2025). AI to reconstruct shattered Cimabue fresco — [link](https://www.theartnewspaper.com/2025/12/26/ai-to-reconstruct-shattered-cimabue-fresco)
+
 #### 2002, Molise: la scuola di San Giuliano
 
 *Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/2002-molise.mdx)
@@ -988,6 +1032,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - INGV, Osservatorio Vesuviano — Vesuvio, stato attuale (bollettino di ottobre 2026) — [link](https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico/vesuvio/vesuvio-stato-attuale)
 - INGV, Osservatorio Vesuviano — Sala di Monitoraggio — [link](https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico-2/infrastrutture/sala-monitoraggio)
 - INGV, Osservatorio Etneo — La Sala Operativa — [link](https://www.ct.ingv.it/monitoraggio-e-sorveglianza/la-sala-operativa)
+- Protezione Civile — Vulcani d’Italia: Ischia — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/ischia/)
 - Protezione Civile — Rischio vulcanico: attività (chi sorveglia, livelli di allerta, Commissione Grandi Rischi) — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/attivita/)
 - Protezione Civile — Rischio vulcanico: i vulcani in Italia, con le schede di Vesuvio, Etna, Stromboli, Vulcano, Ischia, Colli Albani e vulcani sottomarini — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/)
 - Azzaro, R., Pucci, S., Nappi, R., De Martini, P. M., Branca, S. e altri (gruppo EMERGEO) — La fagliazione superficiale prodotta dal terremoto etneo del 26 dicembre 2018, Mw 4.9, blog INGVterremoti, 6 marzo 2019 — [link](https://ingvterremoti.com/2019/03/06/la-fagliazione-superficiale-prodotta-dal-terremoto-etneo-del-26-dicembre-2018-mw-4-9/)
@@ -1073,6 +1118,29 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Tringali, G. e altri (2023). Aseismic creep and gravitational sliding on the lower eastern flank of Mt. Etna. Tectonophysics, 856, 229829 — [link](https://doi.org/10.1016/j.tecto.2023.229829)
 - Tringali, G., Bella, D., Livio, F. A. e altri (2025). New paleoseismological and morphotectonic investigations along the 2018 surface ruptures of the Fiandaca Fault. Solid Earth, 16, 1473–1491 — [link](https://doi.org/10.5194/se-16-1473-2025)
 - Azzaro, R., Barbano, M. S., Musumeci, D. e Orefice, G. (2026). The March 1952 seismic sequence at Mt. Etna volcano (Italy). Journal of Seismology, 30(2), 33 — [link](https://doi.org/10.1007/s10950-026-10382-8)
+
+#### Ischia: perché una scossa piccola può fare tanti danni
+
+*Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/ischia-vulcano-e-terremoti.mdx)
+
+- INGVterremoti (27 luglio 2018). Ciuccarelli, C. e Mariotti, D., I terremoti nella storia: 28 luglio 1883, la catastrofe di Casamicciola sull’isola d’Ischia — [link](https://ingvterremoti.com/2018/07/27/i-terremoti-nella-storia-28-luglio-1883-la-catastrofe-di-casamicciola-sullisola-dischia/)
+- INGVterremoti (21 agosto 2022). Cinque anni dal terremoto di Casamicciola del 21 agosto 2017 — [link](https://ingvterremoti.com/2022/08/21/cinque-anni-dal-terremoto-di-casamicciola-del-21-agosto-2017/)
+- Gruppo di Lavoro INGV sul terremoto dell’isola di Ischia (2017). Rapporto di sintesi preliminare sul Terremoto dell’isola d’Ischia (Casamicciola) M 4.0 del 21 agosto 2017. INGV — [link](https://doi.org/10.5281/zenodo.886045)
+- Azzaro, R., Del Mese, S., Graziani, L. e altri (2017). QUEST – Rilievo macrosismico per il terremoto dell’isola di Ischia del 21 agosto 2017. Rapporto finale. INGV — [link](https://doi.org/10.5281/zenodo.886047)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Dati della figura — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia e nell’area Mediterranea. INGV — [link](https://doi.org/10.6092/ingv.it-cfti5)
+- INGV Osservatorio Vesuviano. Ischia, inquadramento — [link](https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico/ischia-3/ischia-inquadramento)
+- INGV Osservatorio Vesuviano (2026). Bollettino di sorveglianza di Ischia, novembre 2026 — [link](https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-ischia/anno-2026-2/2101-bollettino-mensile-ischia-2026-11/file)
+- INGV Osservatorio Vesuviano. Ischia, stato attuale (letta il 23 dicembre 2026) — [link](https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico/ischia-3/ischia-stato-attuale)
+- Protezione Civile. Vulcani d’Italia: Ischia — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/ischia/)
+- Protezione Civile. Rischio vulcanico, attività: i livelli di allerta — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/attivita/)
+- Commissario straordinario per Ischia (21 gennaio 2025). Memoria per l’audizione alla Camera dei deputati, Commissioni V e VIII — [link](https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.54044.21-01-2025-10-24-24.650.pdf)
+- Carlino, S., Pino, N. A., Tramelli, A., De Novellis, V. e Convertito, V. (2021). A common source for the destructive earthquakes in the volcanic island of Ischia (Southern Italy): insights from historical and recent seismicity. Natural Hazards, 108, 177–201 — [link](https://doi.org/10.1007/s11069-021-04675-z)
+- Selva, J. e altri (2021). The Seismicity of Ischia Island, Italy: An Integrated Earthquake Catalogue From 8th Century BC to 2019 and Its Statistical Properties. Frontiers in Earth Science, 9, 629736 — [link](https://doi.org/10.3389/feart.2021.629736)
+- Mancini, M. e altri (2021). Seismic microzonation in a complex volcano-tectonic setting: the case of northern and western Ischia Island (southern Italy). Italian Journal of Geosciences, 140(3), 382–408 — [link](https://doi.org/10.3301/IJG.2021.10)
+- Nappi, R. e altri (2026). Modelling the Source of 2017 Casamicciola Earthquake (Ischia Island, Italy): A Critical Review and New Insights into the Interaction Between Volcanic and Tectonic Processes. Surveys in Geophysics, 47, 1735–1773 — [link](https://doi.org/10.1007/s10712-026-09969-0)
+- Trasatti, E. e altri (2019). Magma Degassing as a Source of Long-Term Seismicity at Volcanoes: The Ischia Island (Italy) Case. Geophysical Research Letters, 46, 14421–14429 (letto il riassunto) — [link](https://doi.org/10.1029/2019GL085371)
 
 #### Perché gli edifici crollano
 
@@ -1205,6 +1273,31 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Regione Marche — Piani comunali, allegato 4: esempi di cartellonistica delle aree di emergenza (2026) — [link](https://www.regione.marche.it/portals/0/Protezione_Civile/Piani-Comunali/2026/Allegato_4_Esempi_cartellonistica_aree_emergenza.pdf)
 - Comune di Firenze — Indagine Nuovo Piano Protezione Civile (gennaio-febbraio 2024) — [link](https://amministrazionetrasparente.comune.fi.it/system/files/2025-07/Indagine%20Nuovo%20Piano%20Protezione%20Civile.pdf)
 - Quagliarini, E., Lucesoli, M. e Bernardini, G. (2021). How to create seismic risk scenarios in historic built environment using rapid data collection and managing. Journal of Cultural Heritage, 48, 93–105 — [link](https://doi.org/10.1016/j.culher.2020.12.007)
+
+#### L’assicurazione contro i terremoti: è obbligatoria?
+
+*Case e sicurezza* · [leggi l’articolo](contenuti/articoli/assicurazione-contro-i-terremoti.mdx)
+
+- Legge 30 dicembre 2023, n. 213, articolo 1, commi 101-111: l’obbligo per le imprese (Normattiva, testo in vigore) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-30;213~art1)
+- Decreto 30 gennaio 2025, n. 18, dei Ministeri dell’Economia e delle Imprese, articoli 3, 6 e 7: definizione di sisma, scoperto, limiti (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto:2025-01-30;18)
+- Decreto-legge 31 marzo 2025, n. 39, convertito dalla legge 78/2025, articolo 1: le scadenze per grandi, medie e piccole imprese (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-03-31;39)
+- Ministero delle Imprese e del Made in Italy — Polizze per rischi catastrofali (Cat Nat), pagina aggiornata al 26 novembre 2026 — [link](https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/assicurazioni/polizze-per-rischi-catastrofali)
+- Ministero delle Imprese e del Made in Italy — Polizze catastrofali: risposte alle domande frequenti — [link](https://www.mimit.gov.it/it/assistenza/domande-frequenti/polizze-catastrofali-risposte-alle-domande-frequenti-faq)
+- Presidenza del Consiglio dei Ministri — Comunicato stampa del Consiglio dei Ministri n. 203, 22 dicembre 2026 — [link](https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-203/33353)
+- Codice civile, articoli 1882, 1912 e 1913, sul contratto di assicurazione (Normattiva; il link apre l’articolo 1912) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1912)
+- Decreto-legge 29 dicembre 2023, n. 212, convertito dalla legge 17/2024, articolo 2, comma 2: l’obbligo legato al superbonus (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-29;212~art2)
+- Agenzia delle Entrate — Premi di assicurazione, guida per la dichiarazione dei redditi 2026 — [link](https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Premi_di_assicurazione.pdf/2479e407-3f4e-8c51-c7b9-1a3701d60d7f)
+- Decreto legislativo 19 giugno 2026, n. 117, testo unico delle imposte sui redditi, articolo 14 (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117)
+- Legge 18 marzo 2025, n. 40, sulla ricostruzione dopo le calamità, articoli 9, 11, 12 e 26 (Normattiva; il link apre l’articolo 26) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-03-18;40~art26)
+- Camera dei deputati — Disegno di legge di bilancio 2027, A.C. 3174-bis, comma 779, approvato il 22 dicembre 2026 e trasmesso al Senato — [link](https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis)
+- Decreto-legge 15 maggio 2012, n. 59, articolo 2, poi soppresso dalla legge 100/2012 (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2012-05-15;59~art2)
+- IVASS (2026). Rapporto sui rischi da catastrofi naturali e di sostenibilità, agosto 2026, con i dati di fine 2024 — [link](https://www.ivass.it/pubblicazioni-e-statistiche/pubblicazioni/stabilita-finanziaria/2026/2026-rischi-cat-nat-sost/Rischi_cat_nat_e_sost_IV_monitoraggio_annuale_2026.pdf)
+- IVASS (2026). Seconda indagine sulle polizze a copertura dei rischi catastrofali, giugno 2026 — [link](https://www.ivass.it/consumatori/azioni-tutela/indagini-tematiche/documenti/2026/IVASS_Secondo_Report_analisi_polizze_con_rischi_catastrofali_Giugno_2026.pdf)
+- IVASS (18 giugno 2026). Relazione sull’attività svolta nell’anno 2025: polizze catastrofali delle imprese a fine aprile 2026 — [link](https://www.ivass.it/pubblicazioni-e-statistiche/pubblicazioni/relazione-annuale/2026/Relazione_annuale_2025.pdf)
+- IVASS. Prezzi effettivi delle polizze catastrofali: nota sui contratti nati prima dell’obbligo — [link](https://www.ivass.it/pubblicazioni-e-statistiche/statistiche/prezzi-effettivi-polizze-cat-nat/index.html)
+- Cesari, R. e D’Aurizio, L. (2019, aggiornato nel 2020). Calamità naturali e coperture assicurative: valutazione dei rischi e policy options per il caso italiano. IVASS, Quaderno n. 13 (opinioni degli autori) — [link](https://www.ivass.it/pubblicazioni-e-statistiche/pubblicazioni/quaderni/2019/iv13/Quaderno_13.pdf)
+- Gizzi, F. T., Porrini, D. e De Masi, F. (2021). Building a Natural Hazard Insurance System (NHIS): The Long-lasting Italian Case. Sustainability, 13(21), 12269 (letto il riassunto) — [link](https://doi.org/10.3390/su132112269)
+- INGV — Servizio eventi (FDSN): le scosse del 20 e del 29 maggio 2012 — [link](https://webservices.ingv.it/fdsnws/event/1/)
 
 #### Satelliti e GPS: vedere la terra che si muove
 

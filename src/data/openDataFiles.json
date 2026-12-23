@@ -376,6 +376,21 @@
       "richiesta": "https://servizio-nazionale.protezionecivile.gov.it/it/approfondimento/piani-di-protezione-civile-comunali-dati-di-dettaglio/",
       "byte": 1421
     },
+    "calabria1783": {
+      "scaricato": "2026-12-23",
+      "richiesta": null,
+      "byte": 23583
+    },
+    "ischia": {
+      "scaricato": "2026-12-23",
+      "richiesta": null,
+      "byte": 3202
+    },
+    "umbriamarche1997": {
+      "scaricato": "2026-12-23",
+      "richiesta": null,
+      "byte": 63142
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

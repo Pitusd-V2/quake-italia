@@ -1183,6 +1183,48 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'calabria1783',
+    titolo: 'La Calabria nel 1783: i gradi d’intensità delle cinque scosse principali, luogo per luogo',
+    articolo: '1783-la-calabria',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15 e CPTI15); coste Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Prendiamo tutti i luoghi del DBMI15 per le scosse del 5, 6 e 7 febbraio, del 1º marzo e del 28 marzo 1783 e li raggruppiamo in classi di grado; chi non ha un numero sta in una classe a parte. Epicentro e magnitudo delle tre scosse più forti sono del catalogo CPTI15. La costa è ritagliata dalla linea di Natural Earth 1:10 milioni e serve solo per orientarsi. Colori, classi e inquadratura sono nostri.',
+    script: 'scripts/build-calabria1783-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'ischia',
+    titolo: 'Ischia: i gradi d’intensità del 28 luglio 1883 e del 21 agosto 2017, luogo per luogo',
+    articolo: 'ischia-vulcano-e-terremoti',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0; coste Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Prendiamo tutti i luoghi del DBMI15 per le due scosse e li raggruppiamo in classi di grado; chi non ha un numero sta in una classe a parte. La mappa mostra solo l’isola, il file tutti i luoghi. I due studi usano scale diverse (MCS per il 1883, EMS-98 per il 2017): non li convertiamo. La costa è ritagliata dalla linea di Natural Earth 1:10 milioni, molto semplificata per un’isola piccola. Colori, classi e inquadratura sono nostri.',
+    script: 'scripts/build-ischia-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'umbriamarche1997',
+    titolo: 'Umbria e Marche nel 1997: i gradi d’intensità di cinque scosse, luogo per luogo',
+    articolo: '1997-umbria-e-marche',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15 e CPTI15)',
+    },
+    calcolo:
+      'Prendiamo tutti i luoghi del DBMI15 per le due scosse del 26 settembre e per quelle del 3, 6 (7 ottobre, ora italiana) e 14 ottobre 1997 e li raggruppiamo in classi di grado; chi non ha un numero sta in una classe a parte. Epicentro e magnitudo delle tre scosse più forti sono del catalogo CPTI15. Colori, classi e inquadratura sono nostri.',
+    script: 'scripts/build-umbriamarche1997-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

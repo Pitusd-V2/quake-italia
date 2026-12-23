@@ -15,6 +15,27 @@ export interface Correzione {
 export const CORREZIONI: Correzione[] = [
   {
     data: '2026-12-23',
+    pagina: 'Terremoti e vulcani',
+    link: '/capire/terremoti-e-vulcani',
+    prima: 'Diceva che per Ischia il livello di allerta è in preparazione.',
+    ora: 'La pagina della Protezione Civile su Ischia indica il verde; altre sue pagine dicono che i livelli specifici per l’isola sono ancora in preparazione.',
+  },
+  {
+    data: '2026-12-23',
+    pagina: 'Frane e terremoti',
+    link: '/capire/frane-e-terremoti',
+    prima: 'Diceva che dopo il terremoto della Calabria del 1783 partì «la prima missione scientifica» per rilevare i danni.',
+    ora: 'Partì una delle prime: il catalogo dell’INGV (CFTI5Med) la presenta come uno dei primi esempi.',
+  },
+  {
+    data: '2026-12-23',
+    pagina: 'Le faglie: come si rompe la crosta',
+    link: '/capire/le-faglie',
+    prima: 'Dava per certo che il terremoto della Calabria del 1783 avesse rotto la superficie lungo la faglia.',
+    ora: 'L’interpretazione è discussa: i diversi modelli sono in «1783, la Calabria».',
+  },
+  {
+    data: '2026-12-23',
     pagina: 'Il mio comune',
     link: '/il-mio-comune',
     prima: 'Diceva che ogni Comune ha un piano di protezione civile.',

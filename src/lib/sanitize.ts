@@ -227,6 +227,20 @@ export const ALLOWED_LINK_HOSTS = new Set([
   // Fonti di «Il piano di protezione civile del tuo Comune»
   'amministrazionetrasparente.comune.fi.it',
   'www.comune.pozzuoli.na.it',
+  // Fonti di «1783, la Calabria»: Lyell scansionato (Università dello Utah), riassunto di uno studio, rivista di conservazione
+  'collections.lib.utah.edu',
+  'ideas.repec.org',
+  'ijcs.ro',
+  // Fonti di «1997, Umbria e Marche»: Regione Umbria, rivista DigItalia sul restauro, cronaca
+  'consiglio.regione.umbria.it',
+  'digitalia.cultura.gov.it',
+  'www.ewtnnews.com',
+  'www.theartnewspaper.com',
+  // Fonti di «L’assicurazione contro i terremoti»: Ministero delle Imprese, Governo, IVASS, Agenzia delle Entrate
+  'www.mimit.gov.it',
+  'www.governo.it',
+  'www.ivass.it',
+  'www.agenziaentrate.gov.it',
 ]);
 
 export function isAllowedLink(href: string): boolean {

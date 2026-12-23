@@ -63,21 +63,21 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 28 | I grandi terremoti della storia d’Italia | Quali sono stati i più forti? | Riscritto: `grandi-terremoti-della-storia` (4/12/2026) | ✅ ★ |
 | 29 | 1456, l’Italia centro-meridionale | Il più grande terremoto dell’Appennino? | CFTI5Med | 🆕 |
 | 30 | 1693, il Val di Noto | Perché tante città della Sicilia sud-orientale sono state ricostruite in stile barocco? | Scritto: `1693-il-val-di-noto` (19/12/2026), approvato; ordine 3 del percorso; figura da DBMI15 con 3 viste | ✅ ★ |
-| 31 | 1783, la Calabria | Una sequenza che cambiò il paesaggio | CFTI5Med | 🆕 |
-| 32 | 1857, la Basilicata e Robert Mallet | Come si studia un terremoto senza strumenti, e cosa capì Mallet nel 1857? | Scritto: `1857-la-basilicata-e-mallet` (19/12/2026), approvato; ordine 4 del percorso; figura da DBMI15 e CPTI15 con 3 viste | ✅ ★ |
-| 33 | 1883, Casamicciola | Perché a Ischia una scossa «piccola» fu un disastro? | ASMI (INGV); CFTI5Med | 🆕 |
-| 34 | 1908, Messina e Reggio Calabria | Cosa sappiamo della faglia del 1908, e perché si discute ancora? | Scritto: `1908-messina-e-reggio-calabria` (21/12/2026), approvato; ordine 5 del percorso; figura da DBMI15 e misure di Loperfido (1909) con 2 viste | ✅ ★ |
-| 35 | 1915, Avezzano | La Marsica rasa al suolo | Scritto: `1915-avezzano` (23/12/2026), approvato; ordine 6 del percorso; figura da DBMI15 con 2 viste (la Marsica, tutti i luoghi) | ✅ |
+| 31 | 1783, la Calabria | Una sequenza che cambiò il paesaggio | Scritto: `1783-la-calabria` (23/12/2026), approvato; ordine 4 del percorso; figura da DBMI15 con 5 viste (le scosse una alla volta) | ✅ |
+| 32 | 1857, la Basilicata e Robert Mallet | Come si studia un terremoto senza strumenti, e cosa capì Mallet nel 1857? | Scritto: `1857-la-basilicata-e-mallet` (19/12/2026), approvato; ordine 5 del percorso; figura da DBMI15 e CPTI15 con 3 viste | ✅ ★ |
+| 33 | 1883, Casamicciola | Perché a Ischia una scossa «piccola» fu un disastro? | Confluito nel n. 51, `ischia-vulcano-e-terremoti` | ✅ |
+| 34 | 1908, Messina e Reggio Calabria | Cosa sappiamo della faglia del 1908, e perché si discute ancora? | Scritto: `1908-messina-e-reggio-calabria` (21/12/2026), approvato; ordine 6 del percorso; figura da DBMI15 e misure di Loperfido (1909) con 2 viste | ✅ ★ |
+| 35 | 1915, Avezzano | La Marsica rasa al suolo | Scritto: `1915-avezzano` (23/12/2026), approvato; ordine 7 del percorso; figura da DBMI15 con 2 viste (la Marsica, tutti i luoghi) | ✅ |
 | 36 | 1930, Irpinia e Vulture | *(da valutare)* | CFTI5Med | 🆕 |
-| 37 | 1968, il Belice | Cosa successe in una zona che si credeva tranquilla, e perché ricostruire durò così tanto? | Scritto: `1968-il-belice` (22/12/2026), approvato; ordine 6 del percorso; figura da DBMI15 con 2 viste (le sei scosse, i paesi spostati) | ✅ ★ |
-| 38 | 1976, il Friuli | Il «modello Friuli» della ricostruzione | Scritto: `1976-il-friuli` (22/12/2026), approvato; ordine 7 del percorso; figura da DBMI15 con 2 viste (6 maggio, 15 settembre) | ✅ ★ |
-| 39 | 1980, l’Irpinia | Come è nata la Protezione Civile | Scritto: `1980-l-irpinia` (22/12/2026), approvato; ordine 8 del percorso; figura con 2 viste (tempi dei soccorsi da de Bruycker e altri, 1983; mappa da DBMI15) | ✅ ★ |
-| 40 | 1997, Umbria e Marche | La basilica di Assisi e la sequenza lunga | INGV; Protezione Civile | 🆕 |
-| 41 | 2002, Molise: la scuola di San Giuliano | Perché a San Giuliano il terremoto fu così forte, perché crollò la scuola, e cosa cambiò per le scuole? | Scritto: `2002-molise` (22/12/2026), approvato; ordine 9 del percorso; figura da DBMI15 con 2 viste (i paesi intorno, dentro il paese) | ✅ ★ |
-| 42 | 2009, L’Aquila | Cosa sappiamo, scientificamente, di quella sequenza | Scritto: `2009-l-aquila` (23/12/2026), approvato; ordine 10 del percorso; figura da INGV con 2 viste (la mappa delle scosse, il calendario) | ✅ ★ |
-| 43 | 2012, l’Emilia | Capannoni, liquefazione e faglie sepolte | Scritto: `2012-l-emilia` (23/12/2026), approvato; ordine 11 del percorso; figura con 2 viste (le scosse da INGV, lo schema del capannone) | ✅ ★ |
-| 44 | 2016–2017, il Centro Italia | Perché i terremoti forti furono tanti, e non uno solo? | Scritto: `2016-2017-il-centro-italia` (23/12/2026), approvato; ordine 12 del percorso; figura da DBMI15 e INGV con 2 viste (gli effetti, le scosse) | ✅ ★ |
-| 45 | 2017, Ischia | Una scossa di Mw 3,9 e due vittime: perché | INGV | 🆕 |
+| 37 | 1968, il Belice | Cosa successe in una zona che si credeva tranquilla, e perché ricostruire durò così tanto? | Scritto: `1968-il-belice` (22/12/2026), approvato; ordine 8 del percorso; figura da DBMI15 con 2 viste (le sei scosse, i paesi spostati) | ✅ ★ |
+| 38 | 1976, il Friuli | Il «modello Friuli» della ricostruzione | Scritto: `1976-il-friuli` (22/12/2026), approvato; ordine 9 del percorso; figura da DBMI15 con 2 viste (6 maggio, 15 settembre) | ✅ ★ |
+| 39 | 1980, l’Irpinia | Come è nata la Protezione Civile | Scritto: `1980-l-irpinia` (22/12/2026), approvato; ordine 10 del percorso; figura con 2 viste (tempi dei soccorsi da de Bruycker e altri, 1983; mappa da DBMI15) | ✅ ★ |
+| 40 | 1997, Umbria e Marche | La basilica di Assisi e la sequenza lunga | Scritto: `1997-umbria-e-marche` (23/12/2026), approvato; ordine 11 del percorso; figura da DBMI15 con 5 viste (le scosse di settembre e ottobre) | ✅ |
+| 41 | 2002, Molise: la scuola di San Giuliano | Perché a San Giuliano il terremoto fu così forte, perché crollò la scuola, e cosa cambiò per le scuole? | Scritto: `2002-molise` (22/12/2026), approvato; ordine 12 del percorso; figura da DBMI15 con 2 viste (i paesi intorno, dentro il paese) | ✅ ★ |
+| 42 | 2009, L’Aquila | Cosa sappiamo, scientificamente, di quella sequenza | Scritto: `2009-l-aquila` (23/12/2026), approvato; ordine 13 del percorso; figura da INGV con 2 viste (la mappa delle scosse, il calendario) | ✅ ★ |
+| 43 | 2012, l’Emilia | Capannoni, liquefazione e faglie sepolte | Scritto: `2012-l-emilia` (23/12/2026), approvato; ordine 14 del percorso; figura con 2 viste (le scosse da INGV, lo schema del capannone) | ✅ ★ |
+| 44 | 2016–2017, il Centro Italia | Perché i terremoti forti furono tanti, e non uno solo? | Scritto: `2016-2017-il-centro-italia` (23/12/2026), approvato; ordine 15 del percorso; figura da DBMI15 e INGV con 2 viste (gli effetti, le scosse) | ✅ ★ |
+| 45 | 2017, Ischia | Una scossa di Mw 3,9 e due vittime: perché | Confluito nel n. 51, `ischia-vulcano-e-terremoti` | ✅ |
 | 46 | 2022, la costa marchigiana | Un terremoto in mare, sentito in mezza Italia | INGV | 🆕 |
 | 82 | Il processo «Grandi Rischi» | Cosa è successo davvero dopo L’Aquila? | Sentenze; *(da individuare: analisi scientifiche)* | 🆕 (spostato da «Vivere un terremoto» il 25/11/2026) |
 
@@ -89,7 +89,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 48 | Campi Flegrei | Cosa sta succedendo a Pozzuoli? | Riscritto: `campi-flegrei` (5/12/2026) | ✅ ★ |
 | 49 | Il Vesuvio | Cosa prevede il piano di emergenza? | Scritto: `il-vesuvio-il-piano-di-emergenza` (23/12/2026), approvato; ordine 3 del percorso; figura con 2 viste (chi accoglie chi, il percorso) | ✅ ★ |
 | 50 | L’Etna: i terremoti dei fianchi | Perché a Fleri tanti danni con una scossa di Mw 4,9? | Scritto: `l-etna-i-terremoti-dei-fianchi` (23/12/2026), approvato; ordine 4 del percorso; figura da DBMI15 con 2 viste (il 2018, la storia) | ✅ ★ |
-| 51 | Ischia, vulcano e terremoti | Cosa c’è sotto Casamicciola? | INGV | 🆕 |
+| 51 | Ischia, vulcano e terremoti | Cosa c’è sotto Casamicciola? | Scritto: `ischia-vulcano-e-terremoti` (23/12/2026), approvato; ordine 5 del percorso; raccoglie anche i n. 33 e 45; figura da DBMI15 con 2 viste (1883, 2017) | ✅ |
 | 52 | Stromboli e lo tsunami del 2002 | Un vulcano può causare uno tsunami? | INGV *(da individuare)* | 🆕 |
 | 53 | Il Marsili | Il vulcano sottomarino tra paure e dati | INGV *(da individuare)* | 🆕 |
 | 54 | I Colli Albani e i vulcani «dormienti» | Ci sono vulcani attivi vicino a Roma? | INGV *(da individuare)* | 🆕 |
@@ -109,7 +109,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | 61 | IT-alert | Cosa mi arriva sul telefono, e quando? | Scritto: `it-alert` (23/11/2026); ricontrollare maremoto e Stromboli a gennaio 2027 | ✅ ★ |
 | 62 | Allerta precoce (early warning) | Come funziona l’allerta in Giappone e sui telefoni Android, e quanto ci si può contare? | Scritto: `allerta-sismica-precoce` (25/11/2026); ricontrollare gli avvisi Android in Italia nel 2027 | ✅ ★ |
 | 63 | Il piano di protezione civile del tuo Comune | Dove vado dopo una scossa forte? | Scritto: `il-piano-del-comune` (23/12/2026), approvato; ordine 6 del percorso; figura con 2 viste (cosa cercare, chi ha un piano) | ✅ |
-| 64 | L’assicurazione contro i terremoti | È obbligatoria? Per chi? | Norme in vigore *(da verificare al momento della scrittura)* | 🆕 |
+| 64 | L’assicurazione contro i terremoti | È obbligatoria? Per chi? | Scritto: `assicurazione-contro-i-terremoti` (23/12/2026), approvato; ordine 7 del percorso; schema con 2 viste (chi sì e chi no, da quando). Prima di pubblicare: ricontrollare Gazzetta Ufficiale e Senato | ✅ |
 
 ## 6. La scienza di oggi — `scienza`
 
@@ -142,7 +142,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 |---|---|---|---|---|
 | 78 | Il «mal da terremoto» | Perché sento tremare anche quando è fermo? | Miwa et al. (2021); Honma et al. (2012); 10 fonti | ✅ ★ |
 | 79 | Paura, ansia e sonno dopo un terremoto | È normale non dormire per settimane? | Scritto: `paura-ansia-e-sonno` (23/12/2026), approvato; ordine 2 del percorso; figura con 2 viste (prima e dopo, la distanza) | ✅ ★ |
-| 80 | Come parlare di terremoti ai bambini | Cosa dire, e cosa non dire? | Protezione Civile; *(da individuare)* | 🆕 |
+| 80 | Come parlare di terremoti ai bambini | Cosa dire, e cosa non dire? | Protezione Civile; *(da individuare)*; rimandato dal titolare il 23/12/2026 | 🆕 |
 | 81 | Anziani e persone con disabilità | Come prepararsi se non ci si muove facilmente? | Scritto: `anziani-e-disabilita` (23/12/2026), approvato; ordine 3 del percorso; figura con 3 viste (L’Aquila, prima della scossa, se aiuti) | ✅ ★ |
 
 ---
