@@ -1101,6 +1101,60 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'satelliti',
+    titolo: 'La scossa del 24 agosto 2016 vista dalle stazioni GPS',
+    articolo: 'satelliti-e-gps',
+    fonte: {
+      nome: 'RING Working Group (2016). Combined static GPS offsets of the 2016 Mw 6.0 Amatrice (Central Italy) earthquake [Data set]. Zenodo, https://doi.org/10.5281/zenodo.7129160',
+      url: 'https://doi.org/10.5281/zenodo.7129160',
+      licenza: 'CC BY 4.0 (spostamenti GPS); immagine radar di Marinkovic e Larsen CC0 (https://doi.org/10.5281/zenodo.61133), con dati Copernicus Sentinel modificati (2016); coste Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Prendiamo gli spostamenti di 106 stazioni GPS così come sono, con il loro margine d’errore. Dall’immagine radar ritagliamo la zona di Amatrice e la rimpiccioliamo, senza cambiare i colori. La costa è ritagliata dalla linea di Natural Earth 1:10 milioni.',
+    script: 'scripts/build-satelliti-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'indotti',
+    titolo: 'Oklahoma: terremoti di magnitudo 3 o più, anno per anno, 1990–2025',
+    articolo: 'terremoti-causati-dall-uomo',
+    fonte: {
+      nome: 'U.S. Geological Survey, Earthquake Hazards Program. Advanced National Seismic System (ANSS) Comprehensive Catalog, https://doi.org/10.5066/F7MS3QZH',
+      url: 'https://earthquake.usgs.gov/data/comcat/',
+      licenza: 'Pubblico dominio (opera del governo degli Stati Uniti); confini Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Contiamo, anno per anno, i terremoti di magnitudo 3 o più con l’epicentro dentro i confini dell’Oklahoma. Il conteggio è nostro.',
+    script: 'scripts/build-indotti-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'sonno',
+    titolo: 'Il sonno prima e dopo il terremoto dell’Aquila del 2009, e a distanze diverse',
+    articolo: 'paura-ansia-e-sonno',
+    fonte: {
+      nome: 'Tempesta, D., Curcio, G., De Gennaro, L. e Ferrara, M. (2013). Long-Term Impact of Earthquakes on Sleep Quality. PLOS ONE, 8(2), e55936',
+      url: 'https://doi.org/10.1371/journal.pone.0055936',
+      licenza: 'CC BY',
+    },
+    calcolo: 'Abbiamo solo trascritto dalle tabelle 1 e 2 dello studio il numero di persone e il punteggio medio di ogni gruppo.',
+    script: 'scripts/build-sonno-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'anziani',
+    titolo: 'L’Aquila 2009: vittime in più del previsto in due gruppi d’età',
+    articolo: 'anziani-e-disabilita',
+    fonte: {
+      nome: 'Alexander, D. e Magni, M. (2013). Mortality in the L’Aquila (Central Italy) Earthquake of 6 April 2009. PLOS Currents Disasters, 5',
+      url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3541886/',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo: 'Abbiamo solo trascritto i numeri scritti nel testo dello studio.',
+    script: 'scripts/build-anziani-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

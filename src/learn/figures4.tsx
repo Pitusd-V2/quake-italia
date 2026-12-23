@@ -38,9 +38,9 @@ export function RiskFactorsChart() {
       title="Chi lo sente di più: i fattori trovati a Kumamoto"
       caption={
         <>
-          Quanto aumenta la probabilità di avere il mal da terremoto, a parità degli altri fattori (1 = nessuna differenza, la
-          linea). Chi si sentiva in ansia aveva circa il triplo delle probabilità; chi abitava dal terzo piano in su, circa un
-          terzo in più. Non contavano invece la zona e il tipo di edificio (legno o cemento).
+          Quanto ogni fattore è legato al mal da terremoto, a parità degli altri (odds ratio: 1 = nessuna differenza, la
+          linea). Più la barra è lunga, più forte è il legame. Non vuol dire «tante volte più probabile»: con un disturbo
+          così comune la differenza vera è più piccola. Non contavano invece la zona e il tipo di edificio (legno o cemento).
         </>
       }
       source={MIWA}
@@ -53,7 +53,7 @@ export function RiskFactorsChart() {
         </p>
       }
     >
-      <ul className="hbars hbars--ref" aria-label="Fattori associati al mal da terremoto e quanto aumentano la probabilità">
+      <ul className="hbars hbars--ref" aria-label="Fattori associati al mal da terremoto, con il loro odds ratio">
         {FACTORS.map(([label, v]) => (
           <li key={label}>
             <span className="hbars__label">{label}</span>
@@ -61,7 +61,7 @@ export function RiskFactorsChart() {
               <span style={{ width: `${(v / top) * 100}%` }} />
               <i className="hbars__ref" style={{ left: `${(1 / top) * 100}%` }} />
             </span>
-            <span className="hbars__value">× {dec(v, 2)}</span>
+            <span className="hbars__value">{dec(v, 2)}</span>
           </li>
         ))}
       </ul>

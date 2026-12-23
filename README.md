@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 805 fonti in 49 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 879 fonti in 53 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -1160,6 +1160,55 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Dolce, M., Speranza, E., Giordano, F., Borzi, B., Bocchi, F., Conte, C., Di Meo, A., Faravelli, M., e Pascale, V. (2019). Observed damage database of past Italian earthquakes: the Da.D.O. WebGIS. Bollettino di Geofisica Teorica ed Applicata, 60(2), 141–164 — [link](https://bgo.ogs.it/issues/2019-vol-60-2/observed-damage-database-past-italian-earthquakes-dado-webgis)
 - Ghimire, S., Guéguen, P., Pothon, A., e Schorlemmer, D. (2023). Testing machine learning models for heuristic building damage assessment applied to the Italian Database of Observed Damage (DaDO). Natural Hazards and Earth System Sciences, 23, 3199–3218 — [link](https://doi.org/10.5194/nhess-23-3199-2023)
 
+#### Satelliti e GPS: vedere la terra che si muove
+
+*La scienza di oggi* · [leggi l’articolo](contenuti/articoli/satelliti-e-gps.mdx)
+
+- INGV — Terremoto Mw 6,0 del 24 agosto 2016, ore 03:36 italiane, 1 km a ovest di Accumoli (RI), catalogo dei terremoti — [link](https://terremoti.ingv.it/event/7073641)
+- INGVterremoti (6 settembre 2016). Terremoto in Italia centrale: le reti GPS misurano lo spostamento della faglia — [link](https://ingvterremoti.com/2016/09/06/terremoto-in-italia-centrale-le-reti-gps-misurano-lo-spostamento-della-faglia/)
+- INGVterremoti (5 settembre 2019). Il GPS per lo studio delle deformazioni della crosta terrestre — [link](https://ingvterremoti.com/2019/09/05/il-gps-per-lo-studio-delle-deformazioni-della-crosta-terrestre/)
+- INGVterremoti (11 giugno 2026). I principali terremoti in Italia osservati con le immagini satellitari — [link](https://ingvterremoti.com/2026/06/11/i-principali-terremoti-in-italia-osservati-con-le-immagini-satellitari/)
+- INGV — La Rete Integrata Nazionale GPS (RING) — [link](https://www.ingv.it/monitoraggio-e-infrastrutture/reti-di-monitoraggio/l-ingv-e-le-sue-reti/la-rete-integrata-nazionale-gps-ring)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni del 24 agosto 2016 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- RING Working Group (2016). Combined static GPS offsets of the 2016 Mw 6.0 Amatrice earthquake \[Data set\]. Zenodo (dati della figura, CC BY 4.0) — [link](https://doi.org/10.5281/zenodo.7129160)
+- Marinkovic, P. e Larsen, Y. (2016). Mapping and analysis of the Central Italy Earthquake (2016) with Sentinel-1 A/B interferometry \[Data set\]. Zenodo (immagine della figura, CC0) — [link](https://doi.org/10.5281/zenodo.61133)
+- Gruppo di lavoro IREA-CNR e INGV (25 agosto 2016). Sequenza sismica di Amatrice: risultati iniziali delle analisi interferometriche satellitari. Zenodo (analisi preliminare) — [link](https://doi.org/10.5281/zenodo.60938)
+- Copernicus SentiWiki — S1 Mission (orbita e strumento di Sentinel-1) — [link](https://sentiwiki.copernicus.eu/web/s1-mission)
+- Copernicus SentiWiki — S1 Applications (interferometria: che cosa misura e quali limiti ha) — [link](https://sentiwiki.copernicus.eu/web/s1-applications)
+- Copernicus Land Monitoring Service — European Ground Motion Service — [link](https://land.copernicus.eu/pan-european/european-ground-motion-service)
+- USGS — About GPS — [link](https://earthquake.usgs.gov/monitoring/gps/about.php)
+- Cheloni, D. e altri (2016). GPS observations of coseismic deformation following the 2016, August 24, Mw 6 Amatrice earthquake (central Italy): data, analysis and preliminary fault model. Annals of Geophysics, 59, Fast Track 5 — [link](https://doi.org/10.4401/ag-7269)
+- Cheloni, D. e altri (2017). Geodetic model of the 2016 Central Italy earthquake sequence inferred from InSAR and GPS data. Geophysical Research Letters, 44, 6778-6787 — [link](https://doi.org/10.1002/2017GL073580)
+- Li, X. e altri (2023). Towards Millimeter-Level Accuracy in GNSS-Based Space Geodesy: A Review of Error Budget for GNSS Precise Point Positioning. Surveys in Geophysics, 44, 1691-1780 — [link](https://doi.org/10.1007/s10712-023-09785-w)
+- Wright, T. J., Parsons, B. E. e Lu, Z. (2004). Toward mapping surface deformation in three dimensions using InSAR. Geophysical Research Letters, 31, L01607 (letto il riassunto) — [link](https://doi.org/10.1029/2003GL018827)
+- Bletery, Q. e Nocquet, J.-M. (2025). Do large earthquakes start with a precursory phase of slow slip? Seismica, 3(2) (letto il riassunto) — [link](https://doi.org/10.26443/seismica.v3i2.1383)
+
+#### Terremoti causati dall’uomo
+
+*La scienza di oggi* · [leggi l’articolo](contenuti/articoli/terremoti-causati-dall-uomo.mdx)
+
+- INGV, INGVterremoti (2015), a cura di L. Improta e D. Piccinini. Un terremoto “sospetto”: 28 dicembre 2014 in Val d’Agri (M3.2) — [link](https://ingvterremoti.com/2015/02/23/un-terremoto-sospetto-28-dicembre-2014-in-val-dagri-m3-2/)
+- INGV, INGVterremoti (2016). Caviaga, 15 maggio 1951: davvero un terremoto indotto? — [link](https://ingvterremoti.com/2016/07/11/caviaga-15-maggio-1951-davvero-un-terremoto-indotto/)
+- INGV, INGVterremoti (2021), a cura di D. Piccinini. Geotermia ed EGS: la sismicità indotta dalle operazioni geotermiche — [link](https://ingvterremoti.com/2021/07/01/geotermia-ed-egs-la-sismicita-indotta-dalle-operazioni-geotermiche/)
+- INGV — Centro per il Monitoraggio delle attività di Sottosuolo (CMS), domande frequenti — [link](https://cms.ingv.it/faq)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Magnitudo del terremoto del 15 maggio 1951 — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- ISPRA, INGV, CNR, OGS, Dipartimento della Protezione Civile e Ministero dello Sviluppo Economico (2014). Rapporto sullo stato delle conoscenze riguardo alle possibili relazioni tra attività antropiche e sismicità indotta/innescata in Italia — [link](https://www.isprambiente.gov.it/it/archivio/notizie-e-novita-normative/notizie-ispra/2014/08/rapporto-sullo-stato-delle-conoscenze-riguardo-alle-possibili-relazioni-tra-attivita-antropiche-e-sismicita-indotta-innescata-in-italia)
+- Ministero dello Sviluppo Economico (2014). Indirizzi e linee guida per il monitoraggio della sismicità, delle deformazioni del suolo e delle pressioni di poro nell’ambito delle attività antropiche — [link](https://cms.ingv.it/images/ILG_it.pdf)
+- Dipartimento della Protezione Civile — La frana del Vajont — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/la-frana-del-vajont/)
+- USGS — Oklahoma has had a surge of earthquakes since 2009. Are they due to fracking? — [link](https://www.usgs.gov/faqs/oklahoma-has-had-a-surge-earthquakes-2009-are-they-due-fracking)
+- USGS — Myths and Misconceptions About Induced Earthquakes — [link](https://www.usgs.gov/programs/earthquake-hazards/myths-and-misconceptions-about-induced-earthquakes)
+- USGS — How does the injection of fluid at depth cause earthquakes? — [link](https://www.usgs.gov/faqs/how-does-injection-fluid-depth-cause-earthquakes)
+- Foulger, G. R., Wilson, M. P., Gluyas, J. G., Julian, B. R. e Davies, R. J. (2018). Global review of human-induced earthquakes. Earth-Science Reviews, 178, 438–514 — [link](https://doi.org/10.1016/j.earscirev.2017.07.008)
+- Keranen, K. M. e altri (2014). Sharp increase in central Oklahoma seismicity since 2008 induced by massive wastewater injection. Science, 345, 448–451 (letto il riassunto) — [link](https://doi.org/10.1126/science.1255802)
+- Skoumal, R. J., Barbour, A. J., Rubinstein, J. L. e Glasgow, M. E. (2024). Reduced Injection Rates and Shallower Depths Mitigated Induced Seismicity in Oklahoma. The Seismic Record, 4(4), 279–287 (letto il riassunto) — [link](https://doi.org/10.1785/0320240030)
+- Braun, T., Schmidt, B. e Wassermann, J. (2023). Esempi nel mondo di sismicità indotta dalla produzione geotermica: considerazioni e proposte di monitoraggio sismico. Quaderni di Geofisica INGV, 187, 1–42 — [link](https://doi.org/10.13127/qdg/187)
+- Ellsworth, W. L. e altri (2019). Triggering of the Pohang, Korea, Earthquake (Mw 5.5) by Enhanced Geothermal System Stimulation. Seismological Research Letters (letto il riassunto) — [link](https://doi.org/10.1785/0220190102)
+- Improta, L., Valoroso, L., Piccinini, D. e Chiarabba, C. (2015). A detailed analysis of wastewater-induced seismicity in the Val d’Agri oil field (Italy). Geophysical Research Letters, 42(8), 2682–2690 (letto il riassunto) — [link](https://doi.org/10.1002/2015GL063369)
+- Stabile, T. A. e altri (2014). Evidence of Low-Magnitude Continued Reservoir-Induced Seismicity Associated with the Pertusillo Artificial Lake (Southern Italy). Bulletin of the Seismological Society of America, 104(4), 1820–1828 (letto il riassunto) — [link](https://doi.org/10.1785/0120130333)
+- Peruzza, L. e altri (2021). A revised image of the instrumental seismicity in the Lodi area (Po Plain, Italy). Solid Earth, 12, 2021–2039 — [link](https://doi.org/10.5194/se-12-2021-2021)
+- Caloi, P. (1966). L’evento del Vajont nei suoi aspetti geodinamici. Annals of Geophysics, 19(1), 1–74 — [link](https://doi.org/10.4401/ag-5037)
+- Wilkinson, M. e altri (2024). The plausibility of claimed induced seismicity. Scientific Reports, 14, 30846 (letto il riassunto) — [link](https://doi.org/10.1038/s41598-024-81632-3)
+
 #### Esiste il «tempo da terremoto»?
 
 *Miti e verità* · [leggi l’articolo](contenuti/articoli/tempo-da-terremoto.mdx)
@@ -1252,10 +1301,58 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Allen T. I., Wald D. J., Worden C. B. (2012). Intensity attenuation for active crustal regions. Journal of Seismology 16 — [link](https://doi.org/10.1007/s10950-012-9278-7)
 - ISSalute (Istituto Superiore di Sanità) — Ictus: sintomi e cosa fare — [link](https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/i/ictus)
 
+#### Paura, ansia e sonno dopo un terremoto
+
+*Vivere un terremoto* · [leggi l’articolo](contenuti/articoli/paura-ansia-e-sonno.mdx)
+
+- OMS e UNHCR (2015). mhGAP Humanitarian Intervention Guide, modulo «Acute Stress», pp. 13–15 (guida per il personale sanitario nelle emergenze, in inglese) — [link](https://www.unhcr.org/au/sites/en-au/files/legacy-pdf/5551b3fb4.pdf)
+- OMS — Mental health in emergencies (scheda, in inglese) — [link](https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies)
+- OMS — Post-traumatic stress disorder (scheda, in inglese) — [link](https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder)
+- Royal College of Psychiatrists, Regno Unito (2023). Reagire dopo un evento traumatico (traduzione italiana) — [link](https://www.rcpsych.ac.uk/mental-health/translations/italian/coping-after-a-traumatic-event)
+- NICE, Regno Unito (2018). Post-traumatic stress disorder, linea guida NG116, raccomandazioni — [link](https://www.nice.org.uk/guidance/ng116/chapter/Recommendations)
+- Istituto Superiore di Sanità, EpiCentro — Studio CoMeTeS, sintesi «La salute mentale» — [link](https://www.epicentro.iss.it/passi/cometes/pdf/sintesiconclusiva_saluteMentale.pdf)
+- Gigantesco, A., Istituto Superiore di Sanità (2013). Terremoto de L’Aquila: la salute mentale della popolazione secondo i dati Cometes. EpiCentro — [link](https://www.epicentro.iss.it/passi/cometes/Gigantesco)
+- Istituto Superiore di Sanità, EpiCentro (2016). Lo sguardo di insieme delle sorveglianze (studio Istmo sull’Emilia) — [link](https://www.epicentro.iss.it/focus/terremoti/EsperienzeSorveglianze)
+- ISSalute, Istituto Superiore di Sanità — Chi va al centro di igiene mentale è matto? — [link](https://www.issalute.it/index.php/falsi-miti-e-bufale/salute-mentale/chi-va-al-centro-di-igiene-mentale-e-matto)
+- Dipartimento della Protezione Civile — Direttiva del 13 giugno 2006, criteri di massima sugli interventi psico-sociali nelle catastrofi — [link](https://www.protezionecivile.gov.it/it/normativa/direttiva-del-13-giugno-2006--criteri-di-massima-sugli-interventi-psico-sociali-nelle-catastrofi/)
+- Dipartimento della Protezione Civile — Terremoto Abruzzo 2009, attività psico-sociali — [link](https://emergenze.protezionecivile.gov.it/it/sismiche/terremoto-abruzzo-2009/attivita-psico-sociali/)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Tempesta, D., Curcio, G., De Gennaro, L. e Ferrara, M. (2013). Long-Term Impact of Earthquakes on Sleep Quality. PLOS ONE, 8(2), e55936 (dati della figura) — [link](https://doi.org/10.1371/journal.pone.0055936)
+- Dell’Osso, L., Carmassi, C., Massimetti, G. e altri (2011). Full and partial PTSD among young adult survivors 10 months after the L’Aquila 2009 earthquake: Gender differences. Journal of Affective Disorders, 131, 79–83 (letto il riassunto) — [link](https://doi.org/10.1016/j.jad.2010.11.023)
+- Cofini, V., Carbonelli, A., Cecilia, M. R., Binkin, N. e di Orio, F. (2015). Post traumatic stress disorder and coping in a sample of adult survivors of the Italian earthquake. Psychiatry Research, 229, 353–358 (letto il riassunto) — [link](https://doi.org/10.1016/j.psychres.2015.06.041)
+- Pino, O., Pelosi, A., Artoni, V. e Mari, M. (2021). Post-Traumatic Outcomes among Survivors of the Earthquake in Central Italy of August 24, 2016. Psychiatric Quarterly, 92, 1489–1511 — [link](https://doi.org/10.1007/s11126-021-09908-9)
+- Altamore, F., Grappasonni, I., Laxhman, N. e altri (2020). Psychological symptoms and quality of life after repeated exposure to earthquake: A cohort study in Italy. PLOS ONE, 15(5), e0233172 — [link](https://doi.org/10.1371/journal.pone.0233172)
+- Itoh, Y. e altri (2022). Associations Between the 2011 Great East Japan Earthquake and Tsunami and the Sleep and Mental Health of Japanese People: A 3-Wave Repeated Survey. Nature and Science of Sleep, 14, 61–73 — [link](https://doi.org/10.2147/NSS.S338095)
+- Kato, H., Asukai, N., Miyake, Y., Minakawa, K. e Nishiyama, A. (1996). Post-traumatic symptoms among younger and elderly evacuees in the early stages following the 1995 Hanshin-Awaji earthquake in Japan. Acta Psychiatrica Scandinavica, 93, 477–481 (letto il riassunto) — [link](https://doi.org/10.1111/j.1600-0447.1996.tb10680.x)
+- Dai, W. e altri (2016). The incidence of post-traumatic stress disorder among survivors after earthquakes: a systematic review and meta-analysis. BMC Psychiatry, 16, 188 (letto il riassunto) — [link](https://doi.org/10.1186/s12888-016-0891-9)
+
+#### Anziani e persone con disabilità: prepararsi al terremoto
+
+*Vivere un terremoto* · [leggi l’articolo](contenuti/articoli/anziani-e-disabilita.mdx)
+
+- INGV — Terremoto Mw 6,1 del 6 aprile 2009, ore 03:32 italiane, 2 km a sud-ovest dell’Aquila, catalogo dei terremoti — [link](https://terremoti.ingv.it/event/1895389)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Dipartimento della Protezione Civile, decreto 10 marzo 2025 — Indicazioni operative per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità. Gazzetta Ufficiale, Serie generale n. 68 del 22 marzo 2025 — [link](https://www.gazzettaufficiale.it/eli/gu/2025/03/22/68/sg/pdf)
+- Dipartimento della Protezione Civile, Io non rischio — Terremoto: cosa fare — [link](https://iononrischio.protezionecivile.it/it/preparati/terremoto/cosa-fare/)
+- Dipartimento della Protezione Civile — Sai come prepararti a un’emergenza? (zaino di emergenza) — [link](https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/)
+- Dipartimento della Protezione Civile — What to do: assistance to sensorial disabled people (scheda in inglese) — [link](https://www.protezionecivile.gov.it/en/approfondimento/what-to-do---assistance-to-sensorial-disabled-people/)
+- Dipartimento della Protezione Civile — Glossario, voce «Aree di attesa della popolazione» — [link](https://www.protezionecivile.gov.it/it/glossario/)
+- Dipartimento dei Vigili del Fuoco (2004). Il soccorso alle persone disabili: indicazioni per la gestione dell’emergenza — [link](https://www.vigilfuoco.it/sites/default/files/2022-10/soccorso_disabili.pdf)
+- Regione Marche — Linee guida per l’inclusione delle persone con disabilità nella pianificazione di protezione civile (Allegato 2 ai Piani comunali) — [link](https://www.regione.marche.it/portals/0/Protezione_Civile/Piani-Comunali/2026/Allegato_2_linee_guida_persone%20con%20disabilit%C3%A0.pdf)
+- Ready.gov, governo degli Stati Uniti — Earthquakes, sezione «Using a Walker or Wheelchair?» — [link](https://www.ready.gov/earthquakes)
+- UNISDR, Nazioni Unite (2014). Living with Disability and Disasters: UNISDR 2013 Survey on Living with Disabilities and Disasters, Key Findings — [link](https://civil-protection-knowledge-network.europa.eu/system/files/2024-11/2014-unisdr-living-with-disabilities-and-disasters_survey-report.pdf)
+- Alexander, D. e Magni, M. (2013). Mortality in the L’Aquila (Central Italy) Earthquake of 6 April 2009. PLOS Currents Disasters, 5, doi 10.1371/50585b8e6efd1 — [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC3541886/)
+- Tanida, N. (1996). What happened to elderly people in the great Hanshin earthquake. BMJ, 313, 1133–1135 (letto il riassunto) — [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC2352444/)
+- Osaki, Y. e Minowa, M. (2001). Factors associated with earthquake deaths in the great Hanshin-Awaji earthquake, 1995. American Journal of Epidemiology, 153(2), 153–156 (letto il riassunto) — [link](https://doi.org/10.1093/aje/153.2.153)
+- Chou, Y.-J. e altri (2004). Who is at risk of death in an earthquake? American Journal of Epidemiology, 160(7), 688–695 (letto il riassunto) — [link](https://doi.org/10.1093/aje/kwh270)
+- Nakahara, S. e Ichikawa, M. (2013). Mortality in the 2011 tsunami in Japan. Journal of Epidemiology, 23(1), 70–73 — [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC3700238/)
+- Fujii, K., Japan Disability Forum (2012). The Great East Japan Earthquake and Disabled Persons (relazione di un’associazione, con i dati della televisione pubblica NHK) — [link](https://www.dinf.ne.jp/doc/english/twg/escap_121031/fujii.html)
+- Aida, J. e altri (2017). Risk of mortality during and after the 2011 Great East Japan Earthquake and Tsunami among older coastal residents. Scientific Reports, 7 (letto il riassunto) — [link](https://doi.org/10.1038/s41598-017-16636-3)
+
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 63 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 67 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1336,6 +1433,10 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - INGV — servizio web FDSN degli eventi (catalogo dei terremoti) e Database Macrosismico Italiano DBMI15 v4.0 per le posizioni dei paesi — [link](https://webservices.ingv.it/fdsnws/event/1/)
 - Dipartimento della Protezione Civile — Aggiornamento del piano nazionale di protezione civile: il Vesuvio; posizioni dei comuni dal Database Macrosismico Italiano DBMI15 v4.0 (INGV) — [link](https://www.protezionecivile.gov.it/it/approfondimento/aggiornamento-del-piano-nazionale-di-protezione-civile-il-vesuvio/)
+- RING Working Group (2016). Combined static GPS offsets of the 2016 Mw 6.0 Amatrice (Central Italy) earthquake \[Data set\]. Zenodo, https://doi.org/10.5281/zenodo.7129160 — [link](https://doi.org/10.5281/zenodo.7129160)
+- U.S. Geological Survey, Earthquake Hazards Program. Advanced National Seismic System (ANSS) Comprehensive Catalog, https://doi.org/10.5066/F7MS3QZH — [link](https://earthquake.usgs.gov/data/comcat/)
+- Tempesta, D., Curcio, G., De Gennaro, L. e Ferrara, M. (2013). Long-Term Impact of Earthquakes on Sleep Quality. PLOS ONE, 8(2), e55936 — [link](https://doi.org/10.1371/journal.pone.0055936)
+- Alexander, D. e Magni, M. (2013). Mortality in the L’Aquila (Central Italy) Earthquake of 6 April 2009. PLOS Currents Disasters, 5 — [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC3541886/)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

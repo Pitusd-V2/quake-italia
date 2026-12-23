@@ -346,6 +346,26 @@
       "richiesta": null,
       "byte": 11653
     },
+    "satelliti": {
+      "scaricato": "2026-12-23",
+      "richiesta": null,
+      "byte": 12990
+    },
+    "indotti": {
+      "scaricato": "2026-12-23",
+      "richiesta": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=1990-01-01&endtime=2026-01-01&minmagnitude=3&minlatitude=33.6&maxlatitude=37.0&minlongitude=-103.0&maxlongitude=-94.4&eventtype=earthquake&orderby=time-asc",
+      "byte": 1422
+    },
+    "sonno": {
+      "scaricato": "2026-12-23",
+      "richiesta": null,
+      "byte": 1035
+    },
+    "anziani": {
+      "scaricato": "2026-12-23",
+      "richiesta": null,
+      "byte": 370
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

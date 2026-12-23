@@ -6,7 +6,7 @@ percorso: persone
 ordine: 1
 minuti: 9
 scritto: 2026-10-21
-verificato: 2026-10-31
+verificato: 2026-12-23
 riassuntoTitolo: "In 30 secondi"
 riassunto:
   - "Dopo una scossa forte o una lunga sequenza, a tante persone sembra che la terra tremi anche quando è ferma. Dopo i terremoti di Kumamoto, in Giappone, è successo a 4 persone su 10."
@@ -20,7 +20,7 @@ glossario:
   - termine: "Sistema vestibolare"
     definizione: "La parte dell’orecchio interno che sente accelerazioni e rotazioni della testa. Con vista e sensazioni del corpo ci dice se siamo fermi."
   - termine: "Odds ratio"
-    definizione: "Di quanto un fattore aumenta la probabilità di un evento rispetto a chi non ce l’ha. 1 vuol dire nessuna differenza, 3 circa il triplo."
+    definizione: "Numero che confronta due gruppi: per ognuno si divide quanti hanno un disturbo per quanti non lo hanno. 1 vuol dire nessuna differenza. Se il disturbo è comune, non vuol dire «tante volte più probabile»: la differenza vera è più piccola."
   - termine: "Stabilometria"
     definizione: "Misura delle piccole oscillazioni del corpo stando fermi in piedi su una pedana sensibile."
   - termine: "PPPD"
@@ -46,7 +46,7 @@ fonti:
     url: "https://doi.org/10.1007/s10950-012-9278-7"
   - testo: "ISSalute (Istituto Superiore di Sanità) — Ictus: sintomi e cosa fare"
     url: "https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/i/ictus"
-correlati: [repliche-e-sequenze, campi-flegrei]
+correlati: [repliche-e-sequenze, campi-flegrei, paura-ansia-e-sonno]
 paroleChiave: ["mal da terremoto", "capogiro", "vertigini", "equilibrio", "ansia", "mal di sbarco", "PPPD", "Kumamoto"]
 notaDati: "Il grafico su Norcia usa il catalogo INGV (licenza CC BY 4.0), lo stesso file della mappa animata della sequenza (`scripts/build-sequence-data.mjs`), e la formula dell’intensità del sito (`src/lib/impact.ts`). Gli altri grafici riportano i numeri pubblicati negli studi citati."
 ---
@@ -76,7 +76,7 @@ I medici giapponesi le hanno dato un nome dopo il grande terremoto del 2011: <df
 
 ### Quando parlarne con il medico, e quando chiamare il 112
 
-- **Parlane con il medico** se la sensazione dura da più di qualche settimana, se ti fa cadere o barcollare, se senti girare tutto intorno (la vera vertigine), se senti meno da un orecchio o se l’ansia non ti fa dormire.
+- **Parlane con il medico** se la sensazione dura da più di qualche settimana, se ti fa cadere o barcollare, se senti girare tutto intorno (la vera vertigine), se senti meno da un orecchio o se l’ansia non ti fa dormire ([Paura, ansia e sonno](/capire/paura-ansia-e-sonno)).
 - **Chiama subito il 112** se il capogiro arriva all’improvviso insieme ad altri disturbi: bocca storta, debolezza di un braccio o di una gamba, difficoltà a parlare o a capire, vista che si annebbia, un mal di testa fortissimo mai provato prima. Questi non sono segni del mal da terremoto: possono essere un ictus, e ogni minuto conta.
 
 {/* ---------------- 2. Cosa dice la ricerca ---------------- */}
@@ -95,7 +95,9 @@ Si potrebbe pensare: forse quelle persone sentivano repliche vere. Gli autori lo
 
 <RiskFactorsChart />
 
-Il fattore più forte è l’ansia: chi si sentiva in ansia aveva circa il triplo delle probabilità di provarlo. Contano anche l’età adulta, l’essere donna, i piani alti (dove gli edifici oscillano di più), i disturbi dell’orecchio e l’abitudine a soffrire il mal d’auto o di mare. Quest’ultimo è un indizio importante: il mal da terremoto ha a che fare con il <dfn>sistema dell’equilibrio</dfn>.
+Il fattore più forte è l’ansia, con un <dfn>odds ratio</dfn> di circa 3. Non vuol dire il triplo delle probabilità: con un disturbo così comune la differenza vera è più piccola. Un esempio nostro: se tra chi non è in ansia lo provassero 30 persone su 100, tra chi è in ansia sarebbero circa 56, non 90.
+
+Contano anche l’età adulta, l’essere donna, i piani alti (dove gli edifici oscillano di più), i disturbi dell’orecchio e l’abitudine a soffrire il mal d’auto o di mare. Quest’ultimo è un indizio importante: il mal da terremoto ha a che fare con il <dfn>sistema dell’equilibrio</dfn>.
 
 ### 3. L’equilibrio cambia davvero, anche in chi non se ne accorge
 

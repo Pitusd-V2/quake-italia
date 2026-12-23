@@ -115,10 +115,10 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 
 | # | Titolo provvisorio | La domanda | Fonti principali previste | |
 |---|---|---|---|---|
-| 65 | Satelliti e GPS: vedere la terra che si muove | Come si misura uno spostamento di pochi centimetri dallo spazio? | INGV; Cheloni et al. (2017) *(da verificare)* | 🆕 ★ |
+| 65 | Satelliti e GPS: vedere la terra che si muove | Come si misura uno spostamento di pochi centimetri dallo spazio? | Scritto: `satelliti-e-gps` (23/12/2026), approvato; ordine 1 del percorso; figura con 2 viste (le stazioni GPS, il radar) | ✅ ★ |
 | 66 | Intelligenza artificiale e terremoti | L’IA può trovare scosse che gli umani non vedono? | Mousavi et al. (2020) *(da verificare)* | 🆕 |
 | 67 | La fibra ottica che ascolta i terremoti | Un cavo internet può fare da sismografo? | Lindsey & Martin (2021) *(da verificare)* | 🆕 |
-| 68 | Terremoti causati dall’uomo | Trivelle, geotermia, dighe: cosa dice la scienza? | Rapporto ICHESE (2014); INGV | 🆕 ★ |
+| 68 | Terremoti causati dall’uomo | Trivelle, geotermia, dighe: cosa dice la scienza? | Scritto: `terremoti-causati-dall-uomo` (23/12/2026), approvato; ordine 2 del percorso; figura con 2 viste (l’Oklahoma, tre modi) | ✅ ★ |
 | 69 | Paleosismologia: le trincee che leggono il passato | Come si trovano terremoti di migliaia di anni fa? | Studi INGV di paleosismologia *(da individuare)* | 🆕 |
 | 70 | I «precursori»: radon, animali, luci | Esistono segnali che arrivano prima? | ICEF, Jordan et al. (2011) | 🆕 |
 
@@ -141,9 +141,9 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 | # | Titolo provvisorio | La domanda | Fonti principali previste | |
 |---|---|---|---|---|
 | 78 | Il «mal da terremoto» | Perché sento tremare anche quando è fermo? | Miwa et al. (2021); Honma et al. (2012); 10 fonti | ✅ ★ |
-| 79 | Paura, ansia e sonno dopo un terremoto | È normale non dormire per settimane? | *(da individuare: studi dopo L’Aquila e il Centro Italia)* | 🆕 ★ |
+| 79 | Paura, ansia e sonno dopo un terremoto | È normale non dormire per settimane? | Scritto: `paura-ansia-e-sonno` (23/12/2026), approvato; ordine 2 del percorso; figura con 2 viste (prima e dopo, la distanza) | ✅ ★ |
 | 80 | Come parlare di terremoti ai bambini | Cosa dire, e cosa non dire? | Protezione Civile; *(da individuare)* | 🆕 |
-| 81 | Anziani e persone con disabilità | Come prepararsi se non ci si muove facilmente? | Protezione Civile; *(da individuare)* | 🆕 ★ |
+| 81 | Anziani e persone con disabilità | Come prepararsi se non ci si muove facilmente? | Scritto: `anziani-e-disabilita` (23/12/2026), approvato; ordine 3 del percorso; figura con 3 viste (L’Aquila, prima della scossa, se aiuti) | ✅ ★ |
 
 ---
 
@@ -158,6 +158,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 21 dicembre 2026:** 40 scritti «a strati» e 43 da scrivere. Base: 37 scritti, 14 da scrivere (ultimo: «1908, Messina e Reggio Calabria»).
 - **Al 22 dicembre 2026:** 44 scritti «a strati» e 39 da scrivere. Base: 41 scritti, 10 da scrivere (ultimo: «2002, Molise: la scuola di San Giuliano»).
 - **Al 23 dicembre 2026:** 46 scritti «a strati» e 37 da scrivere. Base: 43 scritti, 8 da scrivere (ultimi: «2009, L’Aquila» e «2012, l’Emilia»).
+- **Al 23 dicembre 2026, sera:** 53 scritti «a strati» e 30 da scrivere. Base: 50 scritti, 1 da scrivere (n. 58, a gennaio 2027).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

@@ -210,6 +210,20 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'areaetnea-api.municipiumapp.it',
   'commissariosismaareaetnea.it',
   'ingvvulcani.com',
+  // Fonti di «Satelliti e GPS»
+  'sentiwiki.copernicus.eu',
+  'land.copernicus.eu',
+  // Fonti di «Anziani e persone con disabilità»
+  'www.regione.marche.it',
+  'civil-protection-knowledge-network.europa.eu',
+  'www.dinf.ne.jp',
+  'www.ready.gov',
+  // Fonti di «Paura, ansia e sonno dopo un terremoto»
+  'www.epicentro.iss.it',
+  'www.who.int',
+  'www.nice.org.uk',
+  'www.rcpsych.ac.uk',
+  'www.unhcr.org',
 ]);
 
 export function isAllowedLink(href: string): boolean {

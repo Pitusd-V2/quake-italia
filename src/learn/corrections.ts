@@ -14,6 +14,13 @@ export interface Correzione {
 
 export const CORREZIONI: Correzione[] = [
   {
+    data: '2026-12-23',
+    pagina: 'Il «mal da terremoto»',
+    link: '/capire/mal-da-terremoto',
+    prima: 'Diceva che chi si sentiva in ansia aveva circa il triplo delle probabilità di provare il mal da terremoto.',
+    ora: 'Lo studio (Miwa e altri, 2021) dà un odds ratio di circa 3. Lo ha provato il 42% delle persone: con un disturbo così comune non vuol dire probabilità tripla, la differenza è più piccola.',
+  },
+  {
     data: '2026-12-22',
     pagina: 'Le zone sismiche, spiegate',
     link: '/capire/le-zone-sismiche',
