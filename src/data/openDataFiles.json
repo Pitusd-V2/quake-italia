@@ -321,6 +321,16 @@
       "richiesta": null,
       "byte": 6534
     },
+    "aquila2009": {
+      "scaricato": "2026-12-23",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&starttime=2009-01-01&endtime=2010-01-01&latitude=42.35&longitude=13.38&maxradiuskm=30&minmagnitude=2&orderby=time-asc",
+      "byte": 71307
+    },
+    "emilia2012": {
+      "scaricato": "2026-12-23",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&starttime=2012-05-19&endtime=2012-06-05&latitude=44.88&longitude=11.15&maxradiuskm=40&minmagnitude=4&orderby=time-asc",
+      "byte": 3855
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

@@ -74,8 +74,8 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 39 | 1980, l’Irpinia | Come è nata la Protezione Civile | Scritto: `1980-l-irpinia` (22/12/2026), approvato; ordine 8 del percorso; figura con 2 viste (tempi dei soccorsi da de Bruycker e altri, 1983; mappa da DBMI15) | ✅ ★ |
 | 40 | 1997, Umbria e Marche | La basilica di Assisi e la sequenza lunga | INGV; Protezione Civile | 🆕 |
 | 41 | 2002, Molise: la scuola di San Giuliano | Perché a San Giuliano il terremoto fu così forte, perché crollò la scuola, e cosa cambiò per le scuole? | Scritto: `2002-molise` (22/12/2026), approvato; ordine 9 del percorso; figura da DBMI15 con 2 viste (i paesi intorno, dentro il paese) | ✅ ★ |
-| 42 | 2009, L’Aquila | Cosa sappiamo, scientificamente, di quella sequenza | INGV; Protezione Civile | 🆕 ★ |
-| 43 | 2012, l’Emilia | Capannoni, liquefazione e faglie sepolte | INGV; EMERGEO; Protezione Civile | 🆕 ★ |
+| 42 | 2009, L’Aquila | Cosa sappiamo, scientificamente, di quella sequenza | Scritto: `2009-l-aquila` (23/12/2026), approvato; ordine 10 del percorso; figura da INGV con 2 viste (la mappa delle scosse, il calendario) | ✅ ★ |
+| 43 | 2012, l’Emilia | Capannoni, liquefazione e faglie sepolte | Scritto: `2012-l-emilia` (23/12/2026), approvato; ordine 11 del percorso; figura con 2 viste (le scosse da INGV, lo schema del capannone) | ✅ ★ |
 | 44 | 2016–2017, il Centro Italia | La sequenza più studiata d’Italia | INGV; Protezione Civile | 🆕 ★ |
 | 45 | 2017, Ischia | Una scossa di Mw 3,9 e due vittime: perché | INGV | 🆕 |
 | 46 | 2022, la costa marchigiana | Un terremoto in mare, sentito in mezza Italia | INGV | 🆕 |
@@ -157,6 +157,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 20 dicembre 2026:** 39 scritti «a strati» e 44 da scrivere. Base: 36 scritti, 15 da scrivere (ultimo: «1857, la Basilicata e Robert Mallet»).
 - **Al 21 dicembre 2026:** 40 scritti «a strati» e 43 da scrivere. Base: 37 scritti, 14 da scrivere (ultimo: «1908, Messina e Reggio Calabria»).
 - **Al 22 dicembre 2026:** 44 scritti «a strati» e 39 da scrivere. Base: 41 scritti, 10 da scrivere (ultimo: «2002, Molise: la scuola di San Giuliano»).
+- **Al 23 dicembre 2026:** 46 scritti «a strati» e 37 da scrivere. Base: 43 scritti, 8 da scrivere (ultimi: «2009, L’Aquila» e «2012, l’Emilia»).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

@@ -197,6 +197,12 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'reggiocalabria.ance.it',
   'www.camera.it',
   'ricerca.unich.it',
+  // Fonti di «2012, l’Emilia»
+  'www.regione.emilia-romagna.it',
+  'politicheterritoriali.regione.emilia-romagna.it',
+  'salute.regione.emilia-romagna.it',
+  // Fonti di «2009, L’Aquila»
+  'emergeo.ingv.it',
 ]);
 
 export function isAllowedLink(href: string): boolean {

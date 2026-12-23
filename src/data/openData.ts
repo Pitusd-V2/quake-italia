@@ -1031,6 +1031,34 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'aquila2009',
+    titolo: 'L’Aquila nel 2009: le scosse di magnitudo 2 o più entro 30 km',
+    articolo: '2009-l-aquila',
+    fonte: {
+      nome: 'INGV — servizio web FDSN degli eventi (catalogo dei terremoti) e Database Macrosismico Italiano DBMI15 v4.0 per le posizioni dei paesi',
+      url: 'https://webservices.ingv.it/fdsnws/event/1/',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Tutte le scosse di magnitudo 2 o più del 2009 entro 30 km da un punto presso L’Aquila (42,35° N, 13,38° E). Le dividiamo in tre periodi (prima della scossa del 6 aprile, i 30 giorni successivi, il resto dell’anno) e le contiamo per settimana e per mese. Le magnitudo sono quelle del catalogo, di tipo diverso (ML, Mw). Le posizioni di cinque paesi vengono dal DBMI15.',
+    script: 'scripts/build-aquila2009-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'emilia2012',
+    titolo: 'L’Emilia nel 2012: le scosse di magnitudo 4 o più tra il 19 maggio e il 4 giugno',
+    articolo: '2012-l-emilia',
+    fonte: {
+      nome: 'INGV — servizio web FDSN degli eventi (catalogo dei terremoti)',
+      url: 'https://webservices.ingv.it/fdsnws/event/1/',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Tutte le scosse di magnitudo 4 o più tra il 19 maggio e il 4 giugno 2012 entro 40 km da un punto della zona colpita (44,88° N, 11,15° E), con ora, magnitudo e località del catalogo, contate per giorno (ora italiana). Le magnitudo sono di tipo diverso (ML, Mw). Lo schema del capannone nella stessa figura è un disegno nostro su uno studio e non fa parte di questo file.',
+    script: 'scripts/build-emilia2012-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

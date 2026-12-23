@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 720 fonti in 44 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 753 fonti in 46 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -884,6 +884,53 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Indirli, M., Clemente, P. e Spadoni, B. (2004). The reconstruction of San Giuliano di Puglia after the October 31st 2002 earthquake. 13th World Conference on Earthquake Engineering, Vancouver, n. 1805 — [link](https://doi.org/10.71846/13-wcee-2209)
 - Vallée, M. e Di Luccio, F. (2005). Source analysis of the 2002 Molise, southern Italy, twin earthquakes (10/31 and 11/01). Geophysical Research Letters, 32(12) (letto il riassunto) — [link](https://doi.org/10.1029/2005GL022687)
 
+#### 2009, L’Aquila: cosa successe sotto la città
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/2009-l-aquila.mdx)
+
+- Dipartimento della Protezione Civile — Il terremoto in Abruzzo — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-abruzzo/)
+- Dipartimento della Protezione Civile — Un anno in dieci punti: 6 aprile 2009 - 6 aprile 2010 — [link](https://www.protezionecivile.gov.it/it/approfondimento/un-anno-in-dieci-punti--6-aprile-2009---6-aprile-2010/)
+- Dipartimento della Protezione Civile — Piano nazionale per la prevenzione del rischio sismico — [link](https://rischi.protezionecivile.gov.it/it/approfondimento/piano-nazionale-la-prevenzione-del-rischio-sismico/)
+- Galli, P. e Camassi, R. (a cura di, 2009). Rapporto sugli effetti del terremoto aquilano del 6 aprile 2009. Rapporto congiunto Dipartimento della Protezione Civile-INGV — [link](https://www.protezionecivile.gov.it/static/4f16aae5dcb100c5c7d8fc2f8ad899ea/Elenco_centri_abitati_danneggiati.pdf)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni del 6 aprile 2009; posizioni dei paesi nella mappa — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- INGV — Terremoto del 6 aprile 2009 (servizio eventi; dallo stesso servizio le altre scosse e i dati della figura) — [link](https://terremoti.ingv.it/event/1895389)
+- INGVterremoti (6 aprile 2019). Ricordando il terremoto del 6 aprile 2009: 1) La sequenza sismica e la struttura del sistema di faglie — [link](https://ingvterremoti.com/2019/04/06/ricordando-il-terremoto-del-6-aprile-2009-1-la-sequenza-sismica-e-la-struttura-del-sistema-di-faglie/)
+- INGVterremoti (11 aprile 2019). Ricordando il terremoto del 6 aprile 2009: 2) Modelli di faglia — [link](https://ingvterremoti.com/2019/04/11/ricordando-il-terremoto-del-6-aprile-2009-2-modelli-di-faglia/)
+- INGVterremoti (19 aprile 2019). Ricordando il terremoto del 6 aprile 2009: 3) Geologia e paleosismologia delle faglie abruzzesi — [link](https://ingvterremoti.com/2019/04/19/ricordando-il-terremoto-del-6-aprile-2009-3-geologia-e-paleosismologia-delle-faglie-abruzzesi/)
+- INGVterremoti (6 aprile 2025). L’Aquila 6 aprile 2009: nuovo studio tomografico sulla faglia di Paganica — [link](https://ingvterremoti.com/2025/04/06/laquila-6-aprile-2009-nuovo-studio-tomografico-sulla-faglia-di-paganica/)
+- INGVterremoti (2 settembre 2026). Faglie attive silenti riconosciute con dati geologici come lacune sismiche dell’Appennino centrale — [link](https://ingvterremoti.com/2026/09/02/la-sequenza-sismica-nellitalia-centrale-dalla-faglia-del-monte-vettore-monte-bove-allidentificazione-geologica-di-faglie-attive-silenti/)
+- Galli, P. e altri (2009). Il terremoto aquilano del 6 aprile 2009: rilievo macrosismico, effetti di superficie ed implicazioni sismotettoniche. Il Quaternario, 22(2) — [link](https://amq.aiqua.it/index.php/amq/article/view/303)
+- EMERGEO Working Group (2010). Evidence for surface rupture associated with the Mw 6.3 L’Aquila earthquake sequence of April 2009 (central Italy). Terra Nova, 22, 43-51 (letto il riassunto) — [link](https://doi.org/10.1111/j.1365-3121.2009.00915.x)
+- INGV, gruppo EMERGEO — L’Aquila 2009 (la pagina sulle rotture in superficie) — [link](https://emergeo.ingv.it/emergenze-concluse/l-aquila-2009)
+- Cirella, A. e altri (2012). Complexity of the rupture process during the 2009 L’Aquila, Italy, earthquake. Geophysical Journal International, 190, 607-621 (letto il riassunto) — [link](https://doi.org/10.1111/j.1365-246X.2012.05505.x)
+- Pacor, F. e altri (2011). Characteristics of strong ground motions from the L’Aquila (Mw = 6.3) earthquake and its strongest aftershocks. Bollettino di Geofisica Teorica ed Applicata, 52(3), 471-490 — [link](https://bgo.ogs.it/issues/2011-vol-52-3/characteristics-strong-ground-motions-laquila-mw-63-earthquake-and-its)
+- Tertulliani, A., Leschiutta, I., Bordoni, P. e Milana, G. (2012). Damage distribution in L’Aquila city (central Italy) during the 6 April 2009 earthquake. Bulletin of the Seismological Society of America, 102, 1543-1553 (letto il riassunto) — [link](https://doi.org/10.1785/0120110205)
+- Azzaro, R. e altri (2011). The L’Aquila 2009 earthquake: an application of the European Macroseismic Scale to the damage survey in the epicentral area. Bollettino di Geofisica Teorica ed Applicata, 52(3), 561-581 — [link](https://bgo.ogs.it/issues/2011-vol-52-3/laquila-2009-earthquake-application-european-macroseismic-scale-damage-survey)
+- Malagnini, L. e altri (2012). Control of pore fluid pressure diffusion on fault failure mode: insights from the 2009 L’Aquila seismic sequence. Journal of Geophysical Research, 117, B05302 (letto il riassunto) — [link](https://doi.org/10.1029/2011JB008911)
+
+#### 2012, l’Emilia: due scosse e i capannoni crollati
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/2012-l-emilia.mdx)
+
+- Dipartimento della Protezione Civile — The earthquake in Northern Italy (la pagina sull’emergenza del 2012) — [link](https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/earthquake-northern-italy/)
+- Dipartimento della Protezione Civile — Earthquake in Emilia-Romagna and Lombardy, 2012 (le vittime del 20 maggio) — [link](https://emergenze.protezionecivile.gov.it/en/seismic/emilia-romagna-and-lombardy-earthquake-2012/)
+- Galli, P., Castenetto, S. e Peronace, E. (2012). Terremoti dell’Emilia — Maggio 2012. Rilievo macrosismico MCS speditivo. Rapporto finale, 15 giugno 2012. Dipartimento della Protezione Civile — [link](https://emergenze.protezionecivile.gov.it/static/77e7020dd1a9fc81d1f9c772a55d3de2/TerremotoEmiliaMCS.pdf)
+- INGV — Servizio eventi (FDSN): le scosse di magnitudo 4 o più tra il 19 maggio e il 4 giugno 2012, dati della figura — [link](https://webservices.ingv.it/fdsnws/event/1/)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Besutti, G. e Collini, G. (2019). Sistema di sorveglianza epidemiologica degli infortuni lavorativi mortali (INFORMO), anni 2005-2017. Regione Emilia-Romagna — [link](https://www.regione.emilia-romagna.it/sicurezza-nei-luoghi-di-lavoro/documentazione/studi-ricerche-documenti/2019/comitato-17-giugno-2019_report-informo-2005-2017.pdf/@@download/file/COMITATO%2017%20GIUGNO%202019_report%20informo%202005%20-%202017.pdf)
+- Regione Emilia-Romagna, Nucleo di valutazione, ed ERVET (2015). Area del sisma 2012. Monitoraggio degli investimenti per la ricostruzione (la cassa integrazione) — [link](https://politicheterritoriali.regione.emilia-romagna.it/nucleo-valutazione/pubblicazioni/report_sisma/@@download/file)
+- Regione Emilia-Romagna e Commissario straordinario alla ricostruzione (2026). 14 anni dal sisma. Dallo stato di emergenza allo stato di ricostruzione — [link](https://www.regione.emilia-romagna.it/terremoto/speciali/report-14-anni-dal-sisma_r05.pdf/@@download/file)
+- Regione Emilia-Romagna, delibera della Giunta n. 1677 del 24 ottobre 2005, allegati A e B: la classificazione sismica dei comuni — [link](https://territorio.regione.emilia-romagna.it/codice-territorio/disciplina-regionale/sismica/1677_2005.pdf/@@download/file)
+- Decreto-legge 6 giugno 2012, n. 74, convertito dalla legge 1° agosto 2012, n. 122, articolo 3, commi 7-10 (Normattiva, testo in vigore letto il 23 dicembre 2026) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2012-06-06;74~art3)
+- Gruppo di lavoro Agibilità sismica dei capannoni industriali (2012). Linee di indirizzo per interventi locali e globali su edifici industriali monopiano non progettati con criteri antisismici — [link](https://salute.regione.emilia-romagna.it/siseps/applicazioni/piano-emergenze-sanita-pubblica/files/Linee_di_indirizzo_GDL_CapannoniDEF_DPC.pdf/@@download/file/Linee_di_indirizzo_GDL_Capannoni%20DEF_DPC.pdf)
+- Decreto legislativo 9 aprile 2008, n. 81, articoli 20, 28, 50 e 63 (Normattiva, testo in vigore letto il 23 dicembre 2026; il link apre l’articolo 50) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81~art50)
+- Decreto legislativo 9 aprile 2008, n. 81, allegato IV, punto 1.1.1 (copia sul sito della Regione Toscana) — [link](https://www.regione.toscana.it/documents/10180/320308/Decreto%20Legislativo%209%20aprile%202008%20n.%2081/bdfe1b48-93e3-4c4f-941b-bec0fddff5b3)
+- Magliulo, G., Ercolino, M., Petrone, C., Coppola, O. e Manfredi, G. (2014). The Emilia Earthquake: Seismic Performance of Precast Reinforced Concrete Buildings. Earthquake Spectra, 30(2), 891-912 — [link](https://doi.org/10.1193/091012eqs285m)
+- Bournas, D. A., Negro, P. e Taucer, F. F. (2014). Performance of industrial buildings during the Emilia earthquakes in Northern Italy and recommendations for their strengthening. Bulletin of Earthquake Engineering, 12(5), 2383-2404 — [link](https://doi.org/10.1007/s10518-013-9466-z)
+- Savoia, M., Buratti, N. e Vincenzi, L. (2017). Damage and collapses in industrial precast buildings after the 2012 Emilia earthquake. Engineering Structures, 137, 162-180 — [link](https://doi.org/10.1016/j.engstruct.2017.01.059)
+- Minghini, F., Ongaretto, E., Ligabue, V., Savoia, M. e Tullini, N. (2016). Observational failure analysis of precast buildings after the 2012 Emilia earthquakes. Earthquakes and Structures, 11(2), 327-346 (letto il riassunto) — [link](https://doi.org/10.12989/eas.2016.11.2.327)
+
 #### Terremoti e vulcani
 
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/terremoti-e-vulcani.mdx)
@@ -1138,7 +1185,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 61 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 62 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1217,6 +1264,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4; il centro secondo Mallet: Burrato, P. & Valensise, G. (2008). Rise and fall of a hypothesized seismic gap: source complexity in the Mw 7.0 16 December 1857 southern Italy earthquake. Bulletin of the Seismological Society of America 98(1), 139-148 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Meschis, M., Roberts, G.P., Mildon, Z.K., Robertson, J., Michetti, A.M. & Faure Walker, J.P. (2019). Slip on a mapped normal fault for the 28th December 1908 Messina earthquake (Mw 7.1) in Italy. Scientific Reports 9, 6481, file ESM1 (misure di Loperfido, 1909), https://doi.org/10.1038/s41598-019-42915-2 — [link](https://doi.org/10.1038/s41598-019-42915-2)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- INGV — servizio web FDSN degli eventi (catalogo dei terremoti) e Database Macrosismico Italiano DBMI15 v4.0 per le posizioni dei paesi — [link](https://webservices.ingv.it/fdsnws/event/1/)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 
