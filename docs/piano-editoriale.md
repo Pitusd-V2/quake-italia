@@ -67,7 +67,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 32 | 1857, la Basilicata e Robert Mallet | Come si studia un terremoto senza strumenti, e cosa capì Mallet nel 1857? | Scritto: `1857-la-basilicata-e-mallet` (19/12/2026), approvato; ordine 4 del percorso; figura da DBMI15 e CPTI15 con 3 viste | ✅ ★ |
 | 33 | 1883, Casamicciola | Perché a Ischia una scossa «piccola» fu un disastro? | ASMI (INGV); CFTI5Med | 🆕 |
 | 34 | 1908, Messina e Reggio Calabria | Cosa sappiamo della faglia del 1908, e perché si discute ancora? | Scritto: `1908-messina-e-reggio-calabria` (21/12/2026), approvato; ordine 5 del percorso; figura da DBMI15 e misure di Loperfido (1909) con 2 viste | ✅ ★ |
-| 35 | 1915, Avezzano | La Marsica rasa al suolo | CFTI5Med | 🆕 |
+| 35 | 1915, Avezzano | La Marsica rasa al suolo | Scritto: `1915-avezzano` (23/12/2026), approvato; ordine 6 del percorso; figura da DBMI15 con 2 viste (la Marsica, tutti i luoghi) | ✅ |
 | 36 | 1930, Irpinia e Vulture | *(da valutare)* | CFTI5Med | 🆕 |
 | 37 | 1968, il Belice | Cosa successe in una zona che si credeva tranquilla, e perché ricostruire durò così tanto? | Scritto: `1968-il-belice` (22/12/2026), approvato; ordine 6 del percorso; figura da DBMI15 con 2 viste (le sei scosse, i paesi spostati) | ✅ ★ |
 | 38 | 1976, il Friuli | Il «modello Friuli» della ricostruzione | Scritto: `1976-il-friuli` (22/12/2026), approvato; ordine 7 del percorso; figura da DBMI15 con 2 viste (6 maggio, 15 settembre) | ✅ ★ |
@@ -108,7 +108,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | 60 | Scuole e ospedali | A che punto è la sicurezza degli edifici pubblici? | Protezione Civile; Anagrafe edilizia scolastica *(da individuare)* | 🆕 |
 | 61 | IT-alert | Cosa mi arriva sul telefono, e quando? | Scritto: `it-alert` (23/11/2026); ricontrollare maremoto e Stromboli a gennaio 2027 | ✅ ★ |
 | 62 | Allerta precoce (early warning) | Come funziona l’allerta in Giappone e sui telefoni Android, e quanto ci si può contare? | Scritto: `allerta-sismica-precoce` (25/11/2026); ricontrollare gli avvisi Android in Italia nel 2027 | ✅ ★ |
-| 63 | Il piano di protezione civile del tuo Comune | Dove vado dopo una scossa forte? | Protezione Civile | 🆕 |
+| 63 | Il piano di protezione civile del tuo Comune | Dove vado dopo una scossa forte? | Scritto: `il-piano-del-comune` (23/12/2026), approvato; ordine 6 del percorso; figura con 2 viste (cosa cercare, chi ha un piano) | ✅ |
 | 64 | L’assicurazione contro i terremoti | È obbligatoria? Per chi? | Norme in vigore *(da verificare al momento della scrittura)* | 🆕 |
 
 ## 6. La scienza di oggi — `scienza`
@@ -159,6 +159,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 22 dicembre 2026:** 44 scritti «a strati» e 39 da scrivere. Base: 41 scritti, 10 da scrivere (ultimo: «2002, Molise: la scuola di San Giuliano»).
 - **Al 23 dicembre 2026:** 46 scritti «a strati» e 37 da scrivere. Base: 43 scritti, 8 da scrivere (ultimi: «2009, L’Aquila» e «2012, l’Emilia»).
 - **Al 23 dicembre 2026, sera:** 53 scritti «a strati» e 30 da scrivere. Base: 50 scritti, 1 da scrivere (n. 58, a gennaio 2027).
+- **Al 23 dicembre 2026, notte:** 55 scritti «a strati» e 28 da scrivere (ultimi: n. 35 «1915, Avezzano» e n. 63 «Il piano del Comune»).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

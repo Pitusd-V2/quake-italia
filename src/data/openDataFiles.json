@@ -366,6 +366,16 @@
       "richiesta": null,
       "byte": 370
     },
+    "avezzano1915": {
+      "scaricato": "2026-12-23",
+      "richiesta": null,
+      "byte": 100444
+    },
+    "piani": {
+      "scaricato": "2026-12-23",
+      "richiesta": "https://servizio-nazionale.protezionecivile.gov.it/it/approfondimento/piani-di-protezione-civile-comunali-dati-di-dettaglio/",
+      "byte": 1421
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 879 fonti in 53 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 913 fonti in 55 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -789,6 +789,29 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Pino, N. A., Giardini, D. e Boschi, E. (2000). The December 28, 1908, Messina Straits, southern Italy, earthquake: Waveform modeling of regional seismograms. Journal of Geophysical Research: Solid Earth, 105, 25473-25492 (letto il riassunto) — [link](https://doi.org/10.1029/2000jb900259)
 - Scolaro, S. e altri (2025). Re-Evaluating the Instrumental Magnitude of the Destructive 28 December 1908 Messina Earthquake (Southern Italy). Seismological Research Letters, 96(4), 2167-2186 (letto il riassunto) — [link](https://doi.org/10.1785/0220240447)
 
+#### 1915, Avezzano: il terremoto della Marsica
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1915-avezzano.mdx)
+
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV. Scheda del terremoto del 13 gennaio 1915 (effetti luogo per luogo, vittime, soccorsi, ricostruzione) — [link](https://storing.ingv.it/cfti/cfti5/quake.php?24751IT)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Ora, epicentro e magnitudo del terremoto del 13 gennaio 1915 — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni del terremoto del 13 gennaio 1915; dati della figura — [link](https://doi.org/10.13127/DBMI/DBMI15.4)
+- INGV — Meletti, C. e Camassi, R., I terremoti del ’900: il terremoto del 13 gennaio 1915 nella Piana del Fucino, blog INGVterremoti, 13 gennaio 2014 — [link](https://ingvterremoti.com/2014/01/13/speciale-99-anni-fa-il-terremoto-del-fucino/)
+- INGV — Galadini, F. e Milana, G., Le Radici Spezzate, Marsica 1915–2015, blog INGVterremoti, 16 marzo 2015 — [link](https://ingvterremoti.com/2015/03/16/le-radici-spezzate-marsica-1915-2015/)
+- Dipartimento della Protezione Civile — Il terremoto della Marsica — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-della-marsica/)
+- Traina, A. (2024). Come in un campo di battaglia. Il terremoto della Marsica (1915): un’emergenza inattesa. Storicamente, 20, art. 18 — [link](https://doi.org/10.52056/9791254696910/18)
+- Paolucci, R., Evangelista, L., Mazzieri, I. e Schiappapietra, E. (2016). The 3D numerical simulation of near-source ground motion during the Marsica earthquake, central Italy, 100 years later. Soil Dynamics and Earthquake Engineering, 91, 39–52 — [link](https://doi.org/10.1016/j.soildyn.2016.09.023)
+- Cara, F. e altri (2011). Seismic characterization and monitoring of Fucino Basin (Central Italy). Bulletin of Earthquake Engineering, 9(6), 1961–1985 (letto il riassunto) — [link](https://doi.org/10.1007/s10518-011-9282-2)
+- Galli, P., Messina, P., Giaccio, B., Peronace, E. e Quadrio, B. (2012). Early Pleistocene to late Holocene activity of the Magnola fault (Fucino fault system, central Italy). Bollettino di Geofisica Teorica ed Applicata, 53, 435–458 — [link](https://bgo.ogs.it/sites/default/files/pdf/bgta0054_GALLI.pdf)
+- Iezzi, F. e altri (2023). A Case Study of Multidisciplinary Surface Faulting Assessment in the Urbanized Fucino Basin, Italy. Italian Journal of Geosciences, 142(1), 104–121 — [link](https://doi.org/10.3301/IJG.2023.03)
+- Cucci, L. e Tertulliani, A. (2015). The hydrological signature of a seismogenic source: coseismic hydrological changes in response to the 1915 Fucino (Central Italy) earthquake. Geophysical Journal International, 200(3), 1374–1388 (letto il riassunto) — [link](https://doi.org/10.1093/gji/ggu448)
+- Michetti, A. M., Brunamonte, F., Serva, L. e Vittori, E. (1996). Trench investigations of the 1915 Fucino earthquake fault scarps (Abruzzo, central Italy): Geological evidence of large historical events. Journal of Geophysical Research, 101(B3), 5921–5936 (letto il riassunto) — [link](https://doi.org/10.1029/95JB02852)
+- Galadini, F. e Galli, P. (1996). Paleoseismology related to deformed archaeological remains in the Fucino Plain. Implications for subrecent seismicity in Central Italy. Annals of Geophysics, 39 (letto il riassunto) — [link](https://doi.org/10.4401/ag-4025)
+- Galli, P., Giaccio, B., Messina, P. e Peronace, E. (2016). Three magnitude 7 earthquakes on a single fault in central Italy in 1400 years, evidenced by new palaeoseismic results. Terra Nova, 28(2), 146–154 (letto il riassunto) — [link](https://doi.org/10.1111/ter.12202)
+- Ward, S. N. e Valensise, G. (1989). Fault parameters and slip distribution of the 1915 Avezzano, Italy, earthquake derived from geodetic observations. Bulletin of the Seismological Society of America, 79(3), 690–710 (letto il riassunto) — [link](https://doi.org/10.1785/BSSA0790030690)
+- Amoruso, A., Crescentini, L. e Scarpa, R. (1998). Inversion of source parameters from near- and far-field observations: An application to the 1915 Fucino earthquake, central Apennines, Italy. Journal of Geophysical Research, 103(B12), 29989–29999 (letto il riassunto) — [link](https://doi.org/10.1029/98JB02849)
+- Cucci, L., Currenti, G., Palano, M. e Tertulliani, A. (2018). The Dewatering of the Fucino Lake Did Not Promote the M7.1 1915 Fucino Earthquake: Insights From Numerical Simulations. Tectonics, 37(8), 2633–2646 — [link](https://doi.org/10.1029/2017TC004940)
+
 #### 1968, il Belice
 
 *Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1968-il-belice.mdx)
@@ -1160,6 +1183,29 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Dolce, M., Speranza, E., Giordano, F., Borzi, B., Bocchi, F., Conte, C., Di Meo, A., Faravelli, M., e Pascale, V. (2019). Observed damage database of past Italian earthquakes: the Da.D.O. WebGIS. Bollettino di Geofisica Teorica ed Applicata, 60(2), 141–164 — [link](https://bgo.ogs.it/issues/2019-vol-60-2/observed-damage-database-past-italian-earthquakes-dado-webgis)
 - Ghimire, S., Guéguen, P., Pothon, A., e Schorlemmer, D. (2023). Testing machine learning models for heuristic building damage assessment applied to the Italian Database of Observed Damage (DaDO). Natural Hazards and Earth System Sciences, 23, 3199–3218 — [link](https://doi.org/10.5194/nhess-23-3199-2023)
 
+#### Il piano di protezione civile del tuo Comune
+
+*Case e sicurezza* · [leggi l’articolo](contenuti/articoli/il-piano-del-comune.mdx)
+
+- Direttiva del Presidente del Consiglio dei ministri 30 aprile 2021, «Indirizzi per la predisposizione dei piani di protezione civile ai diversi livelli territoriali», Gazzetta Ufficiale n. 160 del 6 luglio 2021 — [link](https://www.gazzettaufficiale.it/eli/gu/2021/07/06/160/sg/pdf)
+- Codice della protezione civile, decreto legislativo 2 gennaio 2018, n. 1, articoli 12, 18 e 31 (Normattiva; il link apre l’articolo 12) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2018-01-02;1~art12)
+- Decreto legislativo 14 marzo 2013, n. 33, articolo 5, sull’accesso civico (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2013-03-14;33~art5)
+- Dipartimento della Protezione Civile — Piani di protezione civile comunali: dati di dettaglio (tabella aggiornata a settembre 2024) — [link](https://servizio-nazionale.protezionecivile.gov.it/it/approfondimento/piani-di-protezione-civile-comunali-dati-di-dettaglio/)
+- Dipartimento della Protezione Civile — Glossario, voci sulle aree di attesa, di accoglienza e di ammassamento — [link](https://www.protezionecivile.gov.it/it/glossario/)
+- Dipartimento della Protezione Civile, Io non rischio — Terremoto: cosa fare — [link](https://iononrischio.protezionecivile.it/it/preparati/terremoto/cosa-fare/)
+- Dipartimento della Protezione Civile — In caso di terremoto — [link](https://www.protezionecivile.gov.it/it/approfondimento/in-caso-di-terremoto/)
+- Dipartimento della Protezione Civile — Rischio sismico: sei preparato? — [link](https://rischi.protezionecivile.it/it/sismico/sei-preparato/)
+- Dipartimento della Protezione Civile — Sciame sismico ai Campi Flegrei: aggiornamento sulle attività di protezione civile (23 maggio 2024) — [link](https://www.protezionecivile.gov.it/it/notizia/sciame-sismico-ai-campi-flegrei-aggiornamento-sulle-attivita-di-protezione-civile/)
+- Dipartimento della Protezione Civile — Esercitazione bradisismo: testato il modello di intervento previsto dal Piano speditivo (27 giugno 2024) — [link](https://www.protezionecivile.gov.it/it/notizia/esercitazione-bradisismo-testato-il-modello-di-intervento-previsto-dal-piano-speditivo/)
+- INGV — Terremoto Md 4,4 del 20 maggio 2024, ore 20:10 italiane, Campi Flegrei — [link](https://terremoti.ingv.it/event/38759141)
+- INGV — Terremoto Md 4,7 del 31 luglio 2026, ore 19:46 italiane, Campi Flegrei — [link](https://terremoti.ingv.it/event/46725592)
+- Comune di Pozzuoli — Info utili sciame sismico 31 luglio (aggiornato al 10 agosto 2026) — [link](https://www.comune.pozzuoli.na.it/it/novita/page/info-utili-sciame-sismico-31-luglio)
+- Regione Toscana — Cartellonistica aree di emergenza (con l’allegato 1 del decreto 719 dell’11 febbraio 2005) — [link](https://www.regione.toscana.it/cartellonistica-aree-di-emergenza)
+- Regione Toscana — Catalogo digitale piani — [link](https://www.regione.toscana.it/catalogo-digitale-piani)
+- Regione Marche — Piani comunali, allegato 4: esempi di cartellonistica delle aree di emergenza (2026) — [link](https://www.regione.marche.it/portals/0/Protezione_Civile/Piani-Comunali/2026/Allegato_4_Esempi_cartellonistica_aree_emergenza.pdf)
+- Comune di Firenze — Indagine Nuovo Piano Protezione Civile (gennaio-febbraio 2024) — [link](https://amministrazionetrasparente.comune.fi.it/system/files/2025-07/Indagine%20Nuovo%20Piano%20Protezione%20Civile.pdf)
+- Quagliarini, E., Lucesoli, M. e Bernardini, G. (2021). How to create seismic risk scenarios in historic built environment using rapid data collection and managing. Journal of Cultural Heritage, 48, 93–105 — [link](https://doi.org/10.1016/j.culher.2020.12.007)
+
 #### Satelliti e GPS: vedere la terra che si muove
 
 *La scienza di oggi* · [leggi l’articolo](contenuti/articoli/satelliti-e-gps.mdx)
@@ -1352,7 +1398,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 67 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 68 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1437,6 +1483,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - U.S. Geological Survey, Earthquake Hazards Program. Advanced National Seismic System (ANSS) Comprehensive Catalog, https://doi.org/10.5066/F7MS3QZH — [link](https://earthquake.usgs.gov/data/comcat/)
 - Tempesta, D., Curcio, G., De Gennaro, L. e Ferrara, M. (2013). Long-Term Impact of Earthquakes on Sleep Quality. PLOS ONE, 8(2), e55936 — [link](https://doi.org/10.1371/journal.pone.0055936)
 - Alexander, D. e Magni, M. (2013). Mortality in the L’Aquila (Central Italy) Earthquake of 6 April 2009. PLOS Currents Disasters, 5 — [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC3541886/)
+- Dipartimento della Protezione Civile, «Piani di protezione civile comunali: dati di dettaglio», ultimo aggiornamento settembre 2024 — [link](https://servizio-nazionale.protezionecivile.gov.it/it/approfondimento/piani-di-protezione-civile-comunali-dati-di-dettaglio/)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

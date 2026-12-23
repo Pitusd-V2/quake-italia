@@ -1155,6 +1155,34 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'avezzano1915',
+    titolo: 'La Marsica nel 1915: i gradi d’intensità del 13 gennaio, luogo per luogo',
+    articolo: '1915-avezzano',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15 e CPTI15); coste Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Prendiamo tutti i 1.041 luoghi del DBMI15 per la scossa del 13 gennaio 1915 e li raggruppiamo in classi di grado; chi non ha un numero (compresi i luoghi dove non fu sentita) sta in una classe a parte. Due luoghi senza coordinate sono contati ma non disegnati. Epicentro e magnitudo sono del catalogo CPTI15. La costa è ritagliata dalla linea di Natural Earth 1:10 milioni e serve solo per orientarsi. Colori, classi e inquadrature sono nostri.',
+    script: 'scripts/build-avezzano1915-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'piani',
+    titolo: 'I Comuni con un piano di protezione civile, regione per regione',
+    articolo: 'il-piano-del-comune',
+    fonte: {
+      nome: 'Dipartimento della Protezione Civile, «Piani di protezione civile comunali: dati di dettaglio», ultimo aggiornamento settembre 2024',
+      url: 'https://servizio-nazionale.protezionecivile.gov.it/it/approfondimento/piani-di-protezione-civile-comunali-dati-di-dettaglio/',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Riportiamo, per le 19 regioni e le due province autonome, il numero di Comuni e di quelli con un piano così come li pubblica il Dipartimento; lo script controlla che le somme coincidano con il totale dichiarato. Le percentuali le calcoliamo dai due numeri. Le aree di emergenza descritte nella stessa figura sono un riassunto nostro della direttiva del 30 aprile 2021 e non fanno parte di questo file.',
+    script: 'scripts/build-piani-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

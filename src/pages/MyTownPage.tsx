@@ -225,8 +225,8 @@ export function MyTownPage() {
           <Landmark aria-hidden="true" /> Il piano del tuo Comune
         </h2>
         <p>
-          Ogni Comune ha un piano di protezione civile che indica le <span className="strong">aree di attesa</span>: i posti
-          sicuri dove andare dopo una scossa forte. Di solito si trova sul sito del Comune, oppure puoi chiederlo in Comune.
+          Ogni Comune deve avere un piano di protezione civile. Il piano indica le <span className="strong">aree di attesa</span>:
+          i posti dove andare dopo una scossa forte. Di solito si trova sul sito del Comune, oppure puoi chiederlo in Comune.
         </p>
         <ExternalLink
           href={`https://www.google.com/search?q=${encodeURIComponent(`piano protezione civile comune di ${home.name} aree di attesa`)}`}

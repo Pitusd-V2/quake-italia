@@ -224,6 +224,9 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'www.nice.org.uk',
   'www.rcpsych.ac.uk',
   'www.unhcr.org',
+  // Fonti di «Il piano di protezione civile del tuo Comune»
+  'amministrazionetrasparente.comune.fi.it',
+  'www.comune.pozzuoli.na.it',
 ]);
 
 export function isAllowedLink(href: string): boolean {

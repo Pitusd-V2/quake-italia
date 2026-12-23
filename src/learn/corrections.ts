@@ -15,6 +15,13 @@ export interface Correzione {
 export const CORREZIONI: Correzione[] = [
   {
     data: '2026-12-23',
+    pagina: 'Il mio comune',
+    link: '/il-mio-comune',
+    prima: 'Diceva che ogni Comune ha un piano di protezione civile.',
+    ora: 'Ogni Comune deve averne uno. A settembre 2024 non lo avevano 313 Comuni su 7.898 (Dipartimento della Protezione Civile).',
+  },
+  {
+    data: '2026-12-23',
     pagina: 'Il «mal da terremoto»',
     link: '/capire/mal-da-terremoto',
     prima: 'Diceva che chi si sentiva in ansia aveva circa il triplo delle probabilità di provare il mal da terremoto.',

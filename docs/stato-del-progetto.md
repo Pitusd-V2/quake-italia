@@ -16,11 +16,11 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **53**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
+| Articoli di «Capire» | **55**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
 | Base dei primi 50 (★) | **50 scritti, 1 da scrivere** (il n. 58). |
-| Temi del piano editoriale | 83 in 8 percorsi: 53 scritti, 30 da scrivere. |
+| Temi del piano editoriale | 83 in 8 percorsi: 55 scritti, 28 da scrivere. |
 | Test | **317** in 36 file, tutti verdi (23 dicembre). |
-| Dati aperti | 8 raccolte e 40 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
+| Dati aperti | 8 raccolte e 42 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
 | Storia | 80 commit al 12 dicembre 2026, dal primo del 21 ottobre 2026. |
 
 ### Gli articoli scritti e da scrivere, percorso per percorso
@@ -38,6 +38,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Cosa è stato fatto da ultimo (dicembre 2026)
 
+- **«1915, Avezzano» e «Il piano di protezione civile del tuo Comune»** (approvati il 23 dicembre), n. 35 e n. 63, i primi dopo la base, scritti insieme con due workflow in parallelo. Avezzano (storia, ordine 6: gli articoli dal Belice al Centro Italia sono scalati di un numero): figura (`scripts/build-avezzano1915-data.mjs`, `src/learn/figures41.tsx`, dato aperto «avezzano1915»); lo script vuole il file `.ods` del DBMI15 e la costa di Natural Earth. Piano del Comune (sicurezza, ordine 6): figura (`scripts/build-piani-data.mjs`, `src/learn/figures42.tsx`, dato aperto «piani»). Da ricordare: per i Comuni con un piano si usa la pagina **italiana** della Protezione Civile (settembre 2024); quella inglese è ferma al 2022. Con gli articoli è stata corretta una frase di «Il mio comune» (voce in `corrections.ts`).
 - **«Satelliti e GPS», «Terremoti causati dall’uomo», «Paura, ansia e sonno» e «Anziani e persone con disabilità»** (approvati il 23 dicembre), n. 65, 68, 79 e 81, scritti insieme con quattro workflow in parallelo: ancora un’eccezione chiesta dal titolare, la regola resta un articolo alla volta. Satelliti (scienza, ordine 1): figura (`scripts/build-satelliti-data.mjs`, `src/learn/figures37.tsx`, immagine radar in `src/assets/`) con le frecce GPS del 24 agosto 2016 e l’interferogramma Sentinel-1. Uomo (scienza, ordine 2): figura (`scripts/build-indotti-data.mjs`, `figures38.tsx`) con i terremoti dell’Oklahoma e tre modi di disturbare una faglia. Sonno (persone, ordine 2): figura (`scripts/build-sonno-data.mjs`, `figures39.tsx`) dallo studio di Tempesta. Anziani (persone, ordine 3): figura (`scripts/build-anziani-data.mjs`, `figures40.tsx`) dallo studio di Alexander e Magni, con le indicazioni per prepararsi e per aiutare. Con loro è stata corretta una frase di «Il mal da terremoto» su un odds ratio letto come «probabilità tripla» (voce in `corrections.ts`).
 - **«2016–2017, Centro Italia», «Il Vesuvio: il piano di emergenza» e «L’Etna: i terremoti dei fianchi»** (approvati il 23 dicembre), n. 44, 49 e 50 della base, scritti insieme con tre workflow in parallelo: un’altra eccezione chiesta dal titolare, la regola resta un articolo alla volta. Centro Italia (storia, ordine 12): perché le scosse forti furono tante e come si sommarono i danni; figura (`scripts/build-centroitalia2016-data.mjs`, `src/learn/figures34.tsx`, dato aperto «centroitalia2016») con i gradi di quattro date e le scosse in tre tempi. Vesuvio (vulcani, ordine 3): zona rossa, livelli di allerta, gemellaggi; figura (`scripts/build-vesuvio-data.mjs`, `src/learn/figures35.tsx`, dato aperto «vesuvio»). Etna (vulcani, ordine 4): faglie corte e superficiali, il creep, i tempi medi, il dopo 2018; figura (`scripts/build-etna-data.mjs`, `src/learn/figures36.tsx`, dato aperto «etna»). Da ricordare: due documenti della Protezione Civile danno tempi d’allarme diversi per il Vesuvio, e l’articolo lo dice.
 - **«2009, L’Aquila» e «2012, l’Emilia»** (approvati il 23 dicembre), n. 42 e n. 43 della base (percorso storia, ordine 10 e 11), scritti insieme con due workflow in parallelo: fu un’eccezione chiesta dal titolare, la regola resta un articolo alla volta. L’Aquila: la faglia di Paganica, gli indizi per riconoscerla, i tre motivi dei danni diversi; figura (`scripts/build-aquila2009-data.mjs`, `src/learn/figures32.tsx`, dato aperto «aquila2009») con la mappa e il calendario di 3.277 scosse. Emilia: perché crollarono i capannoni, la seconda scossa, la legge del 2012; figura (`scripts/build-emilia2012-data.mjs`, `src/learn/figures33.tsx`, dato aperto «emilia2012») con le scosse di magnitudo 4 o più e uno schema nostro del capannone.
@@ -126,7 +127,8 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 1. **L’ultimo articolo della base:** il n. 58 (classe di rischio e Sismabonus), che aspetta gennaio 2027, dopo la
    pubblicazione della legge di bilancio. La mappa nuova dell’INGV, annunciata per il 2027, non ha ancora un
    comunicato ufficiale.
-2. **Dopo la base:** gli altri 30 temi del piano, per esempio i bambini (n. 80) e il piano del Comune (n. 63).
+2. **Dopo la base:** gli altri 28 temi del piano, per esempio i bambini (n. 80) e la paleosismologia (n. 69). I temi 20,
+   70 e 76 sono in gran parte già dentro articoli esistenti.
 3. **Lavori ricorrenti:**
    - il bollettino mensile dei Campi Flegrei (avviso il mercoledì);
    - le fonti che non rispondono più (controllo il lunedì);
