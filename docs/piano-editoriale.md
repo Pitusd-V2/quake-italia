@@ -76,7 +76,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 41 | 2002, Molise: la scuola di San Giuliano | Perché a San Giuliano il terremoto fu così forte, perché crollò la scuola, e cosa cambiò per le scuole? | Scritto: `2002-molise` (22/12/2026), approvato; ordine 9 del percorso; figura da DBMI15 con 2 viste (i paesi intorno, dentro il paese) | ✅ ★ |
 | 42 | 2009, L’Aquila | Cosa sappiamo, scientificamente, di quella sequenza | Scritto: `2009-l-aquila` (23/12/2026), approvato; ordine 10 del percorso; figura da INGV con 2 viste (la mappa delle scosse, il calendario) | ✅ ★ |
 | 43 | 2012, l’Emilia | Capannoni, liquefazione e faglie sepolte | Scritto: `2012-l-emilia` (23/12/2026), approvato; ordine 11 del percorso; figura con 2 viste (le scosse da INGV, lo schema del capannone) | ✅ ★ |
-| 44 | 2016–2017, il Centro Italia | La sequenza più studiata d’Italia | INGV; Protezione Civile | 🆕 ★ |
+| 44 | 2016–2017, il Centro Italia | Perché i terremoti forti furono tanti, e non uno solo? | Scritto: `2016-2017-il-centro-italia` (23/12/2026), approvato; ordine 12 del percorso; figura da DBMI15 e INGV con 2 viste (gli effetti, le scosse) | ✅ ★ |
 | 45 | 2017, Ischia | Una scossa di Mw 3,9 e due vittime: perché | INGV | 🆕 |
 | 46 | 2022, la costa marchigiana | Un terremoto in mare, sentito in mezza Italia | INGV | 🆕 |
 | 82 | Il processo «Grandi Rischi» | Cosa è successo davvero dopo L’Aquila? | Sentenze; *(da individuare: analisi scientifiche)* | 🆕 (spostato da «Vivere un terremoto» il 25/11/2026) |
@@ -87,8 +87,8 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 |---|---|---|---|---|
 | 47 | Terremoti e vulcani | Perché vicino ai vulcani si sente di più? | Riscritto: `terremoti-e-vulcani` (4/12/2026) | ✅ ★ |
 | 48 | Campi Flegrei | Cosa sta succedendo a Pozzuoli? | Riscritto: `campi-flegrei` (5/12/2026) | ✅ ★ |
-| 49 | Il Vesuvio | Cosa prevede il piano di emergenza? | Osservatorio Vesuviano; Protezione Civile | 🆕 ★ |
-| 50 | L’Etna: i terremoti dei fianchi | Perché a Fleri tanti danni con una scossa di Mw 4,9? | INGV Osservatorio Etneo | 🆕 ★ |
+| 49 | Il Vesuvio | Cosa prevede il piano di emergenza? | Scritto: `il-vesuvio-il-piano-di-emergenza` (23/12/2026), approvato; ordine 3 del percorso; figura con 2 viste (chi accoglie chi, il percorso) | ✅ ★ |
+| 50 | L’Etna: i terremoti dei fianchi | Perché a Fleri tanti danni con una scossa di Mw 4,9? | Scritto: `l-etna-i-terremoti-dei-fianchi` (23/12/2026), approvato; ordine 4 del percorso; figura da DBMI15 con 2 viste (il 2018, la storia) | ✅ ★ |
 | 51 | Ischia, vulcano e terremoti | Cosa c’è sotto Casamicciola? | INGV | 🆕 |
 | 52 | Stromboli e lo tsunami del 2002 | Un vulcano può causare uno tsunami? | INGV *(da individuare)* | 🆕 |
 | 53 | Il Marsili | Il vulcano sottomarino tra paure e dati | INGV *(da individuare)* | 🆕 |
@@ -103,7 +103,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | 55 | Perché gli edifici crollano | Perché una casa crolla e quella accanto no? | Scritto: `perche-gli-edifici-crollano` (22/11/2026) | ✅ ★ |
 | 56 | Casa antisismica: cosa vuol dire davvero | «Antisismica» vuol dire che non crolla mai? | Scritto: `casa-antisismica` (22/11/2026) | ✅ ★ |
 | 57 | Muratura, cemento armato, edifici storici | Qual è la differenza, e qual è il punto debole di ognuno? | Protezione Civile *(da individuare)* | 🆕 |
-| 58 | La classe di rischio della casa e il Sismabonus | Come si capisce quanto è sicura una casa? | DM 58/2017 (Linee guida classificazione rischio sismico) | 🆕 ★ |
+| 58 | La classe di rischio della casa e il Sismabonus | Come si capisce quanto è sicura una casa? | DM 58/2017 (Linee guida classificazione rischio sismico) | 🆕 ★ (a gennaio 2027, dopo la legge di bilancio) |
 | 59 | Dopo la scossa: l’agibilità | Chi decide se posso rientrare, e come? | Scritto: `agibilita-dopo-una-scossa` (25/11/2026) | ✅ ★ |
 | 60 | Scuole e ospedali | A che punto è la sicurezza degli edifici pubblici? | Protezione Civile; Anagrafe edilizia scolastica *(da individuare)* | 🆕 |
 | 61 | IT-alert | Cosa mi arriva sul telefono, e quando? | Scritto: `it-alert` (23/11/2026); ricontrollare maremoto e Stromboli a gennaio 2027 | ✅ ★ |

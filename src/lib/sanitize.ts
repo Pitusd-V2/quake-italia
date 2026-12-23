@@ -203,6 +203,13 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'salute.regione.emilia-romagna.it',
   // Fonti di «2009, L’Aquila»
   'emergeo.ingv.it',
+  // Fonti di «Il Vesuvio: cosa prevede il piano di emergenza»
+  'mappe.protezionecivile.gov.it',
+  'www.regione.piemonte.it',
+  // Fonti di «L’Etna: i terremoti dei fianchi»
+  'areaetnea-api.municipiumapp.it',
+  'commissariosismaareaetnea.it',
+  'ingvvulcani.com',
 ]);
 
 export function isAllowedLink(href: string): boolean {

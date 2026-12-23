@@ -331,6 +331,21 @@
       "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&starttime=2012-05-19&endtime=2012-06-05&latitude=44.88&longitude=11.15&maxradiuskm=40&minmagnitude=4&orderby=time-asc",
       "byte": 3855
     },
+    "centroitalia2016": {
+      "scaricato": "2026-12-23",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&starttime=2016-08-20&endtime=2017-03-01&minmag=2.5&lat=42.8&lon=13.2&maxradiuskm=40",
+      "byte": 97736
+    },
+    "vesuvio": {
+      "scaricato": "2026-12-23",
+      "richiesta": null,
+      "byte": 3913
+    },
+    "etna": {
+      "scaricato": "2026-12-23",
+      "richiesta": null,
+      "byte": 11653
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

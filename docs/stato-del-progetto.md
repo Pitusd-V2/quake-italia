@@ -1,4 +1,4 @@
-# Stato del progetto — 22 dicembre 2026
+# Stato del progetto — 23 dicembre 2026
 
 Una fotografia di Quake Italia, da leggere prima di riprendere il lavoro. Va aggiornata a ogni tappa importante:
 un nuovo lotto di articoli, una nuova versione dei dati aperti, una decisione che cambia il modo di lavorare.
@@ -11,16 +11,16 @@ Quake Italia è un sito gratuito e a codice aperto che mostra i terremoti in Ita
 spiega a chi non li studia di mestiere. Non è un sito ufficiale, non prevede i terremoti e non è un sistema di allerta.
 Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
-## I numeri al 22 dicembre 2026
+## I numeri al 23 dicembre 2026
 
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **46**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
-| Base dei primi 50 (★) | **43 scritti, 8 da scrivere.** |
-| Temi del piano editoriale | 83 in 8 percorsi: 46 scritti, 37 da scrivere. |
+| Articoli di «Capire» | **49**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
+| Base dei primi 50 (★) | **46 scritti, 5 da scrivere.** |
+| Temi del piano editoriale | 83 in 8 percorsi: 49 scritti, 34 da scrivere. |
 | Test | **317** in 36 file, tutti verdi (23 dicembre). |
-| Dati aperti | 8 raccolte e 31 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
+| Dati aperti | 8 raccolte e 34 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
 | Storia | 80 commit al 12 dicembre 2026, dal primo del 21 ottobre 2026. |
 
 ### Gli articoli scritti e da scrivere, percorso per percorso
@@ -29,8 +29,8 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 |---|---|---|---|
 | Le basi | 14 | 0 | Completo per la base |
 | L'Italia che trema | 6 | 0 | Completo per la base |
-| Terremoti nella storia | 11 | 1 | Manca «2016–2017, il Centro Italia» |
-| Vulcani d'Italia | 2 | 2 | |
+| Terremoti nella storia | 12 | 0 | Completo per la base |
+| Vulcani d'Italia | 4 | 0 | Completo per la base |
 | Case e sicurezza | 5 | 1 | |
 | La scienza di oggi | 0 | 2 | |
 | Miti e verità | 4 | 0 | Completo per la base |
@@ -38,6 +38,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Cosa è stato fatto da ultimo (dicembre 2026)
 
+- **«2016–2017, Centro Italia», «Il Vesuvio: il piano di emergenza» e «L’Etna: i terremoti dei fianchi»** (approvati il 23 dicembre), n. 44, 49 e 50 della base, scritti insieme con tre workflow in parallelo: un’altra eccezione chiesta dal titolare, la regola resta un articolo alla volta. Centro Italia (storia, ordine 12): perché le scosse forti furono tante e come si sommarono i danni; figura (`scripts/build-centroitalia2016-data.mjs`, `src/learn/figures34.tsx`, dato aperto «centroitalia2016») con i gradi di quattro date e le scosse in tre tempi. Vesuvio (vulcani, ordine 3): zona rossa, livelli di allerta, gemellaggi; figura (`scripts/build-vesuvio-data.mjs`, `src/learn/figures35.tsx`, dato aperto «vesuvio»). Etna (vulcani, ordine 4): faglie corte e superficiali, il creep, i tempi medi, il dopo 2018; figura (`scripts/build-etna-data.mjs`, `src/learn/figures36.tsx`, dato aperto «etna»). Da ricordare: due documenti della Protezione Civile danno tempi d’allarme diversi per il Vesuvio, e l’articolo lo dice.
 - **«2009, L’Aquila» e «2012, l’Emilia»** (approvati il 23 dicembre), n. 42 e n. 43 della base (percorso storia, ordine 10 e 11), scritti insieme con due workflow in parallelo: fu un’eccezione chiesta dal titolare, la regola resta un articolo alla volta. L’Aquila: la faglia di Paganica, gli indizi per riconoscerla, i tre motivi dei danni diversi; figura (`scripts/build-aquila2009-data.mjs`, `src/learn/figures32.tsx`, dato aperto «aquila2009») con la mappa e il calendario di 3.277 scosse. Emilia: perché crollarono i capannoni, la seconda scossa, la legge del 2012; figura (`scripts/build-emilia2012-data.mjs`, `src/learn/figures33.tsx`, dato aperto «emilia2012») con le scosse di magnitudo 4 o più e uno schema nostro del capannone.
 - **«2002, Molise: la scuola di San Giuliano»** (approvato il 22 dicembre), n. 41 della base (percorso storia, ordine 9): perché San Giuliano ebbe effetti più forti dei paesi vicini, il terreno, la scuola sopraelevata, il processo e le verifiche delle scuole. La figura (`scripts/build-molise2002-data.mjs`, `src/learn/figures31.tsx`, dato aperto «molise2002» in `copie/`) ha due viste: i 51 luoghi del DBMI15 e uno schema del terreno sotto il paese. Con l’articolo è stata corretta una frase di «Le zone sismiche» sui crolli in paese (voce in `corrections.ts`).
 - **«1980, l’Irpinia»** (approvato il 22 dicembre), n. 39 della base (percorso storia, ordine 8): perché i soccorsi furono in difficoltà, chi tirò fuori le persone nei sette paesi studiati e come nacque, a tappe, la Protezione Civile. La figura (`scripts/build-irpinia1980-data.mjs`, `src/learn/figures30.tsx`, dato aperto «irpinia1980» in `copie/`) ha due viste: i tempi dei soccorsi dallo studio di de Bruycker e altri (1983, © OMS: i numeri stanno nel componente, non nei dati aperti) e i 1.394 luoghi del DBMI15; lo script vuole il file `.ods` del DBMI15 e `ne_10m_coastline.geojson` di Natural Earth. Non è stata letta la relazione della commissione d’inchiesta del 1991: l’articolo lo dice.
@@ -121,10 +122,11 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Prossimi passi
 
-1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 44, «2016–2017, il Centro Italia». La mappa nuova dell’INGV, annunciata per il 2027, non ha ancora un comunicato
-   ufficiale.
-2. **Il resto della base, in ordine.** I percorsi più scoperti sono Vulcani d’Italia, la
-   scienza di oggi e vivere un terremoto (2 ciascuno); «L’Italia che trema» è completa per la base.
+1. **Il prossimo articolo della base:** il prossimo ★ in ordine è il n. 65, «Satelliti e GPS». Il n. 58 (classe di
+   rischio e Sismabonus) aspetta gennaio 2027, dopo la pubblicazione della legge di bilancio. La mappa nuova
+   dell’INGV, annunciata per il 2027, non ha ancora un comunicato ufficiale.
+2. **Il resto della base, in ordine.** Restano cinque ★: il n. 58, i n. 65 e 68 (la scienza di oggi) e i n. 79 e 81
+   (vivere un terremoto).
 3. **Lavori ricorrenti:**
    - il bollettino mensile dei Campi Flegrei (avviso il mercoledì);
    - le fonti che non rispondono più (controllo il lunedì);

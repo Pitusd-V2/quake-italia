@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 753 fonti in 46 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 805 fonti in 49 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -931,6 +931,32 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Savoia, M., Buratti, N. e Vincenzi, L. (2017). Damage and collapses in industrial precast buildings after the 2012 Emilia earthquake. Engineering Structures, 137, 162-180 — [link](https://doi.org/10.1016/j.engstruct.2017.01.059)
 - Minghini, F., Ongaretto, E., Ligabue, V., Savoia, M. e Tullini, N. (2016). Observational failure analysis of precast buildings after the 2012 Emilia earthquakes. Earthquakes and Structures, 11(2), 327-346 (letto il riassunto) — [link](https://doi.org/10.12989/eas.2016.11.2.327)
 
+#### 2016–2017, Centro Italia: tanti terremoti forti in cinque mesi
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/2016-2017-il-centro-italia.mdx)
+
+- Dipartimento della Protezione Civile — Terremoto Centro Italia 2016-2017 — [link](https://emergenze.protezionecivile.gov.it/it/sismiche/terremoto-centro-italia-2016/)
+- Dipartimento della Protezione Civile (22 agosto 2018). I numeri del sisma in Centro Italia — [link](https://emergenze.protezionecivile.gov.it/static/f438b5ebc904a11a47dd5db891db0fbb/Relazione_di_aggiornamento_numeri_dell_emergenza__22_agosto_2018_.pdf)
+- Commissario Straordinario Ricostruzione Sisma 2016 — Ricostruire è prevenire. Rapporto 2026 — [link](https://sisma2016.gov.it/wp-content/uploads/2026/06/INVITALIA_IMPAGINATO_290626.pdf)
+- INGV — Terremoto del 30 ottobre 2016 (servizio eventi; dallo stesso servizio le altre scosse e i dati della figura) — [link](https://terremoti.ingv.it/event/8863681)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni del 24 agosto, 26 e 30 ottobre 2016 e 18 gennaio 2017 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- INGVterremoti (24 agosto 2026). Dieci anni dalla sequenza in Italia centrale: cosa abbiamo imparato dalla scienza — [link](https://ingvterremoti.com/2026/08/24/dieci-anni-dalla-sequenza-in-italia-centrale-cosa-abbiamo-imparato-dalla-scienza/)
+- INGVterremoti (20 agosto 2026). Una story map per raccontare la lunga sequenza sismica in Italia centrale del 2016-17 e la risposta dell’INGV — [link](https://ingvterremoti.com/2026/08/20/una-story-map-per-raccontare-la-lunga-sequenza-sismica-in-italia-centrale-del-2016-17-e-la-risposta-dellingv/)
+- INGVterremoti (18 novembre 2026). Le faglie della sequenza del 2016-2017 in centro Italia nel portale della Sorgente Estesa — [link](https://ingvterremoti.com/2026/11/18/le-faglie-della-sequenza-del-2016-2017-in-centro-italia-nel-portale-della-sorgente-estesa/)
+- INGVterremoti (21 dicembre 2026). Il terremoto di Norcia del 2016: l’evoluzione della rottura nello spazio e nel tempo — [link](https://ingvterremoti.com/2026/12/21/il-terremoto-di-norcia-del-2016-levoluzione-della-rottura-nello-spazio-e-nel-tempo/)
+- INGVterremoti (2 settembre 2026). Faglie attive silenti riconosciute con dati geologici come lacune sismiche dell’Appennino centrale — [link](https://ingvterremoti.com/2026/09/02/la-sequenza-sismica-nellitalia-centrale-dalla-faglia-del-monte-vettore-monte-bove-allidentificazione-geologica-di-faglie-attive-silenti/)
+- Gruppo operativo QUEST, a cura di Tertulliani, A. e Azzaro, R. (2016). Rilievo macrosismico per i terremoti nell’Italia centrale. Aggiornamento dopo le scosse del 26 e 30 ottobre 2016 (al 21 dicembre 2016). INGV — [link](https://doi.org/10.5281/zenodo.238778)
+- Gruppo di Lavoro INGV sul terremoto in centro Italia (2016). Rapporto di sintesi sul terremoto in centro Italia Mw 6.5 del 30 ottobre 2016 (rapporto preliminare) — [link](https://doi.org/10.5281/zenodo.166019)
+- Grünthal, G. (a cura di) (2019). Scala Macrosismica Europea 1998 (EMS-98). Edizione italiana a cura di Tertulliani, A., Azzaro, R. e Buffarini, G. (la tabella sintetica) — [link](https://doi.org/10.2312/EMS-98.full.it)
+- Rossi, A. e altri (2019). The 2016–2017 earthquake sequence in Central Italy: macroseismic survey and damage scenario through the EMS-98 intensity assessment. Bulletin of Earthquake Engineering, 17, 2407-2431 (letto il riassunto) — [link](https://doi.org/10.1007/s10518-019-00556-w)
+- Chiaraluce, L. e altri (2017). The 2016 Central Italy Seismic Sequence: A First Look at the Mainshocks, Aftershocks, and Source Models. Seismological Research Letters, 88(3), 757-771 (letto il riassunto) — [link](https://doi.org/10.1785/0220160221)
+- Scognamiglio, L. e altri (2018). Complex Fault Geometry and Rupture Dynamics of the Mw 6.5, 30 October 2016, Central Italy Earthquake. Journal of Geophysical Research: Solid Earth (letto il riassunto) — [link](https://doi.org/10.1002/2018JB015603)
+- INGVterremoti (19 aprile 2022). La sequenza sismica 2016-2017 nell’Appennino centrale: assetto crostale e sismotettonica — [link](https://ingvterremoti.com/2022/04/19/la-sequenza-sismica-2016-2017-nellappennino-centrale-assetto-crostale-e-sismotettonica/)
+- Cheloni, D. e altri (2017). Geodetic model of the 2016 Central Italy earthquake sequence inferred from InSAR and GPS data. Geophysical Research Letters, 44, 6778-6787 (letto il riassunto) — [link](https://doi.org/10.1002/2017GL073580)
+- Improta, L. e altri (2019). Multi-segment rupture of the 2016 Amatrice-Visso-Norcia seismic sequence (central Italy) constrained by the first high-quality catalog of Early Aftershocks. Scientific Reports, 9, 6921 — [link](https://doi.org/10.1038/s41598-019-43393-2)
+- Walters, R. J. e altri (2018). Dual control of fault intersections on stop-start rupture in the 2016 Central Italy seismic sequence. Earth and Planetary Science Letters, 500, 1-14 (letto il riassunto) — [link](https://doi.org/10.1016/j.epsl.2018.07.043)
+
 #### Terremoti e vulcani
 
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/terremoti-e-vulcani.mdx)
@@ -981,6 +1007,50 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Bini, G., Chiodini, G., Avino, R., Santi, A. e altri (2026). Escalating soil CO₂ degassing correlates with ground uplift and seismicity during the ongoing unrest of Campi Flegrei (2005–2025). Science Advances, 12(41), eaei8075 — [link](https://doi.org/10.1126/sciadv.aei8075)
 - Kilburn, C. R. J., Carlino, S., Danesi, S. e Pino, N. A. (2023). Potential for rupture before eruption at Campi Flegrei caldera, Southern Italy. Communications Earth & Environment, 4, 190 — [link](https://doi.org/10.1038/s43247-023-00842-1)
 
+#### Il Vesuvio: cosa prevede il piano di emergenza
+
+*Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/il-vesuvio-il-piano-di-emergenza.mdx)
+
+- Dipartimento della Protezione Civile — Piano nazionale di protezione civile per il rischio vulcanico al Vesuvio — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/vesuvio/piano-nazionale-di-protezione-civile-il-rischio-vulcanico-al-vesuvio/)
+- Dipartimento della Protezione Civile — Vesuvio, scheda del vulcano — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/vesuvio/)
+- Dipartimento della Protezione Civile — Tabella dei livelli di allerta del Vesuvio (decreto del 2 febbraio 2015) — [link](https://rischi.protezionecivile.gov.it/static/59d56e54f81e84efe3bb0af93183017e/tabella-livelli-allerta-vesuvio.pdf)
+- Dipartimento della Protezione Civile — Indicazioni per l’aggiornamento delle pianificazioni di emergenza per rischio vulcanico della zona rossa dell’area vesuviana (20 gennaio 2015), pagine 5-7 e 12-14 — [link](https://www.protezionecivile.gov.it/static/de533707b3b12563ec51e3619b2befa0/20150120_indicazioni_zona_rossa_CU.pdf)
+- Regione Campania — Delibera di Giunta n. 8 del 17 gennaio 2017, con la sintesi del piano di allontanamento (dicembre 2016), pagine 5-9 — [link](https://www.protezionecivile.gov.it/static/6771cbe662a1a3928f24be526c5b9b1f/delibera_giunta_campania_8_17gennaio2017.pdf)
+- Dipartimento della Protezione Civile — Mappa della pianificazione nazionale per il Vesuvio, con ricerca per indirizzo — [link](https://mappe.protezionecivile.gov.it/it/mappe-e-dashboards-rischi/pianificazione-nazionale-vesuvio/)
+- Io non rischio (Dipartimento della Protezione Civile) — Vesuvio, cosa sapere — [link](https://iononrischio.protezionecivile.it/it/preparati/vulcani/vesuvio/cosa-sapere/)
+- Io non rischio (Dipartimento della Protezione Civile) — Vesuvio, cosa fare — [link](https://iononrischio.protezionecivile.it/it/preparati/vulcani/vesuvio/cosa-fare/)
+- Dipartimento della Protezione Civile — L’eruzione del Vesuvio nel 1631 — [link](https://www.protezionecivile.gov.it/it/approfondimento/l-eruzione-del-vesuvio-nel-1631/)
+- INGV, Osservatorio Vesuviano — L’eruzione del 1944 — [link](https://www.ov.ingv.it/index.php/storia-vesuvio/1944)
+- INGV, Osservatorio Vesuviano — L’eruzione del 1631 — [link](https://www.ov.ingv.it/index.php/storia-vesuvio/1631)
+- INGV, Osservatorio Vesuviano — Vesuvio, stato attuale (novembre 2026) — [link](https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico/vesuvio/vesuvio-stato-attuale)
+- Giudicepietro, F. et al. (2025). Artistic and literary evidence of eruptive activity at Mt. Vesuvius during the apparent long quiescence period before the 1631 eruption. Scientific Reports, 15, 33235 — [link](https://doi.org/10.1038/s41598-025-18441-9)
+- Sandri, L., Guidoboni, E., Marzocchi, W. e Selva, J. (2009). Bayesian event tree for eruption forecasting (BET\_EF) at Vesuvius, Italy: a retrospective forward application to the 1631 eruption. Bulletin of Volcanology, 71, 729-745 (letto il riassunto) — [link](https://doi.org/10.1007/s00445-008-0261-7)
+- Marzocchi, W., Sandri, L., Gasparini, P., Newhall, C. e Boschi, E. (2004). Quantifying probabilities of volcanic events: The example of volcanic hazard at Mount Vesuvius. Journal of Geophysical Research: Solid Earth, 109 (letto il riassunto) — [link](https://doi.org/10.1029/2004JB003155)
+- Regione Piemonte — Deliberazione della Giunta n. 12-1427 del 28 luglio 2025, gemellaggio con il Comune di Portici — [link](https://www.regione.piemonte.it/governo/bollettino/abbonati/2025/31/attach/dgr_01427_1050_28072025.pdf)
+
+#### L’Etna: i terremoti dei fianchi
+
+*Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/l-etna-i-terremoti-dei-fianchi.mdx)
+
+- INGVterremoti (6 marzo 2019). Azzaro, R., Pucci, S., Nappi, R. e altri, La fagliazione superficiale prodotta dal terremoto etneo del 26 dicembre 2018, Mw 4.9 — [link](https://ingvterremoti.com/2019/03/06/la-fagliazione-superficiale-prodotta-dal-terremoto-etneo-del-26-dicembre-2018-mw-4-9/)
+- QUEST Working Group (2019). Il terremoto etneo del 26 dicembre 2018, Mw 4.9: rilievo degli effetti macrosismici. Rapporto INGV n. 1 del 6 febbraio 2019 — [link](https://doi.org/10.5281/zenodo.2558168)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Dati della figura — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- Azzaro, R. e D’Amico, S. (2019). Catalogo Macrosismico dei Terremoti Etnei (CMTE). INGV (letta la scheda dell’archivio ASMI) — [link](https://doi.org/10.13127/cmte)
+- Azzaro, R., D’Amico, S., Giampiccolo, E., Tuvè, T. e Arcoraci, L. (2026). Rapporto macrosismico sul terremoto di Ragalna (CT) del 4 marzo 2026. INGV — [link](https://hdl.handle.net/2122/58354)
+- INGV Osservatorio Etneo (18 agosto 2026). Bollettino settimanale sul monitoraggio dell’Etna (la scossa del 15 agosto alla Pernicana) — [link](https://www.ct.ingv.it/index.php/monitoraggio-e-sorveglianza/prodotti-del-monitoraggio/bollettini-settimanali-multidisciplinari/1156-bollettino-Settimanale-sul-monitoraggio-vulcanico-geochimico-e-sismico-del-vulcano-Etna-del-2026-08-18/file)
+- INGVvulcani (18 ottobre 2018). Un fianco dell’Etna si muove lateralmente. Facciamo il punto — [link](https://ingvvulcani.com/2018/10/18/un-fianco-delletna-si-muove-lateralmente-facciamo-il-punto/)
+- INGV (2021). Scoperto il ruolo della faglia della Pernicana dell’Etna come binario settentrionale del fianco instabile del vulcano (comunicato stampa) — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/scoperto-il-ruolo-della-faglia-della-pernicana-dell-etna-come-binario-settentrionale-del-fianco-instabile-del-vulcano)
+- INGVvulcani (25 ottobre 2022). How does the earthquake probability change after the flank eruptions of Etna? (riassunto di uno studio di Bevilacqua e altri, 2022) — [link](https://ingvvulcani.com/2022/10/25/how-does-the-earthquake-probability-change-after-the-flank-eruptions-of-etna/)
+- Struttura Commissariale Ricostruzione Area Etnea e Genio Civile di Catania (2020). Relazione generale sulle zone di suscettibilità e di rispetto delle faglie — [link](https://areaetnea-api.municipiumapp.it/s3/20257/allegati/documenti/relazione-generale-zone-suscettibilita-e-rispetto.pdf)
+- Commissario straordinario per la ricostruzione dell’area etnea (2020). Appendice al Piano per la delocalizzazione, primo stralcio (ordinanza n. 18/2020) — [link](https://areaetnea-api.municipiumapp.it/s3/20257/allegati/ordinanze/appendice-piano-per-la-delocalizzazione-1.pdf)
+- Commissario straordinario per la ricostruzione dell’area etnea. Ordinanza n. 125 del 2 ottobre 2025 (termini per le domande di contributo) — [link](https://commissariosismaareaetnea.it/it/news/ordinanza-n-125-del-2-ottobre-2025)
+- Azzaro, R., Barberi, G., D’Amico, S., Pace, B., Peruzza, L. e Tuvè, T. (2017). When probabilistic seismic hazard climbs volcanoes: the Mt. Etna case, Italy – Part 1. Natural Hazards and Earth System Sciences, 17, 1981–1998 — [link](https://doi.org/10.5194/nhess-17-1981-2017)
+- Civico, R. e altri (2019). Surface ruptures following the 26 December 2018, Mw 4.9, Mt. Etna earthquake, Sicily (Italy). Journal of Maps, 15(2), 831–837 — [link](https://doi.org/10.1080/17445647.2019.1683476)
+- Tringali, G. e altri (2023). Aseismic creep and gravitational sliding on the lower eastern flank of Mt. Etna. Tectonophysics, 856, 229829 — [link](https://doi.org/10.1016/j.tecto.2023.229829)
+- Tringali, G., Bella, D., Livio, F. A. e altri (2025). New paleoseismological and morphotectonic investigations along the 2018 surface ruptures of the Fiandaca Fault. Solid Earth, 16, 1473–1491 — [link](https://doi.org/10.5194/se-16-1473-2025)
+- Azzaro, R., Barbano, M. S., Musumeci, D. e Orefice, G. (2026). The March 1952 seismic sequence at Mt. Etna volcano (Italy). Journal of Seismology, 30(2), 33 — [link](https://doi.org/10.1007/s10950-026-10382-8)
+
 #### Perché gli edifici crollano
 
 *Case e sicurezza* · [leggi l’articolo](contenuti/articoli/perche-gli-edifici-crollano.mdx)
@@ -991,7 +1061,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Dipartimento della Protezione Civile, Servizio nazionale — «The earthquake in Central Italy» — [link](https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/earthquake-central-italy/)
 - Decreto del Presidente del Consiglio dei Ministri 8 luglio 2014, Nucleo tecnico nazionale per il rilievo del danno e la valutazione di agibilità, con il modello AeDES aggiornato e il manuale di compilazione (testo sul sito del Dipartimento della Protezione Civile) — [link](https://www.protezionecivile.gov.it/static/bc6f8269aa55f34978cad339ef9b5b61/dpcm-nucleo-tecnico-nazionale-8luglio2014-def.pdf)
 - Ministero delle Infrastrutture e dei Trasporti — D.M. 17 gennaio 2018, «Aggiornamento delle Norme tecniche per le costruzioni», Gazzetta Ufficiale n. 42 del 20 febbraio 2018, S.O. n. 8, §8.7.1 — [link](https://www.gazzettaufficiale.it/eli/gu/2018/02/20/42/so/8/sg/pdf)
-- Grünthal, G. (a cura di), Musson, R. M. W., Schwarz, J. & Stucchi, M. (1998). European Macroseismic Scale 1998 (EMS-98). Cahiers du Centre Européen de Géodynamique et de Séismologie, 15 — [link](https://doi.org/10.2312/EMS-98.full.en)
+- Grünthal, G. (a cura di), Musson, R. M. W., Schwarz, J. & Stucchi, M. (1998). European Macroseismic Scale 1998 (EMS-98). Cahiers du Centre Européen de Géodynamique et de Séismologie, 15 — [link](https://doi.org/10.2312/EMS-98)
 - Dolce, M., Speranza, E., Giordano, F., Borzi, B., Bocchi, F., Conte, C., Di Meo, A., Faravelli, M. & Pascale, V. (2019). Observed damage database of past Italian earthquakes: the Da.D.O. WebGIS. Bollettino di Geofisica Teorica ed Applicata, 60(2), 141–164 — [link](https://bgo.ogs.it/provapage.php?id_articolo=787)
 - Dolce, M., Prota, A., Borzi, B., da Porto, F., Lagomarsino, S., Magenes, G., Moroni, C., Penna, A., Polese, M., Speranza, E., Verderame, G. M. & Zuccaro, G. (2021). Seismic risk assessment of residential buildings in Italy. Bulletin of Earthquake Engineering, 19(8), 2999–3032 — [link](https://doi.org/10.1007/s10518-020-01009-5)
 - Sisti, R., Di Ludovico, M., Borri, A. & Prota, A. (2022). Seismic performance of strengthened masonry structures: actual behaviour of buildings in Norcia and Campi Alto during the 2016 Central Italy seismic sequence. Bulletin of Earthquake Engineering, 20(1), 321–348 — [link](https://doi.org/10.1007/s10518-021-01248-0)
@@ -1185,7 +1255,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 62 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 63 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1265,6 +1335,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Meschis, M., Roberts, G.P., Mildon, Z.K., Robertson, J., Michetti, A.M. & Faure Walker, J.P. (2019). Slip on a mapped normal fault for the 28th December 1908 Messina earthquake (Mw 7.1) in Italy. Scientific Reports 9, 6481, file ESM1 (misure di Loperfido, 1909), https://doi.org/10.1038/s41598-019-42915-2 — [link](https://doi.org/10.1038/s41598-019-42915-2)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4 — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
 - INGV — servizio web FDSN degli eventi (catalogo dei terremoti) e Database Macrosismico Italiano DBMI15 v4.0 per le posizioni dei paesi — [link](https://webservices.ingv.it/fdsnws/event/1/)
+- Dipartimento della Protezione Civile — Aggiornamento del piano nazionale di protezione civile: il Vesuvio; posizioni dei comuni dal Database Macrosismico Italiano DBMI15 v4.0 (INGV) — [link](https://www.protezionecivile.gov.it/it/approfondimento/aggiornamento-del-piano-nazionale-di-protezione-civile-il-vesuvio/)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

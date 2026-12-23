@@ -1059,6 +1059,48 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'centroitalia2016',
+    titolo: 'Il Centro Italia nel 2016–2017: i gradi d’intensità di quattro date e le scosse di sei mesi',
+    articolo: '2016-2017-il-centro-italia',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15 e catalogo INGV)',
+    },
+    calcolo:
+      'Prendiamo tutti i luoghi del DBMI15 per il 24 agosto 2016 (221), il 26 ottobre (77), il 30 ottobre (379) e il 18 gennaio 2017 (280) e li raggruppiamo in classi di grado; chi non ha un numero sta in una classe a parte. Le scosse di magnitudo 2,5 o più dal 20 agosto 2016 al 28 febbraio 2017, entro 40 km da un punto tra Norcia e Amatrice, vengono dal catalogo INGV e sono divise in tre periodi. Colori, classi e inquadratura sono nostri.',
+    script: 'scripts/build-centroitalia2016-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'vesuvio',
+    titolo: 'Il Vesuvio: i 25 comuni della zona rossa e le Regioni gemellate',
+    articolo: 'il-vesuvio-il-piano-di-emergenza',
+    fonte: {
+      nome: 'Dipartimento della Protezione Civile — Aggiornamento del piano nazionale di protezione civile: il Vesuvio; posizioni dei comuni dal Database Macrosismico Italiano DBMI15 v4.0 (INGV)',
+      url: 'https://www.protezionecivile.gov.it/it/approfondimento/aggiornamento-del-piano-nazionale-di-protezione-civile-il-vesuvio/',
+      licenza: 'CC BY 4.0 (Dipartimento della Protezione Civile e DBMI15); coste Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Ricopiamo l’elenco dei 25 comuni della zona rossa e delle Regioni e Province autonome gemellate dalla pagina del piano. Ogni comune è disegnato nel centro abitato registrato dal DBMI15 (per Napoli il quartiere di Barra, per Pollena Trocchia la frazione Pollena): non sono i confini della zona rossa. La costa è ritagliata dalla linea di Natural Earth 1:10 milioni.',
+    script: 'scripts/build-vesuvio-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'etna',
+    titolo: 'L’Etna: i gradi d’intensità del 26 dicembre 2018 e la storia sismica di cinque località',
+    articolo: 'l-etna-i-terremoti-dei-fianchi',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15); coste Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Prendiamo i 48 luoghi del DBMI15 per il terremoto del 26 dicembre 2018 e tutte le osservazioni del database per Fleri, Pennisi, Linera, Santa Venerina e Zafferana Etnea. Contiamo i terremoti del database con area epicentrale sull’Etna e intensità massima 7 o più. La costa è ritagliata dalla linea di Natural Earth 1:10 milioni. Colori, classi e inquadratura sono nostri.',
+    script: 'scripts/build-etna-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

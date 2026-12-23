@@ -92,6 +92,11 @@ export function VolcanoZones({ comune, sigla }: { comune: string; sigla: string 
             Per capire il bradisismo e le scosse dei Campi Flegrei: <Link to="/capire/campi-flegrei">la caldera che respira</Link>.
           </li>
         )}
+        {volcanoes.includes('vesuvio') && (
+          <li>
+            Per capire il piano del Vesuvio: <Link to="/capire/il-vesuvio-il-piano-di-emergenza">cosa prevede il piano di emergenza</Link>.
+          </li>
+        )}
       </ul>
     </section>
   );
