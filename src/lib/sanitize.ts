@@ -222,6 +222,15 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'www.epicentro.iss.it',
   'www.who.int',
   'www.nice.org.uk',
+  // «Come parlare di terremoti ai bambini» (n. 80)
+  '114.it',
+  'psychiatry.uw.edu',
+  's3-www.savethechildren.it',
+  'www.cdc.gov',
+  'www.healthychildren.org',
+  'www.iononrischio.gov.it',
+  'www.nctsn.org',
+  'iris.unimore.it',
   'www.rcpsych.ac.uk',
   'www.unhcr.org',
   // Fonti di «Il piano di protezione civile del tuo Comune»

@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 983 fonti in 59 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 997 fonti in 60 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -1487,6 +1487,26 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Nakahara, S. e Ichikawa, M. (2013). Mortality in the 2011 tsunami in Japan. Journal of Epidemiology, 23(1), 70–73 — [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC3700238/)
 - Fujii, K., Japan Disability Forum (2012). The Great East Japan Earthquake and Disabled Persons (relazione di un’associazione, con i dati della televisione pubblica NHK) — [link](https://www.dinf.ne.jp/doc/english/twg/escap_121031/fujii.html)
 - Aida, J. e altri (2017). Risk of mortality during and after the 2011 Great East Japan Earthquake and Tsunami among older coastal residents. Scientific Reports, 7 (letto il riassunto) — [link](https://doi.org/10.1038/s41598-017-16636-3)
+
+#### Come parlare di terremoti ai bambini
+
+*Vivere un terremoto* · [leggi l’articolo](contenuti/articoli/parlare-di-terremoti-ai-bambini.mdx)
+
+- OMS, War Trauma Foundation e World Vision (2011). Psychological first aid: Guide for field workers (guida per chi soccorre, in inglese; copia dell’Università di Washington) — [link](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf)
+- OMS e UNHCR (2015). mhGAP Humanitarian Intervention Guide, modulo «Acute Stress» (guida per il personale sanitario nelle emergenze, in inglese) — [link](https://www.unhcr.org/au/sites/en-au/files/legacy-pdf/5551b3fb4.pdf)
+- Dipartimento della Protezione Civile, Io non rischio — Terremoto — [link](https://www.iononrischio.gov.it/it/preparati/terremoto/)
+- Dipartimento della Protezione Civile, Io non rischio — Terremoto: cosa fare — [link](https://www.iononrischio.gov.it/it/preparati/terremoto/cosa-fare/)
+- 114 Emergenza Infanzia, Dipartimento per le Politiche della Famiglia — Chi siamo — [link](https://114.it/chi-siamo/)
+- CDC, Stati Uniti — Helping Children Cope with a Disaster (in inglese) — [link](https://www.cdc.gov/children-and-school-preparedness/before-during-after/helping-children-cope.html)
+- CDC, Stati Uniti — Before, During, and After an Emergency (in inglese) — [link](https://www.cdc.gov/children-and-school-preparedness/before-during-after/index.html)
+- NICE, Regno Unito (2018). Post-traumatic stress disorder, linea guida NG116, raccomandazioni — [link](https://www.nice.org.uk/guidance/ng116/chapter/Recommendations)
+- National Child Traumatic Stress Network, Stati Uniti (2007). Parent Guidelines for Helping Children after an Earthquake (in inglese) — [link](https://www.nctsn.org/resources/parent-guidelines-helping-children-after-earthquake)
+- American Academy of Pediatrics, Stati Uniti (2021). Talking With Children About Disasters. HealthyChildren.org (in inglese) — [link](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Pages/Talking-to-children-about-disasters.aspx)
+- Save the Children Italia (associazione) — Come essere vicini ai vostri figli durante e dopo un’emergenza — [link](https://s3-www.savethechildren.it/public/files/uploads/pubblicazioni/come-essere-vicini-ai-vostri-figli-durante-e-dopo-unemergenza_0.pdf)
+- Telefono Azzurro (associazione), consigli ai genitori riportati da AdnKronos Salute su Focus.it (31 ottobre 2016) — [link](https://www.focus.it/scienza/salute/terremoto-telefono-azzurro-come-vincere-le-paure-dei-bambini)
+- Forresi, B., Soncini, F., Bottosso, E. e altri (2020). Post-traumatic stress disorder, emotional and behavioral difficulties in children and adolescents 2 years after the 2012 earthquake in Italy. European Child & Adolescent Psychiatry, 29, 227–238 (dati della figura; letti il manoscritto accettato e il riassunto) — [link](https://doi.org/10.1007/s00787-019-01370-0)
+- Feo, P., Di Gioia, S., Carloni, E., Vitiello, B., Tozzi, A. E. e Vicari, S. (2014). Prevalence of psychiatric symptoms in children and adolescents one year after the 2009 L’Aquila earthquake. BMC Psychiatry, 14, 270 — [link](https://doi.org/10.1186/s12888-014-0270-3)
+- INGV — Servizio eventi (FDSN), i terremoti del 20 e del 29 maggio 2012 — [link](https://webservices.ingv.it/fdsnws/event/1/)
 
 </details>
 

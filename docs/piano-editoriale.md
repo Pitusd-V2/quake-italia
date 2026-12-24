@@ -142,7 +142,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 |---|---|---|---|---|
 | 78 | Il «mal da terremoto» | Perché sento tremare anche quando è fermo? | Miwa et al. (2021); Honma et al. (2012); 10 fonti | ✅ ★ |
 | 79 | Paura, ansia e sonno dopo un terremoto | È normale non dormire per settimane? | Scritto: `paura-ansia-e-sonno` (23/12/2026), approvato; ordine 2 del percorso; figura con 2 viste (prima e dopo, la distanza) | ✅ ★ |
-| 80 | Come parlare di terremoti ai bambini | Cosa dire, e cosa non dire? | Protezione Civile; *(da individuare)*; rimandato dal titolare il 23/12/2026 | 🆕 |
+| 80 | Come parlare di terremoti ai bambini | Cosa dire, e cosa non dire? | Scritto: `parlare-di-terremoti-ai-bambini` (24/12/2026), approvato; ordine 4 del percorso; figura con 2 viste (cosa vissero, due anni dopo; Forresi e altri, 2020) | ✅ |
 | 81 | Anziani e persone con disabilità | Come prepararsi se non ci si muove facilmente? | Scritto: `anziani-e-disabilita` (23/12/2026), approvato; ordine 3 del percorso; figura con 3 viste (L’Aquila, prima della scossa, se aiuti) | ✅ ★ |
 
 ---
@@ -160,6 +160,9 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 23 dicembre 2026:** 46 scritti «a strati» e 37 da scrivere. Base: 43 scritti, 8 da scrivere (ultimi: «2009, L’Aquila» e «2012, l’Emilia»).
 - **Al 23 dicembre 2026, sera:** 53 scritti «a strati» e 30 da scrivere. Base: 50 scritti, 1 da scrivere (n. 58, a gennaio 2027).
 - **Al 23 dicembre 2026, notte:** 55 scritti «a strati» e 28 da scrivere (ultimi: n. 35 «1915, Avezzano» e n. 63 «Il piano del Comune»).
+- **Al 24 dicembre 2026:** 59 scritti «a strati» e 22 da scrivere. Gli 83 temi diventano 81 articoli, perché i n. 33 e
+  45 sono confluiti nel n. 51. Base: 50 scritti, 1 da scrivere (n. 58, a gennaio 2027); il n. 80 è rimandato.
+- **Al 24 dicembre 2026, sera:** 60 articoli scritti e 21 temi da scrivere (ultimo: n. 80, «Come parlare di terremoti ai bambini», approvato).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)
