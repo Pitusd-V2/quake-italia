@@ -1225,6 +1225,48 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'luna',
+    titolo: 'Terremoti sulla terraferma italiana (1960–2025) secondo la fase della Luna',
+    articolo: 'la-luna-e-le-maree',
+    fonte: {
+      nome: 'Lolli, B., Randazzo, D., Vannucci, G. & Gasperini, P. (2020). The Homogenized instRUmental Seismic catalog (HORUS) of Italy. INGV',
+      url: 'https://doi.org/10.13127/HORUS',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Per i terremoti di magnitudo 3 o più e 4 o più sulla terraferma italiana calcoliamo la fase della Luna (angolo tra Luna e Sole, serie di Meeus) in otto parti uguali, con e senza le repliche (Gardner e Knopoff 1974), e il numero atteso se la fase non contasse.',
+    script: 'scripts/build-luna-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'collialbani',
+    titolo: 'I terremoti intorno ai Colli Albani dal 2005',
+    articolo: 'i-colli-albani',
+    fonte: {
+      nome: 'INGV, Italian Seismological Instrumental and Parametric Database (ISIDe), servizio FDSN degli eventi; posizione di paesi e laghi © contributori di OpenStreetMap',
+      url: 'https://doi.org/10.13127/ISIDe',
+      licenza: 'CC BY 4.0 (catalogo); ODbL (OpenStreetMap)',
+    },
+    calcolo:
+      'Scegliamo i terremoti in un riquadro intorno ai Colli Albani (41,63–41,87 N, 12,55–12,90 E) dal 16 aprile 2005 al 30 novembre 2026 e li contiamo per anno. Il riquadro è nostro, non è il confine del vulcano.',
+    script: 'scripts/build-collialbani-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'trincee',
+    titolo: 'Le rotture trovate nelle trincee sul Monte Vettore e sulla faglia di Norcia',
+    articolo: 'le-trincee-dei-terremoti-antichi',
+    fonte: {
+      nome: 'Galli e altri (2019), Tectonics, 38, 687–705; Galli e altri (2023), Frontiers in Earth Science, 11',
+      url: 'https://doi.org/10.3389/feart.2023.1188602',
+      licenza: 'quelle degli studi: Frontiers CC BY 4.0; Tectonics © American Geophysical Union',
+    },
+    calcolo:
+      'Le date delle rotture sono trascritte a mano dai due studi; quelle più antiche del Monte Vettore sono lette da un grafico e approssimate. Il disegno è nostro. Per usarle, vai agli studi.',
+    script: 'scripts/build-trincee-data.mjs',
+    copia: false,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

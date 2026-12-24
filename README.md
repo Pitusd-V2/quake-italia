@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 997 fonti in 60 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 1049 fonti in 63 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -1142,6 +1142,32 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Nappi, R. e altri (2026). Modelling the Source of 2017 Casamicciola Earthquake (Ischia Island, Italy): A Critical Review and New Insights into the Interaction Between Volcanic and Tectonic Processes. Surveys in Geophysics, 47, 1735–1773 — [link](https://doi.org/10.1007/s10712-026-09969-0)
 - Trasatti, E. e altri (2019). Magma Degassing as a Source of Long-Term Seismicity at Volcanoes: The Ischia Island (Italy) Case. Geophysical Research Letters, 46, 14421–14429 (letto il riassunto) — [link](https://doi.org/10.1029/2019GL085371)
 
+#### I Colli Albani, il vulcano accanto a Roma
+
+*Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/i-colli-albani.mdx)
+
+- Dipartimento della Protezione Civile — Vulcani d’Italia: Colli Albani — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/colli-albani/)
+- Dipartimento della Protezione Civile — Rischio vulcanico: i vulcani in Italia (definizioni di estinto, quiescente e attivo) — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/)
+- Dipartimento della Protezione Civile — Rischio vulcanico: attività (fenomeni precursori e livelli di allerta) — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/attivita/)
+- Dipartimento della Protezione Civile — Rischio vulcanico: sei preparato? (sezione «In caso di emissioni gassose») — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/sei-preparato/)
+- Dipartimento della Protezione Civile — Mappa dei livelli di allerta dei vulcani in Italia — [link](https://mappe.protezionecivile.gov.it/it/mappe-e-dashboard-rischi/mappa-livelli-di-allerta-vulcani-italia/)
+- INGV — Servizio di sorveglianza dei vulcani attivi — [link](https://www.ingv.it/monitoraggio-e-infrastrutture/sorveglianza/servizio-sorveglianza-vulcani-attivi)
+- INGV — Sorveglianza vulcani Colli Albani — [link](https://www.ingv.it/monitoraggio-e-infrastrutture/sorveglianza/servizio-sorveglianza-vulcani-attivi/sorveglianza-vulcani-colli-albani)
+- INGV — Il sonno dei Colli Albani, comunicato stampa del 2016 (versione inglese) — [link](https://www.ingv.it/en/urp-press/Press-office/Press-releases/the-sleep-of-the-Alban-hills)
+- ISIDe Working Group (2007). Italian Seismological Instrumental and Parametric Database (ISIDe). INGV. Dati della figura — [link](https://doi.org/10.13127/ISIDe)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Intensità dei terremoti del 1806 e del 1927 — [link](https://doi.org/10.13127/DBMI/DBMI15.4)
+- Marra, F. e altri (2016). Assessing the volcanic hazard for Rome: 40Ar/39Ar and In-SAR constraints on the most recent eruptive activity and present-day uplift at Colli Albani Volcanic District. Geophysical Research Letters, 43, 6898–6906 — [link](https://doi.org/10.1002/2016GL069518)
+- Trasatti, E. e altri (2018). Coeval uplift and subsidence reveal magma recharging near Rome (Italy). Geochemistry, Geophysics, Geosystems, 19, 1484–1498 (letto il riassunto) — [link](https://doi.org/10.1029/2017GC007303)
+- Beccaro, L. e altri (2025). Insights into the Colli Albani caldera: current ground deformation and susceptibility to debris flows analysis. Poster, assemblea scientifica IAVCEI 2025, Ginevra — [link](https://e5k.github.io/IAVCEI-SA2025/abstracts/6-3-20)
+- Amato, A. e Chiarabba, C. (1995). Recent uplift of the Alban Hills Volcano (Italy): evidence for magmatic inflation? Geophysical Research Letters, 22, 1985–1988 (letto il riassunto) — [link](https://doi.org/10.1029/95GL01803)
+- Chiarabba, C., Amato, A. e Delaney, P. T. (1997). Crustal structure, evolution, and volcanic unrest of the Alban Hills, Central Italy. Bulletin of Volcanology, 59, 161–170 (letto il riassunto) — [link](https://doi.org/10.1007/s004450050183)
+- Feuillet, N. e altri (2004). Coupling between earthquake swarms and volcanic unrest at the Alban Hills Volcano (central Italy) modeled through elastic stress transfer. Journal of Geophysical Research, 109, B2 (letto il riassunto) — [link](https://doi.org/10.1029/2003JB002419)
+- Carapezza, M. L. e altri (2010). Volcanic hazards of the Colli Albani. In The Colli Albani Volcano, Special Publications of IAVCEI, 3, 279–297 (letto il riassunto) — [link](https://doi.org/10.1144/IAVCEl003.16)
+- Carapezza, M. L. e altri (2022). Health impact of natural gas emission at Cava dei Selci residential zone (metropolitan city of Rome, Italy). Environmental Geochemistry and Health, 45, 707–729 — [link](https://doi.org/10.1007/s10653-022-01244-6)
+- Rouwet, D. e altri (2021). New insights into the degassing dynamics of Lago Albano (Colli Albani volcano, Rome, Italy) during the last three decades (1989-2019). Italian Journal of Geosciences, 140, 29–41 — [link](https://doi.org/10.3301/IJG.2020.19)
+- USGS — Geologic Time: Radiometric Time Scale (come si datano le rocce con potassio e argon) — [link](https://pubs.usgs.gov/gip/geotime/radiometric.html)
+
 #### Perché gli edifici crollano
 
 *Case e sicurezza* · [leggi l’articolo](contenuti/articoli/perche-gli-edifici-crollano.mdx)
@@ -1348,6 +1374,25 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Caloi, P. (1966). L’evento del Vajont nei suoi aspetti geodinamici. Annals of Geophysics, 19(1), 1–74 — [link](https://doi.org/10.4401/ag-5037)
 - Wilkinson, M. e altri (2024). The plausibility of claimed induced seismicity. Scientific Reports, 14, 30846 (letto il riassunto) — [link](https://doi.org/10.1038/s41598-024-81632-3)
 
+#### Le trincee che leggono i terremoti del passato
+
+*La scienza di oggi* · [leggi l’articolo](contenuti/articoli/le-trincee-dei-terremoti-antichi.mdx)
+
+- INGVterremoti (13 luglio 2017). Il terremoto del 30 ottobre 2016: trincee paleosismologiche sulla faglia — [link](https://ingvterremoti.com/2017/07/13/il-terremoto-del-30-ottobre-2016-trincee-paleosismologiche-sulla-faglia/)
+- INGVterremoti (19 aprile 2019). Ricordando il terremoto del 6 aprile 2009: 3) Geologia e paleosismologia delle faglie abruzzesi — [link](https://ingvterremoti.com/2019/04/19/ricordando-il-terremoto-del-6-aprile-2009-3-geologia-e-paleosismologia-delle-faglie-abruzzesi/)
+- INGVterremoti (24 novembre 2020). TERREMOTO80 – Il terremoto del 1980 in Irpinia e Basilicata e la nascita degli studi di Geologia del Terremoto e di Tettonica Attiva in Italia — [link](https://ingvterremoti.com/2020/11/24/terremoto80-il-terremoto-del-1980-in-irpinia-e-basilicata-e-la-nascita-degli-studi-di-geologia-del-terremoto-e-di-tettonica-attiva-in-italia/)
+- INGVterremoti (2 settembre 2026). Faglie attive silenti riconosciute con dati geologici come lacune sismiche dell’Appennino centrale — [link](https://ingvterremoti.com/2026/09/02/la-sequenza-sismica-nellitalia-centrale-dalla-faglia-del-monte-vettore-monte-bove-allidentificazione-geologica-di-faglie-attive-silenti/)
+- INGV, comunicato stampa (agosto 2026). Paleosismologia: un nuovo metodo probabilistico stima la magnitudo dei terremoti antichi a partire da tre misure geologiche — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/paleosismologia-un-nuovo-metodo-probabilistico-stima-la-magnitudo-dei-terremoti-antichi-a-partire-da-tre-misure-geologiche)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Terremoto del 14 gennaio 1703 — [link](https://emidius.mi.ingv.it/ASMI/event/17030114_1800_000)
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV. Voci del 99 a.C. (Norcia) e del 443 (Roma e Ravenna) — [link](https://doi.org/10.6092/ingv.it-cfti5)
+- ISPRA (2022). ITHACA, Inventario delle faglie capaci in Italia. Guida alla consultazione e all’utilizzo — [link](https://sgi.isprambiente.it/ithacaweb/download/LLGG-ITHACA.pdf)
+- Galadini, F. e Galli, P. (2003). Paleoseismology of silent faults in the Central Apennines (Italy): the Mt. Vettore and Laga Mts. faults. Annals of Geophysics, 46(5) — [link](https://doi.org/10.4401/ag-3457)
+- Galli, P. e altri (2019). The Awakening of the Dormant Mount Vettore Fault (2016 Central Italy Earthquake, Mw 6.6): Paleoseismic Clues on Its Millennial Silences. Tectonics, 38(2), 687–705 — [link](https://doi.org/10.1029/2018TC005326)
+- Cinti, F. R. e altri (2019). 22-kyr-Long Record of Surface Faulting Along the Source of the 30 October 2016 Earthquake (Central Apennines, Italy), From Integrated Paleoseismic Data Sets. Journal of Geophysical Research: Solid Earth, 124(8), 9021–9048 — [link](https://doi.org/10.1029/2019JB017757)
+- Galli, P. e altri (2023). Paleoseismic evidence of five magnitude 7 earthquakes on the Norcia fault system in the past 8,000 years (Central Italy). Frontiers in Earth Science, 11, 1188602 — [link](https://doi.org/10.3389/feart.2023.1188602)
+- Lombardi, A. M., Cinti, F. R. e Pantosti, D. (2025). Paleoearthquakes modelling and effects of uncertainties on probability assessment of next fault ruptures: the case of Central Italy surface faulting earthquakes. Geophysical Journal International, 241(2), 1327–1347 (riassunto) — [link](https://doi.org/10.1093/gji/ggaf105)
+- Università di Oxford, Radiocarbon Accelerator Unit — Calibration (come si passa dalla misura del radiocarbonio a una data) — [link](https://radiocarbon.arch.ox.ac.uk/calibration)
+
 #### Esiste il «tempo da terremoto»?
 
 *Miti e verità* · [leggi l’articolo](contenuti/articoli/tempo-da-terremoto.mdx)
@@ -1367,6 +1412,32 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Bettinelli, P. e altri (2008). Seasonal variations of seismicity and geodetic strain in the Himalaya induced by surface hydrology. Earth and Planetary Science Letters, 266 — [link](https://doi.org/10.1016/j.epsl.2007.11.021)
 - Ide, S., Yabe, S. & Tanaka, Y. (2016). Earthquake potential revealed by tidal influence on earthquake size–frequency statistics. Nature Geoscience, 9 — [link](https://doi.org/10.1038/ngeo2796)
 - Allmann, B. P. & Shearer, P. M. (2009). Global variations of stress drop for moderate to large earthquakes. Journal of Geophysical Research, 114 — [link](https://doi.org/10.1029/2008JB005821)
+
+#### La Luna e le maree
+
+*Miti e verità* · [leggi l’articolo](contenuti/articoli/la-luna-e-le-maree.mdx)
+
+- USGS — Can the position of the moon or the planets affect seismicity? (domande frequenti) — [link](https://www.usgs.gov/faqs/can-position-moon-or-planets-affect-seismicity-are-there-more-earthquakes-morningin-eveningat)
+- INGV — Le maree solide muovono i continenti (comunicato stampa) — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/le-maree-solide-muovono-i-continenti-the-earth-s-tides-move-the-continents)
+- INGV — Terremoto Mw 6,5 del 30 ottobre 2016, ore 07:40 italiane, 4 km a nord-est di Norcia (PG), catalogo dei terremoti — [link](https://terremoti.ingv.it/event/8863681)
+- NOAA, National Ocean Service — What are spring and neap tides? — [link](https://oceanservice.noaa.gov/facts/springtide.html)
+- NOAA, National Ocean Service — Frequency of Tides: the Lunar Day — [link](https://oceanservice.noaa.gov/education/tutorial_tides/tides05_lunarday.html)
+- NASA (F. Espenak) — Phases of the Moon: 2001 to 2100 (date e ore delle fasi, in tempo universale) — [link](https://eclipse.gsfc.nasa.gov/phase/phases2001.html)
+- Lolli, B., Randazzo, D., Vannucci, G. & Gasperini, P. (2020). The Homogenized instRUmental Seismic catalog (HORUS) of Italy. INGV (dati della figura, licenza CC BY 4.0) — [link](https://doi.org/10.13127/HORUS)
+- Gardner, J. K. & Knopoff, L. (1974). Is the sequence of earthquakes in Southern California, with aftershocks removed, Poissonian? Bulletin of the Seismological Society of America, 64(5) — [link](https://doi.org/10.1785/BSSA0640051363)
+- Krásná, H., Böhm, J. & Schuh, H. (2013). Tidal Love and Shida numbers estimated by geodetic VLBI. Journal of Geodynamics, 70, 21–27 — [link](https://doi.org/10.1016/j.jog.2013.05.001)
+- Arnaudon, L. e altri (1995). Effects of terrestrial tides on the LEP beam energy. Nuclear Instruments and Methods in Physics Research A, 357(2-3), 249–252 — [link](https://doi.org/10.1016/0168-9002%2894%2901526-0)
+- Vidale, J. E., Agnew, D. C., Johnston, M. J. S. & Oppenheimer, D. H. (1998). Absence of earthquake correlation with Earth tides: An indication of high preseismic fault stress rate. Journal of Geophysical Research, 103(B10), 24567–24572 — [link](https://doi.org/10.1029/98JB00594)
+- Beeler, N. M. & Lockner, D. A. (2003). Why earthquakes correlate weakly with the solid Earth tides: Effects of periodic stress on the rate and probability of earthquake occurrence. Journal of Geophysical Research, 108(B8) — [link](https://doi.org/10.1029/2001JB001518)
+- Cochran, E. S., Vidale, J. E. & Tanaka, S. (2004). Earth Tides Can Trigger Shallow Thrust Fault Earthquakes. Science, 306(5699), 1164–1166 — [link](https://doi.org/10.1126/science.1103961)
+- Métivier, L. e altri (2009). Evidence of earthquake triggering by the solid earth tides. Earth and Planetary Science Letters, 278(3-4), 370–375 — [link](https://doi.org/10.1016/j.epsl.2008.12.024)
+- Wang, W. & Shearer, P. M. (2015). No clear evidence for localized tidal periodicities in earthquakes in the central Japan region. Journal of Geophysical Research: Solid Earth, 120(9), 6317–6328 — [link](https://doi.org/10.1002/2015JB011937)
+- Ide, S., Yabe, S. & Tanaka, Y. (2016). Earthquake potential revealed by tidal influence on earthquake size–frequency statistics. Nature Geoscience, 9(11), 834–837 — [link](https://doi.org/10.1038/ngeo2796)
+- Hough, S. E. (2018). Do Large (Magnitude ≥8) Global Earthquakes Occur on Preferred Days of the Calendar Year or Lunar Cycle? Seismological Research Letters, 89(2A), 577–581 — [link](https://doi.org/10.1785/0220170154)
+- Scholz, C. H., Tan, Y. J. & Albino, F. (2019). The mechanism of tidal triggering of earthquakes at mid-ocean ridges. Nature Communications, 10, 2526 — [link](https://doi.org/10.1038/s41467-019-10605-2)
+- Zaccagnino, D., Telesca, L. & Doglioni, C. (2022). Correlation between seismic activity and tidal stress perturbations highlights growing instability within the brittle crust. Scientific Reports, 12, 7109 — [link](https://doi.org/10.1038/s41598-022-11328-z)
+- Rydelek, P. A., Sacks, I. S. & Scarpa, R. (1992). On tidal triggering of earthquakes at Campi Flegrei, Italy. Geophysical Journal International, 109(1), 125–135 — [link](https://doi.org/10.1111/j.1365-246X.1992.tb00083.x)
+- Petrosino, S., Cusano, P. & Madonia, P. (2018). Tidal and hydrological periodicities of seismicity reveal new risk scenarios at Campi Flegrei caldera. Scientific Reports, 8, 13808 — [link](https://doi.org/10.1038/s41598-018-31760-4)
 
 #### Lo stipite della porta e il «triangolo della vita»
 
@@ -1511,7 +1582,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 68 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 70 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1597,6 +1668,8 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Tempesta, D., Curcio, G., De Gennaro, L. e Ferrara, M. (2013). Long-Term Impact of Earthquakes on Sleep Quality. PLOS ONE, 8(2), e55936 — [link](https://doi.org/10.1371/journal.pone.0055936)
 - Alexander, D. e Magni, M. (2013). Mortality in the L’Aquila (Central Italy) Earthquake of 6 April 2009. PLOS Currents Disasters, 5 — [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC3541886/)
 - Dipartimento della Protezione Civile, «Piani di protezione civile comunali: dati di dettaglio», ultimo aggiornamento settembre 2024 — [link](https://servizio-nazionale.protezionecivile.gov.it/it/approfondimento/piani-di-protezione-civile-comunali-dati-di-dettaglio/)
+- INGV, Italian Seismological Instrumental and Parametric Database (ISIDe), servizio FDSN degli eventi; posizione di paesi e laghi © contributori di OpenStreetMap — [link](https://doi.org/10.13127/ISIDe)
+- Galli e altri (2019), Tectonics, 38, 687–705; Galli e altri (2023), Frontiers in Earth Science, 11 — [link](https://doi.org/10.3389/feart.2023.1188602)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

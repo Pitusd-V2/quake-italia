@@ -391,6 +391,20 @@
       "richiesta": null,
       "byte": 63142
     },
+    "luna": {
+      "scaricato": "2026-12-24",
+      "richiesta": null,
+      "byte": 5772
+    },
+    "collialbani": {
+      "scaricato": "2026-12-24",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=20000&minlat=41.63&maxlat=41.87&minlon=12.55&maxlon=12.90&starttime=2005-04-16T00%3A00%3A00&endtime=2026-11-30T23%3A59%3A59",
+      "byte": 11631
+    },
+    "trincee": {
+      "scaricato": "2026-12-24",
+      "richiesta": null
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

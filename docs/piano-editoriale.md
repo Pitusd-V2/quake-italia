@@ -92,7 +92,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 51 | Ischia, vulcano e terremoti | Cosa c’è sotto Casamicciola? | Scritto: `ischia-vulcano-e-terremoti` (23/12/2026), approvato; ordine 5 del percorso; raccoglie anche i n. 33 e 45; figura da DBMI15 con 2 viste (1883, 2017) | ✅ |
 | 52 | Stromboli e lo tsunami del 2002 | Un vulcano può causare uno tsunami? | INGV *(da individuare)* | 🆕 |
 | 53 | Il Marsili | Il vulcano sottomarino tra paure e dati | INGV *(da individuare)* | 🆕 |
-| 54 | I Colli Albani e i vulcani «dormienti» | Ci sono vulcani attivi vicino a Roma? | INGV *(da individuare)* | 🆕 |
+| 54 | I Colli Albani e i vulcani «dormienti» | Ci sono vulcani attivi vicino a Roma? | Protezione Civile, INGV, Marra et al. (2016) | Scritto: `i-colli-albani` (24/12/2026), approvato; ordine 6 del percorso; figura con 2 viste (mappa delle scosse, anno per anno) | ✅ |
 
 ## 5. Case e sicurezza — `sicurezza`
 
@@ -119,7 +119,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | 66 | Intelligenza artificiale e terremoti | L’IA può trovare scosse che gli umani non vedono? | Mousavi et al. (2020) *(da verificare)* | 🆕 |
 | 67 | La fibra ottica che ascolta i terremoti | Un cavo internet può fare da sismografo? | Lindsey & Martin (2021) *(da verificare)* | 🆕 |
 | 68 | Terremoti causati dall’uomo | Trivelle, geotermia, dighe: cosa dice la scienza? | Scritto: `terremoti-causati-dall-uomo` (23/12/2026), approvato; ordine 2 del percorso; figura con 2 viste (l’Oklahoma, tre modi) | ✅ ★ |
-| 69 | Paleosismologia: le trincee che leggono il passato | Come si trovano terremoti di migliaia di anni fa? | Studi INGV di paleosismologia *(da individuare)* | 🆕 |
+| 69 | Paleosismologia: le trincee che leggono il passato | Come si trovano terremoti di migliaia di anni fa? | Galli et al. (2019, 2023), Cinti et al. (2019) | Scritto: `le-trincee-dei-terremoti-antichi` (24/12/2026), approvato; ordine 3 del percorso; figura con le rotture del Monte Vettore e di Norcia (Galli e altri, 2019 e 2023) | ✅ |
 | 70 | I «precursori»: radon, animali, luci | Esistono segnali che arrivano prima? | ICEF, Jordan et al. (2011) | 🆕 |
 
 ## 7. Miti e verità — `miti`
@@ -129,7 +129,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | 71 | Esiste il «tempo da terremoto»? | Il caldo annuncia le scosse? | Analisi propria dei dati INGV ed ERA5; 15 fonti | ✅ ★ |
 | 72 | Lo stipite della porta e il «triangolo della vita» | Dove ripararsi davvero durante una scossa? | Scritto: `stipite-e-triangolo-della-vita` (25/11/2026) | ✅ ★ |
 | 73 | 11 maggio 2011: la profezia su Roma | Come nasce e muore una falsa previsione | Scritto: `la-profezia-su-roma` (28/11/2026) | ✅ ★ |
-| 74 | La Luna e le maree | La Luna piena fa tremare? | Ide et al. (2016) | 🆕 |
+| 74 | La Luna e le maree | La Luna piena fa tremare? | Ide et al. (2016), catalogo HORUS | Scritto: `la-luna-e-le-maree` (24/12/2026), approvato; ordine 1,5 del percorso; figura con le fasi lunari, con e senza repliche (catalogo HORUS) | ✅ |
 | 75 | I terremoti sono aumentati? | Perché sembra che oggi tremi di più? | Scritto: `i-terremoti-sono-aumentati` (25/11/2026), analisi propria (catalogo INGV e HORUS) | ✅ ★ |
 | 76 | Le piccole scosse «scaricano» energia? | Meglio tante piccole che una grande? | Gutenberg-Richter; INGV | 🆕 |
 | 77 | HAARP e le «armi sismiche» | Si può provocare un terremoto a comando? | *(da individuare: fonti scientifiche e fact-checking)* | 🆕 |
@@ -163,6 +163,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 24 dicembre 2026:** 59 scritti «a strati» e 22 da scrivere. Gli 83 temi diventano 81 articoli, perché i n. 33 e
   45 sono confluiti nel n. 51. Base: 50 scritti, 1 da scrivere (n. 58, a gennaio 2027); il n. 80 è rimandato.
 - **Al 24 dicembre 2026, sera:** 60 articoli scritti e 21 temi da scrivere (ultimo: n. 80, «Come parlare di terremoti ai bambini», approvato).
+- **Al 24 dicembre 2026, ultimo aggiornamento:** 63 articoli scritti e 18 temi da scrivere (ultimi: n. 54 «I Colli Albani», n. 69 «Le trincee» e n. 74 «La Luna e le maree», approvati).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

@@ -55,6 +55,11 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'openfreemap.org',
   'www.openmaptiles.org',
   'www.openstreetmap.org',
+  'eclipse.gsfc.nasa.gov',
+  'oceanservice.noaa.gov',
+  'e5k.github.io',
+  'pubs.usgs.gov',
+  'radiocarbon.arch.ox.ac.uk',
   'photon.komoot.io',
   'www.google.com',
   // Pagine legali (privacy)

@@ -1,0 +1,257 @@
+{
+  "titolo": "Terremoti sulla terraferma italiana (1960-2025) secondo la fase della Luna",
+  "fonte": "Lolli, Randazzo, Vannucci e Gasperini (2020), catalogo HORUS, INGV (CC BY 4.0)",
+  "doi": "10.13127/HORUS",
+  "richiesta": "https://horus.bo.ingv.it/DataFolder/HORUS_Ita_Catalog.zip",
+  "scaricato": "2026-12-24",
+  "metodo": {
+    "anni": [
+      1960,
+      2025
+    ],
+    "soglie": [
+      3,
+      4
+    ],
+    "fasi": "otto fasi di 45°, da quella centrata sulla Luna nuova, in ordine di tempo",
+    "repliche": "Gardner e Knopoff (1974), forma di van Stiphout e altri (2012)",
+    "solo": "terraferma italiana (colonna Geo-Ita), esclusi i non terremoti",
+    "intervallo": "95% atteso per caso (approssimazione normale della binomiale); chi quadrato con 7 gradi di libertà, soglia 14,07"
+  },
+  "quota": [
+    0.123,
+    0.1251,
+    0.1272,
+    0.1251,
+    0.1229,
+    0.1248,
+    0.127,
+    0.1249
+  ],
+  "serie": {
+    "m3": {
+      "senzaRepliche": {
+        "totale": 3122,
+        "chiQuadrato": 3.85,
+        "fasi": [
+          {
+            "osservati": 410,
+            "attesi": 384,
+            "basso": 348,
+            "alto": 420
+          },
+          {
+            "osservati": 371,
+            "attesi": 390.6,
+            "basso": 354,
+            "alto": 427
+          },
+          {
+            "osservati": 400,
+            "attesi": 397.2,
+            "basso": 361,
+            "alto": 434
+          },
+          {
+            "osservati": 394,
+            "attesi": 390.5,
+            "basso": 354,
+            "alto": 427
+          },
+          {
+            "osservati": 387,
+            "attesi": 383.6,
+            "basso": 348,
+            "alto": 420
+          },
+          {
+            "osservati": 374,
+            "attesi": 389.7,
+            "basso": 354,
+            "alto": 426
+          },
+          {
+            "osservati": 405,
+            "attesi": 396.4,
+            "basso": 360,
+            "alto": 433
+          },
+          {
+            "osservati": 381,
+            "attesi": 390,
+            "basso": 354,
+            "alto": 426
+          }
+        ]
+      },
+      "conRepliche": {
+        "totale": 10590,
+        "chiQuadrato": 109.47,
+        "fasi": [
+          {
+            "osservati": 1636,
+            "attesi": 1302.7,
+            "basso": 1236,
+            "alto": 1369
+          },
+          {
+            "osservati": 1247,
+            "attesi": 1324.8,
+            "basso": 1258,
+            "alto": 1392
+          },
+          {
+            "osservati": 1295,
+            "attesi": 1347.3,
+            "basso": 1280,
+            "alto": 1415
+          },
+          {
+            "osservati": 1304,
+            "attesi": 1324.6,
+            "basso": 1258,
+            "alto": 1391
+          },
+          {
+            "osservati": 1226,
+            "attesi": 1301.2,
+            "basso": 1235,
+            "alto": 1367
+          },
+          {
+            "osservati": 1194,
+            "attesi": 1321.9,
+            "basso": 1255,
+            "alto": 1389
+          },
+          {
+            "osservati": 1371,
+            "attesi": 1344.5,
+            "basso": 1277,
+            "alto": 1412
+          },
+          {
+            "osservati": 1317,
+            "attesi": 1322.9,
+            "basso": 1256,
+            "alto": 1390
+          }
+        ]
+      }
+    },
+    "m4": {
+      "senzaRepliche": {
+        "totale": 519,
+        "chiQuadrato": 3.8,
+        "fasi": [
+          {
+            "osservati": 71,
+            "attesi": 63.8,
+            "basso": 49,
+            "alto": 79
+          },
+          {
+            "osservati": 56,
+            "attesi": 64.9,
+            "basso": 50,
+            "alto": 80
+          },
+          {
+            "osservati": 66,
+            "attesi": 66,
+            "basso": 51,
+            "alto": 81
+          },
+          {
+            "osservati": 63,
+            "attesi": 64.9,
+            "basso": 50,
+            "alto": 80
+          },
+          {
+            "osservati": 57,
+            "attesi": 63.8,
+            "basso": 49,
+            "alto": 78
+          },
+          {
+            "osservati": 64,
+            "attesi": 64.8,
+            "basso": 50,
+            "alto": 80
+          },
+          {
+            "osservati": 71,
+            "attesi": 65.9,
+            "basso": 51,
+            "alto": 81
+          },
+          {
+            "osservati": 71,
+            "attesi": 64.8,
+            "basso": 50,
+            "alto": 80
+          }
+        ]
+      },
+      "conRepliche": {
+        "totale": 1291,
+        "chiQuadrato": 17.25,
+        "fasi": [
+          {
+            "osservati": 197,
+            "attesi": 158.8,
+            "basso": 136,
+            "alto": 182
+          },
+          {
+            "osservati": 135,
+            "attesi": 161.5,
+            "basso": 138,
+            "alto": 185
+          },
+          {
+            "osservati": 150,
+            "attesi": 164.2,
+            "basso": 141,
+            "alto": 188
+          },
+          {
+            "osservati": 162,
+            "attesi": 161.5,
+            "basso": 138,
+            "alto": 185
+          },
+          {
+            "osservati": 161,
+            "attesi": 158.6,
+            "basso": 136,
+            "alto": 182
+          },
+          {
+            "osservati": 145,
+            "attesi": 161.2,
+            "basso": 138,
+            "alto": 184
+          },
+          {
+            "osservati": 174,
+            "attesi": 163.9,
+            "basso": 140,
+            "alto": 187
+          },
+          {
+            "osservati": 167,
+            "attesi": 161.3,
+            "basso": 138,
+            "alto": 185
+          }
+        ]
+      }
+    }
+  },
+  "lunaNuovaMese": {
+    "mese": "2016-10",
+    "scosse": 351
+  }
+}
