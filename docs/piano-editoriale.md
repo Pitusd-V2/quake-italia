@@ -90,7 +90,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 49 | Il Vesuvio | Cosa prevede il piano di emergenza? | Scritto: `il-vesuvio-il-piano-di-emergenza` (23/12/2026), approvato; ordine 3 del percorso; figura con 2 viste (chi accoglie chi, il percorso) | ✅ ★ |
 | 50 | L’Etna: i terremoti dei fianchi | Perché a Fleri tanti danni con una scossa di Mw 4,9? | Scritto: `l-etna-i-terremoti-dei-fianchi` (23/12/2026), approvato; ordine 4 del percorso; figura da DBMI15 con 2 viste (il 2018, la storia) | ✅ ★ |
 | 51 | Ischia, vulcano e terremoti | Cosa c’è sotto Casamicciola? | Scritto: `ischia-vulcano-e-terremoti` (23/12/2026), approvato; ordine 5 del percorso; raccoglie anche i n. 33 e 45; figura da DBMI15 con 2 viste (1883, 2017) | ✅ |
-| 52 | Stromboli e lo tsunami del 2002 | Un vulcano può causare uno tsunami? | INGV *(da individuare)* | 🆕 |
+| 52 | Stromboli e lo tsunami del 2002 | Un vulcano può causare uno tsunami? | INGV (ITED), Protezione Civile, Tinti et al. (2005) | Scritto: `2002-le-onde-di-stromboli` (24/12/2026), approvato; ordine 8 del percorso; figura con 2 viste (mappa e altezze raggiunte dall’acqua). La frase su IT-alert va ricontrollata dopo il 31/12/2026 | ✅ |
 | 53 | Il Marsili | Il vulcano sottomarino tra paure e dati | Scritto: `il-marsili` (24/12/2026), approvato; ordine 7 del percorso; figura con il profilo del fondale (EMODnet) | ✅ |
 | 54 | I Colli Albani e i vulcani «dormienti» | Ci sono vulcani attivi vicino a Roma? | Protezione Civile, INGV, Marra et al. (2016) | Scritto: `i-colli-albani` (24/12/2026), approvato; ordine 6 del percorso; figura con 2 viste (mappa delle scosse, anno per anno) | ✅ |
 
@@ -164,6 +164,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
   45 sono confluiti nel n. 51. Base: 50 scritti, 1 da scrivere (n. 58, a gennaio 2027); il n. 80 è rimandato.
 - **Al 24 dicembre 2026, sera:** 60 articoli scritti e 21 temi da scrivere (ultimo: n. 80, «Come parlare di terremoti ai bambini», approvato).
 - **Al 24 dicembre 2026, ultimo aggiornamento:** 63 articoli scritti e 18 temi da scrivere (ultimi: n. 54 «I Colli Albani», n. 69 «Le trincee» e n. 74 «La Luna e le maree», approvati).
+- **Al 24 dicembre 2026, dopo Stromboli:** 68 articoli scritti e 13 temi da scrivere (ultimo: n. 52 «2002, le onde di Stromboli», approvato).
 - **Al 24 dicembre 2026, con l’ultimo lotto:** 67 articoli scritti e 14 temi da scrivere (ultimi: n. 21 «Friuli e Alpi orientali», n. 46 «2022, le Marche», n. 53 «Il Marsili» e n. 66 «Le scosse nascoste», approvati).
 - Gli altri restano in lista per dopo il lancio.
 

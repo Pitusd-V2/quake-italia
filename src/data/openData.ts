@@ -1323,6 +1323,20 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'stromboli',
+    titolo: 'Le onde di Stromboli del 30 dicembre 2002: dove arrivò l’acqua',
+    articolo: '2002-le-onde-di-stromboli',
+    fonte: {
+      nome: 'INGV, Italian Tsunami Effects Database (ITED); costa, Sciara del Fuoco e località © contributori di OpenStreetMap',
+      url: 'https://doi.org/10.13127/tsunami/ited.1.0',
+      licenza: 'CC BY 4.0 (database); ODbL (OpenStreetMap)',
+    },
+    calcolo:
+      'Le altezze sono quelle del database. Per la mappa mettiamo ogni località sul punto della costa più vicino alla sua posizione in OpenStreetMap.',
+    script: 'scripts/build-stromboli-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

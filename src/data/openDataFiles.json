@@ -424,6 +424,11 @@
       "richiesta": null,
       "byte": 24611
     },
+    "stromboli": {
+      "scaricato": "2026-12-24",
+      "richiesta": "https://services.tsunamidata.org/ITED-EMTC/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ITED-EMTC%3Aited_v1&outputFormat=application%2Fjson&CQL_FILTER=emtc_year%3D2002+AND+emtc_month%3D12+AND+emtc_day%3D30",
+      "byte": 20767
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

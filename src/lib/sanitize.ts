@@ -51,6 +51,7 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'rischi.protezionecivile.gov.it',
   'iononrischio.protezionecivile.it',
   'www.it-alert.gov.it',
+  'presidenza.governo.it',
   'creativecommons.org',
   'openfreemap.org',
   'www.openmaptiles.org',

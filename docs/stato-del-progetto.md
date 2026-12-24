@@ -16,11 +16,11 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **67**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
+| Articoli di «Capire» | **68**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
 | Base dei primi 50 (★) | **50 scritti, 1 da scrivere** (il n. 58). |
-| Temi del piano editoriale | 83 in 8 percorsi: 67 scritti, 2 confluiti in un altro, 14 da scrivere. |
+| Temi del piano editoriale | 83 in 8 percorsi: 68 scritti, 2 confluiti in un altro, 13 da scrivere. |
 | Test | **323** in 36 file, tutti verdi (24 dicembre). |
-| Dati aperti | 8 raccolte e 52 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
+| Dati aperti | 8 raccolte e 53 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
 | Storia | 80 commit al 12 dicembre 2026, dal primo del 21 ottobre 2026. |
 
 ### Gli articoli scritti e da scrivere, percorso per percorso
@@ -38,6 +38,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
 ## Cosa è stato fatto da ultimo (dicembre 2026)
 
+- **«2002, le onde di Stromboli»** (approvato il 24 dicembre), n. 52, percorso vulcani, ordine 8: workflow con ricerca Opus, ~0,85 milioni di token. Figura `figures55.tsx` da `scripts/build-stromboli-data.mjs` (database INGV degli effetti dei maremoti, ITED, CC BY 4.0; costa e località da OpenStreetMap), dato aperto «stromboli». La verifica ha trovato che a Stromboli le sirene danno **due allarmi diversi** (maremoto ed esplosione), con regole diverse: se si ritocca l’articolo, tenerli distinti. **Dopo il 31/12/2026** ricontrollare la frase su IT-alert per Stromboli e maremoto, qui e in `it-alert`.
 - **«Friuli e Alpi orientali», «2022, le Marche», «Il Marsili» e «Le scosse nascoste» sull’intelligenza artificiale** (approvati il 24 dicembre), n. 21, 46, 53 e 66, scritti con quattro workflow in parallelo (ricerca Opus): eccezione chiesta dal titolare. Friuli (Italia, ordine 4): velocità GPS di Serpelloni e faglie del DISS (`scripts/build-nordest-data.mjs`, `src/learn/figures54.tsx`, dato aperto «nordest»). Marche (storia, ordine 16): questionari HSIT e scosse (`build-marche2022-data.mjs`, `figures52.tsx`, dato in `src/data/learn/`, senza copia). Marsili (vulcani, ordine 7): profilo del fondale EMODnet (`build-marsili-data.mjs`, `figures53.tsx`, dato aperto «marsili»). IA (scienza, ordine 4): catalogo INGV contro catalogo di Tan e altri (`build-intelligenza-data.mjs`, che vuole il CSV di 106 MB da Zenodo come argomento; `figures51.tsx`, dato aperto «intelligenza»); il titolare ha chiesto molta cautela quando si accosta l’IA alla scienza. Con loro: collegamenti negli articoli vecchi, due precisazioni (il Marsili lungo circa 70 km per l’INGV; il 1976 il più forte delle Alpi orientali «dal 1600») e due link dell’INGV non più attivi portati alla copia archiviata.
 - **«La Luna e le maree», «Le trincee che leggono i terremoti del passato» e «I Colli Albani»** (approvati il 24 dicembre), n. 74, 69 e 54, scritti con tre workflow in parallelo (ricerca Opus): eccezione chiesta dal titolare. Luna (miti, ordine 1,5): conto nostro sul catalogo HORUS (`scripts/build-luna-data.mjs`, `src/learn/figures48.tsx`, dato aperto «luna»): con le repliche la Luna nuova spicca per la sequenza di Norcia, senza repliche nessuna fase esce. Trincee (scienza, ordine 3): `scripts/build-trincee-data.mjs` (date trascritte a mano da Galli e altri, senza file aperto), `figures50.tsx`; la figura segue un solo gruppo, e il testo riporta la ricostruzione diversa di Cinti e altri (2019). Colli Albani (vulcani, ordine 6): scosse INGV fino al 30 novembre 2026 e paesi da OpenStreetMap (`scripts/build-collialbani-data.mjs`, `figures49.tsx`, dato aperto «collialbani»). Con loro: la definizione di «vulcano quiescente» ora ha anche il secondo criterio della Protezione Civile nei quattro articoli che la usano, e due frasi sulle maree sono precisate.
 - **«Come parlare di terremoti ai bambini»** (approvato il 24 dicembre), n. 80 (percorso «Vivere un terremoto», ordine 4), un solo workflow con ricerca Opus. La figura (`src/learn/figures47.tsx`) ha due viste dallo studio di Forresi e altri (2020) su 682 ragazzi del Modenese; i numeri stanno nel componente, trascritti dal manoscritto accettato, senza file di dati. Lutti e feriti dello studio sono lasciati fuori perché tabella e testo non coincidono. Il primo lancio (23 dicembre) era stato bloccato dalla modalità automatica; il 24 è partito. Non è stata trovata una guida ufficiale italiana per i genitori, e l’articolo lo dice. In «Paura, ansia e sonno» ora c’è il collegamento.
@@ -132,7 +133,7 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 1. **L’ultimo articolo della base:** il n. 58 (classe di rischio e Sismabonus), che aspetta gennaio 2027, dopo la
    pubblicazione della legge di bilancio. La mappa nuova dell’INGV, annunciata per il 2027, non ha ancora un
    comunicato ufficiale.
-2. **Dopo la base:** gli altri 14 temi del piano. I temi 20,
+2. **Dopo la base:** gli altri 13 temi del piano. I temi 20,
    70 e 76 sono in gran parte già dentro articoli esistenti.
 3. **Lavori ricorrenti:**
    - il bollettino mensile dei Campi Flegrei (avviso il mercoledì);
