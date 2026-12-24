@@ -1267,6 +1267,62 @@ export const EXTRACTS: Extract[] = [
     copia: false,
   },
   {
+    id: 'intelligenza',
+    titolo: 'La sequenza del Centro Italia in due cataloghi: INGV e apprendimento automatico',
+    articolo: 'le-scosse-nascoste-e-l-intelligenza-artificiale',
+    fonte: {
+      nome: 'Tan, Y. J., Waldhauser, F. e Ellsworth, W. (2021), catalogo su Zenodo; INGV, ISIDe, servizio FDSN degli eventi',
+      url: 'https://doi.org/10.5281/zenodo.4736089',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Contiamo le scosse dei due cataloghi dal 15 agosto 2016 al 15 agosto 2017 per classi di magnitudo e, in una sezione verticale scelta da noi tra Norcia e il Monte Vettore, per quadretti di 250 metri.',
+    script: 'scripts/build-intelligenza-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'marche2022',
+    titolo: 'La scossa del 2022 al largo delle Marche: questionari e sequenza',
+    articolo: '2022-la-costa-marchigiana',
+    fonte: {
+      nome: 'INGV, Hai Sentito Il Terremoto (www.hsit.it); INGV, ISIDe, servizio FDSN degli eventi; coste Natural Earth',
+      url: 'https://doi.org/10.13127/HSIT',
+      licenza: 'uso informativo e non commerciale, dati non modificati (questionari); CC BY 4.0 (catalogo)',
+    },
+    calcolo:
+      'Teniamo i comuni con almeno 3 questionari, con il grado calcolato dall’INGV, e le scosse in un riquadro intorno all’epicentro nei primi 30 giorni, contate per giorno.',
+    script: 'scripts/build-marche2022-data.mjs',
+    copia: false,
+  },
+  {
+    id: 'marsili',
+    titolo: 'Il profilo del fondale attraverso il Marsili',
+    articolo: 'il-marsili',
+    fonte: {
+      nome: 'EMODnet Bathymetry Consortium, EMODnet Digital Bathymetry (DTM)',
+      url: 'https://doi.org/10.12770/cf51df64-56f9-4a99-b1aa-36b8d7b743a1',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Prendiamo la profondità lungo una linea scelta da noi, da ovest nel Tirreno attraverso il punto più alto del vulcano fino alla costa della Calabria, con un punto ogni mezzo chilometro circa.',
+    script: 'scripts/build-marsili-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'nordest',
+    titolo: 'Friuli e Alpi orientali: GPS, sorgenti sismogenetiche e terremoti forti',
+    articolo: 'friuli-e-alpi-orientali',
+    fonte: {
+      nome: 'Serpelloni e altri (2022), Frontiers in Earth Science, dati supplementari su FigShare; DISS Working Group (2025), DISS 3.3.1; Rovida e altri (2022), CPTI15 v4.0, INGV; coste Natural Earth',
+      url: 'https://doi.org/10.3389/feart.2022.907897.s004',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Portiamo le velocità GPS con l’Europa ferma e prendiamo la parte verso nord nelle stazioni di una striscia da sud a nord lungo il meridiano 12,9° E; aggiungiamo le sorgenti del DISS e i terremoti di Mw 5,5 o più del Nord-Est.',
+    script: 'scripts/build-nordest-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

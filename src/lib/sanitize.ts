@@ -106,6 +106,8 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'www.agi.it',
   // Fonte di «Come l’INGV trova un terremoto» (scheda didattica dell'INGV di Pisa)
   'www.pi.ingv.it',
+  // Fonte di «Le scosse nascoste» (rivista scientifica Seismica)
+  'seismica.library.mcgill.ca',
   // Fonte di «Le faglie» (ITHACA, catalogo delle faglie capaci dell'ISPRA)
   'www.isprambiente.gov.it',
   // Fonti di «Le faglie attive d’Italia»: ITHACA 2.0 (pagina e guida dell'ISPRA) e servizio WFS del DISS

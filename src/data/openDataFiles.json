@@ -405,6 +405,25 @@
       "scaricato": "2026-12-24",
       "richiesta": null
     },
+    "intelligenza": {
+      "scaricato": "2026-12-24",
+      "richiesta": null,
+      "byte": 77341
+    },
+    "marche2022": {
+      "scaricato": "2026-12-24",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?format=text&orderby=time-asc&limit=10000&minlat=43.7&maxlat=44.25&minlon=13.0&maxlon=13.7&starttime=2022-11-09T00%3A00%3A00&endtime=2022-12-08T23%3A59%3A59"
+    },
+    "marsili": {
+      "scaricato": "2026-12-24",
+      "richiesta": "https://rest.emodnet-bathymetry.eu/depth_profile?geom=LINESTRING(13.7%2039.2817%2C14.396%2039.2817)",
+      "byte": 5053
+    },
+    "nordest": {
+      "scaricato": "2026-12-24",
+      "richiesta": null,
+      "byte": 24611
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

@@ -45,7 +45,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 18 | Perché l’Italia trema | Perché proprio noi? | Riscritto: `perche-l-italia-trema` (4/12/2026) | ✅ ★ |
 | 19 | L’Appennino che si allarga | Perché L’Aquila e Norcia? | Scritto: `appennino-che-si-allarga` (12/12/2026) | ✅ ★ |
 | 20 | Calabria e Sicilia: la placca che sprofonda | Perché lì ci sono terremoti a 500 km di profondità? | Catalogo INGV; studi sulla subduzione ionica | 🆕 |
-| 21 | Friuli e Alpi orientali | Perché trema anche il Nord-Est? | INGV; DISS; CFTI5Med | 🆕 |
+| 21 | Friuli e Alpi orientali | Perché trema anche il Nord-Est? | Scritto: `friuli-e-alpi-orientali` (24/12/2026), approvato; ordine 4 del percorso; figura con le velocità GPS e le faglie del DISS | ✅ |
 | 22 | Le faglie nascoste sotto la Pianura Padana | Come può tremare una pianura? | Scritto: `faglie-nascoste-pianura-padana` (13/12/2026) | ✅ ★ |
 | 23 | Lo Stretto di Messina e la Sicilia orientale | Perché qui i terremoti più forti della storia? | CFTI5Med; CPTI15; INGV | 🆕 |
 | 24 | Le faglie attive d’Italia | Esiste un elenco delle faglie pericolose? | Scritto: `faglie-attive-d-italia` (16/12/2026) | ✅ ★ |
@@ -78,7 +78,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 43 | 2012, l’Emilia | Capannoni, liquefazione e faglie sepolte | Scritto: `2012-l-emilia` (23/12/2026), approvato; ordine 14 del percorso; figura con 2 viste (le scosse da INGV, lo schema del capannone) | ✅ ★ |
 | 44 | 2016–2017, il Centro Italia | Perché i terremoti forti furono tanti, e non uno solo? | Scritto: `2016-2017-il-centro-italia` (23/12/2026), approvato; ordine 15 del percorso; figura da DBMI15 e INGV con 2 viste (gli effetti, le scosse) | ✅ ★ |
 | 45 | 2017, Ischia | Una scossa di Mw 3,9 e due vittime: perché | Confluito nel n. 51, `ischia-vulcano-e-terremoti` | ✅ |
-| 46 | 2022, la costa marchigiana | Un terremoto in mare, sentito in mezza Italia | INGV | 🆕 |
+| 46 | 2022, la costa marchigiana | Un terremoto in mare, sentito in mezza Italia | Scritto: `2022-la-costa-marchigiana` (24/12/2026), approvato; ordine 16 del percorso; figura con i questionari HSIT e le scosse della sequenza | ✅ |
 | 82 | Il processo «Grandi Rischi» | Cosa è successo davvero dopo L’Aquila? | Sentenze; *(da individuare: analisi scientifiche)* | 🆕 (spostato da «Vivere un terremoto» il 25/11/2026) |
 
 ## 4. Vulcani d’Italia — `vulcani`
@@ -91,7 +91,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 50 | L’Etna: i terremoti dei fianchi | Perché a Fleri tanti danni con una scossa di Mw 4,9? | Scritto: `l-etna-i-terremoti-dei-fianchi` (23/12/2026), approvato; ordine 4 del percorso; figura da DBMI15 con 2 viste (il 2018, la storia) | ✅ ★ |
 | 51 | Ischia, vulcano e terremoti | Cosa c’è sotto Casamicciola? | Scritto: `ischia-vulcano-e-terremoti` (23/12/2026), approvato; ordine 5 del percorso; raccoglie anche i n. 33 e 45; figura da DBMI15 con 2 viste (1883, 2017) | ✅ |
 | 52 | Stromboli e lo tsunami del 2002 | Un vulcano può causare uno tsunami? | INGV *(da individuare)* | 🆕 |
-| 53 | Il Marsili | Il vulcano sottomarino tra paure e dati | INGV *(da individuare)* | 🆕 |
+| 53 | Il Marsili | Il vulcano sottomarino tra paure e dati | Scritto: `il-marsili` (24/12/2026), approvato; ordine 7 del percorso; figura con il profilo del fondale (EMODnet) | ✅ |
 | 54 | I Colli Albani e i vulcani «dormienti» | Ci sono vulcani attivi vicino a Roma? | Protezione Civile, INGV, Marra et al. (2016) | Scritto: `i-colli-albani` (24/12/2026), approvato; ordine 6 del percorso; figura con 2 viste (mappa delle scosse, anno per anno) | ✅ |
 
 ## 5. Case e sicurezza — `sicurezza`
@@ -116,7 +116,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | # | Titolo provvisorio | La domanda | Fonti principali previste | |
 |---|---|---|---|---|
 | 65 | Satelliti e GPS: vedere la terra che si muove | Come si misura uno spostamento di pochi centimetri dallo spazio? | Scritto: `satelliti-e-gps` (23/12/2026), approvato; ordine 1 del percorso; figura con 2 viste (le stazioni GPS, il radar) | ✅ ★ |
-| 66 | Intelligenza artificiale e terremoti | L’IA può trovare scosse che gli umani non vedono? | Mousavi et al. (2020) *(da verificare)* | 🆕 |
+| 66 | Intelligenza artificiale e terremoti | L’IA può trovare scosse che gli umani non vedono? | Scritto: `le-scosse-nascoste-e-l-intelligenza-artificiale` (24/12/2026), approvato; ordine 4 del percorso; figura con il catalogo INGV e quello con l’apprendimento automatico; scritto con la cautela chiesta dal titolare sull’IA | ✅ |
 | 67 | La fibra ottica che ascolta i terremoti | Un cavo internet può fare da sismografo? | Lindsey & Martin (2021) *(da verificare)* | 🆕 |
 | 68 | Terremoti causati dall’uomo | Trivelle, geotermia, dighe: cosa dice la scienza? | Scritto: `terremoti-causati-dall-uomo` (23/12/2026), approvato; ordine 2 del percorso; figura con 2 viste (l’Oklahoma, tre modi) | ✅ ★ |
 | 69 | Paleosismologia: le trincee che leggono il passato | Come si trovano terremoti di migliaia di anni fa? | Galli et al. (2019, 2023), Cinti et al. (2019) | Scritto: `le-trincee-dei-terremoti-antichi` (24/12/2026), approvato; ordine 3 del percorso; figura con le rotture del Monte Vettore e di Norcia (Galli e altri, 2019 e 2023) | ✅ |
@@ -164,6 +164,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
   45 sono confluiti nel n. 51. Base: 50 scritti, 1 da scrivere (n. 58, a gennaio 2027); il n. 80 è rimandato.
 - **Al 24 dicembre 2026, sera:** 60 articoli scritti e 21 temi da scrivere (ultimo: n. 80, «Come parlare di terremoti ai bambini», approvato).
 - **Al 24 dicembre 2026, ultimo aggiornamento:** 63 articoli scritti e 18 temi da scrivere (ultimi: n. 54 «I Colli Albani», n. 69 «Le trincee» e n. 74 «La Luna e le maree», approvati).
+- **Al 24 dicembre 2026, con l’ultimo lotto:** 67 articoli scritti e 14 temi da scrivere (ultimi: n. 21 «Friuli e Alpi orientali», n. 46 «2022, le Marche», n. 53 «Il Marsili» e n. 66 «Le scosse nascoste», approvati).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

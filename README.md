@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 1049 fonti in 63 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 1118 fonti in 67 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -603,6 +603,28 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Chiaraluce, L., Di Stefano, R., Tinti, E. e altri (2017). The 2016 Central Italy Seismic Sequence: A First Look at the Mainshocks, Aftershocks, and Source Models. Seismological Research Letters, 88(3), 757–771 — [link](https://doi.org/10.1785/0220160221)
 - Chiodini, G., Cardellini, C., Di Luccio, F. e altri (2020). Correlation between tectonic CO2 Earth degassing and seismicity is revealed by a 10-year record in the Apennines, Italy. Science Advances, 6, eabc2938 — [link](https://doi.org/10.1126/sciadv.abc2938)
 
+#### Friuli e Alpi orientali: perché trema il Nord-Est
+
+*L’Italia che trema* · [leggi l’articolo](contenuti/articoli/friuli-e-alpi-orientali.mdx)
+
+- INGV — GPS e faglie attive: Daniele Cheloni premiato dall’Associazione per la Geofisica «Licio Cernobori», blog INGVterremoti, 6 dicembre 2014 — [link](https://ingvterremoti.com/2014/12/06/gps-e-faglie-attive-daniele-cheloni-premiato-dallassociazione-per-la-geofisica-licio-cernobori/)
+- INGV — Il terremoto delle Alpi orientali del 25 gennaio 1348, blog INGVterremoti, 25 gennaio 2026 — [link](https://ingvterremoti.com/2026/01/25/il-terremoto-delle-alpi-orientali-del-25-gennaio-1348/)
+- INGV — Il terremoto del 26 marzo 1511 al confine tra Italia e la Slovenia, di P. Burrato, V. Kastelic e P. Vannoli, blog INGVterremoti, 9 aprile 2014 — [link](https://ingvterremoti.com/2014/04/09/speciale-la-geologia-dei-terremoti-il-terremoto-del-26-marzo-1511-al-confine-tra-italia-e-la-slovenia/)
+- INGV — FAQ, domande frequenti sui terremoti (mappa di pericolosità), blog INGVterremoti — [link](https://ingvterremoti.com/faq/faq-domande-frequenti-sui-terremoti/)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Magnitudo della tabella e della figura — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- INGV (2004). Modello di pericolosità sismica MPS04, la mappa di riferimento — [link](https://doi.org/10.13127/sh/mps04/ag)
+- DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1. INGV — [link](https://doi.org/10.13127/diss3.3.1)
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia. INGV. Schede del 26 marzo 1511, 29 giugno 1873 e 18 ottobre 1936 — [link](https://storing.ingv.it/cfti/cfti5/quake.php?09858IT)
+- OGS — Sistema di monitoraggio terrestre dell’Italia Nord Orientale, SMINO (consultato il 24 dicembre 2026) — [link](https://www.ogs.it/it/sistema-di-monitoraggio-terrestre-dellitalia-nord-orientale-smino)
+- Cheloni, D., D’Agostino, N. e Selvaggi, G. (2014). Interseismic coupling, seismic potential, and earthquake recurrence on the southern front of the Eastern Alps (NE Italy). Journal of Geophysical Research: Solid Earth, 119, 4448-4468 (letto il riassunto) — [link](https://doi.org/10.1002/2014JB010954)
+- D’Agostino, N., Cheloni, D., Mantenuto, S., Selvaggi, G., Michelini, A. e Zuliani, D. (2005). Strain accumulation in the southern Alps (NE Italy) and deformation at the northeastern boundary of Adria observed by CGPS measurements. Geophysical Research Letters, 32(19) (letto il riassunto) — [link](https://doi.org/10.1029/2005GL024266)
+- Serpelloni, E. e altri (2022). Surface Velocities and Strain-Rates in the Euro-Mediterranean Region From Massive GPS Data Processing. Frontiers in Earth Science, 10, 907897 (anche per i dati della figura) — [link](https://doi.org/10.3389/feart.2022.907897)
+- Anderlini, L. e altri (2020). New insights into active tectonics and seismogenic potential of the Italian Southern Alps from vertical geodetic velocities. Solid Earth, 11, 1681-1698 — [link](https://doi.org/10.5194/se-11-1681-2020)
+- Peruzza, L. e altri (2022). An unusually productive microearthquake sequence brings new insights to the buried active thrust system of Montello (Southeastern Alps, Northern Italy). Frontiers in Earth Science, 10, 1044296 — [link](https://doi.org/10.3389/feart.2022.1044296)
+- Grützner, C. e altri (2021). Holocene surface-rupturing earthquakes on the Dinaric Fault System, western Slovenia. Solid Earth, 12, 2211-2234 (anche per lo studio di Bavec e altri, 2013) — [link](https://doi.org/10.5194/se-12-2211-2021)
+- Camassi, R., Castelli, V., Serpelloni, E. e Pondrelli, S. (2023). Reappraising the 25 February 1695 Asolano Earthquake. Seismological Research Letters, 95(1), 526-538 (letto il riassunto) — [link](https://doi.org/10.1785/0220230238)
+- Slejko, D. (2019). Cosa abbiamo capito del terremoto del 1976 in Friuli? Bollettino di Geofisica Teorica ed Applicata, 60, supplemento 1, s57-s76 — [link](https://bgo.ogs.it/sites/default/files/pdf/bgta0282_Slejko.pdf)
+
 #### Le faglie nascoste sotto la Pianura Padana
 
 *L’Italia che trema* · [leggi l’articolo](contenuti/articoli/faglie-nascoste-pianura-padana.mdx)
@@ -1024,6 +1046,32 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Improta, L. e altri (2019). Multi-segment rupture of the 2016 Amatrice-Visso-Norcia seismic sequence (central Italy) constrained by the first high-quality catalog of Early Aftershocks. Scientific Reports, 9, 6921 — [link](https://doi.org/10.1038/s41598-019-43393-2)
 - Walters, R. J. e altri (2018). Dual control of fault intersections on stop-start rupture in the 2016 Central Italy seismic sequence. Earth and Planetary Science Letters, 500, 1-14 (letto il riassunto) — [link](https://doi.org/10.1016/j.epsl.2018.07.043)
 
+#### 2022, il terremoto in mare davanti alle Marche
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/2022-la-costa-marchigiana.mdx)
+
+- INGV — Terremoto Mw 5,5 del 9 novembre 2022, ore 07:07 italiane, Costa Marchigiana Pesarese, catalogo dei terremoti (evento 33301831) — [link](https://terremoti.ingv.it/event/33301831)
+- INGV — Evento sismico del 9 novembre 2022, Ml 5.7 (Mw 5.5), al largo della Costa Marchigiana Pesarese, blog INGVterremoti, 9 novembre 2022 — [link](https://ingvterremoti.com/2022/11/09/evento-sismico-del-09-novembre-2022-ml-5-7-mw-5-5-al-largo-della-costa-marchigiana-pesarese/)
+- INGV — «Hai Sentito Il Terremoto» (HSIT): questionari e gradi stimati per la scossa del 9 novembre 2022 (dati della figura) — [link](https://doi.org/10.13127/HSIT)
+- Gruppo Operativo QUEST (2022). Rilievo macrosismico Mw 5.5 costa marchigiana pesarese del 9/11/2022. Rapporto finale del 15 novembre 2022. INGV — [link](https://www.earth-prints.org/handle/2122/15794)
+- INGV — Analisi dello scuotimento prodotto dal terremoto (Mw 5.5) del 9 novembre 2022 al largo della costa adriatica tra Ancona e Pesaro, a cura di L. Luzi, S. Sgobba e altri, blog INGVterremoti, 21 dicembre 2022 — [link](https://ingvterremoti.com/2022/12/21/analisi-dello-scuotimento-prodotto-dal-terremoto-mw-5-5-del-9-novembre-2022-al-largo-della-costa-adriatica-tra-ancona-e-pesaro/)
+- INGV — Il terremoto in Adriatico del 9 novembre 2022 e la quasi-allerta tsunami, a cura di A. Amato, A. Piatanesi, L. Cugliari e S. Filosa, blog INGVterremoti, 15 novembre 2022 — [link](https://ingvterremoti.com/2022/11/15/il-terremoto-in-adriatico-del-9-novembre-2022-e-la-quasi-allerta-tsunami/)
+- CAT-INGV — Messaggio di informazione del 9 novembre 2022, ore 07:13 — [link](https://cat.ingv.it/images/IT_09.11.22_Marche_Messaggio_Italiano.pdf)
+- Dipartimento della Protezione Civile — Terremoto: magnitudo 5.7 nelle Marche, comunicato stampa, 9 novembre 2022 — [link](https://www.protezionecivile.gov.it/it/comunicato-stampa/terremoto-magnitudo-57-nelle-marche/)
+- Dipartimento della Protezione Civile — Ordinanza n. 991 del 3 maggio 2023 (eventi sismici nei Comuni di Ancona, Fano e Pesaro) — [link](https://www.protezionecivile.gov.it/static/899eaa4900947ad6280c2749c1033d07/ocdpc-n-991-del-3-maggio-2023.pdf)
+- INGV — Perché si comunica la magnitudo Richter e non la durata del terremoto?, blog INGVterremoti, 29 marzo 2023 (piani alti) — [link](https://ingvterremoti.com/2023/03/29/perche-si-comunica-la-magnitudo-richter-e-non-la-durata-del-terremoto/)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Magnitudo del 1930 e del 1972 — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- INGV — Il terremoto del 30 ottobre 1930 a Senigallia tra «casette asismiche» e modernizzazione urbanistica, blog INGVterremoti, 29 ottobre 2021 — [link](https://ingvterremoti.com/2021/10/29/il-terremoto-del-30-ottobre-1930-a-senigallia-tra-casette-asismiche-e-modernizzazione-urbanistica/)
+- INGV — I terremoti del 1972 nell’anconetano, blog INGVterremoti, 9 giugno 2022 — [link](https://ingvterremoti.com/2022/06/09/i-terremoti-del-1972-nellanconetano/)
+- Antoncecchi, I. e altri (2020). Progetto SPOT - Sismicità Potenzialmente Innescabile Offshore e Tsunami: Report integrato di fine progetto. Ministero dello Sviluppo Economico — [link](https://doi.org/10.5281/zenodo.3732887)
+- Carletti, F. e Gasperini, P. (2003). Lateral variations of seismic intensity attenuation in Italy. Geophysical Journal International, 155(3), 839–856 (letto il riassunto) — [link](https://doi.org/10.1111/j.1365-246X.2003.02073.x)
+- Sbarra, P. e altri (2023). Inferring the depth and magnitude of pre-instrumental earthquakes from intensity attenuation curves. Natural Hazards and Earth System Sciences, 23, 1007–1028 — [link](https://doi.org/10.5194/nhess-23-1007-2023)
+- Pezzo, G. e altri (2023). Seismic source identification of the 9 November 2022 Mw 5.5 offshore Adriatic sea (Italy) earthquake from GNSS data and aftershock relocation. Scientific Reports, 13, 11474 — [link](https://doi.org/10.1038/s41598-023-38150-5)
+- Maesano, F. E. e altri (2023). Buried Alive: Imaging the 9 November 2022, Mw 5.5 Earthquake Source on the Offshore Adriatic Blind Thrust Front of the Northern Apennines (Italy). Geophysical Research Letters, 50(11), e2022GL102299 — [link](https://doi.org/10.1029/2022GL102299)
+- Safarzadeh, E. e altri (2025). New geological constraints on the subsurface structure of the 2022 Fano-Pesaro Mw 5.5 earthquake sequence area (Adriatic Sea, Italy) from legacy seismic reflection images and deep well information. Solid Earth, 16, 1073–1096 — [link](https://doi.org/10.5194/se-16-1073-2025)
+- Lavecchia, G. e altri (2024). Slowly Deforming Megathrusts within the Continental Lithosphere: A Case from Italy. GSA Today, 34(1), 4–10 — [link](https://doi.org/10.1130/GSATG573A.1)
+- Petracchini, L. e altri (2025). Thrust fault maturity and coseismic behavior: Insights from the 2022 Mw5.8 Adriatic offshore earthquake. Earth and Planetary Science Letters, 669, 119591 — [link](https://doi.org/10.1016/j.epsl.2025.119591)
+
 #### Terremoti e vulcani
 
 *Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/terremoti-e-vulcani.mdx)
@@ -1049,6 +1097,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Biggs, J., Ebmeier, S. K., Aspinall, W. P., Lu, Z., Pritchard, M. E., Sparks, R. S. J. e Mather, T. A. (2014). Global link between deformation and volcanic eruption quantified by satellite imagery. Nature Communications, 5, 3471 — [link](https://doi.org/10.1038/ncomms4471)
 - Giordano, G. e De Astis, G. (2021). The summer 2019 basaltic Vulcanian eruptions (paroxysms) of Stromboli. Bulletin of Volcanology, 83 — [link](https://doi.org/10.1007/s00445-020-01423-2)
 - CAT-INGV — Stromboli, 4 dicembre 2022: tsunami sì o tsunami no? — [link](https://cat.ingv.it/it/media-e-documenti/news-it/371-stromboli-4-dicembre-2022-tsunami-si-o-tsunami-no)
+- INGV — Marsili (scheda del vulcano) — [link](https://www.ingv.it/marsili)
 
 #### Campi Flegrei: la caldera che respira
 
@@ -1153,7 +1202,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Dipartimento della Protezione Civile — Mappa dei livelli di allerta dei vulcani in Italia — [link](https://mappe.protezionecivile.gov.it/it/mappe-e-dashboard-rischi/mappa-livelli-di-allerta-vulcani-italia/)
 - INGV — Servizio di sorveglianza dei vulcani attivi — [link](https://www.ingv.it/monitoraggio-e-infrastrutture/sorveglianza/servizio-sorveglianza-vulcani-attivi)
 - INGV — Sorveglianza vulcani Colli Albani — [link](https://www.ingv.it/monitoraggio-e-infrastrutture/sorveglianza/servizio-sorveglianza-vulcani-attivi/sorveglianza-vulcani-colli-albani)
-- INGV — Il sonno dei Colli Albani, comunicato stampa del 2016 (versione inglese) — [link](https://www.ingv.it/en/urp-press/Press-office/Press-releases/the-sleep-of-the-Alban-hills)
+- INGV — Il sonno dei Colli Albani, comunicato stampa del 2016 (versione inglese, copia archiviata) — [link](https://web.archive.org/web/20260216074633/https://www.ingv.it/en/urp-press/Press-office/Press-releases/the-sleep-of-the-Alban-hills)
 - ISIDe Working Group (2007). Italian Seismological Instrumental and Parametric Database (ISIDe). INGV. Dati della figura — [link](https://doi.org/10.13127/ISIDe)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Intensità dei terremoti del 1806 e del 1927 — [link](https://doi.org/10.13127/DBMI/DBMI15.4)
@@ -1167,6 +1216,28 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Carapezza, M. L. e altri (2022). Health impact of natural gas emission at Cava dei Selci residential zone (metropolitan city of Rome, Italy). Environmental Geochemistry and Health, 45, 707–729 — [link](https://doi.org/10.1007/s10653-022-01244-6)
 - Rouwet, D. e altri (2021). New insights into the degassing dynamics of Lago Albano (Colli Albani volcano, Rome, Italy) during the last three decades (1989-2019). Italian Journal of Geosciences, 140, 29–41 — [link](https://doi.org/10.3301/IJG.2020.19)
 - USGS — Geologic Time: Radiometric Time Scale (come si datano le rocce con potassio e argon) — [link](https://pubs.usgs.gov/gip/geotime/radiometric.html)
+
+#### Il Marsili, il grande vulcano sotto il Tirreno
+
+*Vulcani d’Italia* · [leggi l’articolo](contenuti/articoli/il-marsili.mdx)
+
+- INGVvulcani, Ventura, G. — Nuovi studi sul Marsili, il più grande vulcano del Mediterraneo (10 maggio 2024) — [link](https://ingvvulcani.com/2024/05/10/nuovi-studi-sul-marsili-il-piu-grande-vulcano-del-mediterraneo/)
+- INGV — Marsili (scheda del vulcano) — [link](https://www.ingv.it/marsili)
+- INGVterremoti — Cosa (non) sappiamo del vulcano Marsili? (19 maggio 2015; aggiornato in parte dall’articolo del 2024) — [link](https://ingvterremoti.com/2015/05/19/cosa-non-sappiamo-del-vulcano-marsili/)
+- INGVterremoti — Il vulcano Marsili e i terremoti profondi del Mar Tirreno: c’è una relazione? (5 giugno 2026) — [link](https://ingvterremoti.com/2026/06/05/il-vulcano-marsili-e-i-terremoti-profondi-del-mar-tirreno-ce-una-relazione/)
+- INGVterremoti — Approfondimento sulla sequenza sismica del Tirreno meridionale, ottobre 2026 (24 ottobre 2026) — [link](https://ingvterremoti.com/2026/10/24/approfondimento-sulla-sequenza-sismica-del-tirreno-meridionale-ottobre-2026/)
+- INGV, ufficio stampa — Marsili Volcano (3 maggio 2011, versione inglese, copia archiviata) — [link](https://web.archive.org/web/20261121110515/https://www.ingv.it/en/urp-press/Press-office/News/the-Marsili-volcano)
+- Dipartimento della Protezione Civile — Vulcani sottomarini — [link](https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/vulcani-sottomarini/)
+- Dipartimento della Protezione Civile — Domande e risposte: rischio vulcanico (pagina senza data, consultata il 24 dicembre 2026) — [link](https://domande-risposte.protezionecivile.gov.it/it/approfondimento/rischio-vulcanico-0/)
+- Dipartimento della Protezione Civile, Io non rischio — Maremoto, cosa fare — [link](https://iononrischio.protezionecivile.gov.it/it/preparati/maremoto/cosa-fare/)
+- Gallotti, G., Zaniboni, F., Pagnoni, G., Romagnoli, C., Gamberi, F., Marani, M. e Tinti, S. (2021). Tsunamis from prospected mass failure on the Marsili submarine volcano flanks and hints for tsunami hazard evaluation. Bulletin of Volcanology, 83, 2 — [link](https://doi.org/10.1007/s00445-020-01425-0)
+- Nicotra, E., Passaro, S. e Ventura, G. (2024). The formation and growth mechanisms of young back-arc spreading ridges from high-resolution bathymetry: The Marsili Seamount (Tyrrhenian Sea, Italy). Geoscience Frontiers, 15(1), 101723 — [link](https://doi.org/10.1016/j.gsf.2023.101723)
+- D’Alessandro, A., Mangano, G. e D’Anna, G. (2012). Evidence of persistent seismo-volcanic activity at Marsili seamount. Annals of Geophysics, 55(2), 213–214 — [link](https://doi.org/10.4401/ag-5515)
+- Iezzi, G. e altri (2020). Deep sea explosive eruptions may be not so different from subaerial eruptions. Scientific Reports, 10, 6709 — [link](https://doi.org/10.1038/s41598-020-63737-7)
+- Tamburrino, S. e altri (2015). The proximal marine record of the Marsili Seamount in the last 7 ka (Southern Tyrrhenian Sea, Italy). Global and Planetary Change, 133, 2–16 (letto il riassunto) — [link](https://doi.org/10.1016/j.gloplacha.2015.07.005)
+- Caratori Tontini, F. e altri (2010). Potential-field modeling of collapse-prone submarine volcanoes in the southern Tyrrhenian Sea (Italy). Geophysical Research Letters, 37, L03305 (letto il riassunto) — [link](https://doi.org/10.1029/2009GL041757)
+- Fox News — Undersea Volcano Threatens Italy, Says Scientist (29 marzo 2010; usato solo per documentare l’eco sulla stampa)
+- EMODnet Bathymetry Consortium — EMODnet Digital Bathymetry (DTM 2024), CC BY 4.0 (dati della figura) — [link](https://doi.org/10.12770/cf51df64-56f9-4a99-b1aa-36b8d7b743a1)
 
 #### Perché gli edifici crollano
 
@@ -1393,6 +1464,28 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Lombardi, A. M., Cinti, F. R. e Pantosti, D. (2025). Paleoearthquakes modelling and effects of uncertainties on probability assessment of next fault ruptures: the case of Central Italy surface faulting earthquakes. Geophysical Journal International, 241(2), 1327–1347 (riassunto) — [link](https://doi.org/10.1093/gji/ggaf105)
 - Università di Oxford, Radiocarbon Accelerator Unit — Calibration (come si passa dalla misura del radiocarbonio a una data) — [link](https://radiocarbon.arch.ox.ac.uk/calibration)
 
+#### Le scosse nascoste: cosa fa e non fa l’intelligenza artificiale
+
+*La scienza di oggi* · [leggi l’articolo](contenuti/articoli/le-scosse-nascoste-e-l-intelligenza-artificiale.mdx)
+
+- INGVvulcani (24 agosto 2026). Campi Flegrei – Il terremoto Md 4.7 del 31 luglio e lo sciame sismico che hanno scosso la Caldera flegrea: una nuova foto della sismicità — [link](https://ingvvulcani.com/2026/08/24/campi-flegrei-il-terremoto-md-4-7-del-31-luglio-e-lo-sciame-sismico-che-hanno-scosso-la-caldera-flegrea-una-nuova-foto-della-sismicita/)
+- INGVterremoti (10 settembre 2025). Grazie all’Intelligenza Artificiale un aiuto per il monitoraggio della sismicità dei Campi Flegrei — [link](https://ingvterremoti.com/2025/09/10/grazie-allintelligenza-artificiale-un-aiuto-per-il-monitoraggio-della-sismicita-dei-campi-flegrei/)
+- INGVterremoti (24 agosto 2026). Dieci anni dalla sequenza in Italia centrale: cosa abbiamo imparato dalla scienza — [link](https://ingvterremoti.com/2026/08/24/dieci-anni-dalla-sequenza-in-italia-centrale-cosa-abbiamo-imparato-dalla-scienza/)
+- INGV — Catalogo dei terremoti (dati della figura, 15 agosto 2016 - 15 agosto 2017, scaricati il 24 dicembre 2026) — [link](https://terremoti.ingv.it/)
+- Tan, Y. J., Waldhauser, F., Ellsworth, W. L. e altri (2021). Machine-Learning-Based High-Resolution Earthquake Catalog Reveals How Complex Fault Structures Were Activated during the 2016–2017 Central Italy Sequence. The Seismic Record, 1(1), 11–19 — [link](https://doi.org/10.1785/0320210001)
+- Tan, Y. J., Waldhauser, F. ed Ellsworth, W. L. (2021). Machine-Learning-Based High-Resolution Earthquake Catalog For the 2016-2017 Central Italy Sequence, versione 1.1. Zenodo, licenza CC BY 4.0 (dati della figura) — [link](https://doi.org/10.5281/zenodo.4736089)
+- Chiaraluce, L., Michele, M., Waldhauser, F. e altri (2022). A comprehensive suite of earthquake catalogues for the 2016-2017 Central Italy seismic sequence. Scientific Data, 9, 710 — [link](https://doi.org/10.1038/s41597-022-01827-z)
+- Zhu, W. e Beroza, G. C. (2019). PhaseNet: a deep-neural-network-based seismic arrival-time picking method. Geophysical Journal International, 216(1), 261–273 (letta la versione degli autori) — [link](https://doi.org/10.1093/gji/ggy423)
+- Michelini, A. e altri (2021). INSTANCE – the Italian seismic dataset for machine learning. Earth System Science Data, 13, 5509–5544 (letto il riassunto) — [link](https://doi.org/10.5194/essd-13-5509-2021)
+- Caredda, E., Isken, M. P., Cesca, S., Errico, M., Zerbinato, G. e Morelli, A. (2025). Improving microearthquake detection in the Val d’Agri region (Southern Italy) with deep learning. Seismica, 4(2) — [link](https://seismica.library.mcgill.ca/article/view/1690)
+- Chung, J., Yu, Y., Chiaraluce, L., Michele, M. e Beroza, G. C. (2026). Variability in Performance of a Machine Learning Seismicity Catalog: Central Italy, 2016–2017. Seismological Research Letters, 97(6), 3638–3646 (letti il riassunto e la versione preliminare) — [link](https://doi.org/10.1785/0220250453)
+- Park, Y., Beroza, G. C. ed Ellsworth, W. L. (2023). A Mitigation Strategy for the Prediction Inconsistency of Neural Phase Pickers. Seismological Research Letters (letti il riassunto e l’inizio) — [link](https://doi.org/10.1785/0220230003)
+- Cianetti, S., Lomax, A., Michelini, A. e Giunchi, C. (2026). Which is better: deep-learning or manual seismic arrival-time picking? Geophysical Journal International, 244(3), ggaf494 (letto il riassunto) — [link](https://doi.org/10.1093/gji/ggaf494)
+- Tan, X., Tramelli, A., Gammaldi, S., Beroza, G. C., Ellsworth, W. L. e Marzocchi, W. (2025). A clearer view of the current phase of unrest at Campi Flegrei caldera. Science, 390(6768), 70–75 (letto il riassunto) — [link](https://doi.org/10.1126/science.adw9038)
+- Mancini, S., Segou, M., Werner, M. J., Parsons, T., Beroza, G. e Chiaraluce, L. (2022). On the Use of High-Resolution and Deep-Learning Seismic Catalogs for Short-Term Earthquake Forecasts: Potential Benefits and Current Limitations. Journal of Geophysical Research: Solid Earth, 127(11), e2022JB025202 — [link](https://doi.org/10.1029/2022JB025202)
+- Stockman, S., Lawson, D. J. e Werner, M. J. (2023). Forecasting the 2016–2017 Central Apennines Earthquake Sequence With a Neural Point Process. Earth’s Future, 11(9) (letto il riassunto) — [link](https://doi.org/10.1029/2023EF003777)
+- Stockman, S., Lawson, D. e Werner, M. (2026). EarthquakeNPP: A Benchmark for Earthquake Forecasting with Neural Point Processes. Transactions on Machine Learning Research (letti il riassunto e l’introduzione) — [link](https://doi.org/10.48550/arXiv.2410.08226)
+
 #### Esiste il «tempo da terremoto»?
 
 *Miti e verità* · [leggi l’articolo](contenuti/articoli/tempo-da-terremoto.mdx)
@@ -1582,7 +1675,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 70 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 74 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1670,6 +1763,10 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Dipartimento della Protezione Civile, «Piani di protezione civile comunali: dati di dettaglio», ultimo aggiornamento settembre 2024 — [link](https://servizio-nazionale.protezionecivile.gov.it/it/approfondimento/piani-di-protezione-civile-comunali-dati-di-dettaglio/)
 - INGV, Italian Seismological Instrumental and Parametric Database (ISIDe), servizio FDSN degli eventi; posizione di paesi e laghi © contributori di OpenStreetMap — [link](https://doi.org/10.13127/ISIDe)
 - Galli e altri (2019), Tectonics, 38, 687–705; Galli e altri (2023), Frontiers in Earth Science, 11 — [link](https://doi.org/10.3389/feart.2023.1188602)
+- Tan, Y. J., Waldhauser, F. e Ellsworth, W. (2021), catalogo su Zenodo; INGV, ISIDe, servizio FDSN degli eventi — [link](https://doi.org/10.5281/zenodo.4736089)
+- INGV, Hai Sentito Il Terremoto (www.hsit.it); INGV, ISIDe, servizio FDSN degli eventi; coste Natural Earth — [link](https://doi.org/10.13127/HSIT)
+- EMODnet Bathymetry Consortium, EMODnet Digital Bathymetry (DTM) — [link](https://doi.org/10.12770/cf51df64-56f9-4a99-b1aa-36b8d7b743a1)
+- Serpelloni e altri (2022), Frontiers in Earth Science, dati supplementari su FigShare; DISS Working Group (2025), DISS 3.3.1; Rovida e altri (2022), CPTI15 v4.0, INGV; coste Natural Earth — [link](https://doi.org/10.3389/feart.2022.907897.s004)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 
