@@ -1337,6 +1337,48 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'stretto',
+    titolo: 'Stretto di Messina e Sicilia orientale: GPS, sorgenti sismogenetiche e terremoti forti',
+    articolo: 'lo-stretto-di-messina-e-la-sicilia-orientale',
+    fonte: {
+      nome: 'Serpelloni e altri (2022), Frontiers in Earth Science, dati supplementari su FigShare; DISS Working Group (2025), DISS 3.3.1; Rovida e altri (2022), CPTI15 v4.0, INGV; coste Natural Earth',
+      url: 'https://doi.org/10.3389/feart.2022.907897.s004',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Portiamo le velocità delle stazioni GPS con l’Europa ferma, facciamo la mediana per le due sponde dello Stretto in due riquadri scelti da noi e la loro differenza. Sorgenti e terremoti sono quelli del DISS e del CPTI15 (Mw 5,5 o più dal 1600).',
+    script: 'scripts/build-stretto-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'italia1456',
+    titolo: '1456: i gradi d’intensità della scossa del 5 dicembre, luogo per luogo',
+    articolo: '1456-italia-centro-meridionale',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15 e CPTI15); coste Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Prendiamo tutti i luoghi del DBMI15 per la scossa del 5 dicembre 1456 e li raggruppiamo in classi di grado; chi non ha un numero sta in una classe a parte. Epicentro e magnitudo sono del catalogo CPTI15. Colori, classi e inquadratura sono nostri.',
+    script: 'scripts/build-italia1456-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'haarp',
+    titolo: 'HAARP e i terremoti: un paragone fra energie',
+    articolo: 'haarp-e-le-armi-sismiche',
+    fonte: {
+      nome: 'HAARP, University of Alaska Fairbanks (potenza del trasmettitore); Kanamori (1977), Journal of Geophysical Research, 82, 2981 (energia)',
+      url: 'https://haarp.gi.alaska.edu/faq',
+      licenza: 'dati citati dalle fonti; calcolo nostro',
+    },
+    calcolo:
+      'Dalla magnitudo momento ricaviamo l’energia delle onde sismiche (log10 E = 1,5 Mw + 4,8) e la dividiamo per 3,6 megawatt: è il tempo per cui il trasmettitore dovrebbe restare acceso a tutta potenza.',
+    script: 'scripts/build-haarp-data.mjs',
+    copia: true,
+  },
+  {
     id: 'bath',
     titolo: 'La replica più forte nelle sequenze italiane con scossa principale di magnitudo 5,5 o più (1960–2025)',
     articolo: 'repliche-e-sequenze',

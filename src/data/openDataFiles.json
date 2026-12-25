@@ -429,6 +429,21 @@
       "richiesta": "https://services.tsunamidata.org/ITED-EMTC/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ITED-EMTC%3Aited_v1&outputFormat=application%2Fjson&CQL_FILTER=emtc_year%3D2002+AND+emtc_month%3D12+AND+emtc_day%3D30",
       "byte": 20767
     },
+    "stretto": {
+      "scaricato": "2026-12-25",
+      "richiesta": null,
+      "byte": 24170
+    },
+    "italia1456": {
+      "scaricato": "2026-12-25",
+      "richiesta": null,
+      "byte": 14650
+    },
+    "haarp": {
+      "scaricato": "2026-12-25",
+      "richiesta": null,
+      "byte": 597
+    },
     "bath": {
       "scaricato": "2026-12-04",
       "richiesta": null,

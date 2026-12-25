@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 1136 fonti in 68 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 1185 fonti in 71 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -647,6 +647,27 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Juanes, R., Jha, B., Hager, B. H. e altri (2016). Were the May 2012 Emilia-Romagna earthquakes induced? A coupled flow-geomechanics modeling assessment. Geophysical Research Letters, 43, 6891–6897 — [link](https://doi.org/10.1002/2016GL069284)
 - Improta, L., Cirella, A., Pezzo, G., Molinari, I. e Piatanesi, A. (2023). Joint Inversion of Geodetic and Strong Motion Data for the 2012, Mw 6.1–6.0, May 20th and May 29th, Northern Italy Earthquakes: Source Models and Seismotectonic Interpretation. Journal of Geophysical Research: Solid Earth, 128, e2022JB026278 — [link](https://doi.org/10.1029/2022JB026278)
 
+#### Lo Stretto di Messina e la Sicilia orientale
+
+*L’Italia che trema* · [leggi l’articolo](contenuti/articoli/lo-stretto-di-messina-e-la-sicilia-orientale.mdx)
+
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Magnitudo e incertezze della tabella, terremoti della figura — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1. INGV. Parametri delle sorgenti citate e della figura — [link](https://doi.org/10.13127/diss3.3.1)
+- Gruppo di Lavoro MPS (2004). Pericolosità sismica di riferimento per il territorio nazionale MPS04 \[dati\]. INGV — [link](https://doi.org/10.13127/sh/mps04/ag)
+- Dipartimento della Protezione Civile — Classificazione sismica (zone dei comuni: elenco aggiornato a maggio 2025) — [link](https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/)
+- Regione Siciliana, Dipartimento della Protezione Civile, e Università degli Studi di Catania (2013). Microzonazione sismica, livello 1, Comune di Catania. Relazione illustrativa — [link](https://www.protezionecivilesicilia.it/tinymce/js/tinymce/source/rischio-sismico/ms_3907/CATANIA/Catania/Relazione%20illustrativa.pdf)
+- Gruppo Nazionale per la Difesa dai Terremoti (GNDT), coordinatore M. Maugeri (2001). Scenari dettagliati e provvedimenti finalizzati alla prevenzione sismica nell’area urbana di Catania. Relazione sull’attività del primo anno — [link](https://emidius.mi.ingv.it/GNDT2/Att_scient/Pe2000_RelAnn/Maugeri/RelAnn_PE2000_Maugeri.pdf)
+- D’Agostino, N. e Selvaggi, G. (2004). Crustal motion along the Eurasia-Nubia plate boundary in the Calabrian Arc and Sicily and active extension in the Messina Straits from GPS measurements. Journal of Geophysical Research, 109, B11402 — [link](https://doi.org/10.1029/2004JB002998)
+- Mattia, M., Palano, M., Bruno, V. e Cannavò, F. (2009). Crustal motion along the Calabro-Peloritano Arc as imaged by twelve years of measurements on a dense GPS network. Tectonophysics, 476, 528–537 — [link](https://doi.org/10.1016/j.tecto.2009.06.006)
+- Serpelloni, E., Bürgmann, R., Anzidei, M., Baldi, P., Mastrolembo Ventura, B. e Boschi, E. (2010). Strain accumulation across the Messina Straits and kinematics of Sicily and Calabria from GPS data and dislocation modeling. Earth and Planetary Science Letters, 298, 347–360 — [link](https://doi.org/10.1016/j.epsl.2010.08.005)
+- Palano, M., Ferranti, L., Monaco, C. e altri (2012). GPS velocity and strain fields in Sicily and southern Calabria, Italy: Updated geodetic constraints on tectonic block interaction in the central Mediterranean. Journal of Geophysical Research, 117 (letto il riassunto) — [link](https://doi.org/10.1029/2012JB009254)
+- Carafa, M. M. C., Kastelic, V., Bird, P., Maesano, F. E. e Valensise, G. (2018). A “Geodetic Gap” in the Calabrian Arc: Evidence for a Locked Subduction Megathrust? Geophysical Research Letters, 45, 1794–1804 (letto il riassunto) — [link](https://doi.org/10.1002/2017GL076554)
+- Gambino, S., Barreca, G., Gross, F., Monaco, C., Krastel, S. e Gutscher, M.-A. (2021). Deformation Pattern of the Northern Sector of the Malta Escarpment (Offshore SE Sicily, Italy): Fault Dimension, Slip Prediction, and Seismotectonic Implications. Frontiers in Earth Science, 8, 594176 — [link](https://doi.org/10.3389/feart.2020.594176)
+- Neri, G., Orecchio, B., Presti, D., Scolaro, S. e Totaro, C. (2021). Recent Seismicity in the Area of the Major, 1908 Messina Straits Earthquake, South Italy. Frontiers in Earth Science, 9, 667501 — [link](https://doi.org/10.3389/feart.2021.667501)
+- Meschis, M., Roberts, G. P., Robertson, J. e altri (2022). Out of phase Quaternary uplift-rate changes reveal normal fault interaction, implied by deformed marine palaeoshorelines. Geomorphology, 416, 108432 — [link](https://doi.org/10.1016/j.geomorph.2022.108432)
+- Barreca, G., Gross, F., Scarfì, L., Aloisi, M., Monaco, C. e Krastel, S. (2021). The Strait of Messina: Seismotectonics and the source of the 1908 earthquake. Earth-Science Reviews, 218, 103685 (letto il manoscritto degli autori) — [link](https://doi.org/10.1016/j.earscirev.2021.103685)
+- Serpelloni, E., Cavaliere, A., Martelli, L. e altri (2022). Surface Velocities and Strain-Rates in the Euro-Mediterranean Region From Massive GPS Data Processing. Frontiers in Earth Science, 10, 907897 (velocità GPS della figura, licenza CC BY 4.0) — [link](https://doi.org/10.3389/feart.2022.907897)
+
 #### Le faglie attive d’Italia
 
 *L’Italia che trema* · [leggi l’articolo](contenuti/articoli/faglie-attive-d-italia.mdx)
@@ -753,6 +774,25 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Camassi, R., Caracciolo, C. H., Castelli, V., Ercolani, E., Bernardini, F., Albini, P. e Rovida, A. (2012). Contributo INGV al WP2 del progetto HAREIA - Historical and Recent Earthquakes in Italy and Austria: Studio della sismicità storica del Friuli Venezia-Giulia, Veneto e Alto Adige. Rapporto finale, INGV, Bologna (lo studio da cui vengono i gradi del 1695 nel DBMI15)
 - Camassi, R., Castelli, V., Serpelloni, E. e Pondrelli, S. (2023). Reappraising the 25 February 1695 Asolano Earthquake. Seismological Research Letters, 95(1), 526–538 (letto il riassunto) — [link](https://doi.org/10.1785/0220230238)
 - Camassi, R. e Castelli, V. (2013). The curious case of the 1346 earthquake recorded only by very young chroniclers. Seismological Research Letters, 84(6), 1089–1097 (letto il riassunto) — [link](https://doi.org/10.1785/0220130063)
+
+#### 1456, il terremoto dell’Italia centro-meridionale
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1456-italia-centro-meridionale.mdx)
+
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV — [link](https://doi.org/10.6092/ingv.it-cfti5)
+- INGV, CFTI5Med — Scheda della sequenza del dicembre 1456 (testimonianze, quattro aree di danno, vittime, effetti sull’ambiente) — [link](https://storing.ingv.it/cfti/cfti5/quake.php?B0413IT)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Magnitudo e incertezze dei terremoti del 1456, 1688, 1693, 1857 e 1915 — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni del terremoto del 5 dicembre 1456 (studio di base: Meletti e altri, 1988); dati della figura — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- INGV — ASMI, Archivio Storico Macrosismico Italiano: 5 dicembre 1456 (le magnitudo dei diversi cataloghi a confronto) — [link](https://emidius.mi.ingv.it/ASMI/event/14561205_0000_000)
+- INGV — ASMI, Archivio Storico Macrosismico Italiano: 30 dicembre 1456 — [link](https://emidius.mi.ingv.it/ASMI/event/14561230_0820_000)
+- INGV — CPTI15 versione 4.0, descrizione del catalogo (come si calcola la magnitudo dai danni e il margine minimo di 0,10) — [link](https://emidius.mi.ingv.it/CPTI15-DBMI15/description_CPTI15.htm)
+- Fracassi, U. (2022). Il terremoto catastrofico del 5-30 dicembre 1456 (parte 2). INGVterremoti, 30 dicembre 2022 — [link](https://ingvterremoti.com/2022/12/30/il-terremoto-catastrofico-del-5-30-dicembre-1456-parte-2/)
+- Dipartimento della Protezione Civile — Classificazione sismica (zone dei comuni: elenco aggiornato a maggio 2025) — [link](https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/)
+- Fracassi, U. e Valensise, G. (2007). Unveiling the Sources of the Catastrophic 1456 Multiple Earthquake: Hints to an Unexplored Tectonic Mechanism in Southern Italy. Bulletin of the Seismological Society of America, 97(3), 725–748 (letto il riassunto; i dettagli vengono dall’articolo di Fracassi, 2022) — [link](https://doi.org/10.1785/0120050250)
+- Amato, V., Ciarcia, S., Galli, P. e altri (2025). Unveiling the hidden source of major historical earthquakes: A multi-scale, trans-disciplinary approach to the 1456 and 1688 Sannio earthquakes (Mw 7.0, southern Italian Apennines). Quaternary Science Reviews, 356, 109282 — [link](https://doi.org/10.1016/j.quascirev.2025.109282)
+- Galli, P. e Galadini, F. (2003). Disruptive earthquakes revealed by faulted archaeological relics in Samnium (Molise, southern Italy). Geophysical Research Letters, 30(5) (letto il riassunto) — [link](https://doi.org/10.1029/2002GL016456)
+- Galli, P. A. C. (2024). Nearly Simultaneous Pairs and Triplets of Historical Destructive Earthquakes with Distant Epicenters in the Italian Apennines. Seismological Research Letters, 95(2A), 1057–1065 (letto il riassunto) — [link](https://doi.org/10.1785/0220230135)
+- Treccani, Dizionario Biografico degli Italiani — Manetti, Giannozzo — [link](https://www.treccani.it/enciclopedia/giannozzo-manetti_%28Dizionario-Biografico%29/)
 
 #### 1693, il Val di Noto: dal terremoto alle città barocche
 
@@ -1613,6 +1653,32 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Fallou, L., Bossu, R. e Cheny, J.-M. (2024). Prebunking earthquake predictions on social media. Frontiers in Communication, 9, 1391480 — [link](https://doi.org/10.3389/fcomm.2024.1391480)
 - Toselli, P. (CeRaVoLC) — 11 maggio 2011, allarme terremoto a Roma: nascita e sviluppo di una leggenda metropolitana. Focus.it, 9 maggio 2011 — [link](https://www.focus.it/scienza/scienze/terremoti-leggende-metropolitane-roma-11-maggio-2011-metropolitani-541224-1554)
 
+#### HAARP e le «armi sismiche»
+
+*Miti e verità* · [leggi l’articolo](contenuti/articoli/haarp-e-le-armi-sismiche.mdx)
+
+- HAARP, University of Alaska Fairbanks — Frequently Asked Questions (che cos’è, potenza, storia, elenco delle campagne; consultata il 25 dicembre 2026) — [link](https://haarp.gi.alaska.edu/faq)
+- INGV, INGVterremoti (3 settembre 2017). Registrata anche dall’INGV l’esplosione di magnitudo 6.3 in Corea del Nord — [link](https://ingvterremoti.com/2017/09/03/registrata-anche-dallingv-lesplosione-di-magnitudo-6-3-in-corea-del-nord/)
+- INGV — Evento del 3 settembre 2017 in Corea del Nord, catalogo dei terremoti (tipo di evento e magnitudo del Bresciano dal servizio web FDSN, consultato il 25 dicembre 2026) — [link](https://terremoti.ingv.it/event/16940981)
+- USGS — Can we cause earthquakes? Is there any way to prevent earthquakes? — [link](https://www.usgs.gov/faqs/can-we-cause-earthquakes-there-any-way-prevent-earthquakes)
+- USGS — Can nuclear explosions cause earthquakes? — [link](https://www.usgs.gov/faqs/can-nuclear-explosions-cause-earthquakes)
+- USGS — How can you tell the difference between an explosion and an earthquake on a seismogram? — [link](https://www.usgs.gov/faqs/how-can-you-tell-difference-between-explosion-and-earthquake-a-seismogram)
+- ITU, Unione internazionale delle telecomunicazioni (1992). Recommendation ITU-R P.527-3, Electrical characteristics of the surface of the Earth, figura 2 (edizione poi aggiornata; valori letti da noi sul grafico) — [link](https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.527-3-199203-S!!PDF-E.pdf)
+- Nazioni Unite (1976). Convention on the Prohibition of Military or Any Other Hostile Use of Environmental Modification Techniques (ENMOD) — [link](https://treaties.un.org/doc/Treaties/1978/10/19781005%2000-39%20AM/Ch_XXVI_01p.pdf)
+- Environmental Modification Convention, testo con le «intese» del negoziato, che non fanno parte del trattato (Wikisource) — [link](https://en.wikisource.org/wiki/Environmental_Modification_Convention)
+- Dipartimento della Difesa degli Stati Uniti (28 aprile 1997). Trascrizione delle risposte del segretario alla Difesa (copia dell’Internet Archive) — [link](https://web.archive.org/web/20041229222236/http://www.defenselink.mil/transcripts/1997/t042897_t0428coh.html)
+- Brevetto degli Stati Uniti 4,686,605 (1987). Method and apparatus for altering a region in the earth’s atmosphere, ionosphere, and/or magnetosphere — [link](https://patents.google.com/patent/US4686605A/en)
+- Kanamori, H. (1977). The energy release in great earthquakes. Journal of Geophysical Research, 82(20), 2981–2987 (letto il riassunto) — [link](https://doi.org/10.1029/JB082i020p02981)
+- Moore, R. C., Inan, U. S., Bell, T. F. e Kennedy, E. J. (2007). ELF waves generated by modulated HF heating of the auroral electrojet and observed at a ground distance of ~4400 km. Journal of Geophysical Research, 112(A5) (letto il riassunto) — [link](https://doi.org/10.1029/2006JA012063)
+- Tarasov, N. T. e Tarasova, N. V. (2004). Spatial-temporal structure of seismicity of the North Tien Shan and its change under effect of high energy electromagnetic pulses. Annals of Geophysics, 47(1) (letti riassunto, introduzione e conclusioni) — [link](https://doi.org/10.4401/ag-3272)
+- Chelidze, T., De Rubeis, V., Matcharashvili, T. e Tosi, P. (2006). Influence of strong electromagnetic discharges on the dynamics of earthquakes time distribution in the Bishkek test area (Central Asia). Annals of Geophysics, 49(4/5) (letti riassunto e conclusioni) — [link](https://doi.org/10.4401/ag-3109)
+- HAARP — Licenza sperimentale WI2XFX della Federal Communications Commission, 2021-2026 (potenze indicate come ERP, potenza efficace irradiata) — [link](https://haarp.gi.alaska.edu/sites/default/files/2021-08/WI2XFX-IRI-2026.pdf)
+- Cohen, M. B. e Gołkowski, M. (2013). 100 days of ELF/VLF generation via HF heating with HAARP. Journal of Geophysical Research: Space Physics, 118(10), 6597–6607 (letto il riassunto) — [link](https://doi.org/10.1002/jgra.50558)
+- Engdahl, E. R. (1972). Seismic effects of the MILROW and CANNIKIN nuclear explosions. Bulletin of the Seismological Society of America, 62(6), 1411–1423 (letto il riassunto) — [link](https://doi.org/10.1785/bssa0620061411)
+- Sychev, V. N., Bogomolov, L. M. e Sycheva, N. A. (2019). Electromagnetic soundings of the earth crust and deformation processes in geosphere of the Bishkek geodynamic polygon (BGP). IOP Conference Series: Earth and Environmental Science, 324, 012008 (letti riassunto e conclusioni) — [link](https://doi.org/10.1088/1755-1315/324/1/012008)
+- Full Fact (2025). No evidence Myanmar earthquake caused by HAARP research facility — [link](https://fullfact.org/world/haarp-earthquake-myanmar/)
+- Popular Science (2008). The Military’s Mystery Machine (per il legame tra il brevetto e HAARP) — [link](https://www.popsci.com/military-aviation-space/article/2008-06/militarys-mystery-machine/)
+
 #### Il «mal da terremoto»
 
 *Vivere un terremoto* · [leggi l’articolo](contenuti/articoli/mal-da-terremoto.mdx)
@@ -1699,7 +1765,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 75 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 76 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1792,6 +1858,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - EMODnet Bathymetry Consortium, EMODnet Digital Bathymetry (DTM) — [link](https://doi.org/10.12770/cf51df64-56f9-4a99-b1aa-36b8d7b743a1)
 - Serpelloni e altri (2022), Frontiers in Earth Science, dati supplementari su FigShare; DISS Working Group (2025), DISS 3.3.1; Rovida e altri (2022), CPTI15 v4.0, INGV; coste Natural Earth — [link](https://doi.org/10.3389/feart.2022.907897.s004)
 - INGV, Italian Tsunami Effects Database (ITED); costa, Sciara del Fuoco e località © contributori di OpenStreetMap — [link](https://doi.org/10.13127/tsunami/ited.1.0)
+- HAARP, University of Alaska Fairbanks (potenza del trasmettitore); Kanamori (1977), Journal of Geophysical Research, 82, 2981 (energia) — [link](https://haarp.gi.alaska.edu/faq)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)
 

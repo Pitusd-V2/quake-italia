@@ -47,7 +47,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 20 | Calabria e Sicilia: la placca che sprofonda | Perché lì ci sono terremoti a 500 km di profondità? | Catalogo INGV; studi sulla subduzione ionica | 🆕 |
 | 21 | Friuli e Alpi orientali | Perché trema anche il Nord-Est? | Scritto: `friuli-e-alpi-orientali` (24/12/2026), approvato; ordine 4 del percorso; figura con le velocità GPS e le faglie del DISS | ✅ |
 | 22 | Le faglie nascoste sotto la Pianura Padana | Come può tremare una pianura? | Scritto: `faglie-nascoste-pianura-padana` (13/12/2026) | ✅ ★ |
-| 23 | Lo Stretto di Messina e la Sicilia orientale | Perché qui i terremoti più forti della storia? | CFTI5Med; CPTI15; INGV | 🆕 |
+| 23 | Lo Stretto di Messina e la Sicilia orientale | Perché qui i terremoti più forti della storia? | CFTI5Med; CPTI15; DISS; INGV; studi GPS | Scritto: `lo-stretto-di-messina-e-la-sicilia-orientale` (25/12/2026), approvato; ordine 6 del percorso; figura con 2 viste (GPS; faglie DISS e terremoti) | ✅ |
 | 24 | Le faglie attive d’Italia | Esiste un elenco delle faglie pericolose? | Scritto: `faglie-attive-d-italia` (16/12/2026) | ✅ ★ |
 | 25 | La mappa di pericolosità | Cosa dice davvero la mappa colorata dell’Italia? | Scritto: `la-mappa-di-pericolosita` (16/12/2026); analisi propria (MPS04 e MPS19 a confronto); da ricontrollare la nuova mappa INGV annunciata per il 2027 | ✅ ★ |
 | 26 | Le zone sismiche, spiegate | Cosa vuol dire «zona 2» per casa mia? | Scritto: `le-zone-sismiche` (8/11/2026) | ✅ ★ |
@@ -61,7 +61,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 |---|---|---|---|---|
 | 27 | Come si ricostruisce un terremoto di 500 anni fa | Come sappiamo dei terremoti senza strumenti? | Scritto: `come-si-ricostruisce-un-terremoto-di-500-anni-fa` (17/12/2026); ordine 2 del percorso; segue l’Asolano del 1695 da DBMI15 e CPTI15 (dati propri: figura con 2 viste) | ✅ ★ |
 | 28 | I grandi terremoti della storia d’Italia | Quali sono stati i più forti? | Riscritto: `grandi-terremoti-della-storia` (4/12/2026) | ✅ ★ |
-| 29 | 1456, l’Italia centro-meridionale | Il più grande terremoto dell’Appennino? | CFTI5Med | 🆕 |
+| 29 | 1456, l’Italia centro-meridionale | Il più grande terremoto dell’Appennino? | CFTI5Med; CPTI15; DBMI15; studi sulle sorgenti | Scritto: `1456-italia-centro-meridionale` (25/12/2026), approvato; ordine 2.5 del percorso; figura: mappa delle intensità DBMI15 | ✅ |
 | 30 | 1693, il Val di Noto | Perché tante città della Sicilia sud-orientale sono state ricostruite in stile barocco? | Scritto: `1693-il-val-di-noto` (19/12/2026), approvato; ordine 3 del percorso; figura da DBMI15 con 3 viste | ✅ ★ |
 | 31 | 1783, la Calabria | Una sequenza che cambiò il paesaggio | Scritto: `1783-la-calabria` (23/12/2026), approvato; ordine 4 del percorso; figura da DBMI15 con 5 viste (le scosse una alla volta) | ✅ |
 | 32 | 1857, la Basilicata e Robert Mallet | Come si studia un terremoto senza strumenti, e cosa capì Mallet nel 1857? | Scritto: `1857-la-basilicata-e-mallet` (19/12/2026), approvato; ordine 5 del percorso; figura da DBMI15 e CPTI15 con 3 viste | ✅ ★ |
@@ -132,7 +132,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | 74 | La Luna e le maree | La Luna piena fa tremare? | Ide et al. (2016), catalogo HORUS | Scritto: `la-luna-e-le-maree` (24/12/2026), approvato; ordine 1,5 del percorso; figura con le fasi lunari, con e senza repliche (catalogo HORUS) | ✅ |
 | 75 | I terremoti sono aumentati? | Perché sembra che oggi tremi di più? | Scritto: `i-terremoti-sono-aumentati` (25/11/2026), analisi propria (catalogo INGV e HORUS) | ✅ ★ |
 | 76 | Le piccole scosse «scaricano» energia? | Meglio tante piccole che una grande? | Gutenberg-Richter; INGV | 🆕 |
-| 77 | HAARP e le «armi sismiche» | Si può provocare un terremoto a comando? | *(da individuare: fonti scientifiche e fact-checking)* | 🆕 |
+| 77 | HAARP e le «armi sismiche» | Si può provocare un terremoto a comando? | HAARP (Università dell’Alaska); USGS; INGV; studi con revisione | Scritto: `haarp-e-le-armi-sismiche` (25/12/2026), approvato; ordine 5 del percorso; figura: paragone tra energie | ✅ |
 
 ## 8. Vivere un terremoto — `persone`
 
@@ -166,6 +166,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 24 dicembre 2026, ultimo aggiornamento:** 63 articoli scritti e 18 temi da scrivere (ultimi: n. 54 «I Colli Albani», n. 69 «Le trincee» e n. 74 «La Luna e le maree», approvati).
 - **Al 24 dicembre 2026, dopo Stromboli:** 68 articoli scritti e 13 temi da scrivere (ultimo: n. 52 «2002, le onde di Stromboli», approvato).
 - **Al 24 dicembre 2026, con l’ultimo lotto:** 67 articoli scritti e 14 temi da scrivere (ultimi: n. 21 «Friuli e Alpi orientali», n. 46 «2022, le Marche», n. 53 «Il Marsili» e n. 66 «Le scosse nascoste», approvati).
+- **Al 25 dicembre 2026:** 71 articoli scritti e 10 temi da scrivere (ultimi: n. 23 «Lo Stretto di Messina», n. 29 «1456» e n. 77 «HAARP», approvati).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

@@ -258,6 +258,15 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'www.governo.it',
   'www.ivass.it',
   'www.agenziaentrate.gov.it',
+  // Fonti di «HAARP e le armi sismiche» e «Lo Stretto di Messina»
+  'en.wikisource.org',
+  'fullfact.org',
+  'haarp.gi.alaska.edu',
+  'patents.google.com',
+  'treaties.un.org',
+  'www.itu.int',
+  'www.popsci.com',
+  'www.protezionecivilesicilia.it',
 ]);
 
 export function isAllowedLink(href: string): boolean {
