@@ -5,8 +5,8 @@
 import fs from 'node:fs';
 import { righeOds } from './ods-righe.mjs';
 
-/** D (danni), HD (danni gravi), SD (danni leggeri), F (sentito), HF (sentito forte), NF (non sentito) non sono gradi. */
-const SENZA_GRADO = new Set(['D', 'HD', 'SD', 'F', 'HF', 'NF']);
+/** D (danni), HD (danni gravi), SD (danni leggeri), F (sentito), HF (sentito forte), NF (non sentito), NC (non classificato) non sono gradi. */
+const SENZA_GRADO = new Set(['D', 'HD', 'SD', 'F', 'HF', 'NF', 'NC']);
 export const SENZA = 'senza un grado';
 const arr = (v) => Math.round(v * 1000) / 1000;
 

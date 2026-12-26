@@ -68,7 +68,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 33 | 1883, Casamicciola | Perché a Ischia una scossa «piccola» fu un disastro? | Confluito nel n. 51, `ischia-vulcano-e-terremoti` | ✅ |
 | 34 | 1908, Messina e Reggio Calabria | Cosa sappiamo della faglia del 1908, e perché si discute ancora? | Scritto: `1908-messina-e-reggio-calabria` (21/12/2026), approvato; ordine 6 del percorso; figura da DBMI15 e misure di Loperfido (1909) con 2 viste | ✅ ★ |
 | 35 | 1915, Avezzano | La Marsica rasa al suolo | Scritto: `1915-avezzano` (23/12/2026), approvato; ordine 7 del percorso; figura da DBMI15 con 2 viste (la Marsica, tutti i luoghi) | ✅ |
-| 36 | 1930, Irpinia e Vulture | *(da valutare)* | CFTI5Med | 🆕 |
+| 36 | 1930, Irpinia e Vulture | *(da valutare)* | CFTI5Med | ✅ Scritto: `1930-irpinia-e-vulture` (26/12/2026), approvato |
 | 37 | 1968, il Belice | Cosa successe in una zona che si credeva tranquilla, e perché ricostruire durò così tanto? | Scritto: `1968-il-belice` (22/12/2026), approvato; ordine 8 del percorso; figura da DBMI15 con 2 viste (le sei scosse, i paesi spostati) | ✅ ★ |
 | 38 | 1976, il Friuli | Il «modello Friuli» della ricostruzione | Scritto: `1976-il-friuli` (22/12/2026), approvato; ordine 9 del percorso; figura da DBMI15 con 2 viste (6 maggio, 15 settembre) | ✅ ★ |
 | 39 | 1980, l’Irpinia | Come è nata la Protezione Civile | Scritto: `1980-l-irpinia` (22/12/2026), approvato; ordine 10 del percorso; figura con 2 viste (tempi dei soccorsi da de Bruycker e altri, 1983; mappa da DBMI15) | ✅ ★ |
@@ -79,7 +79,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 44 | 2016–2017, il Centro Italia | Perché i terremoti forti furono tanti, e non uno solo? | Scritto: `2016-2017-il-centro-italia` (23/12/2026), approvato; ordine 15 del percorso; figura da DBMI15 e INGV con 2 viste (gli effetti, le scosse) | ✅ ★ |
 | 45 | 2017, Ischia | Una scossa di Mw 3,9 e due vittime: perché | Confluito nel n. 51, `ischia-vulcano-e-terremoti` | ✅ |
 | 46 | 2022, la costa marchigiana | Un terremoto in mare, sentito in mezza Italia | Scritto: `2022-la-costa-marchigiana` (24/12/2026), approvato; ordine 16 del percorso; figura con i questionari HSIT e le scosse della sequenza | ✅ |
-| 82 | Il processo «Grandi Rischi» | Cosa è successo davvero dopo L’Aquila? | Sentenze; *(da individuare: analisi scientifiche)* | 🆕 (spostato da «Vivere un terremoto» il 25/11/2026) |
+| 82 | Il processo «Grandi Rischi» | Cosa è successo davvero dopo L’Aquila? | Sentenze; *(da individuare: analisi scientifiche)* | ✅ Scritto: `il-processo-grandi-rischi` (26/12/2026), approvato |
 
 ## 4. Vulcani d’Italia — `vulcani`
 
@@ -117,7 +117,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 |---|---|---|---|---|
 | 65 | Satelliti e GPS: vedere la terra che si muove | Come si misura uno spostamento di pochi centimetri dallo spazio? | Scritto: `satelliti-e-gps` (23/12/2026), approvato; ordine 1 del percorso; figura con 2 viste (le stazioni GPS, il radar) | ✅ ★ |
 | 66 | Intelligenza artificiale e terremoti | L’IA può trovare scosse che gli umani non vedono? | Scritto: `le-scosse-nascoste-e-l-intelligenza-artificiale` (24/12/2026), approvato; ordine 4 del percorso; figura con il catalogo INGV e quello con l’apprendimento automatico; scritto con la cautela chiesta dal titolare sull’IA | ✅ |
-| 67 | La fibra ottica che ascolta i terremoti | Un cavo internet può fare da sismografo? | Lindsey & Martin (2021) *(da verificare)* | 🆕 |
+| 67 | La fibra ottica che ascolta i terremoti | Un cavo internet può fare da sismografo? | Lindsey & Martin (2021) *(da verificare)* | ✅ Scritto: `la-fibra-ottica-che-ascolta-i-terremoti` (26/12/2026), approvato |
 | 68 | Terremoti causati dall’uomo | Trivelle, geotermia, dighe: cosa dice la scienza? | Scritto: `terremoti-causati-dall-uomo` (23/12/2026), approvato; ordine 2 del percorso; figura con 2 viste (l’Oklahoma, tre modi) | ✅ ★ |
 | 69 | Paleosismologia: le trincee che leggono il passato | Come si trovano terremoti di migliaia di anni fa? | Galli et al. (2019, 2023), Cinti et al. (2019) | Scritto: `le-trincee-dei-terremoti-antichi` (24/12/2026), approvato; ordine 3 del percorso; figura con le rotture del Monte Vettore e di Norcia (Galli e altri, 2019 e 2023) | ✅ |
 | 70 | I «precursori»: radon, animali, luci | Esistono segnali che arrivano prima? | ICEF, Jordan et al. (2011) | 🆕 |
@@ -167,6 +167,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 24 dicembre 2026, dopo Stromboli:** 68 articoli scritti e 13 temi da scrivere (ultimo: n. 52 «2002, le onde di Stromboli», approvato).
 - **Al 24 dicembre 2026, con l’ultimo lotto:** 67 articoli scritti e 14 temi da scrivere (ultimi: n. 21 «Friuli e Alpi orientali», n. 46 «2022, le Marche», n. 53 «Il Marsili» e n. 66 «Le scosse nascoste», approvati).
 - **Al 25 dicembre 2026:** 71 articoli scritti e 10 temi da scrivere (ultimi: n. 23 «Lo Stretto di Messina», n. 29 «1456» e n. 77 «HAARP», approvati).
+- **Al 26 dicembre 2026:** 74 articoli scritti e 7 temi da scrivere (ultimi: n. 36 «1930, Irpinia e Vulture», n. 67 «La fibra ottica» e n. 82 «Il processo “Grandi Rischi”», approvati).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

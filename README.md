@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 1185 fonti in 71 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 1227 fonti in 74 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -893,6 +893,23 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Amoruso, A., Crescentini, L. e Scarpa, R. (1998). Inversion of source parameters from near- and far-field observations: An application to the 1915 Fucino earthquake, central Apennines, Italy. Journal of Geophysical Research, 103(B12), 29989–29999 (letto il riassunto) — [link](https://doi.org/10.1029/98JB02849)
 - Cucci, L., Currenti, G., Palano, M. e Tertulliani, A. (2018). The Dewatering of the Fucino Lake Did Not Promote the M7.1 1915 Fucino Earthquake: Insights From Numerical Simulations. Tectonics, 37(8), 2633–2646 — [link](https://doi.org/10.1029/2017TC004940)
 
+#### 1930, il terremoto dell’Irpinia e del Vulture
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1930-irpinia-e-vulture.mdx)
+
+- INGV, CFTI5Med — Scheda del terremoto del 23 luglio 1930, Irpinia (danni luogo per luogo, vittime, soccorsi, ricostruzione, effetti sull’ambiente) — [link](https://storing.ingv.it/cfti/cfti5/quake.php?30013IT)
+- Guidoboni, E., Ferrari, G., Mariotti, D., Comastri, A., Tarabusi, G., Sgattoni, G. e Valensise, G. (2018). CFTI5Med, Catalogo dei Forti Terremoti in Italia (461 a.C.-1997) e nell’area Mediterranea (760 a.C.-1500). INGV — [link](https://doi.org/10.6092/ingv.it-cfti5)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV. Magnitudo e incertezze dei terremoti del 1857, 1930 e 1980 — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 \[Data set\]. INGV. Osservazioni del terremoto del 23 luglio 1930; dati della figura — [link](https://doi.org/10.13127/dbmi/dbmi15.4)
+- DISS Working Group (2025). Database of Individual Seismogenic Sources (DISS), versione 3.3.1. INGV. Parametri della sorgente «Bisaccia» (ITIS088) — [link](https://doi.org/10.13127/diss3.3.1)
+- Dipartimento della Protezione Civile — The Irpinia and Vulture earthquake (pagina in inglese: danni e fragilità degli edifici) — [link](https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/irpinia-and-vulture-earthquake/)
+- Pino, N. A., Palombo, B., Ventura, G., Perniola, B. e Ferrari, G. (2008). Waveform modeling of historical seismograms of the 1930 Irpinia earthquake provides insight on «blind» faulting in Southern Apennines (Italy). Journal of Geophysical Research, 113, B05303 — [link](https://doi.org/10.1029/2007JB005211)
+- Emolo, A., Iannaccone, G., Zollo, A. e Gorini, A. (2004). Inferences on the source mechanisms of the 1930 Irpinia (Southern Italy) earthquake from simulations of the kinematic rupture process. Annals of Geophysics, 47(6), 1743–1754 — [link](https://doi.org/10.4401/ag-3372)
+- Esposito, E., Pece, R., Porfido, S. e Tranfaglia, G. (2009). Ground effects and hydrological changes in the Southern Apennines (Italy) in response to the 23 July 1930 earthquake (MS=6.7). Natural Hazards and Earth System Sciences, 9, 539–550 — [link](https://doi.org/10.5194/nhess-9-539-2009)
+- Gizzi, F. T. e Masini, N. (2004). Damage scenario of the earthquake on 23 July 1930 in Melfi: the contribution of technical documentation. Annals of Geophysics, 47(5) — [link](https://doi.org/10.4401/ag-3365)
+- Botta, S. (2022). Fascismo e catastrofi naturali. La risposta del regime all’emergenza sismica. Contemporanea, 1, 27–53 (letto il manoscritto accettato dalla rivista) — [link](https://hdl.handle.net/11585/882663)
+- Amore, R. (2020). Earthquake and Abandonment: the Case of Aquilonia. ArcHistoR — [link](https://doi.org/10.14633/AHR216)
+
 #### 1968, il Belice
 
 *Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/1968-il-belice.mdx)
@@ -1037,6 +1054,27 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Tertulliani, A., Leschiutta, I., Bordoni, P. e Milana, G. (2012). Damage distribution in L’Aquila city (central Italy) during the 6 April 2009 earthquake. Bulletin of the Seismological Society of America, 102, 1543-1553 (letto il riassunto) — [link](https://doi.org/10.1785/0120110205)
 - Azzaro, R. e altri (2011). The L’Aquila 2009 earthquake: an application of the European Macroseismic Scale to the damage survey in the epicentral area. Bollettino di Geofisica Teorica ed Applicata, 52(3), 561-581 — [link](https://bgo.ogs.it/issues/2011-vol-52-3/laquila-2009-earthquake-application-european-macroseismic-scale-damage-survey)
 - Malagnini, L. e altri (2012). Control of pore fluid pressure diffusion on fault failure mode: insights from the 2009 L’Aquila seismic sequence. Journal of Geophysical Research, 117, B05302 (letto il riassunto) — [link](https://doi.org/10.1029/2011JB008911)
+
+#### Il processo «Grandi Rischi»: cosa è successo dopo L’Aquila
+
+*Terremoti nella storia* · [leggi l’articolo](contenuti/articoli/il-processo-grandi-rischi.mdx)
+
+- Tribunale dell’Aquila (22 ottobre 2012). Sentenza n. 380/2012, motivazione (copia pubblicata dalla rivista Questione Giustizia; lette le parti citate) — [link](https://www.questionegiustizia.it/data/doc/143/tribunale_di_laquila_sentenza_condanna_grandi_rischi_terremoto.pdf)
+- Corte d’appello dell’Aquila (10 novembre 2014). Sentenza, motivazione depositata il 6 febbraio 2015 (copia della rivista Diritto Penale Contemporaneo, sull’Internet Archive; lette le parti citate) — [link](https://web.archive.org/web/20190516223621/https://www.penalecontemporaneo.it/upload/1423587968CA_LAquila_GrandiRischi.pdf)
+- Corte di Cassazione, quarta sezione penale (20 novembre 2015). Sentenza n. 12478/2016, motivazione depositata il 24 marzo 2016 (copia della rivista Giurisprudenza Penale; lette le parti citate) — [link](https://www.giurisprudenzapenale.com/wp-content/uploads/2016/04/terremoto-sentenza.pdf)
+- Verbale della riunione del 31 marzo 2009 (trascrizione integrale pubblicata dalla rivista Focus) — [link](https://www.focus.it/scienza/terremoto-dellaquila-il-verbale-integrale-della-riunione-della-commissione-grandi-rischi)
+- Dipartimento della Protezione Civile — Il terremoto in Abruzzo — [link](https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-abruzzo/)
+- Dipartimento della Protezione Civile — Decreto del Presidente del Consiglio dei ministri del 7 ottobre 2011: riorganizzazione della Commissione nazionale per la previsione e la prevenzione dei grandi rischi — [link](https://www.protezionecivile.gov.it/it/normativa/dpcm-del-7-ottobre-2011--riorganizzazione-della-commissione-nazionale-per-i-grandi-rischi/)
+- Dipartimento della Protezione Civile — Decreto del Ministro per la Protezione civile e le politiche del mare dell’8 febbraio 2023 (regole della Commissione) — [link](https://www.protezionecivile.gov.it/it/normativa/decreto-del-ministro-la-protezione-civile-e-le-politiche-del-mare-dell8-febbraio-2023/)
+- Jordan, T. H., Chen, Y.-T., Gasparini, P., Madariaga, R., Main, I., Marzocchi, W., Papadopoulos, G., Sobolev, G., Yamaoka, K. e Zschau, J. (ICEF, 2011). Operational Earthquake Forecasting. State of Knowledge and Guidelines for Utilization. Rapporto della commissione internazionale nominata dalla Protezione Civile; pubblicato su Annals of Geophysics, 54(4), doi 10.4401/ag-5350 — [link](https://rischi.protezionecivile.gov.it/static/b263aeefdd6803efac719b5a4131b912/ICEF_FinalReport_enpdf.pdf)
+- Dipartimento della Protezione Civile — Commissione internazionale sulla previsione dei terremoti (ICEF): prefazione e riassunto del rapporto finale in italiano, 30 maggio 2011 — [link](https://rischi.protezionecivile.gov.it/static/e74687ef8ed552217a628020a31a5e80/ICEF_Final_Report_IT_prefazione_e_riassunto_DLC.pdf)
+- INGVterremoti (11 novembre 2019). Alcune riflessioni in caso di una sequenza sismica come quella di Sora-Balsorano del 7 novembre 2019 — [link](https://ingvterremoti.com/2019/11/11/alcune-riflessioni-in-caso-di-una-sequenza-sismica-come-quella-di-sora-balsorano-del-7-novembre-2019/)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- Scolobig, A., Mechler, R., Komendantova, N., Liu, W., Schröter, D. e Patt, A. (2014). The Co-Production of Scientific Advice and Decision Making under Uncertainty: Lessons from the 2009 L’Aquila Earthquake, Italy. Planet@Risk, 2(2), 71-76 (scritto prima dell’appello) — [link](https://pure.iiasa.ac.at/id/eprint/10946/1/52_Scolobig-52-686-6-PB.pdf)
+- Imperiale, A. J. e Vanclay, F. (2019). Reflections on the L’Aquila trial and the social dimensions of disaster risk. Disaster Prevention and Management, 28(4), 434-445 (letto il riassunto) — [link](https://doi.org/10.1108/DPM-01-2018-0030)
+- Ciccozzi, A. (2016). Forms of truth in the trial against the Commission for Major Risks. Archivio antropologico mediterraneo, 18(2), 65-81 (l’autore fu consulente dell’accusa) — [link](https://ricerca.univaq.it/handle/11697/109191)
+- Amato, A. (2025). Raccolta di scritti sulla vicenda del processo dell’Aquila. Miscellanea INGV, 100 (letta l’introduzione; l’autore parla a titolo personale) — [link](https://doi.org/10.13127/misc/100)
+- AAAS (30 giugno 2010). AAAS Protests Charges Against Scientists Who Failed to Predict Earthquake — [link](https://www.aaas.org/news/aaas-protests-charges-against-scientists-who-failed-predict-earthquake)
 
 #### 2012, l’Emilia: due scosse e i capannoni crollati
 
@@ -1550,6 +1588,30 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Stockman, S., Lawson, D. J. e Werner, M. J. (2023). Forecasting the 2016–2017 Central Apennines Earthquake Sequence With a Neural Point Process. Earth’s Future, 11(9) (letto il riassunto) — [link](https://doi.org/10.1029/2023EF003777)
 - Stockman, S., Lawson, D. e Werner, M. (2026). EarthquakeNPP: A Benchmark for Earthquake Forecasting with Neural Point Processes. Transactions on Machine Learning Research (letti il riassunto e l’introduzione) — [link](https://doi.org/10.48550/arXiv.2410.08226)
 
+#### La fibra ottica che ascolta i terremoti
+
+*La scienza di oggi* · [leggi l’articolo](contenuti/articoli/la-fibra-ottica-che-ascolta-i-terremoti.mdx)
+
+- INGV (26 febbraio 2026). Fibra ottica: INGV e FiberCop siglano l’accordo per il monitoraggio sismico e vulcanico. Comunicato stampa — [link](https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/fibra-ottica-ingv-e-fibercop-siglano-l-accordo-per-il-monitoraggio-sismico-e-vulcanico)
+- INGV — Terremoto del 12 settembre 2018, Ragalna (quello della figura) — [link](https://terremoti.ingv.it/event/20655981)
+- INGV — Terremoto del 30 ottobre 2016, Norcia — [link](https://terremoti.ingv.it/event/8863681)
+- INGV — Terremoto del 2 settembre 2017, mare di Malta — [link](https://terremoti.ingv.it/event/16925011)
+- Jousset, P., Currenti, G., Chalari, A., Tilmann, F. e Zuccarello, L. (2022). Fibre-optic distributed acoustic sensing, seismological and infrasonic data set from Etna, Italy. GFZ Data Services, licenza CC BY 4.0 (dati della figura) — [link](https://doi.org/10.14470/4A7563971328)
+- Jousset, P., Currenti, G., Schwarz, B. e altri (2022). Fibre optic distributed acoustic sensing of volcanic events. Nature Communications, 13, 1753 — [link](https://doi.org/10.1038/s41467-022-29184-w)
+- Currenti, G., Allegra, M., Cannavò, F. e altri (2023). Distributed dynamic strain sensing of very long period and long period events on telecom fiber-optic cables at Vulcano, Italy. Scientific Reports, 13, 4641 — [link](https://doi.org/10.1038/s41598-023-31779-2)
+- Donadello, S., Clivati, C., Govoni, A. e altri (2024). Seismic monitoring using the telecom fiber network. Communications Earth & Environment, 5, 178 — [link](https://doi.org/10.1038/s43247-024-01338-2)
+- Lindsey, N. J. e Martin, E. R. (2021). Fiber-Optic Seismology. Annual Review of Earth and Planetary Sciences, 49, 309–336 — [link](https://doi.org/10.1146/annurev-earth-072420-065213)
+- Marra, G., Clivati, C., Luckett, R. e altri (2018). Ultrastable laser interferometry for earthquake detection with terrestrial and submarine cables. Science, 361, 486–490 (letti il riassunto e il manoscritto accettato) — [link](https://doi.org/10.1126/science.aat4458)
+- Marra, G., Fairweather, D. M., Kamalov, V. e altri (2022). Optical interferometry–based array of seafloor environmental sensors using a transoceanic submarine cable. Science, 376, 874–879 (letti il riassunto e il manoscritto accettato) — [link](https://doi.org/10.1126/science.abo1939)
+- Jousset, P., Reinsch, T., Ryberg, T. e altri (2018). Dynamic strain determination using fibre-optic cables allows imaging of seismological and structural features. Nature Communications, 9, 2509 — [link](https://doi.org/10.1038/s41467-018-04860-y)
+- Sladen, A., Rivet, D., Ampuero, J. P. e altri (2019). Distributed sensing of earthquakes and ocean-solid Earth interactions on seafloor telecom cables. Nature Communications, 10, 5777 — [link](https://doi.org/10.1038/s41467-019-13793-z)
+- Corsaro, M., Allegra, M., Cannavò, F. e altri (2024). Distributed Fiber Optic Sensing and Artificial Intelligence: preliminary results on the Campi Flegrei caldera unrest. EGU General Assembly 2024 (riassunto di un convegno, risultati preliminari) — [link](https://doi.org/10.5194/egusphere-egu24-16414)
+- Ben-Zeev, S. e Lior, I. (2025). Physics-based earthquake early warning using distributed acoustic sensing. Scientific Reports, 16, 2533 — [link](https://doi.org/10.1038/s41598-025-32269-3)
+- Zhang, Y., Fang, Z., Wu, H. e altri (2026). Hiding an Ear in Plain Sight: On the Practicality and Implications of Acoustic Eavesdropping with Telecom Fiber Optic Cables. NDSS Symposium 2026 — [link](https://doi.org/10.14722/ndss.2026.240546)
+- Smith, J. L., Lythgoe, K., Curtis, A. e altri (2026). Privacy Concerns of DAS: Eavesdropping using Neural Network Transcription. EGU General Assembly 2026 (riassunto di un convegno) — [link](https://doi.org/10.5194/egusphere-egu26-17496)
+- Gou, Y., Nof, R. N., Pardini, B. e Allen, R. M. (2025). Integrating fiber-optic seismic arrays into earthquake early warning systems with the dEPIC framework. Scientific Reports, 16, 960 — [link](https://doi.org/10.1038/s41598-025-30568-3)
+- Currenti, G., Pellegrino, D., Pulvirenti, M. S. e altri (2025). Installazione di dispositivi DAS per il potenziamento del monitoraggio dei Campi Flegrei (letto il riassunto) — [link](https://hdl.handle.net/20.500.11769/672709)
+
 #### Esiste il «tempo da terremoto»?
 
 *Miti e verità* · [leggi l’articolo](contenuti/articoli/tempo-da-terremoto.mdx)
@@ -1765,7 +1827,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 76 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 78 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1858,6 +1920,8 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - EMODnet Bathymetry Consortium, EMODnet Digital Bathymetry (DTM) — [link](https://doi.org/10.12770/cf51df64-56f9-4a99-b1aa-36b8d7b743a1)
 - Serpelloni e altri (2022), Frontiers in Earth Science, dati supplementari su FigShare; DISS Working Group (2025), DISS 3.3.1; Rovida e altri (2022), CPTI15 v4.0, INGV; coste Natural Earth — [link](https://doi.org/10.3389/feart.2022.907897.s004)
 - INGV, Italian Tsunami Effects Database (ITED); costa, Sciara del Fuoco e località © contributori di OpenStreetMap — [link](https://doi.org/10.13127/tsunami/ited.1.0)
+- Jousset P., Currenti G., Chalari A., Tilmann F., Zuccarello L. (2022). Fibre-optic distributed acoustic sensing, seismological and infrasonic data set from Etna, Italy. GFZ Data Services, https://doi.org/10.14470/4A7563971328; catalogo dei terremoti INGV — [link](https://doi.org/10.14470/4A7563971328)
+- Catalogo dei terremoti dell’Istituto Nazionale di Geofisica e Vulcanologia (INGV), servizio FDSN — [link](https://terremoti.ingv.it/)
 - HAARP, University of Alaska Fairbanks (potenza del trasmettitore); Kanamori (1977), Journal of Geophysical Research, 82, 2981 (energia) — [link](https://haarp.gi.alaska.edu/faq)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)

@@ -1365,6 +1365,48 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'irpinia1930',
+    titolo: '1930: i gradi d’intensità del terremoto del 23 luglio, luogo per luogo',
+    articolo: '1930-irpinia-e-vulture',
+    fonte: {
+      nome: 'Locati M., Camassi R., Rovida A., Ercolani E., Bernardini F., Castelli V., Caracciolo C.H., Tertulliani A., Rossi A., Azzaro R., D’Amico S., Antonucci A. (2022). Database Macrosismico Italiano (DBMI15), versione 4.0 [Data set]. Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/dbmi/dbmi15.4; Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV, https://doi.org/10.13127/CPTI/CPTI15.4',
+      url: 'https://doi.org/10.13127/dbmi/dbmi15.4',
+      licenza: 'CC BY 4.0 (DBMI15 e CPTI15); coste Natural Earth di pubblico dominio',
+    },
+    calcolo:
+      'Prendiamo tutti i luoghi del DBMI15 per la scossa del 23 luglio 1930 e li raggruppiamo in classi di grado; chi non ha un numero sta in una classe a parte. Epicentro e magnitudo sono del catalogo CPTI15. Colori, classi e inquadratura sono nostri.',
+    script: 'scripts/build-irpinia1930-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'fibra',
+    titolo: 'Etna, 2018: lo stesso terremoto su un cavo in fibra ottica e su un geofono',
+    articolo: 'la-fibra-ottica-che-ascolta-i-terremoti',
+    fonte: {
+      nome: 'Jousset P., Currenti G., Chalari A., Tilmann F., Zuccarello L. (2022). Fibre-optic distributed acoustic sensing, seismological and infrasonic data set from Etna, Italy. GFZ Data Services, https://doi.org/10.14470/4A7563971328; catalogo dei terremoti INGV',
+      url: 'https://doi.org/10.14470/4A7563971328',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Scarichiamo 25 secondi attorno a una scossa di magnitudo 2,2: tutti i punti del cavo e un geofono accanto. Teniamo le vibrazioni tra 2 e 15 hertz, un valore ogni 20 millisecondi, e portiamo ogni traccia alla stessa altezza massima. Il filtro e la scelta dei punti sono nostri.',
+    script: 'scripts/build-fibra-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'sequenza2009',
+    titolo: 'L’Aquila: le scosse giorno per giorno prima del 6 aprile 2009',
+    articolo: 'il-processo-grandi-rischi',
+    fonte: {
+      nome: 'Catalogo dei terremoti dell’Istituto Nazionale di Geofisica e Vulcanologia (INGV), servizio FDSN',
+      url: 'https://terremoti.ingv.it/',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Contiamo, giorno per giorno in ora UTC, tutte le scosse localizzate entro 30 km dall’Aquila dal 1° dicembre 2008 fino alla scossa principale del 6 aprile 2009 esclusa. Il periodo e il raggio li abbiamo scelti noi.',
+    script: 'scripts/build-sequenza2009-data.mjs',
+    copia: true,
+  },
+  {
     id: 'haarp',
     titolo: 'HAARP e i terremoti: un paragone fra energie',
     articolo: 'haarp-e-le-armi-sismiche',

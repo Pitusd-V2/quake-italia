@@ -439,6 +439,21 @@
       "richiesta": null,
       "byte": 14650
     },
+    "irpinia1930": {
+      "scaricato": "2026-12-25",
+      "richiesta": null,
+      "byte": 17492
+    },
+    "fibra": {
+      "scaricato": "2026-12-25",
+      "richiesta": null,
+      "byte": 34320
+    },
+    "sequenza2009": {
+      "scaricato": "2026-12-25",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2008-12-01&endtime=2009-04-06T01:32:00&lat=42.35&lon=13.38&maxradiuskm=30&format=text",
+      "byte": 7046
+    },
     "haarp": {
       "scaricato": "2026-12-25",
       "richiesta": null,

@@ -267,6 +267,11 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'www.itu.int',
   'www.popsci.com',
   'www.protezionecivilesicilia.it',
+  // Il processo «Grandi Rischi»: sentenze e studi
+  'pure.iiasa.ac.at',
+  'ricerca.univaq.it',
+  'www.giurisprudenzapenale.com',
+  'www.questionegiustizia.it',
 ]);
 
 export function isAllowedLink(href: string): boolean {
