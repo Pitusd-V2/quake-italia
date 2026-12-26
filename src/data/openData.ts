@@ -1407,6 +1407,48 @@ export const EXTRACTS: Extract[] = [
     copia: true,
   },
   {
+    id: 'profondi',
+    titolo: 'Le scosse sotto la Calabria e il Tirreno, viste in sezione',
+    articolo: 'la-placca-che-sprofonda',
+    fonte: {
+      nome: 'Catalogo dei terremoti dell’Istituto Nazionale di Geofisica e Vulcanologia (INGV), servizio FDSN',
+      url: 'https://terremoti.ingv.it/',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Teniamo le scosse di magnitudo 2,5 o più dal 2006 al 2025 entro 80 km da una linea dal mar Ionio al Tirreno e le proiettiamo sulla linea. La linea, la fascia e la soglia le abbiamo scelte noi.',
+    script: 'scripts/build-profondi-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'indovinare',
+    titolo: 'Indovinare a caso un terremoto in Italia',
+    articolo: 'i-precursori-radon-animali-luci',
+    fonte: {
+      nome: 'Catalogo dei terremoti dell’Istituto Nazionale di Geofisica e Vulcanologia (INGV), servizio FDSN',
+      url: 'https://terremoti.ingv.it/',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Dividiamo il periodo 2006-2025 in finestre uguali e consecutive di 1, 7 e 30 giorni e contiamo quelle con almeno una scossa di magnitudo 4 o 5 in un rettangolo che contiene l’Italia.',
+    script: 'scripts/build-indovinare-data.mjs',
+    copia: true,
+  },
+  {
+    id: 'case',
+    titolo: 'Le case italiane: materiale ed epoca di costruzione',
+    articolo: 'muratura-cemento-armato-edifici-storici',
+    fonte: {
+      nome: 'Istat, variabili censuarie del Censimento 2011',
+      url: 'https://www.istat.it/notizia/basi-territoriali-e-variabili-censuarie/',
+      licenza: 'CC BY 4.0',
+    },
+    calcolo:
+      'Sommiamo tutte le sezioni di censimento: edifici residenziali per materiale e per epoca di costruzione.',
+    script: 'scripts/build-case-data.mjs',
+    copia: true,
+  },
+  {
     id: 'haarp',
     titolo: 'HAARP e i terremoti: un paragone fra energie',
     articolo: 'haarp-e-le-armi-sismiche',

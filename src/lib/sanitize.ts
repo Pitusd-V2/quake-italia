@@ -272,6 +272,11 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'ricerca.univaq.it',
   'www.giurisprudenzapenale.com',
   'www.questionegiustizia.it',
+  // Muratura e cemento armato: censimento e rapporto EEFIT
+  'www.istat.it',
+  'www.istructe.org',
+  // Radon e salute: Istituto Superiore di Sanità
+  'www.iss.it',
 ]);
 
 export function isAllowedLink(href: string): boolean {

@@ -44,7 +44,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 |---|---|---|---|---|
 | 18 | Perché l’Italia trema | Perché proprio noi? | Riscritto: `perche-l-italia-trema` (4/12/2026) | ✅ ★ |
 | 19 | L’Appennino che si allarga | Perché L’Aquila e Norcia? | Scritto: `appennino-che-si-allarga` (12/12/2026) | ✅ ★ |
-| 20 | Calabria e Sicilia: la placca che sprofonda | Perché lì ci sono terremoti a 500 km di profondità? | Catalogo INGV; studi sulla subduzione ionica | 🆕 |
+| 20 | Calabria e Sicilia: la placca che sprofonda | Perché lì ci sono terremoti a 500 km di profondità? | Catalogo INGV; studi sulla subduzione ionica | ✅ Scritto: `la-placca-che-sprofonda` (26/12/2026), approvato |
 | 21 | Friuli e Alpi orientali | Perché trema anche il Nord-Est? | Scritto: `friuli-e-alpi-orientali` (24/12/2026), approvato; ordine 4 del percorso; figura con le velocità GPS e le faglie del DISS | ✅ |
 | 22 | Le faglie nascoste sotto la Pianura Padana | Come può tremare una pianura? | Scritto: `faglie-nascoste-pianura-padana` (13/12/2026) | ✅ ★ |
 | 23 | Lo Stretto di Messina e la Sicilia orientale | Perché qui i terremoti più forti della storia? | CFTI5Med; CPTI15; DISS; INGV; studi GPS | Scritto: `lo-stretto-di-messina-e-la-sicilia-orientale` (25/12/2026), approvato; ordine 6 del percorso; figura con 2 viste (GPS; faglie DISS e terremoti) | ✅ |
@@ -102,7 +102,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 |---|---|---|---|---|
 | 55 | Perché gli edifici crollano | Perché una casa crolla e quella accanto no? | Scritto: `perche-gli-edifici-crollano` (22/11/2026) | ✅ ★ |
 | 56 | Casa antisismica: cosa vuol dire davvero | «Antisismica» vuol dire che non crolla mai? | Scritto: `casa-antisismica` (22/11/2026) | ✅ ★ |
-| 57 | Muratura, cemento armato, edifici storici | Qual è la differenza, e qual è il punto debole di ognuno? | Protezione Civile *(da individuare)* | 🆕 |
+| 57 | Muratura, cemento armato, edifici storici | Qual è la differenza, e qual è il punto debole di ognuno? | Protezione Civile *(da individuare)* | ✅ Scritto: `muratura-cemento-armato-edifici-storici` (26/12/2026), approvato |
 | 58 | La classe di rischio della casa e il Sismabonus | Come si capisce quanto è sicura una casa? | DM 58/2017 (Linee guida classificazione rischio sismico) | 🆕 ★ (a gennaio 2027, dopo la legge di bilancio) |
 | 59 | Dopo la scossa: l’agibilità | Chi decide se posso rientrare, e come? | Scritto: `agibilita-dopo-una-scossa` (25/11/2026) | ✅ ★ |
 | 60 | Scuole e ospedali | A che punto è la sicurezza degli edifici pubblici? | Protezione Civile; Anagrafe edilizia scolastica *(da individuare)* | 🆕 |
@@ -120,7 +120,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | 67 | La fibra ottica che ascolta i terremoti | Un cavo internet può fare da sismografo? | Lindsey & Martin (2021) *(da verificare)* | ✅ Scritto: `la-fibra-ottica-che-ascolta-i-terremoti` (26/12/2026), approvato |
 | 68 | Terremoti causati dall’uomo | Trivelle, geotermia, dighe: cosa dice la scienza? | Scritto: `terremoti-causati-dall-uomo` (23/12/2026), approvato; ordine 2 del percorso; figura con 2 viste (l’Oklahoma, tre modi) | ✅ ★ |
 | 69 | Paleosismologia: le trincee che leggono il passato | Come si trovano terremoti di migliaia di anni fa? | Galli et al. (2019, 2023), Cinti et al. (2019) | Scritto: `le-trincee-dei-terremoti-antichi` (24/12/2026), approvato; ordine 3 del percorso; figura con le rotture del Monte Vettore e di Norcia (Galli e altri, 2019 e 2023) | ✅ |
-| 70 | I «precursori»: radon, animali, luci | Esistono segnali che arrivano prima? | ICEF, Jordan et al. (2011) | 🆕 |
+| 70 | I «precursori»: radon, animali, luci | Esistono segnali che arrivano prima? | ICEF, Jordan et al. (2011) | ✅ Scritto: `i-precursori-radon-animali-luci` (26/12/2026), approvato |
 
 ## 7. Miti e verità — `miti`
 
@@ -168,6 +168,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 24 dicembre 2026, con l’ultimo lotto:** 67 articoli scritti e 14 temi da scrivere (ultimi: n. 21 «Friuli e Alpi orientali», n. 46 «2022, le Marche», n. 53 «Il Marsili» e n. 66 «Le scosse nascoste», approvati).
 - **Al 25 dicembre 2026:** 71 articoli scritti e 10 temi da scrivere (ultimi: n. 23 «Lo Stretto di Messina», n. 29 «1456» e n. 77 «HAARP», approvati).
 - **Al 26 dicembre 2026:** 74 articoli scritti e 7 temi da scrivere (ultimi: n. 36 «1930, Irpinia e Vulture», n. 67 «La fibra ottica» e n. 82 «Il processo “Grandi Rischi”», approvati).
+- **Al 26 dicembre 2026, in serata:** 77 articoli scritti e 4 temi da scrivere (17, 58, 60, 76). Ultimi approvati: n. 20 «La placca che sprofonda», n. 57 «Muratura, cemento armato, edifici storici» e n. 70 «Radon, animali, luci».
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

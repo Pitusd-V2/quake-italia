@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 1227 fonti in 74 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 1268 fonti in 77 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -602,6 +602,28 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Chiarabba, C. e Chiodini, G. (2013). Continental delamination and mantle dynamics drive topography, extension and fluid discharge in the Apennines. Geology, 41(6), 715–718 — [link](https://doi.org/10.1130/G33992.1)
 - Chiaraluce, L., Di Stefano, R., Tinti, E. e altri (2017). The 2016 Central Italy Seismic Sequence: A First Look at the Mainshocks, Aftershocks, and Source Models. Seismological Research Letters, 88(3), 757–771 — [link](https://doi.org/10.1785/0220160221)
 - Chiodini, G., Cardellini, C., Di Luccio, F. e altri (2020). Correlation between tectonic CO2 Earth degassing and seismicity is revealed by a 10-year record in the Apennines, Italy. Science Advances, 6, eabc2938 — [link](https://doi.org/10.1126/sciadv.abc2938)
+
+#### Calabria e Sicilia: la placca che sprofonda
+
+*L’Italia che trema* · [leggi l’articolo](contenuti/articoli/la-placca-che-sprofonda.mdx)
+
+- INGV — Il terremoto del 2 giugno 2026 (Mw 6.1, ML 6.2) e l’attenuazione delle onde sismiche nelle zone di subduzione, blog INGVterremoti, 17 giugno 2026 — [link](https://ingvterremoti.com/2026/06/17/il-terremoto-del-2-giugno-2026-mw-6-1-ml-6-2-e-lattenuazione-delle-onde-sismiche-nelle-zone-di-subduzione/)
+- INGV — Terremoto profondo nel Mar Tirreno nella notte tra 26 e 27 ottobre 2023, blog INGVterremoti, 27 ottobre 2023 — [link](https://ingvterremoti.com/2023/10/27/terremoto-profondo-nel-mar-tirreno-nella-notte-tra-26-e-27-ottobre-2023/)
+- INGV — Esplorare il mantello terrestre mediante le sue discontinuità: nuove evidenze nel Mediterraneo centrale, blog INGVterremoti, 6 ottobre 2026 — [link](https://ingvterremoti.com/2026/10/06/esplorare-il-mantello-terrestre-mediante-le-sue-discontinuita-nuove-evidenze-nel-mediterraneo-centrale/)
+- Amato, A. (INGV) — Il terremoto in Romania del 18 novembre 2026, M 5.4, e la sismicità profonda della Vrancea, blog INGVterremoti, 19 novembre 2026 — [link](https://ingvterremoti.com/2026/11/19/il-terremoto-in-romania-del-18-novembre-2026-m-5-4-e-la-sismicita-profonda-della-vrancea/)
+- Piromallo, C. e Pino, N. A. (INGV) — L’età della subduzione e la condizione di sforzo controllano la sismicità intermedia e profonda, blog INGVterremoti, 16 dicembre 2022 — [link](https://ingvterremoti.com/2022/12/16/leta-della-subduzione-e-la-condizione-di-sforzo-controllano-la-sismicita-intermedia-e-profonda/)
+- INGV — Catalogo dei terremoti (dati della figura, 2006-2025, licenza CC BY 4.0) — [link](https://terremoti.ingv.it/)
+- Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. e Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
+- USGS — At what depth do earthquakes occur? What is the significance of the depth? — [link](https://www.usgs.gov/faqs/what-depth-do-earthquakes-occur-what-significance-depth)
+- Caracciolo, C. H. (2021). Revisione della sismicità italiana degli anni ’30 del XX secolo. I parte. Casi particolari e una incursione negli anni precedenti. Quaderni di Geofisica, 168 (capitolo 7, sul terremoto del 1938, con le citazioni di Agamennone, di Caloi e dei giornali) — [link](https://doi.org/10.13127/qdg/168)
+- Caloi, P. e Giorgi, M. (1951). Studio del terremoto delle isole Lipari del 13 aprile 1938. Annali di Geofisica, 4(1), 9–26 (letto il riassunto) — [link](https://doi.org/10.4401/ag-5888)
+- Zhan, Z. (2020). Mechanisms and Implications of Deep Earthquakes. Annual Review of Earth and Planetary Sciences, 48, 147–174 (letto il riassunto) — [link](https://doi.org/10.1146/annurev-earth-053018-060314)
+- Scarfì, L., Barberi, G., Barreca, G., Cannavò, F., Koulakov, I. e Patanè, D. (2018). Slab narrowing in the Central Mediterranean: the Calabro-Ionian subduction zone as imaged by high resolution seismic tomography. Scientific Reports, 8, 5178 — [link](https://doi.org/10.1038/s41598-018-23543-8)
+- Neri, G., Orecchio, B., Scolaro, S. e Totaro, C. (2020). Major Earthquakes of Southern Calabria, Italy, Into the Regional Geodynamic Context. Frontiers in Earth Science, 8, 579846 — [link](https://doi.org/10.3389/feart.2020.579846)
+- Faccenna, C., Molin, P., Orecchio, B. e altri (2011). Topography of the Calabria subduction zone (southern Italy): Clues for the origin of Mt. Etna. Tectonics, 30, TC1003 — [link](https://doi.org/10.1029/2010TC002694)
+- Chiarabba, C. e Palano, M. (2017). Progressive migration of slab break-off along the southern Tyrrhenian plate boundary: constraints for the present day kinematics. Journal of Geodynamics, 105, 51–61 — [link](https://doi.org/10.1016/j.jog.2017.01.006)
+- D’Agostino, N., D’Anastasio, E., Gervasi, A. e altri (2011). Forearc extension and slow rollback of the Calabrian Arc from GPS measurements. Geophysical Research Letters, 38, L17304 (letto il riassunto) — [link](https://doi.org/10.1029/2011GL048270)
+- Peccerillo, A., De Astis, G., Faraone, D., Forni, F. e Frezzotti, M. L. (2013). Compositional variations of magmas in the Aeolian arc: implications for petrogenesis and geodynamics. Geological Society, London, Memoirs, 37, 491–510 — [link](https://doi.org/10.1144/M37.15)
 
 #### Friuli e Alpi orientali: perché trema il Nord-Est
 
@@ -1360,6 +1382,28 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Rosti, A., Del Gaudio, C., Rota, M., Ricci, P., Di Ludovico, M., Penna, A. & Verderame, G. M. (2021). Empirical fragility curves for Italian residential RC buildings. Bulletin of Earthquake Engineering, 19(8), 3165–3183 — [link](https://doi.org/10.1007/s10518-020-00971-4)
 - da Porto, F., Donà, M., Rosti, A., Rota, M., Lagomarsino, S., Cattari, S., Borzi, B., Onida, M., De Gregorio, D., Perelli, F. L., Del Gaudio, C., Ricci, P. & Speranza, E. (2021). Comparative analysis of the fragility curves for Italian residential masonry and RC buildings. Bulletin of Earthquake Engineering, 19(8), 3209–3252 — [link](https://doi.org/10.1007/s10518-021-01120-1)
 
+#### Muratura, cemento armato, edifici storici
+
+*Case e sicurezza* · [leggi l’articolo](contenuti/articoli/muratura-cemento-armato-edifici-storici.mdx)
+
+- INGV — Terremoto Mw 6,5 del 30 ottobre 2016, ore 07:40 italiane, 4 km a nord-est di Norcia (PG), catalogo dei terremoti — [link](https://terremoti.ingv.it/event/8863681)
+- Dipartimento della Protezione Civile — «Vulnerabilità sismica», rischio sismico, attività — [link](https://rischi.protezionecivile.gov.it/it/sismico/attivita/vulnerabilita-sismica/)
+- Dipartimento della Protezione Civile — «Classificazione sismica», rischio sismico, attività — [link](https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/)
+- Dipartimento della Protezione Civile — «Sei preparato?», rischio sismico — [link](https://rischi.protezionecivile.gov.it/it/sismico/sei-preparato/)
+- Io non rischio, campagna della Protezione Civile — Terremoto: cosa sapere — [link](https://www.iononrischio.gov.it/it/preparati/terremoto/cosa-sapere/)
+- Ministero delle Infrastrutture e dei Trasporti — D.M. 17 gennaio 2018, «Aggiornamento delle Norme tecniche per le costruzioni», Gazzetta Ufficiale n. 42 del 20 febbraio 2018, S.O. n. 8, capitolo 8 sulle costruzioni esistenti — [link](https://www.gazzettaufficiale.it/eli/gu/2018/02/20/42/so/8/sg/pdf)
+- Direttiva del Presidente del Consiglio dei Ministri 9 febbraio 2011, «Valutazione e riduzione del rischio sismico del patrimonio culturale», Gazzetta Ufficiale n. 47 del 26 febbraio 2011, S.O. n. 54 (§2.2, 5.1, 5.4.3, 5.4.4, 6.1 e Allegato C) — [link](https://www.gazzettaufficiale.it/eli/gu/2011/02/26/47/so/54/sg/pdf)
+- Legge 2 febbraio 1974, n. 64, Provvedimenti per le costruzioni con particolari prescrizioni per le zone sismiche, articoli 1 e 3 — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1974-02-02;64)
+- Dolce, M. & Manfredi, G. (a cura di) (2011). Linee guida per riparazione e rafforzamento di elementi strutturali, tamponature e partizioni. ReLUIS e Dipartimento della Protezione Civile. Napoli: Doppiavoce (capitolo 2) — [link](https://www.reluis.it/wp-content/uploads/2021/02/linee-guida-per-riparazione-e-rafforzamento-di-elementi-strutturali-tamponature-e-partizioni.pdf)
+- ISTAT — Basi territoriali e variabili censuarie, censimento 2011 (CC BY 4.0). Dati della figura — [link](https://www.istat.it/notizia/basi-territoriali-e-variabili-censuarie/)
+- ISTAT — Nota per la Commissione Ambiente della Camera dei deputati, 16 dicembre 2025 — [link](https://www.istat.it/wp-content/uploads/2025/12/Istat-NotaCommissioneAmbiente-16dicembre2025.pdf)
+- Commissario straordinario sisma 2016 — «Il 30 e 31 ottobre la basilica di S. Benedetto a Norcia verrà restituita ai fedeli», comunicato, ottobre 2025 — [link](https://sisma2016.gov.it/wp-content/uploads/2025/10/Norcia-riapertura-S.-Benedetto.pdf)
+- Grünthal, G. (a cura di), Musson, R. M. W., Schwarz, J. & Stucchi, M. (1998). European Macroseismic Scale 1998 (EMS-98). Cahiers du Centre Européen de Géodynamique et de Séismologie, 15 — [link](https://doi.org/10.2312/EMS-98)
+- D’Ayala, D. e altri (2019). The Mw 6.2 Amatrice, Italy earthquake of 24th August 2016. A field report by EEFIT. Londra: Institution of Structural Engineers — [link](https://www.istructe.org/IStructE/media/Public/Resources/report-eefit-mission-italy-20190501.pdf)
+- da Porto, F., Donà, M., Rosti, A., Rota, M., Lagomarsino, S., Cattari, S., Borzi, B., Onida, M., De Gregorio, D., Perelli, F. L., Del Gaudio, C., Ricci, P. & Speranza, E. (2021). Comparative analysis of the fragility curves for Italian residential masonry and RC buildings. Bulletin of Earthquake Engineering, 19(8), 3209–3252 — [link](https://doi.org/10.1007/s10518-021-01120-1)
+- Penna, A., Calderini, C., Sorrentino, L., Carocci, C. F., Cescatti, E., Sisti, R., Borri, A., Modena, C. & Prota, A. (2019). Damage to churches in the 2016 central Italy earthquakes. Bulletin of Earthquake Engineering, 17(10), 5763–5790 (letto il riassunto) — [link](https://doi.org/10.1007/s10518-019-00594-4)
+- Lagomarsino, S. (2012). Damage assessment of churches after L’Aquila earthquake (2009). Bulletin of Earthquake Engineering, 10(1), 73–92 (letto il riassunto) — [link](https://doi.org/10.1007/s10518-011-9307-x)
+
 #### Casa antisismica: cosa vuol dire davvero
 
 *Case e sicurezza* · [leggi l’articolo](contenuti/articoli/casa-antisismica.mdx)
@@ -1741,6 +1785,27 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Full Fact (2025). No evidence Myanmar earthquake caused by HAARP research facility — [link](https://fullfact.org/world/haarp-earthquake-myanmar/)
 - Popular Science (2008). The Military’s Mystery Machine (per il legame tra il brevetto e HAARP) — [link](https://www.popsci.com/military-aviation-space/article/2008-06/militarys-mystery-machine/)
 
+#### Radon, animali, luci: i segnali «prima» dei terremoti
+
+*Miti e verità* · [leggi l’articolo](contenuti/articoli/i-precursori-radon-animali-luci.mdx)
+
+- Jordan, T. H. e altri (ICEF, 2011). Operational Earthquake Forecasting. State of Knowledge and Guidelines for Utilization. Rapporto della commissione internazionale nominata dalla Protezione Civile; pubblicato su Annals of Geophysics, 54(4), doi 10.4401/ag-5350 — [link](https://rischi.protezionecivile.gov.it/static/b263aeefdd6803efac719b5a4131b912/ICEF_FinalReport_enpdf.pdf)
+- INGV — Terremoto Mw 6,5 del 30 ottobre 2016, ore 07:40 italiane, vicino a Norcia, catalogo dei terremoti (altre scosse della sequenza dallo stesso catalogo, consultato il 26 dicembre 2026) — [link](https://terremoti.ingv.it/event/8863681)
+- INGV — IRON, la rete italiana per il monitoraggio del radon — [link](https://www.ingv.it/monitoraggio-e-infrastrutture/reti-di-monitoraggio/l-ingv-e-le-sue-reti/iron)
+- Nardi, A. e Piersanti, A. (2021). Il ruolo dei precursori sismici e l’importanza di un precursore elettromagnetico. Quaderni di Geofisica, 174, INGV — [link](https://doi.org/10.13127/qdg/174)
+- Istituto Superiore di Sanità — Cosa è il radon — [link](https://www.iss.it/radon/-/asset_publisher/L6pCAKa9c9V6/content/cosa-%C3%A8-il-radon)
+- USGS — Can animals predict earthquakes? — [link](https://www.usgs.gov/faqs/can-animals-predict-earthquakes)
+- USGS — What are earthquake lights? — [link](https://www.usgs.gov/faqs/what-are-earthquake-lights)
+- Woith, H., Petersen, G. M., Hainzl, S. e Dahm, T. (2018). Review: Can Animals Predict Earthquakes? Bulletin of the Seismological Society of America, 108(3A), 1031–1045 (letto nel manoscritto ad accesso aperto del GFZ) — [link](https://doi.org/10.1785/0120170313)
+- Wikelski, M. e altri (2020). Potential short-term earthquake forecasting by farm animal monitoring. Ethology, 126(9), 931–941 — [link](https://doi.org/10.1111/eth.13078)
+- Zöller, G., Hainzl, S., Tilmann, F., Woith, H. e Dahm, T. (2021). Comment on «Potential short-term earthquake forecasting by farm animal monitoring». Ethology, 127(3), 302–306 — [link](https://doi.org/10.1111/eth.13105)
+- Wikelski, M. e altri (2021). Response to Zöller et al.’s critique on «Potential short-term earthquake forecasting by farm animal monitoring». Ethology, 127(3), 307–308 (la risposta degli autori alla critica) — [link](https://doi.org/10.1111/eth.13122)
+- Soldati, G., Cannelli, V. e Piersanti, A. (2020). Monitoring soil radon during the 2016–2017 central Italy sequence in light of seismicity. Scientific Reports, 10, 13137 — [link](https://doi.org/10.1038/s41598-020-69821-2)
+- Riggio, A. e Santulin, M. (2015). Earthquake forecasting: a review of radon as seismic precursor. Bollettino di Geofisica Teorica ed Applicata, 56(2), 95–114 — [link](https://bgo.ogs.it/sites/default/files/pdf/bgta0148_RIGGIO.pdf)
+- Thériault, R., St-Laurent, F., Freund, F. T. e Derr, J. S. (2014). Prevalence of Earthquake Lights Associated with Rift Environments. Seismological Research Letters, 85(1), 159–178 (letto attraverso il comunicato della Seismological Society of America) — [link](https://doi.org/10.1785/0220130059)
+- Fidani, C. (2010). The earthquake lights (EQL) of the 6 April 2009 Aquila earthquake, in Central Italy. Natural Hazards and Earth System Sciences, 10(5), 967–978 (letto nel riassunto) — [link](https://doi.org/10.5194/nhess-10-967-2010)
+- Wang, K., Chen, Q.-F., Sun, S. e Wang, A. (2006). Predicting the 1975 Haicheng Earthquake. Bulletin of the Seismological Society of America, 96(3), 757–795 (letto nel riassunto) — [link](https://doi.org/10.1785/0120050191)
+
 #### Il «mal da terremoto»
 
 *Vivere un terremoto* · [leggi l’articolo](contenuti/articoli/mal-da-terremoto.mdx)
@@ -1827,7 +1892,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 </details>
 
 <details>
-<summary><strong>Fonti delle pagine e delle funzioni del sito — 78 fonti</strong></summary>
+<summary><strong>Fonti delle pagine e delle funzioni del sito — 79 fonti</strong></summary>
 
 #### Cosa fare in caso di terremoto
 
@@ -1922,6 +1987,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - INGV, Italian Tsunami Effects Database (ITED); costa, Sciara del Fuoco e località © contributori di OpenStreetMap — [link](https://doi.org/10.13127/tsunami/ited.1.0)
 - Jousset P., Currenti G., Chalari A., Tilmann F., Zuccarello L. (2022). Fibre-optic distributed acoustic sensing, seismological and infrasonic data set from Etna, Italy. GFZ Data Services, https://doi.org/10.14470/4A7563971328; catalogo dei terremoti INGV — [link](https://doi.org/10.14470/4A7563971328)
 - Catalogo dei terremoti dell’Istituto Nazionale di Geofisica e Vulcanologia (INGV), servizio FDSN — [link](https://terremoti.ingv.it/)
+- Istat, variabili censuarie del Censimento 2011 — [link](https://www.istat.it/notizia/basi-territoriali-e-variabili-censuarie/)
 - HAARP, University of Alaska Fairbanks (potenza del trasmettitore); Kanamori (1977), Journal of Geophysical Research, 82, 2981 (energia) — [link](https://haarp.gi.alaska.edu/faq)
 - Rovida, A., Locati, M., Camassi, R., Lolli, B., Gasperini, P. & Antonucci, A. (2022). Catalogo Parametrico dei Terremoti Italiani (CPTI15), versione 4.0. INGV — [link](https://doi.org/10.13127/CPTI/CPTI15.4)
 - Sei studi pubblicati sul Bulletin of Earthquake Engineering (2019–2022), elencati in fondo all’articolo — [link](https://doi.org/10.1007/s10518-021-01248-0)

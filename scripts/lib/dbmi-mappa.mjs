@@ -95,7 +95,7 @@ export async function mappaDbmi({ dbmi, coste, scosse, classi, nomi, riquadro, d
 }
 
 /** La costa dentro il riquadro, con un margine: i punti appena fuori evitano linee interrotte sul bordo. */
-function ritagliaCoste(file, q, dentroTerra) {
+export function ritagliaCoste(file, q, dentroTerra) {
   const mLon = (q.maxLon - q.minLon) * 0.2;
   const mLat = (q.maxLat - q.minLat) * 0.2;
   const dentro = ([lo, la]) => lo >= q.minLon - mLon && lo <= q.maxLon + mLon && la >= q.minLat - mLat && la <= q.maxLat + mLat;

@@ -454,6 +454,21 @@
       "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2008-12-01&endtime=2009-04-06T01:32:00&lat=42.35&lon=13.38&maxradiuskm=30&format=text",
       "byte": 7046
     },
+    "profondi": {
+      "scaricato": "2026-12-26",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2006-01-01&endtime=2025-12-31T23:59:59&minlat=36.5&maxlat=42.5&minlon=11.5&maxlon=19&minmag=2.5&format=text",
+      "byte": 46163
+    },
+    "indovinare": {
+      "scaricato": "2026-12-26",
+      "richiesta": "https://webservices.ingv.it/fdsnws/event/1/query?starttime=2006-01-01&endtime=2025-12-31T23:59:59&minlat=36&maxlat=47.5&minlon=6.5&maxlon=18.8&minmag=4&format=text",
+      "byte": 696
+    },
+    "case": {
+      "scaricato": "2026-12-26",
+      "richiesta": "https://www.istat.it/storage/cartografia/variabili-censuarie/dati-cpa_2011.zip",
+      "byte": 795
+    },
     "haarp": {
       "scaricato": "2026-12-25",
       "richiesta": null,
