@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 1268 fonti in 77 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 1283 fonti in 78 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -251,6 +251,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - INGV — Terremoti in Pianura Padana, 10 anni dopo: i numeri della sequenza e la dashboard, blog INGVterremoti, 21 maggio 2022 — [link](https://ingvterremoti.com/2022/05/21/terremoti-in-pianura-padana-10-anni-dopo-i-numeri-della-sequenza-e-la-dashboard/)
 - Gruppo di Lavoro INGV sul Terremoto in centro Italia (2017). Relazione sullo stato delle conoscenze sulla sequenza sismica in centro Italia 2016-2017 (aggiornamento al 2 febbraio 2017) — [link](https://doi.org/10.5281/zenodo.267984)
 - Dipartimento della Protezione Civile — Manuale per la compilazione della scheda di 1° livello di rilevamento danno, pronto intervento e agibilità per edifici ordinari nell’emergenza post-sismica (AeDES) — [link](https://www.protezionecivile.gov.it/static/bc2c874ed1793dfb858d876377d291db/manualeglaedes.pdf)
+- USGS — Aftershock Forecast Overview — [link](https://earthquake.usgs.gov/data/oaf/overview.php)
 - USGS — Aftershock Forecast Scientific Background — [link](https://earthquake.usgs.gov/data/oaf/background.php)
 - Utsu, T., Ogata, Y. e Matsu’ura, R. S. (1995). The centenary of the Omori formula for a decay law of aftershock activity. Journal of Physics of the Earth, 43(1), 1–33 — [link](https://doi.org/10.4294/jpe1952.43.1)
 - Lolli, B., Randazzo, D., Vannucci, G. e Gasperini, P. (2020). Catalogo HORUS (Homogenized instRUmental Seismic catalog). INGV. Dati del grafico «La replica più forte, in Italia», elaborazione di Quake Italia — [link](https://doi.org/10.13127/HORUS)
@@ -285,6 +286,7 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Rosen, J. — Six of the L’Aquila Seven Acquitted in Appeal. Eos (AGU), 18 novembre 2014 — [link](https://eos.org/articles/six-laquila-seven-acquitted-appeal)
 - Physics Today (AIP) — Italian scientists acquitted in L’Aquila earthquake case, 24 novembre 2015 — [link](https://physicstoday.aip.org/news/italian-scientists-acquitted-in-laquila-earthquake-case)
 - University of Texas at Austin — AI-Driven Earthquake Forecasting Shows Promise in Trials, 5 ottobre 2023 (sullo studio di Saad, O. M. e altri, Bulletin of the Seismological Society of America, 113(6), 2023) — [link](https://news.utexas.edu/2023/10/05/ai-driven-earthquake-forecasting-shows-promise-in-trials/)
+- Mizrahi, L., Dallo, I., van der Elst, N. J. e altri (2024). Developing, Testing, and Communicating Earthquake Forecasts: Current Practices and Future Directions. Reviews of Geophysics, 62, e2023RG000823 — [link](https://doi.org/10.1029/2023RG000823)
 
 #### Le faglie: tre modi di rompersi, e quali si muovono in Italia
 
@@ -548,6 +550,26 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Schambach, L., Grilli, S. T., Tappin, D. R., Gangemi, M. D. e Barbaro, G. (2020). New simulations and understanding of the 1908 Messina tsunami for a dual seismic and deep submarine mass failure source. Marine Geology, 421, 106093 — [link](https://doi.org/10.1016/j.margeo.2019.106093)
 - Argnani, A. e Pino, N. A. (2023). The 1908 Messina Straits Earthquake: Cornerstones and the Need to Step Forward. Seismological Research Letters, 94, 557–561 — [link](https://doi.org/10.1785/0220220355)
 - Pino, N. A. (2022). Brief communication: The crucial assessment of possible significant vertical movements preceding the 28 December 1908, Mw = 7.1, Messina Straits earthquake. Natural Hazards and Earth System Sciences, 22, 3787–3792 — [link](https://doi.org/10.5194/nhess-22-3787-2022)
+
+#### Previsione operativa: probabilità che cambiano ogni giorno
+
+*Le basi* · [leggi l’articolo](contenuti/articoli/la-previsione-operativa.mdx)
+
+- INGV, Centro Pericolosità Sismica — Pericolosità sismica a breve termine (pagina web, letta il 28 dicembre 2026) — [link](https://cps.ingv.it/it/pericolosita-sismica/pericolosita-sismica-a-breve-termine)
+- Gruppo di Lavoro INGV sul terremoto in centro Italia (2017). Relazione sullo stato delle conoscenze sulla sequenza sismica in centro Italia 2016-2017 (aggiornamento al 2 febbraio 2017), pp. 48-50. Numeri della figura — [link](https://doi.org/10.5281/zenodo.267984)
+- INGV — Terremoto Mw 6,5 del 30 ottobre 2016, catalogo dei terremoti (altre scosse della sequenza dal servizio web FDSN, consultato il 28 dicembre 2026) — [link](https://terremoti.ingv.it/event/8863681)
+- Dipartimento della Protezione Civile — Pericolosità sismica a breve termine: riunione con INGV e Regioni (15 febbraio 2023) — [link](https://www.protezionecivile.gov.it/it/notizia/pericolosita-sismica-breve-termine-riunione-con-ingv-e-regioni/)
+- Jordan, T. H. e altri, commissione ICEF (2011). Operational Earthquake Forecasting. State of Knowledge and Guidelines for Utilization. Annals of Geophysics, 54(4), doi 10.4401/ag-5350 (letto nella versione sul sito della Protezione Civile) — [link](https://rischi.protezionecivile.gov.it/static/b263aeefdd6803efac719b5a4131b912/ICEF_FinalReport_enpdf.pdf)
+- USGS — Aftershock Forecast Overview (pagina web, letta il 28 dicembre 2026) — [link](https://earthquake.usgs.gov/data/oaf/overview.php)
+- GeoNet, Earth Sciences New Zealand — Earthquake forecasts (pagina web, letta il 28 dicembre 2026) — [link](https://www.geonet.org.nz/earthquake/forecast/)
+- Spassiani, I., Falcone, G., Murru, M. e Marzocchi, W. (2023). Operational Earthquake Forecasting in Italy: validation after 10 yr of operativity. Geophysical Journal International, 234(3), 2501–2518 — [link](https://doi.org/10.1093/gji/ggad256)
+- Marzocchi, W., Taroni, M. e Falcone, G. (2017). Earthquake forecasting during the complex Amatrice-Norcia seismic sequence. Science Advances, 3(9), e1701239 — [link](https://doi.org/10.1126/sciadv.1701239)
+- Mizrahi, L., Dallo, I., van der Elst, N. J. e altri (2024). Developing, Testing, and Communicating Earthquake Forecasts: Current Practices and Future Directions. Reviews of Geophysics, 62, e2023RG000823 — [link](https://doi.org/10.1029/2023RG000823)
+- Savadori, L., Ronzani, P., Sillari, G., Di Bucci, D. e Dolce, M. (2022). Communicating Seismic Risk Information: The Effect of Risk Comparisons on Risk Perception Sensitivity. Frontiers in Communication, 7, 743172 — [link](https://doi.org/10.3389/fcomm.2022.743172)
+- Crescimbene, M. e altri (2026). Managing scientific uncertainty in operational earthquake forecasting: A Delphi-mix approach to expert consensus and risk governance in Italy. International Journal of Disaster Risk Reduction, 143, 106300 (letto solo il riassunto) — [link](https://doi.org/10.1016/j.ijdrr.2026.106300)
+- Wang, K. e Rogers, G. C. (2014). Earthquake Preparedness Should Not Fluctuate on a Daily or Weekly Basis. Seismological Research Letters, 85(3), 569–571 (letta solo la parte iniziale) — [link](https://doi.org/10.1785/0220130195)
+- Jordan, T. H., Marzocchi, W., Michael, A. J. e Gerstenberger, M. C. (2014). Operational Earthquake Forecasting Can Enhance Earthquake Preparedness. Seismological Research Letters, 85(5), 955–959 (letta solo la parte iniziale) — [link](https://doi.org/10.1785/0220140143)
+- Sabelli, C. (2026). Capire se sappiamo prevedere i terremoti è difficile. Scienza in rete, 5 gennaio 2026 (per la dichiarazione della direttrice del Centro Pericolosità Sismica) — [link](https://www.scienzainrete.it/articoli/capire-sappiamo-prevedere-terremoti-difficile/)
 
 #### Perché l’Italia trema
 

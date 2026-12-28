@@ -36,7 +36,7 @@ segnate *(da individuare)* vanno ancora trovate: se non si trova una fonte solid
 | 14 | Quando il terreno diventa liquido | Cos’è la liquefazione, e perché è successa in Emilia? | Scritto: `quando-il-terreno-diventa-liquido` (5/12/2026) | ✅ ★ |
 | 15 | Frane e terremoti | Una scossa può far franare una montagna? | Scritto: `frane-e-terremoti` (8/12/2026) | ✅ |
 | 16 | Tsunami nel Mediterraneo | Anche da noi possono arrivare onde anomale? | Scritto: `tsunami-nel-mediterraneo` (12/12/2026) | ✅ ★ |
-| 17 | Previsione operativa: probabilità che cambiano ogni giorno | Se non si può prevedere, cosa si può dire? | Marzocchi et al. (2014); INGV | 🆕 |
+| 17 | Previsione operativa: probabilità che cambiano ogni giorno | Se non si può prevedere, cosa si può dire? | Scritto: `la-previsione-operativa` (28/12/2026), approvato | ✅ |
 
 ## 2. L’Italia che trema — `italia`
 
@@ -105,7 +105,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | 57 | Muratura, cemento armato, edifici storici | Qual è la differenza, e qual è il punto debole di ognuno? | Protezione Civile *(da individuare)* | ✅ Scritto: `muratura-cemento-armato-edifici-storici` (26/12/2026), approvato |
 | 58 | La classe di rischio della casa e il Sismabonus | Come si capisce quanto è sicura una casa? | DM 58/2017 (Linee guida classificazione rischio sismico) | 🆕 ★ (a gennaio 2027, dopo la legge di bilancio) |
 | 59 | Dopo la scossa: l’agibilità | Chi decide se posso rientrare, e come? | Scritto: `agibilita-dopo-una-scossa` (25/11/2026) | ✅ ★ |
-| 60 | Scuole e ospedali | A che punto è la sicurezza degli edifici pubblici? | Protezione Civile; Anagrafe edilizia scolastica *(da individuare)* | 🆕 |
+| 60 | Scuole e ospedali | A che punto è la sicurezza degli edifici pubblici? | Protezione Civile; Anagrafe edilizia scolastica *(da individuare)* | 🆕 (rimandato dal titolare il 28/12/2026: manca un dato chiaro) |
 | 61 | IT-alert | Cosa mi arriva sul telefono, e quando? | Scritto: `it-alert` (23/11/2026); ricontrollare maremoto e Stromboli a gennaio 2027 | ✅ ★ |
 | 62 | Allerta precoce (early warning) | Come funziona l’allerta in Giappone e sui telefoni Android, e quanto ci si può contare? | Scritto: `allerta-sismica-precoce` (25/11/2026); ricontrollare gli avvisi Android in Italia nel 2027 | ✅ ★ |
 | 63 | Il piano di protezione civile del tuo Comune | Dove vado dopo una scossa forte? | Scritto: `il-piano-del-comune` (23/12/2026), approvato; ordine 6 del percorso; figura con 2 viste (cosa cercare, chi ha un piano) | ✅ |
@@ -131,7 +131,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | 73 | 11 maggio 2011: la profezia su Roma | Come nasce e muore una falsa previsione | Scritto: `la-profezia-su-roma` (28/11/2026) | ✅ ★ |
 | 74 | La Luna e le maree | La Luna piena fa tremare? | Ide et al. (2016), catalogo HORUS | Scritto: `la-luna-e-le-maree` (24/12/2026), approvato; ordine 1,5 del percorso; figura con le fasi lunari, con e senza repliche (catalogo HORUS) | ✅ |
 | 75 | I terremoti sono aumentati? | Perché sembra che oggi tremi di più? | Scritto: `i-terremoti-sono-aumentati` (25/11/2026), analisi propria (catalogo INGV e HORUS) | ✅ ★ |
-| 76 | Le piccole scosse «scaricano» energia? | Meglio tante piccole che una grande? | Gutenberg-Richter; INGV | 🆕 |
+| 76 | Le piccole scosse «scaricano» energia? | Meglio tante piccole che una grande? | Confluito in `tante-piccole-poche-grandi` (chiuso il 26/12/2026) | ✅ |
 | 77 | HAARP e le «armi sismiche» | Si può provocare un terremoto a comando? | HAARP (Università dell’Alaska); USGS; INGV; studi con revisione | Scritto: `haarp-e-le-armi-sismiche` (25/12/2026), approvato; ordine 5 del percorso; figura: paragone tra energie | ✅ |
 
 ## 8. Vivere un terremoto — `persone`
@@ -169,6 +169,9 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 25 dicembre 2026:** 71 articoli scritti e 10 temi da scrivere (ultimi: n. 23 «Lo Stretto di Messina», n. 29 «1456» e n. 77 «HAARP», approvati).
 - **Al 26 dicembre 2026:** 74 articoli scritti e 7 temi da scrivere (ultimi: n. 36 «1930, Irpinia e Vulture», n. 67 «La fibra ottica» e n. 82 «Il processo “Grandi Rischi”», approvati).
 - **Al 26 dicembre 2026, in serata:** 77 articoli scritti e 4 temi da scrivere (17, 58, 60, 76). Ultimi approvati: n. 20 «La placca che sprofonda», n. 57 «Muratura, cemento armato, edifici storici» e n. 70 «Radon, animali, luci».
+- **Al 26 dicembre 2026, dopo la chiusura del n. 76:** 77 articoli scritti, 3 temi confluiti in altri (33, 45, 76) e 3 da scrivere (17, 58, 60).
+- **Al 28 dicembre 2026:** 77 articoli scritti, 3 temi confluiti in altri (33, 45, 76), 2 da scrivere (17 e 58) e 1 rimandato (60).
+- **Al 28 dicembre 2026, dopo il n. 17:** 78 articoli scritti, 3 temi confluiti in altri (33, 45, 76), 1 da scrivere (58, a gennaio 2027) e 1 rimandato (60).
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

@@ -277,6 +277,10 @@ export const ALLOWED_LINK_HOSTS = new Set([
   'www.istructe.org',
   // Radon e salute: Istituto Superiore di Sanità
   'www.iss.it',
+  // Previsione operativa: Centro Pericolosità Sismica, GeoNet, Scienza in rete
+  'cps.ingv.it',
+  'www.geonet.org.nz',
+  'www.scienzainrete.it',
 ]);
 
 export function isAllowedLink(href: string): boolean {
