@@ -8,6 +8,9 @@
  * - Altri link: la pagina deve rispondere. Un sito che blocca i controlli automatici (403, 429) è solo un avviso.
  * - Articoli con fonti verificate più di un anno fa: avviso.
  *
+ * Siti diversi si interrogano insieme; allo stesso sito (e ai registri dei DOI) va una richiesta alla volta, con
+ * una pausa. Una per una, con oltre mille link, il controllo non finiva più in tempo.
+ *
  * Esce con 0 se non ci sono errori, 1 se ci sono link rotti o DOI che non corrispondono. Il riassunto va anche in
  * sources-check.md, che il controllo settimanale di GitHub usa come testo della segnalazione.
  */
@@ -56,17 +59,26 @@ function titleMatches(title, citation) {
   return hits >= Math.min(4, t.length);
 }
 
+/* I registri dei DOI rifiutano (429) le richieste troppo ravvicinate: si aspetta e si riprova, fino a quattro volte. */
+async function registro(url) {
+  for (let attesa = 2000; ; attesa *= 2) {
+    const r = await get(url, { json: true });
+    if (r.status !== 429 || attesa > 16_000) return r;
+    await sleep(attesa);
+  }
+}
+
 async function doiTitle(doi) {
-  const cr = await get(`https://api.crossref.org/works/${encodeURIComponent(doi)}`, { json: true });
+  const cr = await registro(`https://api.crossref.org/works/${encodeURIComponent(doi)}`, { json: true });
   if (cr.status === 200) return { title: cr.body?.message?.title?.[0] ?? '', registry: 'Crossref' };
-  const dc = await get(`https://api.datacite.org/dois/${encodeURIComponent(doi)}`, { json: true });
+  const dc = await registro(`https://api.datacite.org/dois/${encodeURIComponent(doi)}`, { json: true });
   if (dc.status === 200) return { title: dc.body?.data?.attributes?.titles?.[0]?.title ?? '', registry: 'DataCite' };
   // «Non esiste» solo se entrambi i registri rispondono 404: se DataCite non risponde (errore di rete, limite di richieste),
   // il DOI può essere uno dei suoi e il risultato è «non verificabile ora», non un errore.
   const status = cr.status === 404 && dc.status === 404 ? 404 : dc.status === 404 ? cr.status : dc.status || cr.status;
   if (status === 404) {
     // Ci sono altri registri (per esempio mEDRA, usato da riviste italiane): lo dice il sistema DOI.
-    const h = await get(`https://doi.org/api/handles/${encodeURI(doi)}`, { json: true });
+    const h = await registro(`https://doi.org/api/handles/${encodeURI(doi)}`, { json: true });
     if (h.status !== 404) {
       return { title: null, status: h.status, error: h.status === 200 ? 'esiste, in un altro registro: titolo da controllare a mano' : (h.error ?? h.status) };
     }
@@ -77,34 +89,57 @@ async function doiTitle(doi) {
 const { articles, warnings } = readArticles();
 const errors = [];
 const notes = [...warnings];
-const seen = new Map();
 let checked = 0;
+
+const doiOf = (url) => url.match(/^https:\/\/doi\.org\/(.+)$/)?.[1];
+
+/* Prima si interroga ogni indirizzo una volta sola, poi si compone il riassunto nell'ordine degli articoli. */
+const results = new Map();
+const perSito = new Map();
+for (const url of new Set(articles.flatMap((a) => a.fonti.map((f) => f.url).filter(Boolean)))) {
+  const sito = doiOf(url) ? 'doi' : new URL(url).hostname;
+  if (!perSito.has(sito)) perSito.set(sito, []);
+  perSito.get(sito).push(url);
+}
+
+async function svuota(coda) {
+  for (let url; (url = coda.shift()); ) {
+    const doi = doiOf(url);
+    results.set(url, doi ? await doiTitle(decodeURIComponent(doi)) : await get(url));
+    await sleep(doi ? 200 : 300);
+  }
+}
+
+const doiDaFare = perSito.get('doi') ?? [];
+perSito.delete('doi');
+const siti = [...perSito.values()].sort((x, y) => y.length - x.length);
+async function unSitoDopoLAltro() {
+  for (let coda; (coda = siti.shift()); ) await svuota(coda);
+}
+await Promise.all([
+  svuota(doiDaFare),
+  ...Array.from({ length: 10 }, unSitoDopoLAltro),
+]);
 
 for (const a of articles) {
   for (const f of a.fonti) {
     if (!f.url) continue;
     const where = `${a.slug}: «${f.testo.slice(0, 90)}${f.testo.length > 90 ? '…' : ''}»`;
-    const doi = f.url.match(/^https:\/\/doi\.org\/(.+)$/)?.[1];
+    const doi = doiOf(f.url);
+    const r = results.get(f.url);
+    checked++;
     if (doi) {
-      const r = seen.get(doi) ?? (await doiTitle(decodeURIComponent(doi)));
-      seen.set(doi, r);
-      checked++;
       if (r.title == null) {
         if (r.status === 404) errors.push(`${where}: il DOI ${doi} non esiste`);
         else notes.push(`${where}: DOI ${doi} non verificabile ora (${r.error ?? r.status})`);
       } else if (!titleMatches(r.title, f.testo)) {
         errors.push(`${where}: il DOI ${doi} porta a «${r.title}» (${r.registry}), che non sembra lo studio citato`);
       }
-      await sleep(200);
       continue;
     }
-    const r = seen.get(f.url) ?? (await get(f.url));
-    seen.set(f.url, r);
-    checked++;
     if (r.status === 404 || r.status === 410) errors.push(`${where}: pagina non trovata (${r.status}) ${f.url}`);
     else if (r.status === 403 || r.status === 429 || r.status === 401) notes.push(`${where}: il sito non permette il controllo automatico (${r.status}) ${f.url}`);
     else if (r.status === 0 || r.status >= 500) notes.push(`${where}: non risponde ora (${r.error ?? r.status}) ${f.url}`);
-    await sleep(300);
   }
 }
 

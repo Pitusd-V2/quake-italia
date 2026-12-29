@@ -14,7 +14,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30 # margine: i link aumentano e alcuni siti rispondono lentamente
     steps:
       - uses: actions/checkout@v7
         with:
