@@ -103,7 +103,7 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | 55 | Perché gli edifici crollano | Perché una casa crolla e quella accanto no? | Scritto: `perche-gli-edifici-crollano` (22/11/2026) | ✅ ★ |
 | 56 | Casa antisismica: cosa vuol dire davvero | «Antisismica» vuol dire che non crolla mai? | Scritto: `casa-antisismica` (22/11/2026) | ✅ ★ |
 | 57 | Muratura, cemento armato, edifici storici | Qual è la differenza, e qual è il punto debole di ognuno? | Protezione Civile *(da individuare)* | ✅ Scritto: `muratura-cemento-armato-edifici-storici` (26/12/2026), approvato |
-| 58 | La classe di rischio della casa e il Sismabonus | Come si capisce quanto è sicura una casa? | DM 58/2017 (Linee guida classificazione rischio sismico) | 🆕 ★ (si può scrivere: la legge di bilancio è uscita il 30/12/2026) |
+| 58 | La classe di rischio della casa e il Sismabonus | Come si capisce quanto è sicura una casa? | DM 58/2017 (Linee guida classificazione rischio sismico) | Scritto: `la-classe-di-rischio-e-il-sismabonus` (2/1/2027), approvato; regole del Sismabonus da ricontrollare entro fine 2027 | ✅ ★ |
 | 59 | Dopo la scossa: l’agibilità | Chi decide se posso rientrare, e come? | Scritto: `agibilita-dopo-una-scossa` (25/11/2026) | ✅ ★ |
 | 60 | Scuole e ospedali | A che punto è la sicurezza degli edifici pubblici? | Protezione Civile; Anagrafe edilizia scolastica *(da individuare)* | 🆕 (rimandato dal titolare il 28/12/2026: manca un dato chiaro) |
 | 61 | IT-alert | Cosa mi arriva sul telefono, e quando? | Scritto: `it-alert` (23/11/2026); ricontrollato il 2/1/2027 (nessun nuovo atto per maremoto e Stromboli), da rifare a febbraio | ✅ ★ |
@@ -172,6 +172,7 @@ Regola in più: niente consigli medici personali, sempre il rimando al medico; n
 - **Al 26 dicembre 2026, dopo la chiusura del n. 76:** 77 articoli scritti, 3 temi confluiti in altri (33, 45, 76) e 3 da scrivere (17, 58, 60).
 - **Al 28 dicembre 2026:** 77 articoli scritti, 3 temi confluiti in altri (33, 45, 76), 2 da scrivere (17 e 58) e 1 rimandato (60).
 - **Al 28 dicembre 2026, dopo il n. 17:** 78 articoli scritti, 3 temi confluiti in altri (33, 45, 76), 1 da scrivere (58, a gennaio 2027) e 1 rimandato (60).
+- **Al 2 gennaio 2027:** 79 articoli scritti, 3 temi confluiti in altri (33, 45, 76), 1 rimandato (60). Non resta nessun articolo da scrivere; la base dei primi 50 è completa.
 - Gli altri restano in lista per dopo il lancio.
 
 ## Ordine proposto (a gruppi di 5)

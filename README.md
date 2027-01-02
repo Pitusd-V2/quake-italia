@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 1284 fonti in 78 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 1293 fonti in 79 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -1454,6 +1454,21 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Iervolino, I., Baraschino, R. & Spillatura, A. (2023). Evolution of Seismic Reliability of Code-Conforming Italian Buildings. Journal of Earthquake Engineering, 27(7), 1740–1768 — [link](https://doi.org/10.1080/13632469.2022.2087801)
 - Magliulo, G., Ercolino, M., Petrone, C., Coppola, O. & Manfredi, G. (2014). The Emilia Earthquake: Seismic Performance of Precast Reinforced Concrete Buildings. Earthquake Spectra, 30(2), 891–912 — [link](https://doi.org/10.1193/091012EQS285M)
 - Sisti, R., Di Ludovico, M., Borri, A. & Prota, A. (2022). Seismic performance of strengthened masonry structures: actual behaviour of buildings in Norcia and Campi Alto during the 2016 Central Italy seismic sequence. Bulletin of Earthquake Engineering, 20(1), 321–348 — [link](https://doi.org/10.1007/s10518-021-01248-0)
+
+#### La classe di rischio della casa e il Sismabonus
+
+*Case e sicurezza* · [leggi l’articolo](contenuti/articoli/la-classe-di-rischio-e-il-sismabonus.mdx)
+
+- Ministero delle Infrastrutture e dei Trasporti — Decreto 28 febbraio 2017, n. 58, testo coordinato con i decreti 65/2017 e 24/2020 — [link](https://www.mit.gov.it/sites/default/files/media/normativa/2020-01/Testo%20coordinato%20del%20DM%20n%2058%20del%2028-02-2017.pdf)
+- Ministero delle Infrastrutture e dei Trasporti — Decreto 58/2017, allegato A: Linee guida per la classificazione del rischio sismico delle costruzioni — [link](https://www.mit.gov.it/nfsmitgov/files/media/normativa/2020-01/Allegato%20A.pdf)
+- Ministero delle Infrastrutture e dei Trasporti — Decreto 6 agosto 2020, n. 329: il nuovo modello di asseverazione (allegato B) — [link](https://www.mit.gov.it/normativa/decreto-ministeriale-n-329-del-6-agosto-2020)
+- Legge 30 dicembre 2026, n. 242, legge di bilancio 2027, articolo 1, comma 19: il nuovo articolo 360-bis sul Sismabonus (Gazzetta Ufficiale n. 302, Supplemento ordinario n. 48) — [link](https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00262/sg)
+- Decreto legislativo 19 giugno 2026, n. 117, testo unico delle imposte sui redditi, articoli 17, 18, 376 e 377 (Normattiva) — [link](https://www.normattiva.it/eli/id/2026/07/03/26G00131/CONSOLIDATED)
+- Fisco Oggi, rivista dell’Agenzia delle Entrate — Legge di bilancio 2027, un quadro delle misure fiscali — [link](https://www.fiscooggi.it/portale/-/legge-di-bilancio-2027-un-quadro-delle-misure-fiscali)
+- Agenzia delle Entrate — Circolare 8/E del 19 giugno 2025: che cosa si intende per abitazione principale (le percentuali per il 2027 sono superate) — [link](https://www.agenziaentrate.gov.it/portale/documents/d/guest/circolare-bonus-edilizi-del-19-giugno-2025)
+- Dipartimento Casa Italia — PNCS, Portale nazionale delle classificazioni sismiche, pagina aggiornata al 27 luglio 2026 — [link](https://www.casaitalia.governo.it/generali/approfondimenti/pncs-portale-nazionale-delle-classificazioni-sismiche/)
+- Dipartimento della Protezione Civile — Rischio sismico. Sei preparato? — [link](https://rischi.protezionecivile.gov.it/it/sismico/sei-preparato/)
+- ENEA — Glossario: APE, Attestato di prestazione energetica — [link](https://www.efficienzaenergetica.enea.it/glossario-efficienza-energetica/lettera-a/ape-attestato-di-prestazione-energetica.html)
 
 #### IT-alert: cosa arriva sul telefono, e quando
 

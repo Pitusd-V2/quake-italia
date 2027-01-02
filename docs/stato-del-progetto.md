@@ -1,4 +1,4 @@
-# Stato del progetto — 24 dicembre 2026
+# Stato del progetto — 2 gennaio 2027
 
 Una fotografia di Quake Italia, da leggere prima di riprendere il lavoro. Va aggiornata a ogni tappa importante:
 un nuovo lotto di articoli, una nuova versione dei dati aperti, una decisione che cambia il modo di lavorare.
@@ -11,15 +11,15 @@ Quake Italia è un sito gratuito e a codice aperto che mostra i terremoti in Ita
 spiega a chi non li studia di mestiere. Non è un sito ufficiale, non prevede i terremoti e non è un sistema di allerta.
 Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 
-## I numeri al 24 dicembre 2026
+## I numeri al 2 gennaio 2027
 
 | Cosa | Stato |
 |---|---|
 | Sito | Online in **Beta** dal 22 novembre 2026 su quakeitalia.it. Ogni push su `main` va online subito. |
-| Articoli di «Capire» | **78**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
-| Base dei primi 50 (★) | **50 scritti, 1 da scrivere** (il n. 58). |
-| Temi del piano editoriale | 83 in 8 percorsi: 78 scritti, 3 confluiti in un altro, 1 da scrivere (n. 58), 1 rimandato (n. 60). |
-| Test | **323** in 36 file, tutti verdi (26 dicembre). |
+| Articoli di «Capire» | **79**, tutti al livello «a strati», tutti letti e approvati. Le riscritture dei vecchi articoli sono finite il 5 dicembre. |
+| Base dei primi 50 (★) | **Completa: 50 scritti.** |
+| Temi del piano editoriale | 83 in 8 percorsi: 79 scritti, 3 confluiti in un altro, 1 rimandato (n. 60). |
+| Test | **323** in 36 file, tutti verdi (2 gennaio 2027). |
 | Dati aperti | 8 raccolte e 62 estratti su `/dati` (gli estratti nuovi stanno in `copie/` e non cambiano i file su Zenodo). Su Zenodo la **versione 1.1** (8 dicembre 2026): DOI di tutte le versioni [10.5281/zenodo.24632929](https://doi.org/10.5281/zenodo.24632929). |
 | Storia | 80 commit al 12 dicembre 2026, dal primo del 21 ottobre 2026. |
 
@@ -31,13 +31,14 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 | L'Italia che trema | 6 | 0 | Completo per la base |
 | Terremoti nella storia | 12 | 0 | Completo per la base |
 | Vulcani d'Italia | 4 | 0 | Completo per la base |
-| Case e sicurezza | 5 | 1 | |
+| Case e sicurezza | 6 | 0 | Completo per la base |
 | La scienza di oggi | 2 | 0 | Completo per la base |
 | Miti e verità | 4 | 0 | Completo per la base |
 | Vivere un terremoto | 3 | 0 | Completo per la base |
 
-## Cosa è stato fatto da ultimo (dicembre 2026)
+## Cosa è stato fatto da ultimo (dicembre 2026 – gennaio 2027)
 
+- **«La classe di rischio della casa e il Sismabonus»** (approvato il 2 gennaio 2027), n. 58 (Case e sicurezza, ordine 2,5), l’ultimo della base: un workflow con ricerca Opus, ~0,8 milioni di token. Regola chiesta dal titolare: **si riporta, non si giudica** (solo atti ed enti ufficiali). La figura (`src/learn/figures66.tsx`) ricopia le tabelle PAM e IS-V del DM 58/2017, senza calcolatore e senza file di dati. Circa 2.170 parole. **Da ricontrollare:** le percentuali valgono per le spese 2027; manca un atto espresso sul rapporto tra le Linee guida 2017 e le nuove regole, e una guida aggiornata dell’Agenzia.
 - **«Previsione operativa: probabilità che cambiano ogni giorno»** (approvato il 28 dicembre), n. 17 (Le basi, ordine 17), un workflow con ricerca Opus. La figura (`src/learn/figures65.tsx`) ha le probabilità settimanali del 2016, trascritte dalla relazione INGV (licenza CC BY-ND: niente copia tra i dati aperti). Circa 2.540 parole. **Da ricontrollare quando si può:** se le probabilità italiane siano diventate pubbliche (il testo si ferma ad agosto 2024). Aggiornati «Si possono prevedere?» (le stime vanno alla Protezione Civile e alle Regioni) e «Repliche e sequenze» (l’USGS usa anche modelli più recenti). Il test sulla ricerca di «previsioni» guarda ora i primi cinque risultati.
 - **«La placca che sprofonda», «Muratura, cemento armato, edifici storici» e «Radon, animali, luci»** (approvati il 26 dicembre), n. 20, 57 e 70, scritti con tre workflow in parallelo (ricerca Opus): eccezione chiesta dal titolare. Placca (Italia, ordine 3): sezione in profondità dallo Ionio al Tirreno col catalogo INGV (`scripts/build-profondi-data.mjs`, `src/learn/figures62.tsx`, dato aperto «profondi»). Muratura (sicurezza, ordine 1.5): censimento Istat 2011 per materiale ed epoca (`build-case-data.mjs`, `figures64.tsx`, dato «case»); la vista per epoca ripete il grafico di «La casa antisismica». Precursori (miti, ordine 6): quante volte si indovina a caso (`build-indovinare-data.mjs`, `figures63.tsx`, dato «indovinare»). I tre superano le 2.100 parole. Da decidere: in «È vero?» la voce sugli animali è più sicura di quanto dica la commissione ICEF.
 - **«1930, il terremoto dell’Irpinia e del Vulture», «La fibra ottica che ascolta i terremoti» e «Il processo “Grandi Rischi”»** (approvati il 26 dicembre), n. 36, 67 e 82, scritti con tre workflow in parallelo (ricerca Opus): eccezione chiesta dal titolare. 1930 (storia, ordine 5,5): intensità DBMI15 (`scripts/build-irpinia1930-data.mjs`, `src/learn/figures59.tsx`, dato aperto «irpinia1930»). Fibra: cavo steso apposta sull’Etna nel 2018, dati GEOFON CC BY 4.0 (`build-fibra-data.mjs`, lettore `scripts/lib/miniseed.mjs`, `figures60.tsx`, dato «fibra»). Processo (storia, ordine 13,5): **tema delicato, da toccare con grande cautela**: nessun nome di imputati o vittime, ogni fatto con la sua sentenza (`build-sequenza2009-data.mjs`, `figures61.tsx`, dato «sequenza2009»); è più lungo del solito (circa 2.580 parole). Corretto di conseguenza il racconto del processo in «Si possono prevedere?».
@@ -134,18 +135,13 @@ Regola n. 1: **scientifico, ma capibile**. Ogni numero ha la sua fonte.
 ## Prossimi passi
 
 0. **Controlli del 2 gennaio 2027 (fatti).** «L’assicurazione contro i terremoti» ha la legge 242/2026 e il decreto-legge 244/2026; **da rifare entro il 1° marzo 2027**, quando il decreto va convertito. Commi 772 e 779 letti nel PDF della Gazzetta Ufficiale. Per il n. 58: il Sismabonus 2027 è nell’art. 360-bis del testo unico imposte (d.lgs. 117/2026), 36% o 50% abitazione principale. IT-alert per maremoto e Stromboli: nessun atto dopo il 31/12/2026; ricontrollare a febbraio 2027.
-1. **L’ultimo articolo della base:** il n. 58 (classe di rischio e Sismabonus), che aspetta gennaio 2027, dopo la
-   pubblicazione della legge di bilancio. La mappa nuova dell’INGV, annunciata per il 2027, non ha ancora un
-   comunicato ufficiale.
-2. **Dopo la base:** gli altri 10 temi del piano. I temi 20,
-   70 e 76 sono in gran parte già dentro articoli esistenti.
+1. **Il piano è finito:** resta solo il n. 60 «Scuole e ospedali», rimandato perché manca un dato chiaro.
+2. **La mappa nuova dell’INGV**, annunciata per il 2027, non ha ancora un comunicato ufficiale.
 3. **Lavori ricorrenti:**
    - il bollettino mensile dei Campi Flegrei (avviso il mercoledì);
    - le fonti che non rispondono più (controllo il lunedì);
    - un nuovo elenco delle zone sismiche;
    - una nuova versione dei dati aperti quando cambiano i file (`docs/zenodo.md`).
-4. **Domande ancora aperte nel piano:** i temi delicati (il processo «Grandi Rischi», le vittime dei grandi
-   terremoti) vanno nella base o dopo?
 
 ## Cose da sapere prima di toccare il codice
 
