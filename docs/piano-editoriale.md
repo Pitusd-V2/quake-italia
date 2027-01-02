@@ -90,7 +90,7 @@ Tono rispettoso: sono tragedie con nomi e famiglie, non curiosità.
 | 49 | Il Vesuvio | Cosa prevede il piano di emergenza? | Scritto: `il-vesuvio-il-piano-di-emergenza` (23/12/2026), approvato; ordine 3 del percorso; figura con 2 viste (chi accoglie chi, il percorso) | ✅ ★ |
 | 50 | L’Etna: i terremoti dei fianchi | Perché a Fleri tanti danni con una scossa di Mw 4,9? | Scritto: `l-etna-i-terremoti-dei-fianchi` (23/12/2026), approvato; ordine 4 del percorso; figura da DBMI15 con 2 viste (il 2018, la storia) | ✅ ★ |
 | 51 | Ischia, vulcano e terremoti | Cosa c’è sotto Casamicciola? | Scritto: `ischia-vulcano-e-terremoti` (23/12/2026), approvato; ordine 5 del percorso; raccoglie anche i n. 33 e 45; figura da DBMI15 con 2 viste (1883, 2017) | ✅ |
-| 52 | Stromboli e lo tsunami del 2002 | Un vulcano può causare uno tsunami? | INGV (ITED), Protezione Civile, Tinti et al. (2005) | Scritto: `2002-le-onde-di-stromboli` (24/12/2026), approvato; ordine 8 del percorso; figura con 2 viste (mappa e altezze raggiunte dall’acqua). La frase su IT-alert va ricontrollata dopo il 31/12/2026 | ✅ |
+| 52 | Stromboli e lo tsunami del 2002 | Un vulcano può causare uno tsunami? | INGV (ITED), Protezione Civile, Tinti et al. (2005) | Scritto: `2002-le-onde-di-stromboli` (24/12/2026), approvato; ordine 8 del percorso; figura con 2 viste (mappa e altezze raggiunte dall’acqua). Frase su IT-alert ricontrollata il 2/1/2027 | ✅ |
 | 53 | Il Marsili | Il vulcano sottomarino tra paure e dati | Scritto: `il-marsili` (24/12/2026), approvato; ordine 7 del percorso; figura con il profilo del fondale (EMODnet) | ✅ |
 | 54 | I Colli Albani e i vulcani «dormienti» | Ci sono vulcani attivi vicino a Roma? | Protezione Civile, INGV, Marra et al. (2016) | Scritto: `i-colli-albani` (24/12/2026), approvato; ordine 6 del percorso; figura con 2 viste (mappa delle scosse, anno per anno) | ✅ |
 
@@ -103,13 +103,13 @@ Regola in più: niente valutazioni sul singolo edificio, sempre il rimando a un 
 | 55 | Perché gli edifici crollano | Perché una casa crolla e quella accanto no? | Scritto: `perche-gli-edifici-crollano` (22/11/2026) | ✅ ★ |
 | 56 | Casa antisismica: cosa vuol dire davvero | «Antisismica» vuol dire che non crolla mai? | Scritto: `casa-antisismica` (22/11/2026) | ✅ ★ |
 | 57 | Muratura, cemento armato, edifici storici | Qual è la differenza, e qual è il punto debole di ognuno? | Protezione Civile *(da individuare)* | ✅ Scritto: `muratura-cemento-armato-edifici-storici` (26/12/2026), approvato |
-| 58 | La classe di rischio della casa e il Sismabonus | Come si capisce quanto è sicura una casa? | DM 58/2017 (Linee guida classificazione rischio sismico) | 🆕 ★ (a gennaio 2027, dopo la legge di bilancio) |
+| 58 | La classe di rischio della casa e il Sismabonus | Come si capisce quanto è sicura una casa? | DM 58/2017 (Linee guida classificazione rischio sismico) | 🆕 ★ (si può scrivere: la legge di bilancio è uscita il 30/12/2026) |
 | 59 | Dopo la scossa: l’agibilità | Chi decide se posso rientrare, e come? | Scritto: `agibilita-dopo-una-scossa` (25/11/2026) | ✅ ★ |
 | 60 | Scuole e ospedali | A che punto è la sicurezza degli edifici pubblici? | Protezione Civile; Anagrafe edilizia scolastica *(da individuare)* | 🆕 (rimandato dal titolare il 28/12/2026: manca un dato chiaro) |
-| 61 | IT-alert | Cosa mi arriva sul telefono, e quando? | Scritto: `it-alert` (23/11/2026); ricontrollare maremoto e Stromboli a gennaio 2027 | ✅ ★ |
+| 61 | IT-alert | Cosa mi arriva sul telefono, e quando? | Scritto: `it-alert` (23/11/2026); ricontrollato il 2/1/2027 (nessun nuovo atto per maremoto e Stromboli), da rifare a febbraio | ✅ ★ |
 | 62 | Allerta precoce (early warning) | Come funziona l’allerta in Giappone e sui telefoni Android, e quanto ci si può contare? | Scritto: `allerta-sismica-precoce` (25/11/2026); ricontrollare gli avvisi Android in Italia nel 2027 | ✅ ★ |
 | 63 | Il piano di protezione civile del tuo Comune | Dove vado dopo una scossa forte? | Scritto: `il-piano-del-comune` (23/12/2026), approvato; ordine 6 del percorso; figura con 2 viste (cosa cercare, chi ha un piano) | ✅ |
-| 64 | L’assicurazione contro i terremoti | È obbligatoria? Per chi? | Scritto: `assicurazione-contro-i-terremoti` (23/12/2026), approvato; ordine 7 del percorso; schema con 2 viste (chi sì e chi no, da quando). Prima di pubblicare: ricontrollare Gazzetta Ufficiale e Senato | ✅ |
+| 64 | L’assicurazione contro i terremoti | È obbligatoria? Per chi? | Scritto: `assicurazione-contro-i-terremoti` (23/12/2026), approvato; ordine 7 del percorso; schema con 2 viste (chi sì e chi no, da quando). Aggiornato il 2/1/2027; da rifare entro il 1/3/2027 (conversione del decreto 244/2026) | ✅ |
 
 ## 6. La scienza di oggi — `scienza`
 

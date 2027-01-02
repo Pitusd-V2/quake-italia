@@ -144,7 +144,7 @@ come sono scritte negli articoli; dove c’è «e altri», l’elenco completo d
 Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se manca qualcosa.
 
 <details>
-<summary><strong>Fonti degli articoli di «Capire» — 1283 fonti in 78 articoli</strong></summary>
+<summary><strong>Fonti degli articoli di «Capire» — 1284 fonti in 78 articoli</strong></summary>
 
 #### Cos’è un terremoto
 
@@ -1554,7 +1554,8 @@ Questa parte si aggiorna da sola con `npm run crediti`, e la build si ferma se m
 - Agenzia delle Entrate — Premi di assicurazione, guida per la dichiarazione dei redditi 2026 — [link](https://www.agenziaentrate.gov.it/portale/documents/20143/10186910/Premi_di_assicurazione.pdf/2479e407-3f4e-8c51-c7b9-1a3701d60d7f)
 - Decreto legislativo 19 giugno 2026, n. 117, testo unico delle imposte sui redditi, articolo 14 (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117)
 - Legge 18 marzo 2025, n. 40, sulla ricostruzione dopo le calamità, articoli 9, 11, 12 e 26 (Normattiva; il link apre l’articolo 26) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-03-18;40~art26)
-- Camera dei deputati — Disegno di legge di bilancio 2027, A.C. 3174-bis, comma 779, approvato il 22 dicembre 2026 e trasmesso al Senato — [link](https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis)
+- Legge 30 dicembre 2026, n. 242, legge di bilancio 2027, articolo 1, commi 772 e 779 (Gazzetta Ufficiale n. 302, Supplemento ordinario n. 48) — [link](https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00262/sg)
+- Decreto-legge 31 dicembre 2026, n. 244, articolo 14, comma 2: il rinvio per pesca e acquacoltura (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-12-31;244~art14)
 - Decreto-legge 15 maggio 2012, n. 59, articolo 2, poi soppresso dalla legge 100/2012 (Normattiva) — [link](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2012-05-15;59~art2)
 - IVASS (2026). Rapporto sui rischi da catastrofi naturali e di sostenibilità, agosto 2026, con i dati di fine 2024 — [link](https://www.ivass.it/pubblicazioni-e-statistiche/pubblicazioni/stabilita-finanziaria/2026/2026-rischi-cat-nat-sost/Rischi_cat_nat_e_sost_IV_monitoraggio_annuale_2026.pdf)
 - IVASS (2026). Seconda indagine sulle polizze a copertura dei rischi catastrofali, giugno 2026 — [link](https://www.ivass.it/consumatori/azioni-tutela/indagini-tematiche/documenti/2026/IVASS_Secondo_Report_analisi_polizze_con_rischi_catastrofali_Giugno_2026.pdf)

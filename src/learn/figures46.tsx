@@ -1,6 +1,6 @@
 /**
  * Figura dell'articolo sull'assicurazione contro i terremoti: uno schema nostro su chi è obbligato, chi no e da quando.
- * Non sono dati: è un riassunto delle norme, verificato il 23 dicembre 2026 sugli atti e sulle pagine ufficiali
+ * Non sono dati: è un riassunto delle norme, verificato il 23 dicembre 2026 (e aggiornato il 2 gennaio 2027) sugli atti e sulle pagine ufficiali
  * collegati nella tabella. Se le norme cambiano, va aggiornato qui e nell'articolo.
  */
 import { useState } from 'react';
@@ -12,7 +12,8 @@ type Vista = 'chi' | 'quando';
 const MIMIT = 'https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/assicurazioni/polizze-per-rischi-catastrofali';
 const DL39 = 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-03-31;39';
 const DL212 = 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-12-29;212~art2';
-const CDM = 'https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-203/33353';
+const DL244 = 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-12-31;244~art14';
+const LB2027 = 'https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00262/sg';
 
 const CHI: { esito: string; nome: string; testo: string }[] = [
   {
@@ -38,6 +39,12 @@ const CHI: { esito: string; nome: string; testo: string }[] = [
     testo:
       'Chi ha avuto il 110% riservato alle zone terremotate, per lavori iniziati dopo il 30 dicembre 2023, deve assicurare quegli immobili entro un anno dalla fine dei lavori.',
   },
+  {
+    esito: 'Eccezione',
+    nome: 'Vecchie domande di condono in zona sismica 1 o 2',
+    testo:
+      'Chi usa la nuova procedura del 2027 per chiudere una domanda di condono del 1985, 1994 o 2003, per un edificio in zona sismica 1 o 2, deve assicurarlo contro il terremoto, all’inizio per almeno un anno.',
+  },
 ];
 
 const QUANDO: { chi: string; data: string; nota?: string }[] = [
@@ -47,8 +54,8 @@ const QUANDO: { chi: string; data: string; nota?: string }[] = [
   { chi: 'Piccole e micro tra bar, ristoranti e strutture ricettive', data: '31 marzo 2026' },
   {
     chi: 'Pesca e acquacoltura',
-    data: '31 dicembre 2026',
-    nota: 'Il Governo ha approvato il 22 dicembre 2026 il rinvio al 31 dicembre 2027: vale con la pubblicazione in Gazzetta Ufficiale.',
+    data: '31 dicembre 2027',
+    nota: 'Rinviata dal 31 dicembre 2026 con il decreto-legge 244/2026, che il Parlamento deve convertire in legge.',
   },
 ];
 
@@ -60,11 +67,11 @@ export function AssicurazioneSchemaSection() {
       title={vista === 'chi' ? 'Chi deve assicurarsi, e chi no' : 'Le imprese: da quando vale l’obbligo'}
       caption={
         <>
-          <strong>Schema nostro</strong>, fatto il 23 dicembre 2026. Le norme su questo cambiano spesso:{' '}
+          <strong>Schema nostro</strong>, aggiornato il 2 gennaio 2027. Le norme su questo cambiano spesso:{' '}
           <strong>vale il testo di legge in vigore</strong>. Non è un consiglio su quale polizza scegliere.
         </>
       }
-      source="Ministero delle Imprese e del Made in Italy, «Polizze per rischi catastrofali»; Normattiva; Presidenza del Consiglio dei Ministri"
+      source="Ministero delle Imprese e del Made in Italy, «Polizze per rischi catastrofali»; Normattiva"
       sourceHref={MIMIT}
       table={
         <>
@@ -96,15 +103,21 @@ export function AssicurazioneSchemaSection() {
                 </td>
               </tr>
               <tr>
-                <th scope="row">Rinvio per pesca e acquacoltura al 2027</th>
+                <th scope="row">Rinvio per pesca e acquacoltura a fine 2027</th>
                 <td>
-                  <ExternalLink href={CDM}>Comunicato del Consiglio dei Ministri n. 203 del 22 dicembre 2026</ExternalLink>
+                  <ExternalLink href={DL244}>Decreto-legge 244/2026, art. 14, comma 2</ExternalLink>
                 </td>
               </tr>
               <tr>
                 <th scope="row">Superbonus nei comuni terremotati</th>
                 <td>
                   <ExternalLink href={DL212}>Decreto-legge 212/2023, art. 2, comma 2</ExternalLink>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Condono in zona sismica 1 o 2</th>
+                <td>
+                  <ExternalLink href={LB2027}>Legge 242/2026 (bilancio 2027), comma 779</ExternalLink>
                 </td>
               </tr>
             </tbody>
